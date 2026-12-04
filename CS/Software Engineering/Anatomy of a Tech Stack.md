@@ -1,13 +1,16 @@
 ---
 chinese: 技术栈的解剖 (jìshù zhàn de jiěpōu)
+aliases:
+  - 技术栈的解剖
 prerequisites:
   - "[[Programming Fundamentals]]"
   - "[[The Internet and the Web]]"
   - "[[Relational Databases]]"
   - "[[Program Development Life Cycle and Testing]]"
-leads_to: []
+leads_to:
+  - "[[Version Control]]"
 tags:
-  - subject/cs
+  - subject/computer-science
   - domain/software-engineering
   - domain/networks
   - level/IGCSE
@@ -17,7 +20,7 @@ tags:
   - curriculum/Cambridge-9618
   - curriculum/Cambridge-0478
   - curriculum/IB-CS
-  - type/theory
+  - type/concept
   - type/hands-on
   - type/visual-tool
   - notation/request-response
@@ -25,6 +28,7 @@ tags:
   - misconception/a-server-is-a-big-computer
   - misconception/more-servers-means-faster
   - misconception/works-on-my-laptop
+  - type/deep
 ---
 
 # Anatomy of a Tech Stack 技术栈的解剖
@@ -150,7 +154,7 @@ Three lessons. The database costs more than the code around it, even for a three
 
 ## Part VI — The systems around the request
 
-**Deployment.** Code reaches a server by a pipeline: a push to version control triggers a build, the tests of [[Program Development Life Cycle and Testing]] run, and only then does the new version replace the old, one server at a time behind the load balancer so that the site never goes down to update itself. Configuration and secrets (database passwords, API keys) are never in the code; they are set in the server's environment, which is why a key that must call another service can live on the server and never reach the browser.
+**Deployment.** Code reaches a server by a pipeline: a push to [[Version Control|version control]] triggers a build, the tests of [[Program Development Life Cycle and Testing]] run, and only then does the new version replace the old, one server at a time behind the load balancer so that the site never goes down to update itself. Configuration and secrets (database passwords, API keys) are never in the code; they are set in the server's environment, which is why a key that must call another service can live on the server and never reach the browser.
 
 **Observability.** A system that cannot be seen cannot be fixed. Every request writes a line to a **log** (the lab collects `GET /api/top` lines in memory; a real one ships them to a search index); counters and timings become **metrics** on a dashboard; thresholds on those metrics become **alerts** that wake someone. The p99 in Part V is a metric; "p99 above 500 ms for five minutes" is an alert.
 

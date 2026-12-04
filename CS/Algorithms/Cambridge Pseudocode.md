@@ -1,5 +1,7 @@
 ---
 chinese: 剑桥伪代码 (Jiànqiáo wěidàimǎ)
+aliases:
+  - 剑桥伪代码
 prerequisites:
   - "[[Program Design]]"
 leads_to:

@@ -1,5 +1,7 @@
 ---
 chinese: 电势 (diànshì)
+aliases:
+  - 电势
 prerequisites:
   - "[[Electric Field]]"
   - "[[Work, Energy and Power]]"

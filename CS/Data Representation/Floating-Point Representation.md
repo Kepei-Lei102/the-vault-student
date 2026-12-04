@@ -1,10 +1,14 @@
 ---
 chinese: 浮点数表示 (fúdiǎnshù biǎoshì)
+aliases:
+  - Floating-Point Arithmetic
+  - 浮点数表示
 prerequisites:
   - "[[Number Bases]]"
   - "[[Two's Complement]]"
   - "[[Overflow and Underflow]]"
   - "[[Pipelining and Simultaneous Multithreading]]"
+  - "[[Upper and Lower Bounds]]"
 leads_to: []
 tags:
   - subject/computer-science
@@ -18,11 +22,12 @@ tags:
   - notation/binary
   - misconception/floats-are-exact
   - misconception/more-bits-always-better
+  - type/deep
 ---
 
 # Floating-Point Representation 浮点数表示
 
-![[float-captcha-comic.png|697]]
+![[float-captcha-comic.webp|697]]
 
 > **Website:** *Security check — prove you are a robot. What is 0.1 + 0.2?*
 > **Robot:** `0.30000000000000004`

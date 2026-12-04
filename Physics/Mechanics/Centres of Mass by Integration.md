@@ -1,10 +1,10 @@
 ---
 chinese: 用积分求质心 (yòng jīfēn qiú zhìxīn)
+aliases:
+  - 用积分求质心
 prerequisites:
   - "[[Centre of Mass]]"
   - "[[Integration]]"
-  - "[[Areas and Volumes by Integration]]"
-  - "[[Archimedes and the Soldier]]"
 leads_to: []
 tags:
   - subject/physics
@@ -27,7 +27,11 @@ tags:
 
 ## 中文锚点
 
-公式表印了六个"标准结果"——三角形沿中线离顶点 $\tfrac23$ 处、实心半球 $\tfrac38 r$、半球壳 $\tfrac12 r$、圆弧 $\dfrac{r\sin\alpha}{\alpha}$、扇形 $\dfrac{2r\sin\alpha}{3\alpha}$、圆锥离顶点 $\tfrac34 h$——但从不告诉你它们从哪来。这张卡片把它们一个一个**亲手推**出来，而且全部只用同一招：**切片**。把物体切成一叠你已经知道质心在哪的薄片——三角形切成平行细条（每条的质心在中点）、圆锥和半球切成圆盘（每盘的质心在圆心）、扇形切成一把细三角形（每片的质心在距尖端 $\tfrac23 r$ 处）——然后"对切片取矩"：$\bar{x} = \dfrac{\int x\,dm}{\int dm}$，分子是每片的位置乘质量加起来，分母是总质量。积分在这里不是新工具，就是[[Integration|把无穷多片加起来]]的那个老朋友。最妙的是有两个结果根本不用积分：**扇形**是一把细三角形，每片质心都在距尖端 $\tfrac23 r$ 处，所以整个扇形等价于一条半径缩成 $\tfrac23 r$ 的圆弧——扇形公式就是圆弧公式乘 $\tfrac23$，你把两条公式对照看，果然如此；**半球壳**则靠阿基米德的"帽盒定理"：球面被两个平行平面截出的面积只跟两平面的间距成正比，跟截在哪无关——所以壳的质量沿高度**均匀分布**，质心自然在半高 $\tfrac12 r$。定理比积分还快，这就是为什么这两条值得亲手推一遍：推过之后，公式表不再是六句要背的咒语，而是六个你随时能重建的老朋友。
+试着用一根手指托稳一面三角形小旗或一只实心圆锥，你会发现它们不像均匀的长方形那样有明显的对称中心；不过，只要在脑子里用剪刀把三角形平行于底边切成一条条极窄的细纸条，每一根细纸条的质心明明就在它自己的正中点；同样，只要把实心圆锥横着切成一摞薄圆饼，每块圆饼的质心也明明就在圆心。**积分求质心**用的就是这一招——把整个形状切成我们已经认得质心的简单薄片（**微元**），把每片的「质量乘位置」累加起来再除以总质量，弯曲的圆锥、鼓起的穹顶和扇形，就都能算出来了。
+
+---
+
+## Key Vocabulary · 术语对照
 
 | English | 中文 | one-line meaning |
 |---|---|---|
@@ -38,6 +42,8 @@ tags:
 | $dm$ | 质量微元 | the slice's mass — area, arc length or volume times density |
 | centroid | 形心 | the centre of mass of a uniform shape — geometry only |
 | hat-box theorem | 帽盒定理 | equal-height bands of a sphere have equal area |
+
+---
 
 ## The one move
 
@@ -170,7 +176,7 @@ The course description names $\mathbf{r}_{\text{cm}} = \frac{1}{M}\int \mathbf{r
 ## Connections
 
 - **Parent:** [[Centre of Mass]] — the definition, the theorem that makes the point matter, and the composite-table craft these results plug into.
-- **Builds on:** [[Integration]] — the sum of infinitely many slices; [[Areas and Volumes by Integration]] — the same discs and shells, one power of $x$ earlier.
+- **Builds on:** [[Integration]] — the sum of infinitely many slices; [[Integration|Areas and Volumes by Integration]] — the same discs and shells, one power of $x$ earlier.
 - **Kindred:** [[Moment of Inertia]] — the sibling integral $\int r^2\,dm$: same slicing craft, one more power of $r$, and the same standard-bodies table waiting at the end; [[Arc Length and Surfaces of Revolution]] — Pappus's theorems, which this card uses as an independent cross-check.
 - **For 9231 students:** [[MF19 Reference (9709)]] — the six results as printed; this card is where they come from.
 

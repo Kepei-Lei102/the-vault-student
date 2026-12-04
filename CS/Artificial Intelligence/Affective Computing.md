@@ -4,6 +4,7 @@ aliases:
   - Emotion Recognition
   - Emotion AI
   - Sentiment Analysis
+  - 情感计算
 prerequisites:
   - "[[Artificial Intelligence]]"
   - "[[Privacy-Preserving Computation]]"

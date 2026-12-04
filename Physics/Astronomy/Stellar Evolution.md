@@ -5,6 +5,7 @@ aliases:
   - Hertzsprung–Russell Diagram
   - HR Diagram
   - Stellar Parallax
+  - 恒星演化
 prerequisites:
   - "[[Stellar Luminosity and Size]]"
   - "[[Nuclear Physics]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 复合函数 (fùhé hánshù)
+aliases:
+  - 复合函数
 prerequisites:
   - "[[Function]]"
 leads_to:
@@ -9,7 +11,6 @@ leads_to:
 tags:
   - subject/mathematics
   - domain/functions
-  - level/GCSE
   - level/IGCSE
   - level/pre-IB
   - level/pre-AP
@@ -24,9 +25,9 @@ tags:
   - syllabus/9709-1-2
   - type/definition
   - type/vocabulary
-  - type/notation
   - misconception/order-of-composition
   - misconception/fg-means-f-times-g
+  - curriculum/Cambridge-9709
 ---
 
 # Composite Function 复合函数
@@ -55,7 +56,11 @@ Composing functions is like **chaining two machines together**. The output of th
 
 If machine $g$ doubles a number and machine $f$ adds 3, then chaining $g$ then $f$ means: double first, add 3 second. The *order matters* — adding 3 first, then doubling, gives a different answer.
 
-### 中文 Anchor
+### 中文锚点
+
+商店打八折，另外还有一张优惠券，能减 30 元。一件 200 元的外套，先打折再用券：200 → 160 → 130；先用券再打折：200 → 170 → 136。同样两步，价格却不一样，因为第二步作用在第一步算出来的结果上。复合函数就是这样：$f(g(x))$ 的意思是先做 $g$，再把它的结果交给 $f$。写得离 $x$ 更近的那个函数先做。而且顺序很要紧：$f(g(x))$ 和 $g(f(x))$ 通常不一样。
+
+#### 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|

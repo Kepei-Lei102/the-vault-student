@@ -1,5 +1,7 @@
 ---
 chinese: 多普勒效应 (duōpǔlè xiàoyìng)
+aliases:
+  - 多普勒效应
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Energy Levels and Line Spectra]]"

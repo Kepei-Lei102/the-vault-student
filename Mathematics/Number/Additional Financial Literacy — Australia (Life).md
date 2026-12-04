@@ -1,5 +1,7 @@
 ---
 chinese: 澳大利亚金融常识 (àodàlìyà jīnróng chángshí)
+aliases:
+  - 澳大利亚金融常识
 prerequisites:
   - "[[Financial Literacy (Life)]]"
   - "[[Simple and Compound Interest (Vocab)]]"
@@ -7,14 +9,14 @@ leads_to: []
 tags:
   - subject/mathematics
   - domain/number
-  - type/life-card
-  - topic/finance
-  - topic/financial-literacy
+  - type/life
+  - domain/finance
   - region/australia
   - misconception/super-is-not-optional
   - misconception/hecs-is-not-conventional-debt
   - misconception/lhc-loading-is-permanent
   - misconception/franking-credits-are-unique-to-au
+  - level/life
 ---
 
 # Additional Financial Literacy — Australia 澳大利亚金融常识
@@ -31,10 +33,14 @@ And one piece of healthcare / insurance arithmetic every arriving student must p
 
 ### 中文锚点
 
-澳洲三个全球独特的制度：**超级年金 (Super)** — 雇主强制 11.5% 供款；**HECS-HELP** — 学生贷款按 CPI 指数化 (不计利息), 通过税务系统归还；**分红抵税 (Franking Credits)** — 上市公司已纳的公司税可以抵个人所得税。此外还有 **终身医保加载 (LHC Loading)** — 31 岁前买私人医保，否则终身附加 2%/年。
+第一次打开澳洲的工资单和年度报税表，你会发现有三条规则和大多数国家很不一样：雇主必须在工资之外，额外拿出不少于十分之一的钱，强制存入锁定的养老金账户（**Super**）；大学学费贷款（**HECS-HELP**）名义上不收利息，余额却每年跟着物价指数上调，而且只有收入跨过门槛后才由税务局按比例自动扣还；买澳洲本地股票拿到的分红，还会附带一份「红利抵免」（**Franking Credits**），能直接拿来抵扣你自己的个人所得税。
 
-> [!info] Numbers in this card are 2024–2026
+---
+
+> [!info] Figures here are 2024–2026
 > Super Guarantee rate, HECS-HELP indexation, and Medicare Levy thresholds change annually. Values here are accurate as of early 2026; check ato.gov.au and yourMoney.gov.au for current figures.
+
+---
 
 ## 1. Banking
 

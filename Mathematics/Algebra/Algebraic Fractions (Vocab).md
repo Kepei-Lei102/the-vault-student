@@ -1,5 +1,7 @@
 ---
 chinese: 代数分式 (dàishù fēnshì)
+aliases:
+  - 代数分式
 prerequisites:
   - "[[Fractions (Vocab)]]"
   - "[[Factorising (Vocab)]]"

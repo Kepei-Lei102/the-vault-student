@@ -1,5 +1,7 @@
 ---
 chinese: 勇气 (yǒngqì) — 按日程表违约的公司
+aliases:
+  - 勇气 (yǒngqì) — 按日程表违约的公司
 prerequisites:
   - "[[The Ghost of Drive A]]"
   - "[[A Rich Neighbor Named Xerox]]"
@@ -41,7 +43,7 @@ tags:
 
 The tech press inspected it and found what was *missing*. No floppy drive — in 1998, the floppy was how ordinary people carried their files, and every other computer on Earth had one. No ADB ports for the keyboards and mice Mac users already owned. No serial port for their printers and modems. In their place: two sockets of a barely-used new standard called USB. One machine, four funerals, no warning. The commentary wrote itself — *no floppy, it'll never sell* — and the iMac became the fastest-selling computer in Apple's history, USB accessories bloomed in translucent plastic to match it, and within a few years the floppy slot had quietly vanished from everyone else's machines too. The pattern that would repeat for twenty-five years is already complete in this one scene: **cut early, get mocked, get copied.**
 
-![[courage-imac-no-floppy.png|697]]
+![[courage-imac-no-floppy.webp|697]]
 
 The optical drive went the same way — the 2008 MacBook Air was unveiled by sliding it out of a manila envelope, and the price of that thinness was the DVD slot. Mocked, then copied: try to buy a laptop with a disc drive today.
 
@@ -73,7 +75,7 @@ September 7, 2016. The iPhone 7 has no headphone jack — a connector whose ance
 
 The word became a punchline within the hour. It was mocked in reviews, in memes, in rival companies' keynotes — and those same rivals removed their own headphone jacks within two years, which is the "mocked, then copied" clause executing right on time. The mockery was also not entirely wrong, which is Act VII's business.
 
-![[courage-headphone-funeral.png|697]]
+![[courage-headphone-funeral.webp|697]]
 
 "Courage" was also underselling the actual argument, in two directions at once. The same keynote that buried the jack introduced **AirPods** — the funeral and the successor in the same hour — and true wireless earbuds genuinely retired the jack's oldest misery: the cable that ties itself into a knot in your pocket. That knot was physics, not carelessness — tumble a string in a box and it knots itself within seconds, and the longer and more flexible the cord, the faster it happens; earbud cables sat squarely in the danger zone. The cable was always going to lose. Meanwhile, in the other direction, the same company quietly did the *opposite* to the same connector: the 2021 MacBook Pros **upgraded** their headphone jack, sensing the connected headphones' **impedance** — resistance's frequency-aware generalisation, the measure that decides how hard an amplifier must push — and switching to a higher-voltage drive for the high-impedance studio kind, 80 to 600 ohms, headphones a phone jack could never drive properly. Read the two moves together and the policy sharpens: this is not a company that hates the connector. It buries a port where the mainstream's need has genuinely moved on, and polishes the *same port* in the machines where professionals still plug in — segmentation wearing courage's clothes.
 

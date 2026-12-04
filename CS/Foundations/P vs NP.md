@@ -1,5 +1,7 @@
 ---
 chinese: P 与 NP 问题 (P yǔ NP wèntí)
+aliases:
+  - P 与 NP 问题
 prerequisites:
   - "[[Four Colour Theorem]]"
   - "[[Turing Machine]]"
@@ -19,6 +21,7 @@ tags:
   - misconception/np-complete-means-unsolvable
   - misconception/quantum-solves-np
   - misconception/p-vs-np-is-settled
+  - level/enrichment
 ---
 
 # P vs NP P 与 NP 问题
@@ -209,13 +212,13 @@ And there is a quieter, human echo. [[Forward Reading and Problem Discovery]] ar
 
 ## Exam Notes
 
-P vs NP is **not a named topic** on Cambridge IGCSE 0478 or A-Level 9618 — like the [[Turing Machine]] and [[The Turing Test]], it is theory-of-computation enrichment. But it is one short step beyond content the boards *do* test, and it is the natural destination of the [[Big-O Notation|Big-O]] card:
+P vs NP is **not a named topic on any board on file**: "NP", "decidable" and "Turing" do not occur as assessment statements in Cambridge 0478 or 9618, the IB Computer Science guide (2027) or the AP Computer Science A course description. It is one short step beyond content the boards do test.
 
-- **Cambridge 9618 / AP CSA** — both teach Big-O / run-time growth (9618 §19.1; AP CSA §2.12). The polynomial-vs-exponential boundary those topics draw *is* the P-vs-NP line; this card is where "why does exponential matter so much?" gets its real answer.
-- **AP Computer Science Principles** — Big Idea on algorithms explicitly includes that some problems are **"unreasonable time"** (no known efficient solution) and must be tackled with heuristics. NP-completeness is the rigorous version of that bullet.
-- **IB CS (2027)** — **not a named statement**: the published outline's algorithm content stops at efficiency in the Big-O sense, and no theory-of-computation topic exists. Depth behind the examined efficiency material, exactly as for Cambridge and AP.
-- **University** — P, NP, NP-completeness, Cook–Levin, and reductions are the core of every algorithms / theory-of-computation course. This card is the on-ramp; the standard text is Sipser's *Introduction to the Theory of Computation*.
-- **General literacy** — "NP-hard" is used (and misused) constantly in software. Knowing it means "no known fast algorithm for the worst case," *not* "impossible," is the difference between giving up and reaching for a good-enough heuristic.
+- **Cambridge 9618, §19.1 and AP Computer Science A, Unit 2 (informal run-time reasoning)** — both examine Big-O growth ([[Big-O Notation]]); the polynomial-against-exponential boundary they draw *is* the P-vs-NP line, and this card is where "why does exponential matter so much?" gets its full answer.
+- **IB Computer Science (2027)** — algorithm efficiency is examined in the Big-O sense; no theory-of-computation statement exists. Depth behind the examined material.
+- **AP Computer Science Principles** is often said to name problems that take "unreasonable time"; that course description is not on file, so the claim is unverified here.
+- **University** — P, NP, NP-completeness, Cook–Levin and reductions are the core of every algorithms and theory course; Sipser's *Introduction to the Theory of Computation* is the standard text.
+- **General literacy** — "NP-hard" means no known fast algorithm for the worst case, not impossible; the difference between giving up and reaching for a good-enough heuristic.
 
 ## Connections
 

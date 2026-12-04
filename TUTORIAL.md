@@ -27,7 +27,7 @@ otherwise. Tell them where you're putting it.
 git --version
 ```
 
-*If that works,* clone it (about 400 MB — say so, and that it may take a few minutes on a
+*If that works,* clone it (about 680 MB — say so, and that it may take a few minutes on a
 slow connection):
 
 ```bash
@@ -35,7 +35,7 @@ git clone --depth 1 https://github.com/Kepei-Lei102/the-vault-student.git
 ```
 
 *If git is missing,* **install it — give it a real try.** Git is worth having: it makes
-every future update a single `git pull` instead of a fresh 400 MB download. Pick the line
+every future update a single `git pull` instead of a fresh 680 MB download. Pick the line
 that matches the student's machine, tell them what you're doing, and re-check
 `git --version` afterwards.
 
@@ -79,8 +79,8 @@ gh repo clone Kepei-Lei102/the-vault-student -- --depth 1
 ```
 
 **Step 3 — Confirm it landed.** The folder should contain `CLAUDE.md`, `README.md`,
-`Syllabus Coverage.md`, and the folders `Mathematics/`, `Physics/`, `CS/`, `Stories/`,
-`Meta/`. If any are missing, the download was incomplete — retry before continuing.
+`Study Tracks.md`, `Syllabus Coverage.md`, and the folders `Mathematics/`, `Physics/`, `CS/`,
+`Stories/`, `Meta/`. If any are missing, the download was incomplete — retry before continuing.
 
 **Step 3b — Install Obsidian. Not optional.** Terminals do not render maths, and
 the cards are full of it — so your worked answers will be written as notes in a
@@ -150,23 +150,23 @@ git clone --depth 1 https://github.com/Kepei-Lei102/the-vault-student.git
 ```
 
 If your computer says it doesn't know the `git` command, it's worth installing — with git,
-every future update is one short command instead of another 400 MB download. On a Mac,
+every future update is one short command instead of another 680 MB download. On a Mac,
 running the line above may itself offer to install it; click **Install** and wait. On
 Windows, `winget install --id Git.Git -e` does it, then open a new terminal. Or just ask
 your AI assistant to set it up.
 
 If none of that works — a school laptop that won't let you install things, say — nothing is
 lost. Open <https://github.com/Kepei-Lei102/the-vault-student/releases>, download
-`The_Vault_For_Student.zip`, and double-click it to unzip. It's about 400 MB, mostly
+`The_Vault_For_Student.zip`, and double-click it to unzip. It's about 680 MB, mostly
 animations and illustrations, so give it a few minutes. Everything else on this page works
 identically; you'll just re-download to get updates instead of pulling them.
 
 **2. Read it.** Install [Obsidian](https://obsidian.md) (free; macOS, Windows, Linux, iPad,
 Android). Open it, choose **Open folder as vault**, and select the folder you just
-downloaded. Start with any `Directory.md` — `Mathematics/Directory.md`,
-`Physics/Directory.md`, `CS/Directory.md`, `Stories/Directory.md`, `Meta/Directory.md` —
-each lists every card in that subject with a one-line description. Click any `[[link]]` to
-follow it.
+downloaded. Start with **`Study Tracks.md`** for guided IGCSE → A-Level / IB / AP reading
+ladders, or open any `Directory.md` — `Mathematics/Directory.md`, `Physics/Directory.md`,
+`CS/Directory.md`, `Stories/Directory.md`, `Meta/Directory.md` — each lists every card in
+that subject with a one-line description. Click any `[[link]]` to follow it.
 
 Obsidian is also where your AI's answers land. Any worked solution or plan with real
 maths in it is written to a note in the vault's `Tutor/` folder and opened for you
@@ -235,7 +235,7 @@ the folder. Use **Open folder as vault** and pick the whole folder.
 **The download stops partway.** Re-run it. If you cloned, `git pull` inside the folder
 finishes the job.
 
-**It's using a lot of disk space.** About 400 MB, most of it animations and comics. That's
+**It's using a lot of disk space.** About 680 MB, most of it animations and comics. That's
 deliberate — the pictures are part of the teaching, not decoration.
 
 ---
@@ -245,10 +245,11 @@ deliberate — the pictures are part of the teaching, not decoration.
 | Folder | What's in it |
 |---|---|
 | `Mathematics/` | Number, Algebra, Geometry, Trigonometry, Calculus, Statistics, Probability, Functions, and more |
-| `Physics/` | Mechanics, measurement, Thermal, Fields, Electricity, Oscillations, Waves, Modern |
-| `CS/` | Logic, Algorithms, Data Representation, Hardware, Systems Software, Data Structures |
+| `Physics/` | Foundations, Mechanics, Circular Motion & Gravitation, Oscillations, Fluids, Waves, Thermal, Electricity, Electronics, Fields, Quantum-Nuclear, Modern, Astronomy, Medical |
+| `CS/` | Foundations, Logic Circuits, Algorithms, Data Representation, Hardware, Systems Software, Data Structures, Databases, Security, AI, Data Transmission, Java Companions, Software Engineering |
 | `Stories/` | The human drama behind the science — Galois, Turing, Faraday, Gauss, and others |
 | `Meta/` | How to *think*: methods that cut across every subject |
+| `Study Tracks.md` | Guided IGCSE → A-Level / IB / AP reading ladders across every subject |
 | `Syllabus Coverage.md` | Which card covers which syllabus point, for every board |
 
 One thing worth knowing before you start: **the folders don't really mean anything.** A card

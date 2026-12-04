@@ -1,5 +1,7 @@
 ---
 chinese: 物理中的向量 (wùlǐ zhōng de xiàngliàng)
+aliases:
+  - 物理中的向量
 prerequisites:
   - "[[Vectors]]"
   - "[[Magnitude of a Vector (Vocab)]]"
@@ -13,7 +15,6 @@ leads_to:
   - "[[Torque]]"
   - "[[SUVAT]]"
   - "[[Linear Momentum]]"
-  - "[[Stories/Aristotle to Apollo]]"
   - "[[Aristotle to Apollo]]"
   - "[[Kinetic Theory and the Ideal Gas]]"
   - "[[Circular Motion]]"
@@ -206,7 +207,7 @@ This is the canonical Cambridge / AP / IB exam scenario. **Same calculation patt
 > [!tip] You have already solved this — in Breath of the Wild
 > *The Legend of Zelda: Breath of the Wild* puts Link in rivers whose current pushes him downstream while he swims. To land where you actually want to go, you have to angle the analog stick *upstream* — pointing the swim direction at a calculated angle into the current, not at the target. The game's physics engine is running exactly the calculation in part (c): given the swimmer's max speed $v_s$ and the current $v_r$, solve $v_s \sin\alpha = v_r$ for the upstream angle, and the resultant velocity carries you straight across. Every BOTW player has *internalised* the vector triangle long before seeing it written down; the equation just labels the muscle memory. The same logic governs every river-crossing in every open-world game with a current — and every actual canoe trip, sailing tack, and aircraft crosswind landing.
 
-![[vectors-river-crossing-aim.png]]
+![[vectors-river-crossing-aim.webp]]
 
 *Same river, same current, two different aims. **Left:** the traveller points straight across; the current bows the trajectory downstream to "actual arrival," well east of the target. **Right:** the traveller aims upstream by exactly the angle $\alpha$ where $v_s\sin\alpha = v_r$; the upstream component of swim cancels the current, the resultant points due north, and the trajectory goes straight to the target. The vector triangle inset in each panel makes the algebra explicit — the right-panel triangle has the "swim aim" arrow tilted upstream so that the resultant is vertical.*
 

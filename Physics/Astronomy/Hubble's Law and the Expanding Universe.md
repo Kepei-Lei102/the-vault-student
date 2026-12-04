@@ -4,6 +4,7 @@ aliases:
   - Hubble's Law
   - Hubble–Lemaître Law
   - Big Bang Theory
+  - 哈勃定律与膨胀的宇宙
 prerequisites:
   - "[[Doppler Effect]]"
   - "[[Stellar Luminosity and Size]]"

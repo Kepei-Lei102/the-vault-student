@@ -1,9 +1,13 @@
 ---
 chinese: 处理器架构与取指执行周期 (chǔlǐqì jiàgòu yǔ qǔzhǐ zhíxíng zhōuqī)
+aliases:
+  - Arithmetic Logic Unit
+  - 处理器架构与取指执行周期
 prerequisites:
   - "[[Logic Gates]]"
   - "[[Number Bases]]"
   - "[[Von Neumann machine]]"
+  - "[[Half-Adder and Full-Adder]]"
 leads_to:
   - "[[The Modern CPU vs the Textbook Model]]"
   - "[[Pipelining and Simultaneous Multithreading]]"
@@ -50,6 +54,12 @@ The deep idea — **the program is just data in memory** — is what makes a com
 ### 中文锚点
 
 同一台电脑，刚才还在跑游戏，打开另一个程序，就开始修照片了。你没有拆开机箱换零件，变的是它从内存里读到的指令。就像同一间厨房换一份菜谱，原来的锅灶就能做出另一道菜；处理器不断取来一条指令，认出该做哪种操作，再把它执行掉。它并不懂“我要修得好看一点”，只能照着程序规定的步骤做。电脑能换着干活，靠的是把做事的步骤也存进机器里，让同一套硬件反复读取。
+
+---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE (`0478` §3.1) & IB CS SL (`A1.1.1`, `A1.1.5`):** Focus on the **stored-program concept**, **CU / ALU**, the **three buses**, the **five core registers (`PC`, `MAR`, `MDR`, `CIR`/`IR`, `ACC`/`AC`)**, **ports**, **clock/cores/cache**, and **Worked Example 1** (`IX` and `Status register` are AS/A-Level extensions).
+> - **AS / A-Level (`9618` §4.1) & IB CS HL (`A1.1.6`):** Add **general-purpose vs special-purpose registers**, **`IX` and `Status register`**, **Immediate Access Store (`IAS`)**, and **Worked Example 2** on bus-width addressing ($2^n$) and branch (`JMP`) control flow. (`AP Computer Science A` does not examine CPU architecture.)
 
 ## The von Neumann model — components and buses
 
@@ -127,24 +137,28 @@ Three numbers on every spec sheet, all about how fast and how parallel this cycl
 - **Cores** (核心) — a core is *one* complete fetch-execute engine. A quad-core CPU has four, running four instruction streams at once.
 - **Cache** (高速缓存) — small, fast memory between the CPU and RAM that keeps recently-used instructions/data close, so the CPU waits on the slow main memory less often.
 
-*Raising the clock, adding cores, and the deep tricks that keep one core busy (pipelining, out-of-order, SMT) are the whole story of [[Pipelining and Simultaneous Multithreading]] — this card is the model those tricks accelerate.*
+*Raising the clock, adding cores, and the deep tricks that keep one core busy (pipelining, out-of-order, SMT) are the whole story of [[Pipelining and Simultaneous Multithreading]] — the sequential FDE loop here is the baseline model those tricks accelerate.*
 
 ## Instruction sets and machine code
 
 The CU can only decode instructions from a fixed repertoire — the CPU's **instruction set**. Each **machine-code** instruction is just **binary** (→ [[Number Bases]]): a few bits of **opcode** followed by an **operand**.
 
-```
+```text
   opcode    operand
  ┌──────┬──────────────┐
  │ 0010 │ 0000 1101 01 │   e.g. "LOAD the value at address 53"
  └──────┴──────────────┘
 ```
 
-Humans write **assembly** (`LOAD 53`) — a one-to-one readable form of machine code — and an *assembler* turns it into the binary the CU executes. High-level languages (Python, Java) are translated, in many steps, down to this same machine code: **the CPU never runs your source code; it only ever runs machine code** (the full assembly treatment is reserved for [[Assembly Language]]).
+Humans write **assembly** (`LOAD 53`) — a one-to-one readable form of machine code — and an *assembler* turns it into the binary the CU executes. High-level languages (Python, Java) are translated, in many steps, down to this same machine code: **the CPU never runs your source code; it only ever runs machine code** (see [[Assembly Language]] for symbolic addressing and instruction groups).
 
-## Worked Example — trace a 3-instruction program
+## Worked Examples
+
+### Example 1 — Trace a 3-instruction program (`C = A + B`)
 
 A program in memory computes `C = A + B`. Addresses 0–2 hold the instructions; A=`5` at address 50, B=`3` at 51, C at 52.
+
+*Trigger:* Register-by-register trace of sequential machine instructions stored in RAM alongside their data operands. *Tool:* Separate **Fetch** (`PC → MAR`, read `memory[MAR] → MDR → CIR`, `PC → PC + 1`) from **Execute** (load operand address into `MAR`, transfer data via `MDR`, route arithmetic through `ALU → ACC`, or assert write on `STORE`).
 
 | Addr | Instruction |
 |------|-------------|
@@ -165,11 +179,36 @@ Tracing the registers (PC starts at 0):
 
 After three cycles, `memory[52] = 8`. That is a CPU computing `5 + 3` — and *every* program is this, scaled up.
 
-### The same trace, animated
+#### The same trace, animated
 
 Watch the registers fill and the values ride the buses through all three instructions, with the phase (FETCH / DECODE / EXECUTE) called out at each step. Pause on any micro-step:
 
 ![[fde-cycle.mp4]]
+
+### Example 2 — Address-bus upgrade and a branch (`JMP`) overwrite
+
+A microcontroller has a **16-bit address bus** and a **16-bit data bus**, with byte-addressable memory (`1 byte` per address).
+(a) How much memory (in KiB) can it address directly, and what happens to that maximum if the address bus is widened to **20 lines**?
+(b) At address `12`, the CPU fetches `JMP 40`. State the value in `PC` at the end of **Fetch** and at the end of **Execute**.
+
+*Trigger:* Part (a) links bus width to maximum addressable memory; part (b) traces a control-flow instruction rather than a data transfer. *Tool:* (a) Only the **address bus** width $n$ sets the location count $2^n$ (the data bus width sets transfer size per cycle, not location count); (b) Fetch always increments `PC` blindly (`12 → 13`) before Decode knows the instruction is a jump, and Execute then overwrites `PC` with the jump target.
+
+- **(a)** With $16$ address lines, the CPU addresses $2^{16} = 65\,536\text{ bytes} = 64\text{ KiB}$. Widening to $20$ lines adds $4$ binary bits, multiplying addressable locations by $2^4 = 16$ to give $2^{20}\text{ bytes} = 1\,024\text{ KiB} = 1\text{ MiB}$ (not $+4\text{ KiB}$).
+- **(b)** End of **Fetch**: `MAR = 12`, `CIR = JMP 40`, and **`PC = 13`** (auto-incremented before decoding). End of **Execute**: the CU copies the operand into the program counter, so **`PC = 40`** — the next Fetch reads from address `40` instead of `13`.
+
+## Check your understanding
+
+1. During the execution of `ADD 51` (located at address `1`), `MAR` takes two different values across the full FDE cycle. What are those two values, and why does `MAR` change mid-cycle?
+   > [!success]- Check your reasoning
+   > During **Fetch**, `MAR = 1` (copied from `PC`) to read the instruction `ADD 51` itself from memory. During **Execute**, `MAR = 51` (the operand from `CIR`) to read the data value stored at address `51` so the ALU can add it to `ACC`. Both code and data live in the same von Neumann memory, so both travel via `MAR`/`MDR`.
+
+2. A classmate says: *"Widening the data bus from 16 bits to 32 bits doubles the maximum RAM the CPU can address."* Why is that wrong, and what *does* doubling the data bus change?
+   > [!success]- Check your reasoning
+   > Maximum addressable locations depend on the **address bus** ($2^n$ addresses for $n$ address lines), not the data bus. Widening the **data bus** from 16 to 32 bits doubles how many bits can travel between CPU and RAM in a single bus transfer, reducing the number of memory fetches needed for 32-bit words, without changing how many addresses exist.
+
+3. Why can connecting a laptop's HDMI port to an older VGA projector with a passive wire-only plug adapter fail in two separate ways (both picture and sound)?
+   > [!success]- Check your reasoning
+   > First, **HDMI is digital** whereas **VGA is analogue**, so displaying the picture requires active digital-to-analogue signal conversion, not just remapping pins. Second, **VGA carries video only**, so audio will not reach the projector unless routed over a separate audio connection.
 
 ## Common Misconceptions
 
@@ -181,21 +220,21 @@ Watch the registers fill and the values ride the buses through all three instruc
 
 ## Exam Notes
 
-### Cambridge 0478 (IGCSE) — §3.1
-The core IGCSE hardware topic. You should be able to:
-- State that the CPU follows the **von Neumann architecture** and name its parts (**CU, ALU, registers, buses**).
-- Name and give the purpose of each register — **PC, MAR, MDR, CIR, ACC** — and the three **buses** (address / data / control), including that address-bus width sets how much memory can be addressed.
-- **Describe the fetch–decode–execute cycle** in register-transfer terms (the `PC→MAR→…` steps above) — a very common extended-answer question.
-- Explain how **cores, cache, and clock speed** affect performance (§3.1.3), and what **instruction sets / machine code** are (§3.1.4). *(Embedded systems, §3.1.5, is a separate topic.)*
+### Cambridge 0478 (IGCSE), §3.1 Computer architecture
 
-### Cambridge 9618 (A Level) — §4.1
-Everything above at more depth, plus: the **status register** and its flags, the role of each register *within* the cycle, and how the buses coordinate a transfer. (Assembly language and addressing modes are **§4.2** → [[Assembly Language]].) The performance half (pipelining, parallel processing) is **§15.1** → [[Pipelining and Simultaneous Multithreading]].
+1(a) "Understand the role of the central processing unit (CPU) in a computer"; 1(b) "Understand what is meant by a microprocessor" ("a type of integrated circuit on a single chip"). 2(a) "Understand the purpose of the components in a CPU, in a computer that has a Von Neumann architecture", the notes listing "units: arithmetic logic unit (ALU) and control unit (CU)", "registers: program counter (PC), memory address register (MAR), memory data register (MDR), current instruction register (CIR) and accumulator (ACC)", and "buses: address bus, data bus and control bus". 2(b) "Describe the process of the fetch–decode–execute (FDE) cycle, including the role of each component in the process": fetched from RAM, stored in specific registers, transmitted on the buses. 3: "core, cache and clock" and how they affect performance. 4: the instruction set as "a list of all the commands that can be processed by a CPU", in machine code. Embedded systems are point 5 ([[Embedded Systems]]).
 
-### IB Computer Science — A1.1 Computer hardware and operation
-The CPU, its components, and the **fetch–decode–execute cycle** sit at the centre of A1.1. The register-transfer trace and the von Neumann model are the working vocabulary for A1.1 questions on how a processor executes instructions; cores/cache/clock speed answer the "factors affecting performance" strand. IB names the registers. Statement A1.1.1 (first assessment 2027) lists the instruction register (**IR**), program counter (PC), memory address register (MAR), memory data register (MDR) and accumulator (**AC**), with the ALU, the control unit and the address, data and control buses. Two spellings differ from Cambridge's: IB's IR is Cambridge's CIR, and IB's AC is the ACC. The same statement lists single-core and multi-core processors and **co-processors**, which are separate processing units that take over one kind of work for the CPU, such as floating-point arithmetic or graphics. Naming the registers and tracing a transfer is exactly the justified detail IB's extended responses reward.
+### Cambridge 9618 (AS Level), §4.1 Central Processing Unit (CPU) Architecture
 
-### AP
-**AP CS Principles** treats the CPU at a high level (the fetch-execute idea, not register names). **AP CSA** does not cover hardware architecture. *(No formula-sheet relevance — this is a model, not a formula card.)*
+"Show understanding of the basic Von Neumann model for a computer system and the stored program concept"; "the purpose and role of registers, including the difference between general purpose and special purpose registers", the special-purpose list being PC, MDR, MAR, ACC, Index Register (IX), CIR and the Status Register; "the purpose and roles of the Arithmetic and Logic Unit (ALU), Control Unit (CU) and system clock, Immediate Access Store (IAS)"; data transfer "using the address bus, data bus and control bus"; and the performance factors "processor type and number of cores, the bus width, clock speed, cache memory". Assembly and addressing modes are §4.2 ([[Assembly Language]]).
+
+### IB Computer Science (2027 guide), A1.1
+
+A1.1.1 "Describe the functions and interactions of the main CPU components": "Units: arithmetic logic unit (ALU), control unit (CU)"; "Registers: instruction register (IR), program counter (PC), memory address register (MAR), memory data register (MDR), accumulator (AC)"; "Buses: address, data, control"; "Processors: single core processor, multi-core processor, co-processors"; and "a diagrammatic representation of the relationship between the specified CPU components". A1.1.5 "Describe the fetch, decode and execute cycle": "the basic operations a CPU performs to execute a single instruction in machine language" and "the interaction between memory and registers via the three buses". Note the IB names: IR for CIR, AC for ACC. Pipelining in multi-core architectures is A1.1.6, HL only ([[Pipelining and Simultaneous Multithreading]]).
+
+### Where this is *not* examined, and what is unverified
+
+AP Computer Science A has no hardware architecture. The AP Computer Science Principles course description is not on file, so its high-level treatment of the fetch–execute idea, stated in an earlier version, is not verified here.
 
 ## Connections
 

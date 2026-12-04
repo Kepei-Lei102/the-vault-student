@@ -1,5 +1,7 @@
 ---
 chinese: 内阻 (nèizǔ) — 电源内部的电阻
+aliases:
+  - 内阻 (nèizǔ) — 电源内部的电阻
 prerequisites:
   - "[[Electric Current]]"
   - "[[Resistance]]"
@@ -47,18 +49,24 @@ A battery is a pump. Its e.m.f. is the height the pump can lift water when nothi
 
 ### 中文锚点
 
-冬天在户外拍照，手机明明显示还有 20% 电，一开相机就直接关机；揣回口袋捂五分钟，又能开机了。汽车打火那一瞬间，仪表盘和大灯会暗一下。这两件事背后是同一个物理原理：**电源自己也是一个电阻。** 电池标着 3.7 V、1.5 V，那是**电动势**（e.m.f.，$\mathcal{E}$）——不通电流时每库仑电荷能得到的能量。可电流一旦流起来，它得先穿过电池内部的电解液和电极，这一段有电阻，叫**内阻** $r$；电流越大，内部消耗的电压 $Ir$（**内电压**，国际课程叫 lost volts）越多，真正送到接线柱上的**路端电压** $V = \mathcal{E} - Ir$ 就越低。手机在低温下内阻飙升，相机一开、电流一大，路端电压跌破关机线，于是"20% 的电"关机了；捂暖，内阻下降，它又活了。汽车启动电机要抽一两百安，12.6 V 的电瓶瞬间只剩 9 到 10 V，灯就暗了。这张卡讲三件事：**内阻从哪来**（化学反应和离子迁移都有"摩擦"）、**怎么测**（改变外电阻，画路端电压对电流的直线：截距是电动势，斜率是 $-r$，这是 A-Level 实验课的经典题）、**它决定了什么**（短路电流、最大输出功率——外电阻等于内阻时输出最大，但效率只有一半；电压表为什么要内阻大；电池"健康度"很大程度上由内阻决定）。
+大冬天在户外拿出还剩 20% 电量的手机，刚点开相机屏幕就瞬间黑掉；揣回温暖的口袋捂上五分钟，居然又能正常开机了。原因在于，电流在到达外部电路之前，必须先挤过电池内部的电解液和电极——这道电池自带的阻碍就是**内阻**。天冷时内阻陡增，点开相机猛抽大电流的那一刻，很大一部分电压都降在电池内部、用来克服这道阻碍，电池输出到手机电路板的端电压瞬间跌破关机线——哪怕电池里面明明还存着不少化学能。
 
-| English | 中文 | 一句话 |
+### Key Vocabulary · 术语对照
+
+| English | 中文 | Core meaning |
 |---|---|---|
-| Electromotive force (e.m.f.) | 电动势 | 电源把每库仑电荷"抬"到多高——不通电流时的路端电压 |
-| Internal resistance $r$ | 内阻 | 电源自己内部的电阻，和电动势串联 |
-| Terminal p.d. $V$ | 路端电压 / 端电压 | 接线柱之间真正能用的电压：$V = \mathcal{E} - Ir$ |
-| Lost volts $Ir$ | 内电压 / 损失电压 | 花在电源内部发热上的那部分 |
-| Short-circuit current $\mathcal{E}/r$ | 短路电流 | 外电阻为零时的电流——只由内阻决定 |
-| Closed-circuit Ohm's law | 闭合电路欧姆定律 | $I = \mathcal{E}/(R + r)$，人教版必修三的叫法 |
-| Maximum power transfer | 最大功率传输 | 外电阻等于内阻时输出功率最大，效率 50% |
-| Null method | 零示法 / 补偿法 | 电流为零时读数——测电动势不受内阻影响 |
+| Electromotive force (e.m.f.) | 电动势 | 电源把每库仑电荷“抬”到多高——不通电流时的端电压 |
+| Internal resistance $r$ | 内阻 | 电源内部的等效电阻，与电动势串联 |
+| Terminal p.d. $V$ | 路端电压 / 端电压 | 接线柱之间真正供外电路使用的电压：$V = \mathcal{E} - Ir$ |
+| Lost volts $Ir$ | 内电压 / 损失电压 | 消耗在电源内部发热上的电压降 |
+| Short-circuit current $\mathcal{E}/r$ | 短路电流 | 外电阻为零时的理论极限电流 |
+| Closed-circuit Ohm's law | 闭合电路欧姆定律 | $I = \mathcal{E}/(R + r)$ |
+| Maximum power transfer | 最大功率传输 | 外电阻 $R = r$ 时负载功率最大，此时效率为 $50\%$ |
+| Null method | 零示法 / 补偿法 | 电流为零时平衡读数，测电动势不受被测电源内阻影响 |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **AS / A-Level & IB Physics (`9702` §10.1, `IB` B.5.1 & B.5.4):** Focus on **Parts I–II** (defining e.m.f. vs p.d. in energy terms, $V = \mathcal{E} - Ir$, reading $\mathcal{E}$ and $-r$ off a $V$–$I$ straight line) and **Part III's voltmeter / null-method note**.
+> - **AP Physics 2 / AP Physics C: E&M (Unit 11) & Engineering Extension:** Include **Maximum power transfer** ($R = r$, $50\%$ efficiency) and the **AP 2015 $1/V$ vs $1/R$ linearisation** worked example. (`0625` IGCSE treats cells as ideal and does not examine internal resistance.)
 
 ---
 
@@ -174,15 +182,15 @@ A voltmeter across a source draws a current $\mathcal{E}/(R_{\text{meter}} + r)$
 
 *(a) Define the e.m.f. of a source.* Two marks: **energy per unit charge** (B1) and **transferred by the source driving charge around the complete circuit** (B1) — "energy transferred from other forms to electrical" also earns the second. Say both halves; "the voltage of the battery" earns nothing.
 
-*(b) The circuit has a battery of e.m.f. $E$ and internal resistance $r$, a variable resistor, a voltmeter across the terminals and an ammeter. A graph of terminal p.d. against current is a straight line from 7.4 V at $I = 0$ down to zero at about 0.92 A. Explain why $V$ is not constant.* *Tool: $V = E - Ir$.* There is a p.d. across the internal resistance (B1); changing the current changes that p.d. (B1); so $V = E$ minus the p.d. across $r$ varies while $E$ stays constant (B1). The scheme wants all three links in the chain, not the formula alone.
+*(b) The circuit has a battery of e.m.f. $E$ and internal resistance $r$, a variable resistor, a voltmeter across the terminals and an ammeter. A graph of terminal p.d. against current is a straight line from 7.4 V at $I = 0$ down to zero at about 0.92 A. Explain why $V$ is not constant.* *Trigger:* Qualitative explanation of terminal-voltage sag as current varies. *Tool:* Causal chain from $V = E - Ir$. There is a p.d. across the internal resistance (B1); changing the current changes that p.d. (B1); so $V = E$ minus the p.d. across $r$ varies while $E$ stays constant (B1). The scheme wants all three links in the chain, not the formula alone.
 
-*(c)(i) The e.m.f.* Intercept on the $V$ axis: $E = 7.4$ V. *(ii) The maximum current.* Intercept on the $I$ axis: $0.92$ A. *(iii) The internal resistance.* *Tool: $r = E/I_{\max}$ or minus the gradient* (C1): $r = 7.4/0.92 = 8.0\ \Omega$ (A1).
+*(c)(i) The e.m.f.* *Trigger:* Linear $V$–$I$ plot given. *Tool:* Match $V = E - rI$ to $y = c + mx$. Intercept on the $V$ axis: $E = 7.4$ V. *(ii) The maximum current.* Intercept on the $I$ axis: $0.92$ A. *(iii) The internal resistance.* *Tool: $r = E/I_{\max}$ or minus the gradient* (C1): $r = 7.4/0.92 = 8.0\ \Omega$ (A1).
 
 *(d) Sketch a line for a battery with lower e.m.f. and lower internal resistance.* Lower e.m.f. → a lower intercept on the $V$ axis (B1); lower $r$ → a **shallower** negative gradient (B1). The dashed line in the figure above is one correct answer. The common error is drawing a parallel line lower down, which changes $E$ but not $r$.
 
 ### Cambridge 9702 June 2024 Paper 21 Q6(c) — one number, three routes [3]
 
-*A cell of e.m.f. 1.50 V drives two resistors, 10 Ω and 15 Ω in series. The terminal p.d. is 1.35 V. Calculate the internal resistance.* The scheme accepts three routes, and they are worth seeing side by side because each is a different reading of the same loop:
+*A cell of e.m.f. 1.50 V drives two resistors, 10 Ω and 15 Ω in series. The terminal p.d. is 1.35 V. Calculate the internal resistance.* *Trigger:* Known $\mathcal{E}$, terminal p.d. $V$, and external series load $R_{\text{ext}} = 25\ \Omega$, with $r$ unknown. The scheme accepts three routes, and they are worth seeing side by side because each is a different reading of the same loop:
 
 - *Tool: current from the external circuit, then lost volts.* $I = 1.35/(10 + 15) = 0.054$ A (C1); $r = (E - V)/I$ (C1) $= 0.15/0.054 = 2.8\ \Omega$ (A1).
 - *Tool: the whole loop as one resistor.* $R_{\text{total}} = E/I = 1.50/0.054 = 27.8\ \Omega$; subtract the external $25\ \Omega$: $r = 2.8\ \Omega$.
@@ -196,7 +204,7 @@ A voltmeter across a source draws a current $\mathcal{E}/(R_{\text{meter}} + r)$
 
 ![[internal-resistance-ap2015.svg|760]]
 
-*(b) Plot, label, scale, draw the best line* (4 points — one each for labels with units, scale, points, line). *(c) From the line: (i) $\varepsilon$* — intercept $1/\varepsilon \approx 0.080\ \text{V}^{-1}$ gives $\varepsilon \approx 12.5$ V (a least-squares fit gives 12.2 V; either is within the line's tolerance); *(ii) $r$* — the gradient must be taken from the **line, not from data points** (the guideline says so explicitly): $m \approx 0.046\ \Omega/\text{V}$, so $r = m\varepsilon \approx 0.58\ \Omega$ (fit: 0.60 Ω). *(d) Maximum current* $= \varepsilon/r \approx 21$ A (2 points). *(e) To measure $\varepsilon$ with the battery removed from the circuit, which voltmeter — low or high internal resistance?* **High** (1 point): the meter is itself the load, reads the p.d. across its own resistance, and the higher that resistance the smaller the current and the closer the reading to $\varepsilon$ (1 point). Part IV of this card, in one sentence.
+*(b) Plot, label, scale, draw the best line* (4 points — one each for labels with units, scale, points, line). *(c) From the line: (i) $\varepsilon$* — intercept $1/\varepsilon \approx 0.080\ \text{V}^{-1}$ gives $\varepsilon \approx 12.5$ V (a least-squares fit gives 12.2 V; either is within the line's tolerance); *(ii) $r$* — the gradient must be taken from the **line, not from data points** (the guideline says so explicitly): $m \approx 0.046\ \Omega/\text{V}$, so $r = m\varepsilon \approx 0.58\ \Omega$ (fit: 0.60 Ω). *(d) Maximum current* $= \varepsilon/r \approx 21$ A (2 points). *(e) To measure $\varepsilon$ with the battery removed from the circuit, which voltmeter — low or high internal resistance?* **High** (1 point): the meter is itself the load, reads the p.d. across its own resistance, and the higher that resistance the smaller the current and the closer the reading to $\varepsilon$ (1 point). Part III's voltmeter-as-load rule, in one sentence.
 
 ### IB Physics HL May 2019 TZ1 Paper 2 Q1(d)–(e) — an electric bicycle, and the battery inside it [2 + 1 + 2]
 
@@ -224,7 +232,7 @@ A voltmeter across a source draws a current $\mathcal{E}/(R_{\text{meter}} + r)$
 
 **The starter motor.** A car's 12.6 V lead–acid battery has $r \approx 0.02\ \Omega$. The starter draws something like 150 A. The terminal p.d. during cranking is $12.6 - 150 \times 0.02 \approx 9.6$ V — which is why the headlights dim and the radio resets — and the battery dissipates $I^2 r = 450$ W inside itself for those two seconds. On a January morning $r$ may have doubled and the same starter gets 6–7 V: the engine turns over slowly and then not at all. Nothing about the *charge* in the battery changed overnight; the internal resistance did.
 
-**Battery health.** Your phone's "maximum capacity" figure, an electric car's state-of-health, a warehouse's decision to retire a forklift battery: all are largely measurements of internal resistance, because $r$ climbs steadily as a cell ages while the open-circuit e.m.f. barely moves. A battery management system pulses a known current and reads the voltage sag — this card's experiment, run by a chip a thousand times a day. The phone that dies at 20 % is a cell whose $r$ has grown until the sag under the camera flash's current crosses the shutdown threshold.
+**Battery health.** Your phone's "maximum capacity" figure, an electric car's state-of-health, a warehouse's decision to retire a forklift battery: all are largely measurements of internal resistance, because $r$ climbs steadily as a cell ages while the open-circuit e.m.f. barely moves. A battery management system pulses a known current and reads the voltage sag — the $V$–$I$ experiment above, run by a chip a thousand times a day. The phone that dies at 20 % is a cell whose $r$ has grown until the sag under the camera flash's current crosses the shutdown threshold.
 
 **Jump-starting, in the right order.** A flat battery has a huge $r$; a good one a tiny $r$. Connect them in parallel and the good battery supplies the cranking current through *its* small $r$ while the flat one merely sits there. Engineers who size battery packs for electric vehicles put cells in parallel rows precisely to bring $r$ down, as the IB bicycle question above computes.
 
@@ -251,11 +259,11 @@ A voltmeter across a source draws a current $\mathcal{E}/(R_{\text{meter}} + r)$
 
 ### Thévenin's theorem — every source is $\mathcal{E}$ and $r$
 
-The two-parameter model is far more general than a battery. **Thévenin's theorem** (1883, though Helmholtz had it in 1853) states that *any* network of sources and resistors, seen from two terminals, is equivalent to a single e.m.f. $\mathcal{E}_{\text{Th}}$ in series with a single resistance $r_{\text{Th}}$ — the open-circuit voltage and the resistance seen with every source replaced by a wire. A wall socket, a signal generator, a microphone, a solar array, a whole power grid at a substation: each has an internal resistance in exactly this card's sense, and each sags under load by exactly $Ir_{\text{Th}}$. The maximum power transfer theorem is then a statement about any source whatsoever, and "impedance matching" is Thévenin plus a load. (Norton's theorem is the same statement told with a current source in parallel with $r$; the two are interchangeable by $I_N = \mathcal{E}_{\text{Th}}/r_{\text{Th}}$.)
+The two-parameter model is far more general than a battery. **Thévenin's theorem** (1883, though Helmholtz had it in 1853) states that *any* network of sources and resistors, seen from two terminals, is equivalent to a single e.m.f. $\mathcal{E}_{\text{Th}}$ in series with a single resistance $r_{\text{Th}}$ — the open-circuit voltage and the resistance seen with every source replaced by a wire. A wall socket, a signal generator, a microphone, a solar array, a whole power grid at a substation: each has an internal resistance in exactly the same sense, and each sags under load by $Ir_{\text{Th}}$. The maximum power transfer theorem is then a statement about any source whatsoever, and "impedance matching" is Thévenin plus a load. (Norton's theorem is the same statement told with a current source in parallel with $r$; the two are interchangeable by $I_N = \mathcal{E}_{\text{Th}}/r_{\text{Th}}$.)
 
 ### When the line is not straight
 
-Real sources deviate from the model in instructive ways. A **fuel cell** or a real photovoltaic cell has a $V$–$I$ curve with three regions: a steep initial drop (the reaction's activation barrier), a nearly straight middle (ohmic — this card), and a collapse at high current when reactants cannot reach the electrodes fast enough (concentration loss). A **lithium cell** has an internal resistance that depends on frequency: a fast pulse sees only the metal and electrolyte, a sustained current also pays for the slow diffusion of lithium into the electrodes. Battery engineers measure the whole frequency response — electrochemical impedance spectroscopy — and read the cell's state of health from its shape. In every case the straight line of Part II is the first-order model, and the deviations are where the chemistry shows.
+Real sources deviate from the model in instructive ways. A **fuel cell** or a real photovoltaic cell has a $V$–$I$ curve with three regions: a steep initial drop (the reaction's activation barrier), a nearly straight middle (ohmic — the linear model above), and a collapse at high current when reactants cannot reach the electrodes fast enough (concentration loss). A **lithium cell** has an internal resistance that depends on frequency: a fast pulse sees only the metal and electrolyte, a sustained current also pays for the slow diffusion of lithium into the electrodes. Battery engineers measure the whole frequency response — electrochemical impedance spectroscopy — and read the cell's state of health from its shape. In every case the straight line of Part II is the first-order model, and the deviations are where the chemistry shows.
 
 ---
 
@@ -278,6 +286,20 @@ Everything here needs a cell, a digital multimeter, one resistor and a kitchen.
 
    The gradient is $-r$ and the intercept is $\mathcal{E}$, exactly as in the figure. Try the AP 2015 data with $1/V$ against $1/R$ and recover 12.2 V and 0.60 Ω.
 4. **Feel maximum power transfer.** With the cell's $r$ known, connect loads of about $r/3$, $r$ and $3r$ and compute $VI$ for each. The middle one wins, and it is also the one that warms the cell most.
+
+## Check your understanding
+
+1. An old $9\text{ V}$ PP3 battery reads $8.8\text{ V}$ on a digital multimeter ($10\text{ M}\Omega$) when disconnected, yet drops to $1.8\text{ V}$ the moment it is connected across a $4.0\ \Omega$ toy motor. Estimate the battery's internal resistance $r$.
+   > [!success]- Check your reasoning
+   > Open-circuit reading gives $\mathcal{E} \approx 8.8\text{ V}$. Under load, current $I = V / R = 1.8 / 4.0 = 0.45\text{ A}$, and lost volts $= 8.8 - 1.8 = 7.0\text{ V}$, so $r = 7.0 / 0.45 \approx \mathbf{16\ \Omega}$ (or by divider ratio $r/4.0 = 7.0/1.8$). Nearly four-fifths of the battery's energy per coulomb is heating the battery itself.
+
+2. A power-grid engineer hears "maximum power is delivered when load resistance $R$ equals internal resistance $r$" and proposes matching a city's load resistance to the power station's internal resistance. Why would that be disastrous?
+   > [!success]- Check your reasoning
+   > At $R = r$, efficiency $\eta = \dfrac{R}{R + r} = \mathbf{50\%}$: half of all generated electrical power is wasted as $I^2 r$ heat inside the generator and transmission lines! Maximum power transfer ($R = r$) is chosen for low-power *signal* circuits (aerials, microphones); energy delivery requires **$R \gg r$** so efficiency approaches $100\%$.
+
+3. On a graph of terminal p.d. $V$ (vertical axis) against current $I$ (horizontal axis), Cell A has vertical intercept $3.0\text{ V}$ and horizontal intercept $6.0\text{ A}$; Cell B has vertical intercept $4.5\text{ V}$ and horizontal intercept $3.0\text{ A}$. Which cell has the larger internal resistance?
+   > [!success]- Check your reasoning
+   > **Cell B.** Internal resistance is the magnitude of the gradient $r = \mathcal{E}/I_{\max}$: $r_A = 3.0 / 6.0 = 0.50\ \Omega$, whereas $r_B = 4.5 / 3.0 = \mathbf{1.5\ \Omega}$ ($3\times$ larger).
 
 ---
 

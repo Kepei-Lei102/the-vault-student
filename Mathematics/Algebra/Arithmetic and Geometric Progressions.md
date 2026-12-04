@@ -1,13 +1,13 @@
 ---
 chinese: 等差与等比数列 (děngchā yǔ děngbǐ shùliè)
+aliases:
+  - 等差与等比数列
 prerequisites:
   - "[[Laws of Indices]]"
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Simple and Compound Interest (Vocab)]]"
   - "[[Binomial Theorem]]"
   - "[[Sequences]]"
-  - "[[Stories/Gauss the Prodigy]]"
-  - "[[Gauss the Prodigy]]"
   - "[[Recurring Decimals (Vocab)]]"
 leads_to:
   - "[[Limit]]"
@@ -25,15 +25,12 @@ tags:
   - level/pre-IB
   - level/pre-AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
   - syllabus/0606-12-3
   - syllabus/0606-12-4
   - syllabus/0606-12-5
   - syllabus/9709-1-6
   - type/definition
-  - type/formula
   - type/proof
   - notation/subscript
   - notation/sigma
@@ -41,6 +38,9 @@ tags:
   - misconception/n-vs-n-minus-1
   - misconception/r-vs-abs-r
   - misconception/infinite-sum-always-exists
+  - curriculum/Cambridge-9709
+  - curriculum/AP-Calculus-BC
+  - type/deep
 ---
 
 # Arithmetic and Geometric Progressions 等差与等比数列
@@ -410,8 +410,8 @@ Not covered at the progression level — 0580 handles sequences at the $n$th-ter
 - **Leads to:** [[Sequences]] — the broader theory of number sequences (non-progression cases)
 - **Leads to:** [[Integration]] — definite integral = $\lim$ of a Riemann sum, conceptually the continuous version of the GP sum story
 - **Application:** [[Exponential Growth and Decay]] — continuous limit of a GP; the $k \to \infty$ compounding bridge
-- **Physics bridge — reserved:** [[Simple Harmonic Motion]] — damped oscillations have geometric-progression amplitudes; the amplitude ratio of successive peaks is the logarithmic decrement
-- **CS bridge — reserved:** [[Recursion]] — AP and GP are linear recurrences of order 1; generalising to higher order gives Fibonacci and the whole recurrence-solving toolkit
+- **Physics bridge:** [[Simple Harmonic Motion]] — damped oscillations have geometric-progression amplitudes; the amplitude ratio of successive peaks is the logarithmic decrement
+- **CS bridge:** [[Recursion]] — AP and GP are linear recurrences of order 1; generalising to higher order gives Fibonacci and the whole recurrence-solving toolkit
 
 ---
 

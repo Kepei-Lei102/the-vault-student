@@ -1,5 +1,7 @@
 ---
 chinese: 四则运算 (sìzé yùnsuàn)
+aliases:
+  - 四则运算
 prerequisites: []
 leads_to:
   - "[[Order of Operations (Vocab)]]"

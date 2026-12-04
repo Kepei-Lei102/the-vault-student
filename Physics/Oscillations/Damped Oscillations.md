@@ -1,12 +1,13 @@
 ---
 chinese: 阻尼振动 (zǔní zhèndòng)
+aliases:
+  - 阻尼振动
 prerequisites:
   - "[[Simple Harmonic Motion]]"
   - "[[Second-Order Differential Equations]]"
   - "[[Exponential Growth and Decay]]"
 leads_to:
   - "[[Resonance]]"
-  - "[[Stories/From the Grid to the Garage]]"
   - "[[From the Grid to the Garage]]"
 tags:
   - subject/physics
@@ -246,7 +247,7 @@ $$b_{\text{crit}} = 2\sqrt{350 \times 2.0\times10^4} = 2\sqrt{7.0\times10^6} \ap
 
 Each regime is a *product*, engineered on purpose — none of the three is a failure mode:
 
-![[second-order-de-damping-comic.png|700]]
+![[second-order-de-damping-comic.webp|700]]
 
 - **Critical (or just above): things that must arrive and stop.** Door closers and soft-close drawers (must never slam, however hard they're shoved); moving-coil meter needles (must fly to the reading and hold it — a ringing needle can't be read, a sluggish one wastes the measurement); a seismometer's pen (must follow the ground faithfully without adding its own ring).
 - **Slightly under critical: vehicle suspension.** A car tuned exactly at critical rides harshly, so road cars sit a little under ($Q$ near 1) — one gentle bob per bump, comfort bought with a controlled trace of ring. Example 2's worn-shock test is this dial drifting too far under.
@@ -323,11 +324,11 @@ Critical damping is not a freeze — the system moves, fast, and arrives without
 
 - **Parent:** [[Simple Harmonic Motion]] — the frictionless limit $b \to 0$, and the source of the energy method used here. Its §"Damping — when energy leaks out" preview is delivered in full here.
 - **Mathematical engine:** [[Second-Order Differential Equations]] — the three-case auxiliary-equation dial *is* the classification used here (complex / repeated / distinct real roots = light / critical / heavy), and the critical boundary $b = 2\sqrt{mk}$ is derived there. One dial, two costumes.
-- **The envelope:** [[Exponential Growth and Decay]] — $e^{-\gamma t}$ is the memoryless constant-fraction law, shared with [[Radioactive Decay]] and the RC discharge in [[Capacitors]].
+- **The envelope:** [[Exponential Growth and Decay]] — $e^{-\gamma t}$ is the memoryless constant-fraction law, shared with [[Nuclear Physics|Radioactive Decay]] and the RC discharge in [[Capacitors]].
 - **Electrical costume:** [[Capacitors]] — add an inductor to the RC circuit and the series RLC obeys this exact equation: $L \leftrightarrow m$, $R \leftrightarrow b$, $1/C \leftrightarrow k$. A radio's tuned circuit is a lightly damped oscillator whose high $Q$ is what lets it pick one station from the dial.
 - **Friction cousin:** [[The Friction Limit]] — dry sliding friction damps with constant-magnitude force, producing the linear decay of §Beyond Syllabus rather than the exponential envelope.
 - **Child:** [[Resonance]] — switch on a periodic driving force and the transient ring described here gives way to a steady forced response whose peak height and sharpness are set by the same $Q$.
-- **Engineering follow-up — reserved:** [[Suspension]] — the quarter-car of Example 2 grown into a full engineering story: comfort vs grip as competing objectives, what overdamping feels like, dampers whose $b$ varies with speed and direction, semi-active and fully active systems, and the inerter that completed the RLC analogy's missing element.
+- **Engineering follow-up:** Suspension — the quarter-car of Example 2 grown into a full engineering story: comfort vs grip as competing objectives, what overdamping feels like, dampers whose $b$ varies with speed and direction, semi-active and fully active systems, and the inerter that completed the RLC analogy's missing element.
 - **Story:** [[Stories/The Pendulum Story]] — four centuries of clockmaking are a war against damping: the escapement exists to pay back, tick by tick, exactly the energy each swing loses.
 - **Story:** [[Stories/From the Grid to the Garage]] — the suspension arms race (active systems, the mass damper, the inerter) as one thread in the century of racing-and-road technology, and the EV reversal that ended it.
 

@@ -1,5 +1,7 @@
 ---
 chinese: 人是故事的动物 (rén shì gùshi de dòngwù)
+aliases:
+  - 人是故事的动物
 prerequisites:
   - "[[Forward Reading and Problem Discovery]]"
   - "[[The True IO Bound]]"
@@ -12,7 +14,6 @@ tags:
   - domain/problem-solving
   - level/life
   - level/university
-  - type/meta
   - type/methodology
   - type/cross-domain
   - misconception/any-story-helps-learning
@@ -35,7 +36,7 @@ In 1969 Gordon Bower and Michal Clark ran this as an experiment. Students learne
 
 The claim to be examined is this: **the human mind holds on to chains of cause and purpose far better than it holds on to separate facts, and a story is what a chain of cause and purpose looks like from the inside.** That is good news for anyone learning mathematics, physics or computing, because those subjects are made of such chains. It also comes with two traps, and both are described further down.
 
-![[story-animals-campfire-comic.png|720]]
+![[story-animals-campfire-comic.webp|720]]
 *The oldest classroom. Nobody round the fire is memorising a list of facts about lions. They are following what happened to somebody, and the facts come along.*
 
 ## 中文锚点
@@ -50,7 +51,7 @@ Fritz Heider and Marianne Simmel showed students a film of about two and a half 
 
 Asked to write down what happened, nearly every viewer wrote a drama. The large triangle was a bully. The small triangle and the disc were friends, or lovers. There was a fight, a chase, a hiding place, an escape. Viewers gave the shapes wishes, fears and characters, and they agreed with one another about who the villain was.
 
-![[story-animals-triangles-comic.png|720]]
+![[story-animals-triangles-comic.webp|720]]
 *What was on the screen, and what was in the room.*
 
 No one decides to do this. It happens before you can stop it, and it shows what kind of explanation the mind reaches for first: **somebody wanted something, so something happened.**
@@ -141,7 +142,7 @@ The same machinery that makes stories memorable makes two mistakes easy. An hone
 
 In 1998 Shannon Harp and Richard Mayer gave students a short illustrated lesson on how lightning forms. Some versions also contained interesting extras on the same topic: a football player struck by lightning, the glassy tubes called fulgurites that lightning leaves in sand. Across four experiments with 357 students, those who got the extras recalled **fewer** of the main ideas and did **worse** on problems that required applying the explanation. The extras were true, relevant to lightning and enjoyable. They were not part of the causal chain from rising air to the stroke, and they took its place. The authors called them *seductive details*.
 
-![[story-animals-seductive-detail-comic.png|720]]
+![[story-animals-seductive-detail-comic.webp|720]]
 *The anecdote was a success. The cloud diagram behind it was the lesson.*
 
 The rule that follows is strict. **The story has to be the causal structure of the idea, not a decoration next to it.** The $\sqrt2$ story above passes: every event in it is a step of the proof. A story about a Pythagorean being drowned for revealing the secret does not, however memorable, because you can know it perfectly and still not know why $\sqrt2$ is irrational. There is room for both kinds. Only one of them is doing the teaching.

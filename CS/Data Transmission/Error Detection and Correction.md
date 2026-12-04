@@ -1,9 +1,13 @@
 ---
 chinese: 差错检测与纠正 (chācuò jiǎncè yǔ jiūzhèng)
+aliases:
+  - Error-Correcting Codes
+  - 差错检测与纠正
 prerequisites:
   - "[[Number Bases]]"
   - "[[Bitwise Operations]]"
   - "[[Secondary Storage]]"
+  - "[[Information Theory]]"
 leads_to:
   - "[[RAID]]"
   - "[[A Fight With the Inevitable Errors]]"
@@ -115,7 +119,7 @@ Verification comes in two flavours, and the difference is what it costs.
 >
 > Double-enter a password confidently and wrongly — the same wrong thing both times — and the check passes with a green tick. Both boxes matched. Neither of them was the password in your head, and you find that out tomorrow.
 >
-> ![[verification-double-entry-comic.png|640]]
+> ![[verification-double-entry-comic.webp|640]]
 >
 > This is the same hole as validation's "plausible lie", one level up, and it is a live problem rather than a classroom curiosity: it is a large part of why the industry is moving to **passkeys and biometrics**, where there is no remembered secret to mistype and therefore nothing for double entry to faithfully preserve the wrong version of.
 

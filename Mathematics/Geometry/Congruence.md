@@ -1,5 +1,7 @@
 ---
 chinese: 全等 (quánděng)
+aliases:
+  - 全等
 prerequisites:
   - "[[Triangles (Vocab)]]"
   - "[[Angle Properties (Vocab)]]"
@@ -18,7 +20,6 @@ tags:
   - level/pre-AP
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
-  - curriculum/A-Level
   - curriculum/IB-AA
   - syllabus/9260-G7
   - syllabus/0580-E4-1
@@ -30,7 +31,9 @@ tags:
   - misconception/aaa-is-not-congruence
   - misconception/ssa-ambiguous
   - misconception/wrong-vertex-order
+  - type/deep
 ---
+
 # Congruence 全等
 
 ## Definition
@@ -56,13 +59,13 @@ Contrast with [[Similarity]]: similar figures are the same *shape* but may be di
 
 ### 中文锚点
 
+拿三根木棍连成一个三角形，它不会晃。拿四根木棍连成四边形，推一下角，它就塌平了。三条边的长度就把一个三角形完全定死了，所以桥梁和置物架的托架都用三角形来搭，这也是为什么"边边边"能判定全等：三条边都一样的两个三角形，没有任何余地长得不一样。全等的意思是：把一个图形平移、旋转或翻折，它能和另一个完全重合。其余的判定条件（边角边、角边角、斜边直角边），各自都是另一组三个条件，同样让三角形没有晃动的余地。字母的顺序也有讲究：写 $\triangle ABC \cong \triangle DEF$，就是在说 $A$ 落在 $D$ 上，$B$ 落在 $E$ 上，$C$ 落在 $F$ 上。
+
+#### 术语对照
+
 **全等 = 完全相等**。形状相同，大小相同 — 一个图形经过平移、旋转、翻折（不缩放）可以与另一个完全重合。
 
-中文数学课早就熟悉 **SSS、SAS、ASA、RHS** 四个判定条件，通常叫做「边边边」「边角边」「角边角」「斜边直角边」。英文考试的新负担主要是三件事：
-
-1. 用符号 $\cong$ 表示全等（像等号上加了一个波浪号 $\sim$，意思是「形状相等 + 大小相等」）；
-2. 顶点对应顺序：$\triangle ABC \cong \triangle DEF$ 暗示 $A \leftrightarrow D$, $B \leftrightarrow E$, $C \leftrightarrow F$ — 写错顺序等于写错答案；
-3. 在证明题里必须**说出**用的是哪一个判定条件（"by SAS…"），这是 mark scheme 的 1 分。
+判定条件：SSS「边边边」、SAS「边角边」、ASA「角边角」、RHS「斜边直角边」。符号 $\cong$；$\triangle ABC \cong \triangle DEF$ 表示 $A \leftrightarrow D$, $B \leftrightarrow E$, $C \leftrightarrow F$。
 
 ---
 
@@ -118,7 +121,7 @@ The word **"included"** is load-bearing: the angle must sit *between* the two si
 
 **Why SAS works.** Place vertex $V$ at the origin and draw one side of length $a$ along a baseline. The angle at $V$ is fixed at $\theta$, so the direction of the second side is determined. That second side has fixed length $b$, so its far endpoint is determined. The third side of the triangle is forced: it is the unique segment joining the two non-$V$ endpoints. With every choice pinned down, the triangle is unique.
 
-![[congruence-sas-construction.svg|600]]
+![[congruence-sas-construction.svg|700]]
 
 In the construction: side $a$ goes down first, then the protractor at $V$ pins the included angle $\theta$, then side $b$ is drawn out at that angle. Both endpoints are now nailed down — the third side $BC$ has nowhere to go but the unique segment joining them.
 

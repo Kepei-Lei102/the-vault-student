@@ -5,6 +5,7 @@ aliases:
   - Schrödinger Equation
   - Wavefunction
   - Particle in a Box
+  - 量子态与薛定谔方程
 prerequisites:
   - "[[Wave-Particle Duality]]"
   - "[[Stationary Waves]]"
@@ -23,6 +24,7 @@ tags:
   - misconception/amplitude-is-probability
   - misconception/superposition-is-mixture
   - misconception/stationary-means-motionless
+  - level/enrichment
 ---
 
 # Quantum States and the Schrödinger Equation 量子态与薛定谔方程

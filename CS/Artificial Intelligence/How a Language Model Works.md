@@ -1,12 +1,14 @@
 ---
 chinese: 语言模型是怎么工作的 (yǔyán móxíng shì zěnme gōngzuò de)
+aliases:
+  - 语言模型是怎么工作的
 prerequisites:
   - "[[Artificial Intelligence]]"
   - "[[Information Theory]]"
   - "[[Probability Basics]]"
 leads_to: []
 tags:
-  - subject/cs
+  - subject/computer-science
   - domain/artificial-intelligence
   - domain/machine-learning
   - level/IB-HL
@@ -23,6 +25,7 @@ tags:
   - misconception/it-copies-the-training-data
   - misconception/temperature-zero-is-the-truth
   - misconception/the-model-remembers-you
+  - type/deep
 ---
 
 # How a Language Model Works 语言模型是怎么工作的

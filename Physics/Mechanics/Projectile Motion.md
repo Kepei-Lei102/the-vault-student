@@ -1,5 +1,7 @@
 ---
 chinese: 抛体运动 (pāotǐ yùndòng)
+aliases:
+  - 抛体运动
 prerequisites:
   - "[[SUVAT]]"
   - "[[Vectors in Physics]]"
@@ -34,21 +36,27 @@ tags:
 
 # Projectile Motion 抛体运动
 
-> *Put two coins on the table's edge. Flick one so it flies off fast; nudge the other so it simply drops. Listen: **one click.** They land at the same instant, every time, no matter how hard you flick — because gravity does not care in the slightest how fast something is moving sideways. That one indifference is the entire theory of this card. Everything else is bookkeeping.*
+> *Put two coins on the table's edge. Flick one so it flies off fast; nudge the other so it simply drops. Listen: **one click.** They land at the same instant, every time, no matter how hard you flick — because gravity does not care in the slightest how fast something is moving sideways. That one indifference is the entire theory of projectile motion. Everything else is bookkeeping.*
 
 ## 中文锚点
 
-抛体运动只有一个核心思想：**水平和竖直互不干涉**。桌边同时弹出一枚硬币、放落另一枚——不管弹得多快，两枚**同时落地**，因为重力只作用在竖直方向，对水平速度不闻不问。于是一条抛物线拆成两道一维题：水平方向没有力，速度 $V\cos\theta$ **恒定不变**；竖直方向就是匀加速直线运动（[[SUVAT]] 原封不动再用一次），初速 $V\sin\theta$、加速度 $-g$。两道题**唯一共享的量是时间 $t$**——时间是唯一的桥。飞行时间、射程 $\dfrac{V^2\sin 2\theta}{g}$（45° 最远；互补角射程相同）、最大高度 $\dfrac{V^2\sin^2\theta}{2g}$ 全都由此推出——但这三条公式**默认落点与出发点同高**，题目一旦不同高（考题几乎都不同高），回到分量重推，别背。9231 的招牌技巧是**轨迹方程**：把 $t$ 消掉得 $y = x\tan\theta - \dfrac{gx^2}{2V^2\cos^2\theta}$（MF19 印了这条，但大纲要求会**推导**），再用 $\sec^2\theta = 1+\tan^2\theta$ 把它变成 **关于 $\tan\theta$ 的一元二次方程**——发射角未知的题全靠它。常见误区：抛体在最高点速度不为零（只是竖直分量为零，水平分量还在）；上升和下降不是两个阶段，全程加速度都是同一个竖直向下的 $g$。
+在书桌边缘并排放两枚硬币，一枚用力横着弹射出去，另一枚轻推一下、让它竖直落下——竖起耳朵听，地上只会传来清脆的一声响，两枚硬币分秒不差地同时落地。因为重力只竖直向下拉，对硬币横着飞多快毫不知情：水平方向没人推也没人拦，速度始终不变；竖直方向就和原地松手下落一模一样。两个方向各算各的账，唯一共用的是同一块秒表——抛物线不过是这两条互不干扰的运动在同一根时间轴上拼出的轨迹。
 
-| English | 中文 | one-line meaning |
+### Key Vocabulary · 术语对照
+
+| English | 中文 | Core meaning |
 |---|---|---|
-| projectile | 抛体 | anything in flight under gravity alone |
-| components | 分量 | the one resolve at launch: $V\cos\theta$ across, $V\sin\theta$ up |
-| time of flight | 飞行时间 | the shared clock — the only bridge between the two axes |
-| range | 射程 | horizontal distance back to launch height |
-| greatest height | 最大高度 | where $v_y = 0$ (and *only* $v_y$) |
-| trajectory equation | 轨迹方程 | the path with time eliminated: $y$ as a function of $x$ |
-| angle of projection | 抛射角 | $\theta$ above the horizontal — unknown-θ problems are quadratics in $\tan\theta$ |
+| projectile | 抛体 | 只在重力作用下飞行的物体 |
+| components | 分量 | 发射瞬间的唯一一次分解：水平 $V\cos\theta$，竖直 $V\sin\theta$ |
+| time of flight | 飞行时间 | 两个方向共享的唯一时钟桥梁 |
+| range | 射程 | 回到发射同高度时的水平距离 |
+| greatest height | 最大高度 | $v_y = 0$ 的位置（水平分量仍为 $V\cos\theta$） |
+| trajectory equation | 轨迹方程 | 消去时间 $t$ 后得到的路径方程 $y(x)$ |
+| angle of projection | 抛射角 | 与水平方向的夹角 $\theta$ |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **A-Level / IB / AP Physics (`9702` §2.1, `IB` A.1.2, `AP Physics 1 / C` §1.5, Edexcel IAL M2, OxAQA `9660` M2.5):** Focus on **The model**, **The two directions do not talk**, **The standard trio** (plus its equal-height caveat!), **Velocity mid-flight**, and the **air-resistance qualitative callout** (`9702` uses $g = 9.81$; `IB` examines qualitative air drag; `AP-C` adds $\vec r(t)$ calculus).
+> - **Further Mechanics (`9231` Paper 3 §3.1):** Read the entire card including deriving and using **The trajectory equation** as a quadratic in $\tan\theta$ (**Example 3**) and multi-projectile timelines (**Example 1**, with mandatory $g = 10$). (`0625` and `9709` P4 do **not** examine 2D projectiles.)
 
 ## The model — and what it quietly assumes
 
@@ -170,11 +178,11 @@ $$gT = \frac{U}{\sqrt2}\left(1 + \sqrt3\right) \;\Rightarrow\; T = \frac{U(1+\sq
 
 ## Where this is the working tool
 
-**Ballistics built the computer.** A real artillery shell violates the no-drag clause badly, so its path has no clean formula — each trajectory must be integrated step by step, and a gun crew needs a *firing table*: thousands of pre-computed trajectories for combinations of range, charge, and wind. In the 1940s one table took a room of human computers a month. The machine commissioned by the US Army's Ballistic Research Laboratory to do it electronically — for exactly this projectile problem — was **ENIAC** (1945), the machine that begins the lineage every [[Von Neumann machine]] card in this vault descends from. The parabola on this page, plus air resistance, is the reason electronic computing got funded.
+**Ballistics built the computer.** A real artillery shell violates the no-drag clause badly, so its path has no clean formula — each trajectory must be integrated step by step, and a gun crew needs a *firing table*: thousands of pre-computed trajectories for combinations of range, charge, and wind. In the 1940s one table took a room of human computers a month. The machine commissioned by the US Army's Ballistic Research Laboratory to do it electronically — for exactly this projectile problem — was **ENIAC** (1945), the machine that begins the lineage every [[Von Neumann machine]] architecture descends from. The parabola on this page, plus air resistance, is the reason electronic computing got funded.
 
 **Sport reads the small print.** The 45° optimum holds only for the launch-height-equals-landing-height special case, so real events sit elsewhere: shot-putters release around $37°$–$42°$ (the shot starts two metres up, which favours flatter); long jumpers take off near $20°$ (they cannot convert sprint speed into launch angle without losing most of it — so they keep the speed and accept the low angle); a basketball's high arc buys a *steeper descent* into the hoop, which enlarges the effective target. Every one of these is the trio's small print, monetised.
 
-## Common Misconceptions (Teaching Notes)
+## Common Misconceptions
 
 ### 1. "The horizontal velocity gets used up during flight"
 
@@ -211,6 +219,23 @@ Fired horizontally over flat ground, a bullet and a bullet dropped from the same
 > [!info] The vector dialect
 > The "resolve into components" recipe is one honest equation wearing separated clothes: $\vec r(t) = \vec u\,t + \tfrac12 \vec g\, t^2$ — displacement is the launch-velocity line *plus* a growing droop $\tfrac12\vec g t^2$ straight down. That one-liner is the AP Physics C dialect, and it makes the monkey-and-hunter proof a single sentence: both dart and monkey droop by the identical $\tfrac12 \vec g t^2$ below where they would otherwise be, so a straight aim cannot miss.
 
+## Check your understanding
+
+1. A ball is launched from level ground at $20\text{ m s}^{-1}$ at $60°$ above the horizontal (air resistance negligible, $g = 9.81\text{ m s}^{-2}$). At the exact instant it passes its highest point, state the magnitude and direction of (a) its velocity, and (b) its acceleration.
+   > [!success]- Check your reasoning
+   > - **(a) Velocity:** vertical component $v_y = 0$, horizontal component stays at $v_x = 20\cos 60° = \mathbf{10\text{ m s}^{-1}}$ **horizontally forward** (never zero for an oblique launch!).
+   > - **(b) Acceleration:** **$9.81\text{ m s}^{-2}$ vertically downward** — gravity never switches off at the apex.
+
+2. A stone is thrown at $15\text{ m s}^{-1}$ at $30°$ above the horizontal from the top of a $25\text{ m}$ sea cliff ($g = 10\text{ m s}^{-2}$). Why does $R = \dfrac{V^2\sin 2\theta}{g}$ give the wrong horizontal distance to splashdown, and what quadratic finds the true flight time $t$?
+   > [!success]- Check your reasoning
+   > $R = V^2\sin 2\theta / g$ assumes the projectile lands at its **launch height** ($y = 0$), which marks only where the stone passes cliff-top level on the way down. Setting $y = -25\text{ m}$ in vertical SUVAT gives $-25 = (15\sin 30°)t - \tfrac{1}{2}(10)t^2 \Rightarrow \mathbf{5t^2 - 7.5t - 25 = 0}$ ($t = 3.12\text{ s}$), then $x = (15\cos 30°)t$.
+
+3. (9231) Using $y = x\tan\theta - \dfrac{gx^2}{2V^2}(1 + \tan^2\theta)$ with $g = 10\text{ m s}^{-2}$ and $V = 20\text{ m s}^{-1}$, determine whether a target at $(x, y) = (30\text{ m}, 15\text{ m})$ can be hit at all.
+   > [!success]- Check your reasoning
+   > Substitute $x = 30, y = 15, V = 20, g = 10$: $\dfrac{gx^2}{2V^2} = \dfrac{9000}{800} = \dfrac{45}{4} = 11.25$. Rearranging in $T = \tan\theta$:
+   > $$11.25\,T^2 - 30\,T + 26.25 = 0 \;\Longrightarrow\; 3T^2 - 8T + 7 = 0.$$
+   > Discriminant $\Delta = (-8)^2 - 4(3)(7) = 64 - 84 = -20 < 0$: **no real roots**, so $(30, 15)$ lies outside the bounding parabola and is **unreachable** at $20\text{ m s}^{-1}$ for any launch angle.
+
 ## Exam Notes
 
 ### Cambridge 9231 (Further Mechanics, Paper 3 — §3.1)
@@ -219,7 +244,7 @@ The projectile home ground, and the deepest treatment of any board. All three le
 
 ### Cambridge 9702 (A-Level Physics)
 
-§2.1's final bullet is this card in one sentence: *describe and explain motion due to a uniform velocity in one direction and a uniform acceleration in a perpendicular direction*. Expect qualitative describe-and-explain plus quantitative two-axis problems within SUVAT scope (Paper 1 MCQs and Paper 2 structured parts — cliff launches and horizontal projection are the favourites), with **$g = 9.81$**, not 10. The independence argument itself — no horizontal force, so no horizontal acceleration — is creditworthy language.
+§2.1's final bullet captures the whole model in one sentence: *describe and explain motion due to a uniform velocity in one direction and a uniform acceleration in a perpendicular direction*. Expect qualitative describe-and-explain plus quantitative two-axis problems within SUVAT scope (Paper 1 MCQs and Paper 2 structured parts — cliff launches and horizontal projection are the favourites), with **$g = 9.81$**, not 10. The independence argument itself — no horizontal force, so no horizontal acceleration — is creditworthy language.
 
 ### Cambridge 9709 / 0625
 
@@ -240,8 +265,8 @@ AP-1 §1.5 does projectiles by components with the standard FRQ shapes (cliff la
 ## Connections
 
 - **Builds on:** [[SUVAT]] — used twice per problem, once per axis, exactly as its closing section promised; [[Vectors in Physics]] — the one resolve at launch, and components as the vector's shadows; [[Newton's Laws of Motion]] — the first law running the horizontal axis, the second running the vertical; [[Work, Energy and Power]] — the direction-blind speed shortcut $v^2 = V^2 - 2gy$.
-- **Leads to:** [[Circular Motion]] — the other constant-magnitude-acceleration motion, and the two share a border: a vertical circle's string going slack releases the mass into *this card* (the slack-to-projectile handover its vertical-circle section works).
-- **Kindred:** [[Differential Equations]] — where the trajectory goes when drag arrives and the axes start talking; [[Kinematics Calculus]] — the pure-maths face of the same chain; [[Gravitational Fields]] — stop pretending gravity is uniform and the parabola bends into an ellipse: Newton's cannon is this card fired hard enough to notice; [[Von Neumann machine]] — the firing-table crisis that turned this chapter's arithmetic into the first electronic computer.
+- **Leads to:** [[Circular Motion]] — the other constant-magnitude-acceleration motion, and the two share a border: a vertical circle's string going slack releases the mass into free projectile flight (the slack-to-projectile handover its vertical-circle section works).
+- **Kindred:** [[Differential Equations]] — where the trajectory goes when drag arrives and the axes start talking; [[Kinematics Calculus]] — the pure-maths face of the same chain; [[Gravitational Fields]] — stop pretending gravity is uniform and the parabola bends into an ellipse: Newton's cannon is a horizontal projectile fired hard enough to notice Earth's curvature; [[Von Neumann machine]] — the firing-table crisis that turned this chapter's arithmetic into the first electronic computer.
 
 ## LaTeX Reference
 

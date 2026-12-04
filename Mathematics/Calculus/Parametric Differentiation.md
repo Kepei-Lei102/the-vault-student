@@ -1,5 +1,7 @@
 ---
 chinese: 参数方程求导 (cānshù fāngchéng qiúdǎo)
+aliases:
+  - 参数方程求导
 prerequisites:
   - "[[Chain Rule]]"
   - "[[Quotient Rule]]"
@@ -18,7 +20,6 @@ tags:
   - level/IB-HL
   - level/AP
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/AP-Calculus-BC
   - curriculum/Edexcel-IAL
@@ -35,6 +36,8 @@ tags:
   - notation/leibniz
   - misconception/parametric-second-derivative
   - misconception/parametric-as-fraction-of-second-derivatives
+  - curriculum/Cambridge-9231
+  - type/deep
 ---
 
 # Parametric Differentiation 参数方程求导
@@ -76,23 +79,11 @@ Or in dot notation (Newton, for time): $\dfrac{dy}{dx} = \dfrac{\dot{y}}{\dot{x}
 
 ## 中文锚点
 
-**参数方程求导**：当曲线由 $x = f(t)$ 和 $y = g(t)$ 同时给出（即 $x$ 和 $y$ 都是参数 $t$ 的函数）时，求 $\dfrac{dy}{dx}$ 的方法。
+无人机的飞行记录每秒记下它在哪里：向东多远 $x(t)$，向北多远 $y(t)$。没有人把 $y$ 写成 $x$ 的公式递给你，可飞行路径的方向一目了然：每向东一米向北几米，就是每秒向北几米除以每秒向东几米。整条规则就是这个：$\dfrac{dy}{dx} = \dfrac{dy/dt}{dx/dt}$。陷阱在二阶导数。方向怎么转弯，不是两个加速度之比；你得把斜率对 $t$ 求导——因为斜率是 $t$ 的函数——然后再除一次 $\dfrac{dx}{dt}$：$\dfrac{d^2y}{dx^2} = \dfrac{1}{dx/dt}\cdot\dfrac{d}{dt}\!\left(\dfrac{dy}{dx}\right)$。
 
-**核心公式**：
+### 术语对照
 
-$$\dfrac{dy}{dx} = \dfrac{dy/dt}{dx/dt}.$$
-
-**口诀**：**「参数求导，分子分母都对 $t$ 求一遍，再相除」。** 不需要把 $y$ 解出来当 $x$ 的函数。
-
-**核心警告 —— 二阶导数有陷阱**：
-
-$$\dfrac{d^2 y}{dx^2} \;\neq\; \dfrac{d^2 y/dt^2}{d^2 x/dt^2}.$$
-
-**这是错的。** 正确的做法是：把 $\dfrac{dy}{dx}$ 当作 $t$ 的函数，再用链式法则求一次导：
-
-$$\dfrac{d^2 y}{dx^2} = \dfrac{d}{dx}\!\left(\dfrac{dy}{dx}\right) = \dfrac{1}{dx/dt}\cdot\dfrac{d}{dt}\!\left(\dfrac{dy}{dx}\right).$$
-
-考试经常考这一点。**记住：参数化只在一阶导数上像分式相除；高阶导数要重新跑一遍链式法则。**
+参数：parameter；参数方程：parametric equations $x = f(t)$，$y = g(t)$；参数方程求导：parametric differentiation。
 
 ---
 

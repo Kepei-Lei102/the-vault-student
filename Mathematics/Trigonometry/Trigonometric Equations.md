@@ -1,5 +1,7 @@
 ---
 chinese: 三角方程 (sānjiǎo fāngchéng)
+aliases:
+  - 三角方程
 prerequisites:
   - "[[Trigonometric Identities]]"
   - "[[Trigonometric Functions]]"
@@ -19,9 +21,8 @@ tags:
   - level/AP
   - curriculum/Cambridge-0606
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
+  - curriculum/OxAQA-9660
   - syllabus/0606-10-5
   - syllabus/9709-1-5
   - syllabus/9709-3-3
@@ -55,7 +56,7 @@ and then *systematically finding all solutions* of that standard form within a g
 
 ### 中文锚点
 
-三角方程 = 含未知数的三角函数等式，求满足等式的 $x$ 值。区别于"三角恒等式"（对所有 $x$ 成立）。解三角方程的核心技巧：把方程**变形为标准形式** *(一个三角函数)(一个角度) = 常数*，然后用单位圆 / CAST 图找出所有解。每个周期内一般有 *两个* 解（$\sin x = c$, $\cos x = c$）或 *一个* 解（$\tan x = c$，因为周期是 $\pi$）。最容易丢分的地方：**漏掉第二个解**。
+坐上摩天轮，问「座舱在哪些时刻离地正好 $20$ 米」：只要 $20$ 米不是最高点，摩天轮每转一圈都会经过这个高度**两次**——上升的时候从一侧路过一次，越过顶点下降时又从另一侧路过一次；要是连坐三圈，这两次还会一圈一圈地重演下去。解**三角方程**完全是同一回事：按一下计算器的反三角键，它只给出落在主值区间里的那一个角；必须靠单位圆的对称性把同一圈里漏掉的「孪生解」找回来，再按周期往前往后各加上若干个整圈，才算找齐了规定区间里的所有时刻。
 
 ---
 

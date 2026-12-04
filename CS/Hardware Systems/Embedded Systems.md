@@ -1,5 +1,7 @@
 ---
 chinese: 嵌入式系统 (qiànrùshì xìtǒng)
+aliases:
+  - 嵌入式系统
 prerequisites:
   - "[[CPU Architecture and the Fetch-Execute Cycle]]"
   - "[[Sensors and Control Systems]]"
@@ -28,7 +30,7 @@ tags:
 
 > *Count the computers in your home. You will say two, maybe three — the laptop, the phone, perhaps a tablet. The real number is closer to fifty. The washing machine has one. The rice cooker has one. The air conditioner has one, and so does its remote. The car parked downstairs has somewhere between thirty and a hundred and fifty. Your bank card has one. The **charger** plugged into the wall has one — and it is faster than the computer that landed people on the Moon. You miscounted by an order of magnitude because these computers succeeded at the highest ambition a machine can have: they disappeared.*
 
-![[embedded-census-comic.png|640]]
+![[embedded-census-comic.webp|640]]
 
 ## 中文锚点
 

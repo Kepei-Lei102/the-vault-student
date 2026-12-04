@@ -1,8 +1,9 @@
 ---
 chinese: 代数证明 (dàishù zhèngmíng)
+aliases:
+  - 代数证明
 prerequisites:
   - "[[Logic]]"
-  - "[[Chain of Thought]]"
   - "[[Laws of Indices]]"
   - "[[Surds]]"
   - "[[Factors and Multiples (Vocab)]]"
@@ -13,10 +14,7 @@ prerequisites:
   - "[[Factorising (Vocab)]]"
 leads_to:
   - "[[Geometrical Proof]]"
-  - "[[Proof by Contradiction]]"
   - "[[Proof by Induction]]"
-  - "[[Proof by Exhaustion]]"
-  - "[[Disproof by Counterexample]]"
 tags:
   - subject/mathematics
   - domain/algebra
@@ -25,12 +23,14 @@ tags:
   - level/pre-IB
   - level/pre-AP
   - curriculum/OxAQA-9260
+  - curriculum/Cambridge-0606
   - syllabus/9260-N4
   - syllabus/9260-A8
   - type/proof
   - type/exam-technique
   - misconception/proof-by-example
   - misconception/circular-reasoning
+  - type/deep
 ---
 
 # Algebraic Proof 代数证明
@@ -169,7 +169,7 @@ $$n + (n+1) + (n+2) = 3n + 3 = 3(n + 1)$$
 
 **Counterexample:** $2$ is prime, and $2^2 = 4$ is even. The statement is false. $\square$
 
-One counterexample is enough to destroy a universal claim. See [[Disproof by Counterexample]] for more.
+One counterexample is enough to destroy a universal claim.
 
 ---
 
@@ -198,10 +198,10 @@ One counterexample is enough to destroy a universal claim. See [[Disproof by Cou
 | **Direct proof** | Transform LHS into RHS using valid algebra | 9260 Core | "Prove the sum of two odds is even" |
 | **Disproof by counterexample** | Find one case where the statement fails | 9260 Core | "Is every prime odd? No — 2 is prime and even" |
 | **Proof by exhaustion** | Check every possible case | 9260 Extension | "Prove $n^2 - n$ is even" (check even $n$ and odd $n$) |
-| **Proof by contradiction** | Assume the statement is false → derive impossibility | A-Level / IB | "Prove $\sqrt{2}$ is irrational" (see [[Proof by Contradiction]]) |
+| **Proof by contradiction** | Assume the statement is false → derive impossibility | A-Level / IB | "Prove $\sqrt{2}$ is irrational" |
 | **[[Proof by Induction\|Proof by induction]]** | Base case + "if true for $k$, then true for $k+1$" | A-Level / IB | "Prove $\sum_{r=1}^{n} r = \dfrac{n(n+1)}{2}$" |
 
-At 9260, you need **direct proof**, **counterexample**, and a touch of **exhaustion**. [[Proof by Contradiction]] and [[Proof by Induction]] open at A-Level — previewed here so the ladder is visible.
+At 9260, you need **direct proof**, **counterexample**, and a touch of **exhaustion**. [[Logic|Proof by Contradiction]] and [[Proof by Induction]] open at A-Level — previewed here so the ladder is visible.
 
 ---
 
@@ -251,10 +251,10 @@ The algebraic proof skills from 9260 are the foundation — everything above bui
 - **Prerequisite:** [[Surds]] — surd manipulation in "show that" questions
 - **Prerequisite:** [[Factors and Multiples (Vocab)]] — "multiple of" and "divisible by" language
 - **Leads to:** [[Geometrical Proof]] — same proof skeleton, geometric theorems as tools
-- **Leads to:** [[Proof by Contradiction]] — assume ¬P → contradiction → P (√2 irrationality)
+- **Leads to:** [[Logic|Proof by Contradiction]] — assume ¬P → contradiction → P (√2 irrationality)
 - **Leads to:** [[Proof by Induction]] — base case + inductive step → true for all $n$
-- **Leads to:** [[Proof by Exhaustion]] — check every case
-- **Leads to:** [[Disproof by Counterexample]] — one failure kills a universal claim
+- **Leads to:** Proof by Exhaustion — check every case
+- **Leads to:** Disproof by Counterexample — one failure kills a universal claim
 - **Parallel:** [[Completing the Square]] — algebraic technique that appears in proof contexts
 
 ---
@@ -265,7 +265,7 @@ The algebraic proof skills from 9260 are the foundation — everything above bui
 |--------|-------|-------|
 | $\square$ | `\square` | End-of-proof marker (the "tombstone" or "Halmos square") |
 | Q.E.D. | `\text{Q.E.D.}` | *Quod erat demonstrandum* — Latin for "which was to be demonstrated." Euclid's original Greek was ὅπερ ἔδει δεῖξαι (*hoper edei deixai*). Both $\square$ and Q.E.D. are acceptable in exams. Student mnemonic: **Q**uite **E**asily **D**one. 😏 |
-| $\in$ | `\in` | "Belongs to" / "is an element of" (see [[Set Theory]]) |
+| $\in$ | `\in` | "Belongs to" / "is an element of" (see [[Set\|Set Theory]]) |
 | $\mathbb{Z}$ | `\mathbb{Z}` | The set of integers ($\mathbb{Z}$ from German *Zahlen* = numbers) |
 | $\therefore$ | `\therefore` | "Therefore" |
 | $\because$ | `\because` | "Because" |

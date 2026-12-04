@@ -1,5 +1,7 @@
 ---
 chinese: 单利与复利 (dānlì yǔ fùlì)
+aliases:
+  - 单利与复利
 prerequisites:
   - "[[Percentage Calculations (Vocab)]]"
   - "[[Percentages (Vocab)]]"
@@ -18,7 +20,6 @@ tags:
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - syllabus/9260-N15
   - syllabus/0580-E1-13
   - type/vocabulary
@@ -34,8 +35,9 @@ tags:
 
 ### 中文锚点
 
-单利：每年利息固定，利息不再生利息，总额呈 *线性* 增长。
-复利：每年利息 *加入本金*，利息生利息，总额呈 *指数* 增长。复利公式：$A = P\left(1 + \dfrac{r}{100}\right)^n$。
+同样种十棵苹果树，有两种打理法：第一种每年秋天把结出的果子全卖掉换成零花钱，地里永远只留最初那十棵树，每年进账一模一样，总额走出一条直线，这叫**单利**；第二种把每年结的果子留作种子、育苗补种回地里，新长出的树第二年也跟着结果，果园规模每一轮都乘以 $(1 + r/100)$（指数增长），这叫**复利**。头两年两边看不出什么差别，拉长到二三十年，「利生利」长出的新树林，会远远盖过最初那十棵当作本金的树。
+
+---
 
 ## Key Vocabulary
 

@@ -1,5 +1,7 @@
 ---
 chinese: 极坐标 (jí zuòbiāo)
+aliases:
+  - 极坐标
 prerequisites:
   - "[[Radians]]"
   - "[[Trigonometric Identities]]"
@@ -12,9 +14,7 @@ tags:
   - subject/mathematics
   - domain/geometry
   - level/A-Level
-  - curriculum/A-Level
   - curriculum/Cambridge-9231
-  - curriculum/AP
   - syllabus/9231-1-5
   - syllabus/AP-Calculus-BC-9
   - type/deep
@@ -25,6 +25,7 @@ tags:
   - misconception/arctan-quadrant
   - misconception/pole-not-in-simultaneous-solution
   - misconception/forgetting-double-angle-in-area
+  - curriculum/AP-Calculus-BC
 ---
 
 # Polar Coordinates 极坐标
@@ -34,6 +35,10 @@ tags:
 > *Cartesian coordinates are the strange invention; polar is the native tongue. This page makes the native tongue precise — and then does something with it that Cartesian coordinates find almost impossible: describe a flower petal, a heart-shaped loop or a spiral in one short equation, sketch it by **reading a graph you already know how to read**, and find its exact area with one integral.*
 
 ## 中文锚点
+
+空中交通管制员不会说"那架飞机在东边 3 公里、北边 4 公里"。雷达屏幕上显示的是：它在 5 公里外的某个方向上。这就是极坐标：用离一个固定中心（极点）的距离 $r$，加上从一个固定方向（极轴）量起的角度 $\theta$，来表示一个位置。有些在 $x$、$y$ 里写起来很别扭的图形，在极坐标里只是一条简短的规则：绕着极点的圆就是 $r = 5$；舞台话筒那种心形的拾音范围，用方程写就是 $r = a(1 + \cos\theta)$，叫作心脏线。代价是一个点可以有很多个名字：再多转一整圈，你还是落在同一个地方。
+
+### 术语对照
 
 | English | 中文 | one-line meaning |
 |---|---|---|
@@ -287,7 +292,7 @@ Polar lives in **Unit 9** (§9.7–9.9): polar functions, $\tfrac{\mathrm dy}{\m
 > Kepler's law is the statement that this quantity is constant — and multiplying by $2m$ reveals what is really being conserved: $m r^2 \dot\theta$ is the planet's [[Angular Momentum]]. Equal areas in equal times *is* conservation of angular momentum, seen through a polar area integral, three centuries before anyone had the word for it. Orbits are the native habitat of polar coordinates: a force pointing always at one centre makes $(r, \theta)$ the honest description and $(x, y)$ the clumsy one.
 
 > [!info] Beyond syllabus — the two great spirals
-> ![[polar-two-spirals-comic.png|760]]
+> ![[polar-two-spirals-comic.webp|760]]
 >
 > The **Archimedean spiral** $r = a\theta$ grows by *adding* — each turn the same step further out, the shape of everything humans roll: rope, carpet, the groove of a record. The **logarithmic spiral** $r = ae^{b\theta}$ grows by *multiplying* — each turn the same factor further out, identical at every scale, the shape of everything that *grows*: the nautilus, the hurricane, the galaxy. Nature prefers the second because living and swirling things grow in proportion to their current size, which is the defining property of [[Exponential Function|the exponential]].
 >

@@ -3,6 +3,7 @@ chinese: 热膨胀 (rè péngzhàng)
 aliases:
   - Expansion of Solids, Liquids and Gases
   - Bimetallic Strip
+  - 热膨胀
 prerequisites:
   - "[[Kinetic Theory and the Ideal Gas]]"
   - "[[Internal Energy]]"

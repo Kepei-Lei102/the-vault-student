@@ -1,7 +1,10 @@
 ---
 chinese: i 的辩护词 (i de biànhùcí) — 复数的四百年正名史
+aliases:
+  - i 的辩护词 (i de biànhùcí) — 复数的四百年正名史
 prerequisites:
   - "[[Complex Numbers]]"
+  - "[[The Hidden Number]]"
 leads_to: []
 tags:
   - type/story
@@ -33,7 +36,7 @@ tags:
 >
 > *"Some numbers we choose. Other numbers find us. And some numbers find us before we know what to call them."*
 
-![[the-argument-for-i-banner.png|800]]
+![[the-argument-for-i-banner.webp|800]]
 
 > [!tip] A bilingual coincidence
 > In Mandarin, the letter $i$ is pronounced *ai* — the same sound as **爱** (ài), "love." So this card's title, "$i$ 的辩护词", reads aloud as *ài de biànhùcí* — *the defense plea for love*. A 400-year argument that something dismissed as "imaginary," "useless," "fictitious" turned out to be the load-bearing language of the universe — substitute *love* for $i$ throughout, and the story still holds. We make no claim that this proves anything. *It's just beautiful.*
@@ -54,19 +57,7 @@ tags:
 
 ## 中文锚点
 
-**核心论题**：复数（特别是 $i = \sqrt{-1}$）从 1545 年第一次出现，到 1925 年薛定谔证明它在量子力学里"必须存在"，**走了整整 400 年的"正名"路**。
-
-为什么这个故事值得讲？因为它体现了数学的一个深刻规律：**有时候，一个数学对象先被算法发现（因为不绕过它就算不出答案），再被几何理解（画出图来才不再"虚"），最后被物理现象验证（成为某些规律的唯一可能语言）**。$i$ 经历了这三个阶段，每个阶段隔了一个世纪。
-
-故事的五幕：
-
-- **第一幕（1545，米兰）**：Cardano 出版三次方程公式，"不可能的数"$\sqrt{-1}$ 第一次冒头。Cardano 自己也不接受它，但公式不靠它就走不通。
-- **第二幕（1572，博洛尼亚）**：Bombelli 写下了 $\sqrt{-1}$ 的运算规则。**这是数学史上第一次，有人和"虚数"做正经的代数。**
-- **第三幕（1799–1831，挪威/瑞士/德国）**：Wessel、Argand、Gauss 三个独立发现把复数画成平面上的点 —— **几何意义诞生**。"虚"的那一部分原来只是 $y$ 坐标。
-- **第四幕（1843，都柏林）**：Hamilton 发现三维旋转必须用四维数（quaternions）。**复数不是孤立的：它是更大的"旋转代数"家族里的第一个成员。**
-- **第五幕（1926，苏黎世）**：Schrödinger 写下波函数方程，$i$ 是承重的。**没有 $i$，就没有量子力学。** 16 世纪的代数事故，原来是宇宙在用的语言。
-
-中文里把 $\mathbb{C}$ 翻译成"复数"——比英文的 "complex number"（"复杂数"）和 "imaginary number"（"想象的数"）都更准确。"复" (fù) 意思是"由几部分组成"，正好捕捉了 $a + bi$ 的本质。
+1545 年，米兰的医生兼赌徒卡尔达诺公布三次方程求根公式时，迎面撞上了一桩怪事：像 $x^3 = 15x + 4$ 这样明摆着有正整数解 $x = 4$ 的老实方程，可一代入求根公式，就非得先给负数开平方、算出 $\sqrt{-121}$ 不可！卡尔达诺被这个「既不存在、又绕不过去」的幽灵折磨得叫苦连天，说自己受的是「精神上的酷刑」；直到二十七年后博洛尼亚水利工程师邦贝利（Bombelli）横下一条心：既然踩着这座看着悬空的桥，真能走到对岸、拿到正确的实数解，那就索性给 $\sqrt{-1}$ 立一套名正言顺的四则运算法则。从十六世纪被迫借道的代数怪胎，到两百多年后阿尔冈和高斯把它画成平面上的点、再由汉密尔顿读出其中的旋转，直到 1926 年薛定谔写下量子力学方程时发现，拿掉虚数单位 $i$，连量子波函数都写不出来——人类嫌弃了三百多年的「虚数」，原来打一开始就是大自然自己的母语。
 
 ---
 

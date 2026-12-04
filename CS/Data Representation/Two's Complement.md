@@ -1,5 +1,7 @@
 ---
 chinese: 补码 (bǔmǎ)
+aliases:
+  - 补码
 prerequisites:
   - "[[Number Bases]]"
 leads_to:

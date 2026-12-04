@@ -1,5 +1,7 @@
 ---
 chinese: "冯诺依曼：火星人 (Féng·Nuòyīmàn: Huǒxīngrén)"
+aliases:
+  - 冯诺依曼：火星人
 prerequisites:
   - "[[Von Neumann machine]]"
 leads_to:
@@ -51,7 +53,7 @@ His mathematics teachers in Budapest recognised early that they had nothing to t
 
 He was one of the **"Martians"** — the cluster of Hungarian Jewish scientists who fled fascism and remade American science. The joke wrote itself: their minds were inhuman and their language sounded like nothing on Earth, so they must be aliens doing a very good human impression. With von Neumann the joke had teeth. Colleagues described a mind that ran at a different clock speed — he would hear a problem someone had struggled with for weeks and give the answer before they finished the sentence, a little puzzled it had taken them so long.
 
-![[vonneumann-martian-among-us-comic.png|560]]
+![[vonneumann-martian-among-us-comic.webp|560]]
 
 ### Act II — Everything, at once (1928–1945)
 
@@ -90,7 +92,7 @@ Run it and the output is the program, character for character. The string `s` *i
 
 Then biology caught up. In **1953**, Watson and Crick found the structure of **DNA**, and the next decade showed the cell does *exactly what von Neumann said it must*: DNA is **translated** into proteins (read as instructions — the body) and separately **replicated** (copied as data — the inheritance). The distinction he had deduced from computation theory was sitting inside every living cell, and had been for four billion years. He reasoned out the logic of life **five years before anyone saw the molecule that implements it** — the vault's purest case of a theorem waiting for the evidence.
 
-![[vonneumann-dna-prophecy-comic.png|560]]
+![[vonneumann-dna-prophecy-comic.webp|560]]
 
 ### Act IV — The same idea, on every scale
 

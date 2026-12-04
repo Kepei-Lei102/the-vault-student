@@ -1,5 +1,7 @@
 ---
 chinese: 数字货币与区块链 (shùzì huòbì yǔ qūkuàiliàn)
+aliases:
+  - 数字货币与区块链
 prerequisites:
   - "[[The Internet and the Web]]"
   - "[[Encryption]]"

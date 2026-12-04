@@ -1,5 +1,7 @@
 ---
 chinese: 三角函数特殊值 (sānjiǎo hánshù tèshū zhí)
+aliases:
+  - 三角函数特殊值
 prerequisites:
   - "[[Trigonometric Ratios]]"
   - "[[Pythagoras Theorem]]"
@@ -14,8 +16,10 @@ tags:
   - level/A-Level
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-0606
+  - curriculum/Cambridge-9709
+  - curriculum/Edexcel-IAL
+  - curriculum/OxAQA-9660
   - syllabus/0580-E6-3
-  - type/synthesis
   - type/reference
   - misconception/decimal-vs-exact
 ---

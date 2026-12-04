@@ -1,5 +1,7 @@
 ---
 chinese: X 射线与计算机断层成像 (X shèxiàn yǔ jìsuànjī duàncéng chéngxiàng)
+aliases:
+  - X 射线与计算机断层成像
 prerequisites:
   - "[[Electromagnetic Spectrum]]"
   - "[[Electric Potential]]"
@@ -32,7 +34,7 @@ tags:
 
 > *A shadow tells you that something blocked the light. It is much less willing to tell you where along the path that something was. An X-ray has the same problem. A CT scanner's answer is wonderfully mathematical: ask from another direction. Then another. Keep the object whole; do the cutting in the equations.*
 
-![[x-rays-ct-onion-comic.png|900]]
+![[x-rays-ct-onion-comic.webp|900]]
 
 *An onion's entirely fictional encounter with tomography. The reconstructed slices exist on the screen; the onion remains intact. The cartoon is a joke about inference, not a technical diagram of a scanner.*
 

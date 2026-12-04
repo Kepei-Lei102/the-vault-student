@@ -1,5 +1,7 @@
 ---
 chinese: 表面积与体积 (biǎomiànjī yǔ tǐjī)
+aliases:
+  - 表面积与体积
 prerequisites:
   - "[[Solids (Vocab)]]"
   - "[[Circles Arcs and Sectors (Vocab)]]"
@@ -19,7 +21,7 @@ tags:
   - syllabus/9260-G16
   - syllabus/0580-E5-4
   - type/vocabulary
-  - type/reference-table
+  - type/reference
   - misconception/forgetting-third-in-cone-pyramid
   - misconception/units-cubed-vs-squared
 ---
@@ -28,13 +30,17 @@ tags:
 
 ## Definition
 
-The **surface area** (表面积) of a solid is the total area of all its faces — what you'd need to wrap it in paper. The **volume** (体积) is the amount of space it encloses — what you'd need to fill it with water. This card is the **formula reference table** for all the standard solids in [[Solids (Vocab)]].
+The **surface area** (表面积) of a solid is the total area of all its exposed faces — what you would need to wrap it in paper. The **volume** (体积) is the amount of 3D space it encloses — what you would need to fill it with water. Below are the standard mensuration formulas for the solids introduced in [[Solids (Vocab)]].
 
 ### 中文锚点
 
-表面积 = 所有面的面积之和（用纸包住一个立体所需的纸）。体积 = 立体所占空间的大小（用水装满需要多少）。这张卡是常见立体（棱柱、圆柱、棱锥、圆锥、球、半球、截头锥）的表面积和体积公式表。**单位很重要**：长度 cm，面积 cm²，体积 cm³。
+给礼盒包彩纸和往水壶里灌水，算的是两本完全不同的账：包彩纸看表面积，只管所有露在外面、摸得着的外皮；灌水看体积，管的是里面能装下多少空间。把两块积木粘成一体时，水照样占两份空间，紧贴在一起的那层接缝却藏进了内部，算刷漆面积时，两边的贴合面都得扣掉。常见立体的体积公式其实只分两大家族：上下一样粗的柱体直接用底面积乘高，一路收尖到顶点的锥体则总是同底等高柱体的三分之一。
 
 ---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE Core (`0580` C5.4 / `9260` G15):** master **cuboid, prism, and cylinder** volumes ($V = Ah$) and total surface areas (unfolded lateral rectangle + both ends).
+> - **IGCSE Extended (`0580` E5.4–E5.5 / `9260` G16):** add **pyramid, cone, sphere, hemisphere, frustum**, slant height $\ell = \sqrt{r^2 + h^2}$, and **composite solids** (never count hidden internal interfaces in surface area!).
 
 ## Volume Formulas
 
@@ -126,12 +132,27 @@ A **composite solid** (复合立体) is two or more standard shapes joined toget
 
 **Worked example.** A solid is a cylinder of radius $5\,\text{cm}$ and height $10\,\text{cm}$ topped with a hemisphere of the same radius. Find the total surface area.
 
+- *Trigger:* Composite solid (cylinder + matching hemisphere) asking for **total external surface area**.
+- *Tool:* List only exposed outer faces and omit the internal circular join from *both* pieces.
+
 - Cylinder lateral: $2\pi r h = 2\pi(5)(10) = 100\pi$
 - Cylinder bottom: $\pi r^2 = 25\pi$
 - Hemisphere curved: $2\pi r^2 = 50\pi$
 - ❌ The cylinder *top* and the hemisphere *flat face* are **internal** — they meet each other and don't count toward the external surface.
 
 Total: $100\pi + 25\pi + 50\pi = 175\pi \approx 549.8\,\text{cm}^2$.
+
+## Check your understanding
+
+> [!question]- Checkpoint 1 — Closed cone surface area ($h$ vs $\ell$)
+> A solid right circular cone has base radius $r = 6~\text{cm}$ and vertical height $h = 8~\text{cm}$. Find its volume and its **total** surface area in terms of $\pi$.
+>
+> **Answer:** Volume uses vertical height $h$: $V = \tfrac{1}{3}\pi (6)^2(8) = \mathbf{96\pi~\text{cm}^3}$. Curved surface area needs **slant height** $\ell = \sqrt{6^2 + 8^2} = 10~\text{cm}$, and *total* surface area includes the flat circular base: $A = \pi r^2 + \pi r\ell = 36\pi + 60\pi = \mathbf{96\pi~\text{cm}^2}$.
+
+> [!question]- Checkpoint 2 — Cavity drilled into a cube
+> A hemispherical bowl of radius $3~\text{cm}$ is hollowed out of the top face of a wooden cube of side $10~\text{cm}$. Does the total surface area of the block *increase* or *decrease*, and by how much?
+>
+> **Answer:** **It increases by $9\pi~\text{cm}^2$!** Carving the bowl removes a flat circle of area $\pi r^2 = 9\pi~\text{cm}^2$ from the top square face and exposes a new curved hemispherical interior of area $2\pi r^2 = 18\pi~\text{cm}^2$. Net change in exposed area: $-9\pi + 18\pi = +9\pi~\text{cm}^2$ (total $= 600 + 9\pi~\text{cm}^2$), even though volume *decreased* by $\tfrac{2}{3}\pi(3)^3 = 18\pi~\text{cm}^3$!
 
 ---
 
@@ -167,7 +188,7 @@ The volume-by-integration approach (volume of revolution) is A-Level / IB / AP c
 
 ## Connections
 
-- **Prerequisite:** [[Solids (Vocab)]] — names of every shape on this card
+- **Prerequisite:** [[Solids (Vocab)]] — geometric definitions and face/edge/vertex structure of every solid listed above
 - **Prerequisite:** [[Circles Arcs and Sectors (Vocab)]] — circumference $2\pi r$ and area $\pi r^2$ of the circular base in cylinder/cone/sphere
 - **Prerequisite:** [[Pythagoras Theorem]] — slant height of a cone
 - **Application:** [[Similarity]] — when scaling a solid by factor $k$: lengths scale by $k$, areas by $k^2$, volumes by $k^3$ (the *square-cube law*)

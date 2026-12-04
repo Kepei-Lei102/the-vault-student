@@ -1,5 +1,7 @@
 ---
 chinese: 弧度 (hú dù)
+aliases:
+  - 弧度
 prerequisites:
   - "[[Circle Vocabulary (Vocab)]]"
   - "[[Circles Arcs and Sectors (Vocab)]]"
@@ -10,7 +12,7 @@ leads_to:
   - "[[Integration]]"
   - "[[Euler's Number]]"
   - "[[Complex Numbers]]"
-  - "[[Taylor Series]]"
+  - "[[Maclaurin Series]]"
   - "[[Simple Harmonic Motion]]"
   - "[[Differentiation Rules]]"
   - "[[Euler's Formula and De Moivre's Theorem]]"
@@ -27,10 +29,8 @@ tags:
   - level/pre-IB
   - level/pre-AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-AI
-  - curriculum/AP
   - syllabus/0606-9-1
   - syllabus/9709-1-4
   - type/definition
@@ -40,6 +40,13 @@ tags:
   - misconception/degree-vs-radian-mode
   - misconception/radian-as-unit
   - misconception/small-angle-approx
+  - curriculum/Cambridge-9709
+  - curriculum/AP-Calculus-AB
+  - curriculum/AP-Calculus-BC
+  - curriculum/AP-Precalculus
+  - curriculum/OxAQA-9660
+  - curriculum/Edexcel-IAL
+  - type/deep
 ---
 
 # Radians 弧度
@@ -264,7 +271,7 @@ $$\sin\theta \approx \theta, \qquad \tan\theta \approx \theta, \qquad \cos\theta
 
 ### Why the cosine approximation is quadratic
 
-The [[Taylor Series|Taylor expansions]] (beyond 0606, standard at A-Level/IB) are
+The [[Maclaurin Series|Taylor expansions]] (beyond 0606, standard at A-Level/IB) are
 
 $$\sin\theta = \theta - \tfrac{\theta^3}{6} + \tfrac{\theta^5}{120} - \cdots, \qquad \cos\theta = 1 - \tfrac{\theta^2}{2} + \tfrac{\theta^4}{24} - \cdots$$
 
@@ -441,7 +448,7 @@ The inspected **Cambridge 0580** and **OxfordAQA 9260** specifications use degre
 - **Leads to:** [[Integration]] — integrals of $\sin, \cos$ and their composites in the $(ax+b)$ form.
 - **Leads to:** [[Euler's Number]] — the complex-exponential identity $e^{i\theta} = \cos\theta + i\sin\theta$ only makes sense with $\theta$ in radians.
 - **Leads to:** [[Complex Numbers]] — modulus-argument form $r(\cos\theta + i\sin\theta)$ and polar form rely on radian $\theta$.
-- **Leads to:** [[Taylor Series]] — the small-angle approximations $\sin\theta \approx \theta$, $\cos\theta \approx 1 - \theta^2/2$ are truncated Taylor expansions; trig is the first place they bite.
+- **Leads to:** [[Maclaurin Series|Taylor Series]] — the small-angle approximations $\sin\theta \approx \theta$, $\cos\theta \approx 1 - \theta^2/2$ are truncated Taylor expansions; trig is the first place they bite.
 - **Physics bridge:** [[Simple Harmonic Motion]] — the small-angle approximation is the linearisation that turns the pendulum ODE into SHM with period $T = 2\pi\sqrt{L/g}$.
 
 ## LaTeX Reference

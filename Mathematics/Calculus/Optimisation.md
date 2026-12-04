@@ -1,13 +1,15 @@
 ---
 chinese: 最优化 (zuìyōuhuà) / 最值问题
+aliases:
+  - 最优化 (zuìyōuhuà)
+  - 最值问题
 prerequisites:
   - "[[Differentiation]]"
   - "[[Stationary Points]]"
   - "[[Chain Rule]]"
   - "[[Quadratic Equations]]"
   - "[[Tangents and Normals]]"
-leads_to:
-  - "[[Extreme Value Theorem]]"
+leads_to: []
 teach_together:
   - "[[Connected Rates of Change]]"
 tags:
@@ -18,7 +20,6 @@ tags:
   - level/IB
   - level/AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/AP-Calculus-BC
   - curriculum/Cambridge-9709
@@ -64,15 +65,11 @@ This card stays inside the 0606 framing but cashes in on the bridge wherever it 
 
 ### 中文锚点
 
-**最优化 (zuìyōuhuà)** = 用微积分求**极值** (jízhí) — 最大值或最小值。
+你有 40 米栅栏，要靠着墙围一块长方形菜地。围得又长又窄，几乎围不到什么；围成贴着墙又宽又扁的一条，也几乎围不到什么；最大的菜地在两者之间的某个地方。在最好的那个形状上，把宽度稍微挪一点，面积几乎完全不变：你正站在山顶上，那里的地面是平的。这就是为什么令导数为零能找到候选点。然后还要问：这块平地是山顶还是谷底？允许范围的边缘会不会更好？题目问的到底是宽度还是面积？
 
-考试套路（六步走）：
-1. **确定目标函数 (mùbiāo hánshù)** $f$
-2. **用约束 (yuēshù) 消去多余变量**，让 $f$ 只含一个 $x$
-3. **求导，令 $f'(x) = 0$，解出临界点**
-4. **用二阶导数 $f''$ 判别**：$f'' > 0$ → 极小值，$f'' < 0$ → 极大值，$f'' = 0$ → 失效（用别的方法）
-5. **检查端点** — 如果是闭区间，最值可能在端点
-6. **回答原问题** — 题目要的是 $x$ 还是 $f(x)$？读清楚
+### 术语对照
+
+最优化：optimisation；极值：extremum（最大值 maximum / 最小值 minimum）；目标函数：objective function；约束：constraint；临界点：critical point（$f'(x) = 0$）；二阶导数判别：second-derivative test（$f'' > 0$ 极小，$f'' < 0$ 极大）；端点：endpoint。
 
 ---
 
@@ -103,13 +100,13 @@ At a critical point, $f'(a) = 0$, so the first-order term vanishes:
 
 $$f(x) - f(a) \approx \tfrac{1}{2} f''(a)(x-a)^2.$$
 
-The right side is a (small) parabola in $(x-a)$, opening *up* if $f''(a) > 0$ and *down* if $f''(a) < 0$. That's the entire test in one line: locally, $f$ looks like a parabola, and $f''(a)$ decides the parabola's direction. Maximum when the parabola opens down; minimum when it opens up. The bigger machinery — what Taylor expansion *is*, why polynomial approximations exist for any smooth function, and how higher-order terms repair the test when $f''(a) = 0$ — is the subject of [[Taylor Series]] (AP Calculus BC, A-Level Further, IB AA HL).
+The right side is a (small) parabola in $(x-a)$, opening *up* if $f''(a) > 0$ and *down* if $f''(a) < 0$. That's the entire test in one line: locally, $f$ looks like a parabola, and $f''(a)$ decides the parabola's direction. Maximum when the parabola opens down; minimum when it opens up. The bigger machinery — what Taylor expansion *is*, why polynomial approximations exist for any smooth function, and how higher-order terms repair the test when $f''(a) = 0$ — is the subject of [[Maclaurin Series|Taylor Series]] (AP Calculus BC, A-Level Further, IB AA HL).
 
 ### When $f''(a) = 0$ — the test fails
 
 Consider $f(x) = x^4$. Then $f'(x) = 4x^3$, so $f'(0) = 0$ — a critical point. But $f''(x) = 12x^2$, so $f''(0) = 0$ too. Test inconclusive.
 
-But $x^4$ has an obvious minimum at $0$ (the function is non-negative everywhere). The test failed not because the function lacks an extremum but because the parabolic approximation is *too crude* — $x^4$ is "flatter than a parabola" near zero. You need to look at higher derivatives (the *fourth* derivative settles it for $x^4$ — see [[Taylor Series]]), or use the first-derivative-sign test instead.
+But $x^4$ has an obvious minimum at $0$ (the function is non-negative everywhere). The test failed not because the function lacks an extremum but because the parabolic approximation is *too crude* — $x^4$ is "flatter than a parabola" near zero. You need to look at higher derivatives (the *fourth* derivative settles it for $x^4$ — see [[Maclaurin Series|Taylor Series]]), or use the first-derivative-sign test instead.
 
 > [!info] First Derivative Test — the fallback
 > When the second derivative test is inconclusive (or you'd rather not compute $f''$), use the **sign chart of $f'$**:
@@ -122,9 +119,9 @@ But $x^4$ has an obvious minimum at $0$ (the function is non-negative everywhere
 
 ---
 
-## The Closed-Interval Method (cashes [[Extreme Value Theorem]])
+## The Closed-Interval Method (cashes Extreme Value Theorem)
 
-When the domain is a closed interval $[a, b]$ and the function is continuous, the absolute max and absolute min are *guaranteed* to exist (this is the Extreme Value Theorem, see [[Extreme Value Theorem]]). They can occur in only two places:
+When the domain is a closed interval $[a, b]$ and the function is continuous, the absolute max and absolute min are *guaranteed* to exist (this is the Extreme Value Theorem, see Extreme Value Theorem). They can occur in only two places:
 
 - at a **critical point** inside $(a, b)$, or
 - at an **endpoint**, $x = a$ or $x = b$.
@@ -285,7 +282,7 @@ The LO wording is *locate stationary points and determine their nature* (second 
 
 ### AP Calculus AB/BC — Units 5.10–5.11
 
-*Optimization problems* is a named unit; the framework is identical to 0606, plus the board's insistence on the **closed-interval method** for absolute extrema (candidates + endpoints, then compare — Unit 5.2's [[Extreme Value Theorem]] cashed). Free-response optimisation questions ask for the *justification* explicitly ("justify that this gives the maximum") and award it separately.
+*Optimization problems* is a named unit; the framework is identical to 0606, plus the board's insistence on the **closed-interval method** for absolute extrema (candidates + endpoints, then compare — Unit 5.2's Extreme Value Theorem cashed). Free-response optimisation questions ask for the *justification* explicitly ("justify that this gives the maximum") and award it separately.
 
 ### IB Analysis and Approaches
 
@@ -357,7 +354,7 @@ The everyday optimisation on this card is the tip of an iceberg that goes all th
 - **Prerequisite:** [[Stationary Points]] — the *what* of "$f' = 0$"; this card is the *what next*
 - **Prerequisite:** [[Chain Rule]] — most word problems require the chain rule when expressing the objective in one variable
 - **Sibling:** [[Connected Rates of Change]] — same chain-rule machinery applied to *time* derivatives instead of optimisation
-- **Uses:** [[Extreme Value Theorem]] — the closed-interval method *cashes* EVT's guarantee that max/min exist on a continuous-on-closed-interval function
+- **Uses:** Extreme Value Theorem — the closed-interval method *cashes* EVT's guarantee that max/min exist on a continuous-on-closed-interval function
 - **Application:** *physics — principle of least action* — the trajectory a particle takes is the one that extremises a quantity called *action*; calculus of variations
 - **Application:** *economics* — marginal analysis (set marginal cost = marginal revenue), utility maximisation under budget constraint
 - **Application:** *machine learning* — every neural network is trained by minimising a loss function via gradient descent; convexity, local minima, saddle points all matter

@@ -1,5 +1,7 @@
 ---
 chinese: 合并同类项 (hébìng tónglèi xiàng)
+aliases:
+  - 合并同类项
 prerequisites:
   - "[[Algebraic Expressions (Vocab)]]"
 leads_to:

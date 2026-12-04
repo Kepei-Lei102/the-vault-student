@@ -1,5 +1,7 @@
 ---
 chinese: Java 的对象、引用与字符串 (Java de duìxiàng, yǐnyòng yǔ zìfúchuàn)
+aliases:
+  - Java 的对象、引用与字符串
 prerequisites:
   - "[[Java Values and Expressions]]"
   - "[[Object-Oriented Programming]]"
@@ -582,7 +584,7 @@ Cambridge 0478 is answered in pseudocode or Python and needs none of this. 9618 
 ## Connections
 
 - **The concepts, taught in Python:** [[Object-Oriented Programming]] (classes, objects, constructors, inheritance), [[Programming Fundamentals]] (functions, parameters, string handling).
-- **The same arrow elsewhere:** [[Arrays]] (aliasing, and why an array argument can be changed by the method that receives it), [[Linked List]] (a data structure made of nothing but references), [[The Call Stack]] (where parameters live and why they vanish).
+- **The same arrow elsewhere:** [[Arrays]] (aliasing, and why an array argument can be changed by the method that receives it), [[Linked List]] (a data structure made of nothing but references), [[Recursion|The Call Stack]] (where parameters live and why they vanish).
 - **Underneath:** [[Text Encoding]] (what `compareTo` actually compares), [[RAM and the Memory Hierarchy]] (where objects live).
 - **Previous companion:** [[Java Values and Expressions]]. **Next:** [[Java Control Flow]].
 

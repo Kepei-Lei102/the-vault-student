@@ -1,5 +1,7 @@
 ---
 chinese: 指数函数 (zhǐshù hánshù)
+aliases:
+  - 指数函数
 prerequisites:
   - "[[Laws of Indices]]"
   - "[[Euler's Number]]"
@@ -25,7 +27,6 @@ tags:
   - level/pre-IB
   - level/pre-AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
   - syllabus/0606-6-1
   - syllabus/0606-6-3
@@ -39,6 +40,10 @@ tags:
   - misconception/e-x-is-polynomial
   - misconception/exp-of-sum-splits
   - misconception/solving-by-cancellation
+  - curriculum/Cambridge-9709
+  - curriculum/Cambridge-9231
+  - curriculum/Edexcel-IAL
+  - curriculum/OxAQA-9660
 ---
 
 # Exponential Function 指数函数
@@ -63,14 +68,9 @@ Think of $e^x$ as "the growth that keeps up with itself." If $y = e^x$ is the am
 
 ### 中文锚点
 
-**指数函数 $y = e^x$** 是数学中最重要的函数之一。它的核心特征：**自身的导数等于自身**，即 $\dfrac{d}{dx}e^x = e^x$。
+想象一个越滚越大的雪球，或者一团正在发酵的面团：它每一刻增长的速度，都恰好等于它此刻的大小。大多数函数一求导就会变成另一条曲线；唯独底数取 $e$ 时，曲线 $y = e^x$ 在每一点的高度都**分毫不差地等于那一点的斜率**。也就是说，不管对它反复求导多少次，它都原封不动地重现自己——正是这个「函数值等于自身变化率」的独特性质，让它成了描述一切连续增长与衰减的天然语言。
 
-三个关键事实：
-- **定义域** (domain): 全体实数 $\mathbb{R}$
-- **值域** (range): $y > 0$（永远为正）
-- **特殊值**: $e^0 = 1$, $e^1 = e$, $\lim_{x \to -\infty} e^x = 0$, $\lim_{x \to +\infty} e^x = \infty$
-
-它与[[Logarithms|自然对数]] $\ln x$ 互为**反函数** (inverse functions)：$\ln(e^x) = x$，$e^{\ln x} = x$。这张卡片讲 $e^x$ 作为一个**函数对象**——它的性质、它的图像、它的导数证明、以及为什么它在微积分中无处不在。
+---
 
 ## Notation
 

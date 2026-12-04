@@ -1,5 +1,7 @@
 ---
 chinese: 两棵家谱树 (liǎng kē jiāpǔ shù) — 全世界的内核只有两个祖先
+aliases:
+  - 两棵家谱树 (liǎng kē jiāpǔ shù) — 全世界的内核只有两个祖先
 prerequisites:
   - "[[Space Travel]]"
   - "[[A, B, C]]"
@@ -79,7 +81,7 @@ Read it as a fight about architecture and Tanenbaum was largely right. A **micro
 
 Read it as history and he lost completely. Linux shipped, ran fast on cheap hardware, and gathered thousands of contributors precisely *because* a monolithic kernel was something a lone student could get working in a bedroom in four months. The "correct" design needed a decade and a research budget; the "obsolete" one needed a 386 and a newsgroup. Tanenbaum's own idea survived — inside XNU, as a hybrid, sold by the company that shipped the most expensive computers. The professor was right in theory and wrong in the only court that returns a verdict.
 
-![[two-family-trees.png|700]]
+![[two-family-trees.webp|700]]
 
 ### Act IV — Tree two: one man, one trunk
 

@@ -1,7 +1,10 @@
 ---
 chinese: 编程基础 (biānchéng jīchǔ)
+aliases:
+  - 编程基础
 prerequisites:
   - "[[Program Design]]"
+  - "[[Sequences]]"
 leads_to:
   - "[[Arrays]]"
   - "[[Program Development Life Cycle and Testing]]"

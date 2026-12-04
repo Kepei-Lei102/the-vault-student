@@ -1,12 +1,14 @@
 ---
 chinese: 隐藏的数 (yǐncáng de shù) — e 的250年发现史
+aliases:
+  - 隐藏的数 (yǐncáng de shù) — e 的250年发现史
 prerequisites:
   - "[[Euler's Number]]"
   - "[[Logarithms]]"
   - "[[Exponential Function]]"
 leads_to:
-  - "[[Stories/The Argument for i]]"
-  - "[[Stories/The Bernoulli Family]]"
+  - "[[The Argument for i]]"
+  - "[[The Bernoulli Family]]"
 tags:
   - type/story
   - subject/mathematics
@@ -30,7 +32,7 @@ tags:
 >
 > *Five mathematicians, four countries, two-and-a-half centuries — and one constant that kept showing up unannounced, in problem after problem, before anyone realized they were all the same number.*
 
-![[the-hidden-number-banner.png|697]]
+![[the-hidden-number-banner.webp|697]]
 
 ## What this card is for
 
@@ -52,25 +54,13 @@ This card does the **story**. From John Napier's 1614 log tables to Charles Herm
 
 ## 中文锚点
 
-**核心论题**：为什么 $e$ 和 $\ln$ 都被叫做「自然」(natural)？
-
-答：因为没有人「选」它们。数学一次又一次从不同的方向独立发现这个数 —— 复利里出现、双曲线下面积里出现、链式法则里出现、级数里出现 —— 而每一次都是同一个数。**「自然」就意味着「不被选择」**。这与「常用对数」(base 10) 形成对比：**10 是因为人有十根手指 —— 那是「人类自然」；$e$ 是「数学自然」**。整张卡片讲的就是这个发现过程：250 年里，五个数学家，四个国家，从五条互不相干的小径上，各自走到同一个数面前。
-
-**故事梗概**：
-
-- 1614：苏格兰的 Napier 发表第一张对数表。$e$ 已经躲在表格的基底里，但没人意识到。
-- 1647：比利时的 Saint-Vincent 在「化圆为方」失败的过程中，发现 $y = 1/x$ 下的面积具有对数性质。$e$ 是这个面积等于 1 的那个 $a$ 值，没被命名。
-- 1668：丹麦-德国的 Mercator 在《对数学》一书中第一次写下 "logarithmus naturalis" —— **「自然对数」这个词正式诞生**。理由是：这个对数从积分 $\int dx/x$ 中自然冒出来，不需要选择基底。
-- 1683：瑞士的 Jacob Bernoulli 算复利时遇到 $\lim_n (1+1/n)^n$，发现它收敛于 2 和 3 之间。还是不知道这是什么数。
-- 1690：Leibniz 在给 Huygens 的信里把它叫 "$b$"。
-- 1727/1748：Euler 写下 "$e$"，证明它是无理数，写出 $e = \sum 1/k!$，给出 $e^{i\pi} + 1 = 0$。**所有线索在一个人的脑子里汇合。**
-- 1873：Hermite 证明 $e$ 是超越数 —— 比无理还要更"野"。
+人类日常习惯用十进制和以 $10$ 为底的对数，说穿了只是因为我们碰巧长了十根手指——那是解剖学上的偶然；可在十七到十八世纪前后的一百五十年里，四个国家的五位数学家各自埋头算着风马牛不相及的问题，却一头撞上了同一个连名字都没有、更没人主动挑选过的常数：苏格兰的纳皮尔想替天文学家把大数乘法这份苦差事免掉，比利时的圣文森特在求双曲线下的面积，墨卡托在算 $1/x$ 的积分并第一次写下「自然对数」这个词，瑞士的雅各布·伯努利在算天天利滚利的本息上限，最后由欧拉把这几条线索收拢到同一个字母 **$e \approx 2.71828$** 名下。为什么偏偏管它叫「自然」（natural）？因为「**自然**」在这里的意思就是**未经人为挑选**——只要你问的是连续不断的变化，不管是求面积、算复利还是做微积分，数学自己走着走着就会停在这个数面前。
 
 ---
 
 ## Act I — Napier's tables: a constant in disguise (1614–1618)
 
-![[the-hidden-number-astronomy.png|640]]
+![[the-hidden-number-astronomy.webp|640]]
 *A late-16th-century scholar by candlelight with an armillary sphere, a celestial globe, a star map, and a telescope on the wall — the working environment of the pre-Newtonian astronomer. This is the room Napier built his logarithms for.*
 
 In 1594 the Scottish laird **John Napier**, age 44, sat down at his castle library and decided to spend the next twenty years inventing logarithms. **The motivation was astronomy.**

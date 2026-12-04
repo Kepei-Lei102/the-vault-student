@@ -1,5 +1,8 @@
 ---
 chinese: 基数/元素个数 (jīshù / yuánsù gèshù)
+aliases:
+  - 基数
+  - 元素个数
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
@@ -16,7 +19,6 @@ tags:
   - curriculum/Cambridge-0580
   - curriculum/IB-AA
   - curriculum/IB-AI
-  - curriculum/AP
   - syllabus/0580-E1-2
   - curriculum/OxAQA-9260
   - syllabus/9260-N9
@@ -42,11 +44,14 @@ Cardinality is just counting: how many things are in the bag? Open the set, coun
 
 ### 中文锚点 (Chinese Anchor)
 
+数一数全班合照里有几个人，再数一数聚会上有几把椅子——"有多少个"根本不在乎这些东西是什么。小孩摆杯子的时候，不用数数也知道够不够：一个客人配一个杯子，最后谁都没落下、杯子也没剩，两边就一样多。基数说的就是这个"有多少个"：集合 $A$ 里不同元素的个数，记作 $n(A)$。名单上同一个名字写了两遍，也还是一个人，所以只数不同的元素。
+
+#### 术语对照
+
 基数（或元素个数）：集合中不同元素的数量。
 
 - $n(A)$ 读作 "集合 $A$ 的元素个数"
 - 中文教材有时写作 $\text{card}(A)$，但 $n(A)$ 最常见
-- IGCSE 只用 $n(A)$ 记法
 
 ## Notation
 
@@ -138,7 +143,7 @@ In $n(A \cup B) = n(A) + n(B) - n(A \cap B)$, students frequently forget the $- 
 - **Visual:** [[Venn Diagram]] — filling in regions uses cardinality
 - **Special case:** [[Empty Set]] — $n(\emptyset) = 0$
 - **Complement:** [[Complement]], [[Universal Set]] — $n(A') = n(\xi) - n(A)$
-- **Counting:** [[Subset]] — a set with $n$ elements has $2^n$ subsets; [[Indices]]
+- **Counting:** [[Subset]] — a set with $n$ elements has $2^n$ subsets; [[Laws of Indices|Indices]]
 - **Probability:** [[Probability Basics]] — $P(A) = \dfrac{n(A)}{n(\xi)}$ for equally likely outcomes
 - **CS bridge:** `len(my_set)` in Python
 

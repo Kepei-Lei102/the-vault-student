@@ -1,5 +1,7 @@
 ---
 chinese: 流浪的数学家埃尔德什 (liúlàng de shùxuéjiā Āi'ěrdéshí)
+aliases:
+  - 流浪的数学家埃尔德什
 prerequisites:
   - "[[Graphs]]"
   - "[[Probability Basics]]"
@@ -32,7 +34,9 @@ tags:
 
 ## 中文锚点
 
-**埃尔德什**（Paul Erdős，1913–1996）是二十世纪发表论文最多的数学家：一千五百多篇，合作者五百一十一人——数学界至今用"**埃尔德什数**"来量自己离他多远：与他合著过的人是 1，与 1 合著过的是 2，全世界数学家里，埃尔德什数的中位数是 5。他一辈子**没有家、没有工作、没有银行账户**，所有家当装在一只半空的手提箱里，从 1934 年离开匈牙利起，六十年间在同事家的门口出现，说一句"**我家大脑常开门**"（化用《北京欢迎你》的"我家大门常打开"，my brain is open，欢迎一切问题进来），住到论文写完就走，一年飞十几个国家。他有自己的一套语言：小孩叫"ε"（epsilon，无穷小），上帝叫"**至高法西斯**"（他藏着一本收录所有最完美证明的"**天书**"），"死了"指不再做数学，真正去世叫"**走了**"。他把奖金全部送人——沃尔夫奖五万美元，自己留了七百二十块——转而给自己解不出的问题标价，从二十五美元到一万美元，至今仍有人在领。这张卡讲三件事：**他为什么这样活**（出生那天两个姐姐死于猩红热，母亲把他护得太紧，他到二十一岁还不会自己给面包抹黄油；犹太人，1934 年逃离匈牙利，家族大半死于大屠杀），**他留下了什么数学**（**拉姆齐理论**：六个人的聚会里一定有三个人互相认识或三个人互不相识——这张卡真的把三万多种情形全部算了一遍；**概率方法**：不用构造，只要证明随机对象"平均下来"就满足条件，就一定存在一个满足的——这是现代组合学的支柱），以及**两条并不好看的真相**：1979 年格雷厄姆拿五百美元跟他打赌，赌他做不到一个月不碰安非他命，他硬是做到了，赢了赌局，然后说"你让数学倒退了一个月"；1949 年他和塞尔伯格为素数定理初等证明的归属决裂，塞尔伯格拿了菲尔兹奖，两人再没和好。1996 年 9 月 20 日，他在华沙的一场组合学会议上心脏病发作，"走了"，黑板上还有题。
+整整六十年里，保罗·埃尔德什（Paul Erdős，1913–1996）没有房子、没有固定教职、甚至没有银行账户：全部家当塞在一只半空的手提箱里，敲开全世界同行家的门第一句话就是「我的大脑敞开着」（*My brain is open*），住下来合写论文，直到一个定理证完再飞往下一座城市，一生发表了一千五百多篇论文，合著者多达五百一十一人。他出生那天两个姐姐死于猩红热，二十一岁流亡海外，留在匈牙利的犹太亲人后来大半死于纳粹大屠杀；沃尔夫奖奖金五万美元，他只留七百二十美元，其余几乎全捐给学生，或拿去给未解难题设悬赏。他参与开创了拉姆齐理论，又用**概率方法**——只需证明随机选一个对象时它以正概率满足条件，就足以断定该对象存在——改写了现代组合学；同时他也有不加粉饰的人生伤痕：靠安非他命硬撑高强度思考，因为素数定理初等证明的优先权与塞尔伯格决裂、终生未和解，直到八十三岁在华沙开会时倒在写满题目的黑板旁。
+
+---
 
 ## The Story
 
@@ -48,7 +52,7 @@ Then 1934. A Jewish mathematician in Hungary in 1934 did not need a theorem to s
 
 What began as exile became a method. From the 1940s until his death he had no home. He owned what fitted in one suitcase and one plastic bag from a Budapest department store: two changes of clothes, a raincoat, a few papers. He would land in a city, telephone a mathematician, and announce himself at the door: *"My brain is open."* The host would take him in — one did not refuse — and for a week or a fortnight Erdős would work with them from the moment they woke, propose problems, stay up past midnight, and then move on to the next house, where the same thing happened. He did this in some twenty-five countries a year, well into his eighties.
 
-![[erdos-brain-is-open-comic.png|720]]
+![[erdos-brain-is-open-comic.webp|720]]
 
 *The doorstep, about 1975. The suitcase is half empty because he owned almost nothing; the plastic bag holds the mathematics. The host's face is the face of every mathematician who ever answered that door: this will be exhausting, and it will be the best fortnight of the year.*
 
@@ -101,7 +105,7 @@ Two honest edges, and they belong in the story rather than in a footnote, becaus
 
 **The bet.** After his mother's death in 1971 Erdős took amphetamines — Benzedrine, later Ritalin — daily, and worked nineteen-hour days on them for twenty-five years. Friends worried. In 1979 Ron Graham bet him five hundred dollars that he could not stay off them for a month. He stopped, cold, for thirty days, collected the money, and delivered his verdict: *"You've set mathematics back a month."* He had, he said, spent the month staring at blank paper, unable to start; the ideas had not come. Then he went back to the pills and never stopped again.
 
-![[erdos-graham-bet-comic.png|720]]
+![[erdos-graham-bet-comic.webp|720]]
 
 *The month, and the settlement. He was seventy-six when he took the bet and eighty-three when he left; the card does not pretend to know whether Graham was right to worry or Erdős right to refuse. Both thought they were protecting mathematics.*
 

@@ -1,5 +1,7 @@
 ---
 chinese: 需求的变化，总在意料之外 (xūqiú de biànhuà, zǒng zài yìliào zhī wài)
+aliases:
+  - 需求的变化，总在意料之外
 prerequisites:
   - "[[Courage]]"
 leads_to:
@@ -27,7 +29,9 @@ tags:
 
 ## 中文锚点
 
-比尔·盖茨最有名的一句话，是他从来没说过的："640K 内存对谁都够用了。"他本人否认得很干脆——"蠢话我说过，错话也说过，但这句不是我说的"——可这句话没有出处、没有日期，四十年来像谣言一样越传越真，连措辞都在民间自行进化。这张卡片收藏的是它背后的规律：**计算机史上每一道"足够大"的天花板，都死于需求的变化**——640K 死于图形界面，32 位的 4 GB 死于内存越来越便宜，两位数年份死于世纪之交（千年虫），32 位秒计数器将死于 2038 年 1 月 19 日（一个写在日历上的溢出），43 亿个 IPv4 地址死于每人口袋里都有一台计算机。没有一道墙是蠢人砌的：当年都是慷慨的工程判断，错的只是"需求不会变"这个没人明说的假设。而故事的另一面同样出乎意料：**变化的后果也没人料得到**。64 位当年的卖点是打破 4 GB 内存墙，顺手写进规格里的却是**寄存器翻倍**（8 个变 16 个）——编译出的程序少往内存跑，帧时间更短也更稳——十几年后，这份没人宣传的赠品让《空洞骑士》的速通玩家在 64 位更新后齐声说"手感更顺了"。需求的变化料不到，变化的红利同样料不到：预测在两个方向上都会失败，这正是工程师要么把天花板修得高到荒谬（有符号 64 位秒计数器可以数近三千亿年），要么干脆给承诺预定葬礼（[[Courage|勇气]]）的原因。
+比尔·盖茨名气最大的一句话，偏偏是他否认了四十年的那句：「640K 内存对谁都够用了。」这句查无出处的谣言之所以越传越像真的，是因为它应了工程史上反复重演的那条宿命：**每一个当年看似绰绰有余的天花板，最后都毁在需求自己变了模样上**——640K 撞上了图形界面，两位数年份撞上了 2000 年（于是有了千年虫），四十三亿个 32 位 IPv4 地址撞上了人人兜里揣着手机，32 位 Unix 时间戳也早就跟 2038 年 1 月 19 日约好了要溢出。当年定上限的工程师并不蠢，错的只是那个没人说出口的默认假设：「大家以后也就是拿电脑干今天这点事。」更妙的是，需求变化带来的意外红利同样没人算得到：当年推出 x86-64，本来就是为了冲破 4 GB 内存墙，顺手把通用寄存器数量翻了一倍，从 8 个变成 16 个；结果十几年后《空洞骑士》更新 64 位版本时，速通玩家们齐声感叹帧时间稳了一大截，操作手感明显更顺滑——因为寄存器多了，CPU 少跑了无数趟内存冤枉路。
+
+---
 
 ## The Story
 
@@ -37,7 +41,7 @@ Every museum in [[The Ghost of Drive A]] holds things that refuse to die. This c
 
 "640K ought to be enough for anybody." Attributed to Bill Gates everywhere, sourced nowhere. The earliest known sighting is an April 1985 InfoWorld editorial crediting Gates with believing nobody would ever need 640K — already with no citation attached. From there the quote evolved in the wild like a folk song: sometimes 64K, sometimes 640K; sometimes "for anybody," sometimes "for anyone"; the date drifting anywhere from 1981 onward. Gates has denied it with unusual precision. In January 1996: **"I've said some stupid things and some wrong things, but not that. No one involved in computers would ever say that a certain amount of memory is enough for all time."** And, weeks later, the sentence this card takes as its epigraph — there's never a citation; it just floats like a rumor. Notice what the quote has become: a misattribution so useful that no correction can kill it — the icon promoted to original, exactly the backwards causality the Ghost's museum documented in its save-button aisle.
 
-![[change-of-needs-plaque.png|697]]
+![[change-of-needs-plaque.webp|697]]
 
 So where did the actual wall come from? Not from a prophecy — from a **memory map**. The 1981 IBM PC's processor had twenty address pins: $2^{20}$ addresses, exactly one megabyte of reachable memory. IBM's engineers split that megabyte: the bottom 640K for programs, the top 384K reserved for the video card, the BIOS ROM, and expansion hardware. On a machine that typically shipped with 64K, reserving *ten times the typical fit-out* for programs was not stinginess — it was generosity, drawn as a line on an address map. Nobody said "enough forever." They designed for the need in front of them.
 
@@ -53,7 +57,7 @@ Once you see the shape, computing's history reorganises itself into a gallery of
 
 **The second-counter with a printed expiry date.** Unix counts time as seconds since January 1, 1970, and for decades stored the count in a **signed 32-bit integer**. [[Two's Complement]] tells you the rest: the largest value is $2^{31}-1 = 2{,}147{,}483{,}647$, and the counter reaches it at **03:14:07 UTC on 19 January 2038** — one tick later, the sign bit flips and the date wraps to December 1901. Desktop systems have largely moved to 64-bit time; the long tail of embedded systems — meters, controllers, the computers nobody remembers are computers — is where the 2038 work actually lives. This is the museum's most honest exhibit: **a change of needs with a countdown clock**, overflow mechanics you can verify on paper.
 
-![[change-of-needs-odometer.png|697]]
+![[change-of-needs-odometer.webp|697]]
 
 **The four billion addresses.** IPv4 gave the internet 32-bit addresses — about 4.3 billion, an address for every computer imaginable in 1981. Then computers became phones, then thermostats. The top-level pool ran dry in February 2011; NAT was the tourniquet (whole households hiding behind one address), and IPv6's 128 bits the exit — sized not for the predicted need but for absurdity, $2^{128}$ addresses, because that generation of engineers had finally internalised the lesson.
 

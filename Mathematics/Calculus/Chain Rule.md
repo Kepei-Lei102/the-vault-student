@@ -1,5 +1,7 @@
 ---
 chinese: 链式法则 (liànshì fǎzé)
+aliases:
+  - 链式法则
 prerequisites:
   - "[[Differentiation]]"
   - "[[Power Rule]]"
@@ -26,10 +28,8 @@ tags:
   - level/pre-IB
   - level/pre-AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-AI
-  - curriculum/AP
   - syllabus/0606-14-3
   - syllabus/9709-1-7
   - syllabus/9709-2-4
@@ -40,6 +40,12 @@ tags:
   - notation/leibniz
   - misconception/chain-rule-forgotten-on-inside
   - misconception/dx-du-cancellation
+  - curriculum/Cambridge-9709
+  - curriculum/AP-Calculus-AB
+  - curriculum/AP-Calculus-BC
+  - curriculum/Edexcel-IAL
+  - curriculum/OxAQA-9660
+  - type/deep
 ---
 
 # Chain Rule 链式法则

@@ -1,12 +1,13 @@
 ---
 chinese: MF19 公式表对照（进阶数学）(gōngshì biǎo duìzhào — jìnjiē shùxué)
+aliases:
+  - MF19 公式表对照（进阶数学）
 prerequisites: []
 leads_to: []
 tags:
   - subject/mathematics
   - domain/exam-strategy
   - level/A-Level
-  - curriculum/A-Level
   - curriculum/Cambridge-9231
   - type/reference
   - type/exam-technique
@@ -30,6 +31,12 @@ The point is not to memorise less for its own sake. It is to spend memorisation 
 
 ### 中文锚点
 
+拎一只上下两层的共用工具箱去干活，下层专门放专用配件，所以厂家故意不在下层再放一把上层已经有的常用螺丝刀。要是只盯着下层看，就会误以为箱子里没配螺丝刀，白白往自己兜里多揣一把；其实上下任一层里已有的工具，只要摸熟位置，都能随手拿到，不必另带。先看清哪些工具上下两层哪儿都没有、必须自己装进口袋，哪些已经在上下某一层里、只需摸熟位置，准备时才不会白费力气。
+
+---
+
+### Key Vocabulary · 术语对照
+
 | English | 中文 | note |
 |---|---|---|
 | formula booklet | 公式表 | handed out with every paper — you do not bring your own |
@@ -37,6 +44,8 @@ The point is not to memorise less for its own sake. It is to spend memorisation 
 | must memorise | 需背诵 | not on the sheet |
 | critical value | 临界值 | the cut-off read from a statistical table |
 | degrees of freedom | 自由度 | the parameter that selects a row of the $t$ or $\chi^2$ table |
+
+---
 
 ## The shape of the booklet
 

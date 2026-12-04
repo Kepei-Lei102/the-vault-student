@@ -1,5 +1,7 @@
 ---
 chinese: 准确度与精确度 (zhǔnquèdù yǔ jīngquèdù)
+aliases:
+  - 准确度与精确度
 prerequisites:
   - "[[Upper and Lower Bounds]]"
   - "[[Physical Quantities and Units]]"
@@ -7,7 +9,6 @@ leads_to:
   - "[[Significant Figures]]"
   - "[[Repeated Measurements]]"
   - "[[Calibration of Instruments]]"
-  - "[[Stories/The 1919 Eclipse]]"
   - "[[The 1919 Eclipse]]"
   - "[[Planning an Experiment]]"
 teach_together:
@@ -47,65 +48,79 @@ tags:
 
 ## Hunter trace — why do we need two words for one thing?
 
-Imagine four students measure the boiling point of water in a school lab. They each take five readings, average them, and report:
+Imagine four students measure the boiling point of pure water in a sea-level lab at standard atmospheric pressure ($101.325~\text{kPa}$, where the reference boiling point is $100.0~^\circ\text{C}$). Each student takes five readings, averages them, and quotes half the range $\tfrac{1}{2}(T_{\max} - T_{\min})$ as the spread between readings:
 
-| Student | Mean | Spread between readings |
+| Student | Mean of 5 readings | Half-range spread |
 |---|---|---|
 | A | $100.0~^\circ\text{C}$ | $\pm 0.2~^\circ\text{C}$ |
 | B | $100.1~^\circ\text{C}$ | $\pm 5.0~^\circ\text{C}$ |
 | C | $98.3~^\circ\text{C}$ | $\pm 0.2~^\circ\text{C}$ |
 | D | $97.0~^\circ\text{C}$ | $\pm 5.0~^\circ\text{C}$ |
 
-Whose measurement is "best"? A is obviously the winner. But which of B, C, D is the *worst*? They are all wrong in different ways:
+Whose measurement is "best"? A is the clear winner. But how do B, C, and D fail? Each fails along a different axis:
 
-- **B** averages near the correct value but cannot reproduce the reading.
-- **C** can reproduce the reading exactly — but the reading itself is wrong.
-- **D** is both wrong on average *and* unable to reproduce.
+- **B** lands near the $100.0~^\circ\text{C}$ reference *on average*, yet individual readings swing wildly across a $10~^\circ\text{C}$ span.
+- **C** reproduces almost the exact same reading every time — $1.7~^\circ\text{C}$ below the sea-level reference! *(And notice why verifying the reference condition matters first: in a lab at $\sim 500~\text{m}$ elevation such as Chengdu, pure water actually boils near $98.3~^\circ\text{C}$ — there C's thermometer would be right and A's would carry a $+1.7~^\circ\text{C}$ offset!)*
+- **D** is both offset on average *and* wildly scattered.
 
-The English language gives us two words — **accuracy** and **precision** — because there are *two independent ways a measurement can fail*. One word would lump B and C together, and lumping them together makes you fix the wrong problem. A student in B's situation needs a steadier hand or a more reproducible setup. A student in C's situation needs a *different thermometer* — a steadier hand will only get them more consistently wrong.
+Physics separates **accuracy** and **precision** because there are *two independent failure modes* requiring *two completely different repairs*. Student B needs a more reproducible technique (better stirring, steady immersion, perpendicular eye line, or averaging more independent trials). Student C needs to **check the reference condition and calibrate the thermometer** — a steadier hand only reproduces $98.3~^\circ\text{C}$ more stubbornly.
 
-This is a card about **factoring** the single word "uncertainty" into two orthogonal pieces. Get that factorisation right, and "how do I improve this measurement?" stops being a guess and starts being a recipe.
+Factoring measurement quality into these two orthogonal axes turns "there is an experimental error" from a vague excuse into an actionable diagnosis.
 
 ## Definition
 
-**Accuracy** (准确度 zhǔnquèdù) is how close the measured value is to the *true value*. A measurement is accurate when the average of many readings sits on top of the real answer. The opposite of accurate is **biased** — there is a systematic offset between what we measure and what is true.
+At school-physics level (`Cambridge 9702` / `0625`, `IB Physics`, `AP Physics`):
 
-**Precision** (精确度 jīngquèdù) is how close repeated measurements are to *each other*. A measurement is precise when, repeating the same procedure five times, you get five answers that cluster tightly together. The opposite of precise is **noisy** or **scattered**.
+- **Accuracy** (准确度 *zhǔnquèdù*) describes how close a measured value (or sample mean) is to the **true or accepted reference value**. Systematic error (bias) degrades accuracy.
+- **Precision** (精确度 *jīngquèdù* / 精密度 *jīngmìdù*) describes how closely **repeated measurements under identical conditions agree with each other** — how tight the scatter is, regardless of whether that cluster sits on the true value. Random error degrades precision.
 
-These are independent. A measurement can be:
+> [!info] School usage versus ISO / VIM metrology (*trueness* vs *accuracy*)
+> International metrology standards (**ISO 5725** and **VIM 2.13–2.15**) draw one finer distinction that resolves a classic ambiguity in Panel 2 of the dartboard below:
+> - **Trueness** (正确度 *zhèngquèdù*): closeness of the **mean of an infinite (or large) set of replicate readings** to a reference value — governed purely by **systematic error (bias)**.
+> - **Precision** (精密度 *jīngmìdù*): closeness of agreement **among replicate readings** — governed by **random error**.
+> - **Accuracy** (准确度 *zhǔnquèdù* in strict VIM usage): closeness of a **single measured result** to the true value — which requires *both* high trueness (small bias) *and* high precision (small scatter), because a single wild shot $5~^\circ\text{C}$ off is not accurate on its own even if five shots happen to average near $100.0~^\circ\text{C}$!
+>
+> School syllabuses use "accurate" where ISO/VIM says "high trueness (unbiased mean)" when classifying the four dartboards. Knowing both lets you write syllabus-exact answers without tripping over university metrology texts.
 
-- **Accurate and precise** — the gold standard. Average is right, spread is tight.
-- **Accurate but imprecise** — the average is right, but no single reading lands close to it.
-- **Inaccurate but precise** — the readings agree with each other, but they all agree on the *wrong* answer. Often the most dangerous case, because the agreement *looks* like quality.
-- **Inaccurate and imprecise** — junk.
+Across the two independent axes, a set of readings can be:
+
+- **Accurate and precise** — mean on target, scatter tight.
+- **Unbiased mean ("accurate" on average) but imprecise** — the sample mean lands near the reference, yet individual readings scatter widely.
+- **Inaccurate (biased) but precise** — readings agree tightly on a *shifted* value; the most deceptive failure mode because repeatability masquerades as truth.
+- **Inaccurate and imprecise** — shifted mean *and* wide scatter.
 
 ### The canonical dartboard analogy
 
-Every Physics teacher draws this. Four targets, each with five "shot" markers:
+Four targets, each with five shot markers and a small **hollow circle** marking the **sample mean** relative to the central `+` bullseye (reference value):
 
 ![[accuracy-vs-precision-dartboard.svg]]
 
-The bullseye is the true value; the shots are the measurements. **Accuracy** is "how close to the bullseye?" **Precision** is "how tightly grouped?" The two axes are independent — you can have one without the other, both, or neither.
+Look closely at the **top-right target (`Accurate + Imprecise`)**: individual green shots scatter across two outer rings, yet their **hollow-circle mean** sits right beside the central `+` (high *trueness*, poor single-shot precision). Compare with **bottom-left (`Inaccurate + Precise`)**: all five red shots cluster tightly, pulling their hollow-circle mean far down-right from `+` along the dotted bias vector.
 
 ### 中文锚点
 
 拿同一个一百克砝码称五次，厨房秤每次都显示九十五克。它的读数很一致，却一致地偏了：这就是“每次差不多”和“测得对不对”的区别。精密度看重复结果彼此靠不靠近，准确度看它们离可信的参考值有多远。别因为五次都一样，就更放心地相信九十五克；重复测量能让我们看清散布，却不能自动赶走那个总跟着仪器的偏差。
 
+---
+
 ### Terminology bridge
 
-| English | 中文 | 含义 |
+| English | 中文 | 含义与辨析 |
 |---|---|---|
-| Accuracy (accurate) | 准确度 (准确) | 测量值与真值的接近程度 |
-| Precision (precise) | 精确度 (精确) / 精密度 | 重复测量值之间的接近程度 |
-| Systematic error | 系统误差 (xìtǒng wùchā) | 在重复条件下保持不变或按可预测方式变化的误差 — 可造成偏倚 |
-| Random error | 随机误差 (suíjī wùchā) | 测量间无规律的散布 — 影响**精确度** |
-| True value | 真值 (zhēnzhí) | 我们想测出的"那个数" |
-| Bias | 偏倚 / 系统偏差 | 系统误差的估计；例如测量均值与参考值的差 |
-| Calibration | 校准 (xiàozhǔn) | 与参考标准比较，确定读数关系及其不确定度；调整是另一步 |
-| Zero error | 零点误差 (língdiǎn wùchā) | 仪器未受外力时不读零 — 典型系统误差 |
-| Parallax | 视差 (shìchā) | 读数时视线与刻度不垂直 |
+| Accuracy (accurate) | 准确度 (准确) | 教学大纲：测量结果（或均值）与真值/参考值的接近程度；VIM：单次测量结果与真值的接近程度 |
+| Trueness | 正确度 (zhèngquèdù) | ISO 5725 / VIM：大量重复测量**均值**与参考值的接近程度（专门对应无系统偏倚） |
+| Precision (precise) | 精密度 / 精确度 | 相同条件下重复测量读数彼此靠拢的程度（受随机误差支配） |
+| Systematic error | 系统误差 (xìtǒng wùchā) | 重复测量中保持恒定或按规律变化的误差分量 — 引起偏倚 |
+| Random error | 随机误差 (suíjī wùchā) | 重复测量间不可预测的起伏 — 造成读数散布 |
+| True / reference value | 真值 / 参考值 | 校准或比较所依据的目标量值（参考标准本身亦带不确定度） |
+| Bias | 偏倚 (piānyǐ) | 系统误差的估计量（如重复测量均值减参考值） |
+| Calibration vs correction | 校准 vs 修正/调零 | **校准**确定读数与参考标准的关系及不确定度；据此做**数值修正**或动手**调整仪器**是后续动作 |
+| Zero error | 零点误差 (língdiǎn wùchā) | 输入为零时读数不为零 — 典型加性系统误差 |
+| Parallax | 视差 (shìchā) | 视线未垂直于刻度面导致的读数偏移 |
 
-A note on Chinese terminology: 精确度 and 精密度 (jīngmìdù) are used interchangeably in school physics for "precision." University texts sometimes distinguish them (精密度 = repeatability under identical conditions; 精确度 = a looser combined notion). Cambridge / IB / AP all use one word: *precision*.
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE (`0625`) & AS (`9702`) core:** master the **four-panel dartboard**, **Systematic vs Random sources**, why **averaging only shrinks independent random scatter**, and **Zero-error checks**.
+> - **Practical evaluation (`9702` P3/P5, `IB` IA, `AP` FRQs):** study **shrunken vs stretched scale signs**, **when reaction time cancels vs biases**, and **A worked diagnosis** (separating observed discrepancy from proven apparatus bias).
 
 > [!warning] The everyday-English trap
 > In casual English, "accurate" and "precise" are nearly synonymous — "an accurate watch" usually means "a precise watch that also keeps the right time." In Physics, **the words are technical** and **independent**, exactly as 准确 vs 精确 are kept distinct in Chinese 物理教科书. Don't import the everyday looseness.
@@ -122,18 +137,18 @@ A **systematic error** (系统误差) is one that affects every reading in the s
 
 **Canonical sources:**
 
-- **Zero error / offset.** A balance reads $0.04~\text{g}$ when nothing is on it; every reading is then $0.04~\text{g}$ too high. A voltmeter's needle doesn't return to zero after a measurement. A digital pH meter that hasn't been calibrated since last semester reads $7.2$ in pure water.
-- **Calibration error.** The instrument's scale is mis-marked. Every value is then *proportionally* off — e.g. the ruler was printed at $98\%$ of true scale, so all lengths come out $2\%$ low. This is a "slope" error rather than an "offset" error, but it is systematic in the same sense.
-- **Parallax (one form of it).** When you consistently read a scale from above rather than directly in front, you consistently get the same biased number.
-- **Reaction-time bias in timing.** If you always start your stopwatch a bit *late*, every reading is consistently short. If you start late and stop early, the bias is even larger.
-- **Environmental drift in the same direction.** For a resistor with a positive temperature coefficient, measurements at a higher temperature are systematically higher than its reference-temperature value.
+- **Zero error / offset.** A balance reads $+0.04~\text{g}$ when empty, making every reading $0.04~\text{g}$ high. A voltmeter needle rests off zero; an uncalibrated pH probe reads $7.2$ in neutral buffer.
+- **Scale / gain error (watch the sign!).** Suppose a wooden or plastic ruler shrank (or was misprinted) to **$98\%$ of true scale**, so each marked centimetre is only $0.98~\text{cm}$ long. Lay it beside a true $100.0~\text{mm}$ gauge block: *more* shrunken divisions fit along the block ($100.0 / 0.98 \approx 102.0~\text{mm}$), so every length reading comes out **$\approx 2\%$ high**! Conversely, a stretched tape whose marks sit $2\%$ too far apart reads **$\approx 2\%$ low**. Always ask *"are the ticks closer together or further apart?"* before stating the bias direction.
+- **Consistent parallax.** Viewing a scale consistently from one oblique angle shifts every reading in the same direction (whereas bobbing your head randomly above and below the perpendicular produces random scatter).
+- **Asymmetric reaction-time bias (when start and stop do *not* cancel!).** If you react with the *same* average human delay $\tau \approx 0.2~\text{s}$ to two sudden, unanticipated cues — pressing start late by $\tau$ *and* pressing stop late by $\tau$ — the constant delay **cancels** in $\Delta t = (t_{\text{stop}} + \tau) - (t_{\text{start}} + \tau)$, leaving only random jitter ($\sqrt{2}\,\sigma_\tau$). A systematic **reaction-time bias** appears when the two cues differ asymmetrically: for example, reacting *late* ($\tau_{\text{start}} \approx +0.2~\text{s}$) to an unexpected ball release while *anticipating* the ball crossing a visible finish line ($\tau_{\text{stop}} \approx 0~\text{s}$), which makes every recorded time systematically **short** by $\sim 0.2~\text{s}$!
+- **Directional environmental drift / loading.** A resistor warmed steadily by a nearby lamp (with positive temperature coefficient) reads systematically higher than its $20~^\circ\text{C}$ value; a finite-resistance voltmeter shunting a high-resistance circuit systematically lowers the p.d. it measures.
 
-![[systematic-error-sources.png]]
-*Five faces of the same underlying property. The balance reads non-zero with nothing on it; the ruler disagrees with a known standard; the pencil's length depends on viewing angle; the stopwatch press is always a moment late; the resistor's value drifts in the heat of the lamp. Surface details differ; the structural failure is identical — and in every case, **averaging does not help.***
+![[systematic-error-sources.webp]]
+*Five classic mechanisms of systematic bias: non-zero empty-pan indication, ruler scale disagreeing with a $100.0~\text{mm}$ reference block, oblique line-of-sight parallax, asymmetric start/stop timing delay, and lamp-induced thermal drift. Surface details differ; the structural signature is identical — **averaging repeated readings of the same setup does not remove the offset.***
 
-**The defining feature:** *averaging does not help.* If you take 100 readings and the zero error is $+0.04~\text{g}$, your mean is *also* $+0.04~\text{g}$ high. The bias is in every single reading, so it survives the mean.
+**The defining feature:** *averaging alone does not remove it.* Taking 100 readings with a $+0.04~\text{g}$ zero offset leaves the sample mean $+0.04~\text{g}$ high.
 
-**The fix:** **calibration.** Find a known standard (a $100.0~\text{g}$ calibration mass; an ice-water bath at $0^\circ\text{C}$; a known voltage source) and measure it with your instrument. The discrepancy tells you the systematic error; subtract it from every subsequent reading. For a slope error, calibrate at two or more known points and fit a correction.
+**The repair — calibrate, then correct or adjust:** first **calibrate** against traceable standards (e.g. an empty pan and certified masses across the range; see [[Calibration of Instruments]]) to establish the offset or gain curve and its uncertainty; then **apply a numerical correction** to your data (subtracting a verified zero offset or multiplying by a verified scale factor) or **physically adjust/zero** the instrument and re-verify.
 
 > [!tip] Why a zero check is the first thing you do
 > Every careful experimentalist, before recording any data, takes a reading with the instrument's input *set to zero*. Balance with nothing on the pan: should read $0.00~\text{g}$. Voltmeter shorted across its own terminals: should read $0~\text{V}$. Stopwatch unstarted: ditto. Any nonzero reading is the **zero error**, and you either subtract it from every later measurement or you re-zero the instrument before continuing. This is the cheapest way to defeat the most common systematic error in any school lab.
@@ -162,34 +177,44 @@ A **random error** (随机误差) is one that varies unpredictably from reading 
 >
 > No instrument, no calibration, no environment — *you* are the source of the noise, and you cannot make yourself stop being noisy. You can only outvote yourself by averaging.
 
-![[random-error-sources.png]]
-*Four faces of noise. Estimating between scale marks, finger-pressing a stopwatch, a pendulum stirred by stray air currents, a radioactive count rate that refuses to sit still — the surface details differ but the structural property is the same: each reading lands in a slightly different place from the last, with **no preferred direction**. And that is exactly why averaging $N$ readings shrinks the noise by $\sqrt{N}$.*
+![[random-error-sources.webp]]
+*Four faces of random scatter: interpolating between vernier/scale marks, trial-to-trial finger timing jitter, a pendulum buffeted by stray air currents, and intrinsic Poisson fluctuations in radioactive decay. When fluctuations are **statistically independent** with zero mean, averaging $N$ readings shrinks the standard uncertainty of the **mean** by $\sqrt{N}$.*
 
-**The defining feature:** *averaging helps.* If you take $N$ independent readings, the mean has a standard error of $\sigma / \sqrt{N}$ where $\sigma$ is the per-reading spread. Quadrupling the number of readings *halves* the random uncertainty in the mean. (See [[Repeated Measurements]] for the proof — it follows from the central limit theorem applied to the sum of independent random samples.)
+**The defining feature:** *averaging independent trials reduces the uncertainty of the mean.* If $N$ readings have independent zero-mean fluctuations of standard deviation $\sigma$, the sample mean has standard uncertainty $\sigma / \sqrt{N}$ (whilst the per-reading spread $\sigma$ itself stays $\sigma$ — see [[Repeated Measurements]]). **Independence matters:** common-mode drift or shared fluctuations across rapid consecutive readings are positively correlated and do *not* shrink as $1/\sqrt{N}$.
 
-**The fix:** **average more readings.** Cannot remove the per-reading noise from any single measurement, but can shrink the noise in the *mean* by sampling more often. The price is your lab time.
+**The repair:** improve experimental control (light gates instead of hand timing, draught shields, perpendicular fiducial markers) to shrink $\sigma$ itself, and average $N$ genuinely independent repeats to shrink $\sigma / \sqrt{N}$.
+
+### Quantifying spread — half-range, $s$, and $s/\sqrt{N}$
+
+School labs and university texts quote three distinct numbers that students frequently conflate:
+
+| Quantity | Formula | What it measures |
+|---|---|---|
+| **Half-range** | $\tfrac{1}{2}(x_{\max} - x_{\min})$ | Quick spread estimate across a small school set ($N = 3\text{–}5$ trials) |
+| **Sample standard deviation** $s$ | $\sqrt{\tfrac{1}{N-1}\sum (x_i - \bar{x})^2}$ | Per-reading precision (spread of individual trials around $\bar{x}$) |
+| **Standard error of the mean** | $s / \sqrt{N}$ | Standard uncertainty of the *average* $\bar{x}$ for $N$ independent trials |
+
+State clearly which one you are quoting!
 
 ### The two-axis picture
 
-| | Low random (precise) | High random (imprecise) |
+| | Low random scatter (precise) | High random scatter (imprecise) |
 |---|---|---|
-| **Low systematic (accurate)** | gold standard | average is right; readings noisy |
-| **High systematic (inaccurate)** | bias hides as quality | both kinds of failure |
+| **Low systematic bias (high trueness)** | gold standard | mean near reference; individual readings noisy |
+| **High systematic bias (low trueness)** | bias hides behind tight repeatability | shifted mean *and* wide scatter |
 
-This is exactly the dartboard above, but with the source-of-error names attached. The "shot scatter" measures random error; the "displacement of the cluster centre from the bullseye" measures systematic error.
-
-> [!info] Beyond syllabus — total uncertainty
-> When both are present, the **total uncertainty** in a single reading is roughly $\sigma_{\text{tot}} \approx \sqrt{\sigma_{\text{sys}}^2 + \sigma_{\text{rand}}^2}$ — the in-quadrature combination of the two. This already foreshadows the quadrature convention discussed in [[Error Propagation]] §"Two conventions for combining errors": independent error sources combine in quadrature, not by direct addition. For school-level work, just report random uncertainty (from your scatter) and *separately* note the systematic source you couldn't get rid of, rather than trying to combine them into one number.
+> [!info] Beyond syllabus — combining random and residual systematic uncertainties
+> After any *known* systematic offset has been corrected, the *uncertainty* of that correction ($u_{\text{sys}}$, e.g. from the calibration certificate) combines with the random standard uncertainty of the mean ($u_{\text{rand}} = s/\sqrt{N}$) in quadrature when independent: $u_c = \sqrt{u_{\text{sys}}^2 + u_{\text{rand}}^2}$ (see [[Error Propagation]] §"The master rule — first-order Taylor"). Never fold an *uncorrected known bias* into a symmetric $\pm$ bar without correcting it first.
 
 ---
 
 ## A worked diagnosis
 
-Real lab data rarely arrives labelled "systematic" or "random." You have to read the symptoms and work backwards.
+Real lab data never arrives stamped "systematic" or "random" — you diagnose from the table structure.
 
-> A class measures the spring constant $k$ of an identical spring using $F = kx$. Eight pairs of students each take five readings of extension at a fixed load and report a mean and a spread. The results:
+> Eight student pairs measure the spring constant $k = F/x$ of springs drawn from the same box, using the same batch of slotted "$1.00~\text{kg}$" masses. Each pair takes five extension readings and reports its mean and half-range spread:
 
-| Pair | Mean $k$ (N/m) | Spread (N/m) |
+| Pair | Mean $k$ ($\text{N m}^{-1}$) | Half-range ($\text{N m}^{-1}$) |
 |---|---|---|
 | 1 | $48.2$ | $\pm 0.3$ |
 | 2 | $48.5$ | $\pm 0.4$ |
@@ -200,20 +225,39 @@ Real lab data rarely arrives labelled "systematic" or "random." You have to read
 | 7 | $48.3$ | $\pm 0.3$ |
 | 8 | $48.2$ | $\pm 0.4$ |
 
-The manufacturer's quoted spring constant is $\;\boxed{50.0~\text{N/m}}\;$.
+The box label quotes a nominal spring constant of $\;\boxed{50.0~\text{N m}^{-1}}\;$.
 
-**Diagnosis.** The eight pairs *agree with each other* — they cluster between $47.9$ and $48.5$, a spread of $0.6~\text{N/m}$, and their internal per-pair spreads are similar at $\pm 0.3$–$0.4$. **High precision, both within each pair and across pairs.** But the class average is around $48.2~\text{N/m}$, which is $1.8~\text{N/m}$ low — *every single pair* is below the quoted value. **Low accuracy.**
+- *Trigger:* Tight internal spreads ($\pm 0.2\text{–}0.4~\text{N m}^{-1}$) and tight inter-pair agreement ($47.9\text{–}48.5~\text{N m}^{-1}$), yet **all eight pairs sit ~3.6% below the nominal box value**.
+- *Tool:* Two-axis diagnosis (precision vs discrepancy from nominal) + common-mode check before claiming apparatus bias.
 
-The pattern — precise, biased low — points to **systematic error**, not random. Asking "where could the bias come from?" yields concrete candidates:
+**Step 1 — Diagnose precision versus offset.** Both within-pair repeatability and across-pair reproducibility are high ($\bar{k} = 48.2~\text{N m}^{-1}$), ruling out random scatter as the explanation for the $1.8~\text{N m}^{-1}$ gap below $50.0~\text{N m}^{-1}$. Pooling all $40$ readings shrinks *independent* reading noise, yet **common-mode effects shared by all eight pairs** (the same slotted-mass batch, the same spring batch, the same setup instructions) are $100\%$ correlated across pairs and stay locked at $48.2~\text{N m}^{-1}$.
 
-- The load weights might be heavier than labelled (using $1.00~\text{kg}$ in the calculation when the actual mass is $1.04~\text{kg}$ gives $k$ values about $4\%$ low).
-- The ruler used to measure extension might be misaligned (parallax bias from the experiment design).
-- The spring might be near its elastic limit at this load — see [[Stress, Strain and Young Modulus]] — making the apparent $k$ artificially low because the response is becoming nonlinear.
-- The manufacturer's quoted value might itself be wrong for the population of springs shipped (don't rule it out — calibration disputes are real).
+**Step 2 — Distinguish *observed discrepancy from a nominal label* from *proven measurement bias*.** A box stamped "$50.0~\text{N m}^{-1}$" is a **manufacturer's nominal value** (school springs commonly carry $\pm 5\text{–}10\%$ manufacturing tolerance), *not* a traceable primary standard! Four distinct hypotheses could produce $\bar{k} = 48.2~\text{N m}^{-1}$:
+1. **Unstretched-length / hook zero offset:** measuring total length or including hook slack in $x$ makes $x$ systematically too large, biasing $k = F/x$ low.
+2. **Overweight slotted masses:** if the nominal "$1.00~\text{kg}$" mass stack is actually $1.04~\text{kg}$, computing $F = (1.00)g$ while the spring stretches under $(1.04)g$ biases $k$ about $4\%$ low.
+3. **Non-Hookean regime:** loading near the elastic limit softens the effective secant stiffness (see [[Stress, Strain and Young Modulus]]).
+4. **Off-nominal springs (no measurement bias at all!):** the measurements are accurate and the batch of springs genuinely has $k \approx 48.2~\text{N m}^{-1}$!
 
-**Recipe to fix.** Average the eight pairs' readings together: the random part shrinks (now $\sigma / \sqrt{N \times \text{pairs}}$, perhaps $\pm 0.1~\text{N/m}$), but the mean *stays* at $48.2$ — confirming the gap is not random. Then **calibrate**: weigh one of the load masses on a known-good balance, check the ruler against a metre standard, replace the spring with a fresh one. Each calibration step targets a specific systematic candidate.
+**Step 3 — Targeted verification plan.** Weigh the slotted mass on a calibrated balance (tests #2), measure $\Delta F / \Delta x$ from the gradient across several smaller loads rather than $F/x$ from a single load (eliminates #1's zero offset and tests #3's linearity — see [[Recording and Analysing Experimental Data]]), and check the ruler against a steel reference rule. Only after those checks can you state how much of the $1.8~\text{N m}^{-1}$ gap was measurement bias versus genuine spring manufacturing offset.
 
-This is what *the accuracy/precision factorisation buys you.* "There's an error" is a guess; "there's a precise but inaccurate measurement" is a diagnosis with a treatment plan.
+---
+
+## Check your understanding
+
+> [!question]- Checkpoint 1 — Shrunken vs stretched tape measure
+> An old cloth tape measure has **stretched uniformly by $3\%$** over years of tension, so its marked "$1.00~\text{m}$" point actually sits at $1.03~\text{m}$ from the zero end. When you measure a table whose true length is $2.06~\text{m}$, what does the tape indicate, and is this a random error, an additive zero error, or a proportional systematic bias?
+>
+> **Answer:** Each marked metre spans $1.03~\text{m}$ of real length, so $2.06~\text{m} / 1.03 = \mathbf{2.00~\text{m}}$: the reading is **systematically low by $\approx 3\%$** (proportional gain/scale bias, not random error and not a constant zero offset — at $0~\text{m}$ the offset is zero, while at $4.12~\text{m}$ it reads $4.00~\text{m}$).
+
+> [!question]- Checkpoint 2 — Does reaction time always cause systematic bias?
+> Student X starts a stopwatch when a teacher unexpectedly claps at the start of a race and stops it when the teacher unexpectedly blows a whistle at the end. Student Y drops a ball with one hand while pressing start, and stops the watch as they watch the ball hit the floor. Compare how human reaction time enters X's and Y's measurements.
+>
+> **Answer:** For **Student X**, both cues are sudden and unanticipated: reacting late by a similar average delay $\tau \approx 0.2~\text{s}$ at *both* start and stop largely **cancels the systematic offset** in $t_{\text{stop}} - t_{\text{start}}$, leaving random reaction-time scatter ($\pm \sqrt{2}\,\sigma_\tau$). For **Student Y**, self-initiating the drop and visually *anticipating* floor impact creates an **asymmetric** start/stop timing offset (a systematic bias *in addition* to trial-to-trial scatter).
+
+> [!question]- Checkpoint 3 — Panel B on the dartboard (`Accurate + Imprecise`)
+> Five readings of a resistor give $94, 106, 98, 105, 97~\Omega$ (mean $100.0~\Omega$, calibrated reference $100.0~\Omega$). Why do school exams call this set "accurate but imprecise," whereas an ISO/VIM metrologist calls it "high trueness, low precision, poor single-reading accuracy"?
+>
+> **Answer:** Because the **sample mean** ($100.0~\Omega$) sits right on the reference value (high ISO *trueness*, which school syllabuses call *accuracy*), while individual readings scatter by $\pm 6~\Omega$ (low *precision* — so any *single* reading such as $106~\Omega$ is $6\%$ off the true value and therefore has poor single-reading accuracy in strict VIM usage).
 
 ---
 
@@ -281,13 +325,13 @@ The 2026–28 syllabus provides measurement-language definitions for consistent 
 
 ## Connections
 
-- **Parent:** [[Upper and Lower Bounds]] — the IGCSE bookkeeping for "how big could the true value be, given what we wrote down" is the algebra-side cousin of the systematic-error correction.
-- **Sibling:** [[Error Propagation]] — once accuracy and precision are sorted, error propagation is what you do with the *random* part: the rules for combining percentage uncertainties downstream of arithmetic.
-- **Component:** [[Repeated Measurements]] — the $\sigma / \sqrt{N}$ averaging mechanism that *reduces* random error. Companion theorem to this card.
-- **Component:** [[Calibration of Instruments]] — the procedural mechanism that *reduces* systematic error.
-- **Application:** [[Significant Figures]] — the rule "round the value to match the precision of the uncertainty" depends on knowing what your precision *is*. Significant figures are a coarse encoding of precision; the full uncertainty is the fine version.
-- **Application — Stats bridge:** [[Standard Deviation]] — the formal way to *quantify* random spread, taking the dartboard's "tight cluster vs loose cluster" eyeball judgment and replacing it with a number ($\sigma$).
-- **Cross-domain (Maths):** [[Mean and Variance]] — the per-reading random error is the random variable; its mean is the bias (systematic), its standard deviation is the precision (random).
+- **Parent:** [[Upper and Lower Bounds]] — the IGCSE interval bookkeeping for rounding and truncation bounds.
+- **Sibling:** [[Error Propagation]] — once input uncertainties (from random repeatability, resolution, or residual calibration uncertainty) have been evaluated, propagation tracks them through downstream formulas.
+- **Component:** [[Repeated Measurements]] — proves why independent random fluctuations in the mean shrink as $\sigma / \sqrt{N}$ while shared bias survives.
+- **Component:** [[Calibration of Instruments]] — characterises systematic offsets and scale errors against traceable standards so they can be corrected or adjusted.
+- **Application:** [[Significant Figures]] — matches printed decimal places to the evaluated measurement uncertainty.
+- **Application — Stats bridge:** [[Averages and Spread|Standard Deviation]] — replaces visual cluster judgments with $s$ (per-reading spread) versus half-range.
+- **Cross-domain (Maths):** [[Discrete Random Variables|Mean and Variance]] — models a single reading as $X = x_{\text{true}} + b + \varepsilon$, where $b = E(X) - x_{\text{true}}$ is systematic bias and $\sqrt{\operatorname{Var}(\varepsilon)} = \sigma$ is random scatter.
 
 ---
 
@@ -295,9 +339,10 @@ The 2026–28 syllabus provides measurement-language definitions for consistent 
 
 | Symbol | LaTeX | Notes |
 |---|---|---|
-| $\sigma$ | `\sigma` | Standard deviation — the formal measure of precision. |
-| $\sigma / \sqrt{N}$ | `\sigma / \sqrt{N}` | Standard error of the mean. Random uncertainty after averaging $N$ readings. |
-| $\Delta x$ | `\Delta x` | Absolute uncertainty in $x$ — usually quoted as the random spread $\pm \Delta x$. |
-| $\bar{x}$ | `\bar{x}` | Mean of repeated readings. |
-| $x_{\text{true}}$ | `x_{\text{true}}` | True value — for measuring accuracy. |
-| $^\circ\text{C}$ | `^\circ\text{C}` | Degree Celsius. The degree symbol uses `^\circ`, not `\degree` (which is undefined in school-level LaTeX). |
+| $\sigma,\; s$ | `\sigma,\; s` | Population / sample standard deviation — per-reading spread (precision). |
+| $s / \sqrt{N}$ | `s / \sqrt{N}` | Standard uncertainty of the mean across $N$ independent readings. |
+| $\tfrac{1}{2}(x_{\max}-x_{\min})$ | `\tfrac{1}{2}(x_{\max}-x_{\min})` | Half-range — quick spread estimate for small school sets ($N = 3\text{–}5$). |
+| $\Delta x$ | `\Delta x` | Absolute uncertainty in $x$ (state whether half-range bound or standard uncertainty). |
+| $\bar{x}$ | `\bar{x}` | Sample mean of repeated readings. |
+| $x_{\text{true}}$ | `x_{\text{true}}` | True or reference value. |
+| $^\circ\text{C}$ | `^\circ\text{C}` | Degree Celsius (`^\circ`, not `\degree`). |

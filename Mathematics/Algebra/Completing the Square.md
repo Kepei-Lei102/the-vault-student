@@ -1,5 +1,7 @@
 ---
 chinese: 配方法 (pèifāng fǎ)
+aliases:
+  - 配方法
 prerequisites:
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Expanding Brackets (Vocab)]]"
@@ -22,7 +24,6 @@ tags:
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/Edexcel-IAL
   - curriculum/OxAQA-9660
   - syllabus/9260-A16
@@ -35,6 +36,8 @@ tags:
   - type/proof
   - misconception/completing-sign-error
   - misconception/forgetting-plus-minus
+  - curriculum/Cambridge-9709
+  - type/deep
 ---
 
 # Completing the Square 配方法

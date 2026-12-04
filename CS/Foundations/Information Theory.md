@@ -1,20 +1,17 @@
 ---
 chinese: 信息论 (xìnxī lùn)
+aliases:
+  - 信息论
 prerequisites:
   - "[[Logarithms]]"
   - "[[Probability Basics]]"
   - "[[Combined Probability]]"
   - "[[Logic]]"
-  - "[[Boltzmann's Tombstone]]"
-  - "[[The Boolean-to-Silicon Bridge]]"
-  - "[[A Fight With the Inevitable Errors]]"
 leads_to:
   - "[[How a Language Model Works]]"
   - "[[Compression]]"
-  - "[[Kolmogorov Complexity]]"
-  - "[[Cross-Entropy Loss]]"
-  - "[[Error-Correcting Codes]]"
-  - "[[Hashing]]"
+  - "[[Error Detection and Correction]]"
+  - "[[Hash Tables]]"
   - "[[Turing at Bletchley]]"
   - "[[Encryption]]"
   - "[[Compression Is Intelligence]]"
@@ -25,7 +22,7 @@ tags:
   - domain/probability
   - domain/cryptography
   - level/university
-  - level/beyond-syllabus
+  - level/enrichment
   - type/deep
   - type/definition
   - type/theorem
@@ -174,7 +171,7 @@ Compression works on low-entropy data — sources where some symbols are more li
 The bound bites every codec you've ever used: ZIP, gzip, MP3, JPEG, FLAC, H.264, H.265, AV1. They differ in *how close* they get to the entropy of their respective sources, and in what they choose to model (audio has temporal correlation, images have spatial, video has both), but every single one of them is asymptotically bounded by Shannon.
 
 > [!info] Lossless vs lossy compression
-> The source coding theorem bounds *lossless* compression — the original data is exactly recoverable. **Lossy** compression (MP3, JPEG, H.265, AV1) is a different game: you allow some information to be *discarded* in exchange for much smaller output. The theoretical framework for this is **rate-distortion theory** (Shannon 1959): given a tolerance $D$ for distortion, the minimum bits-per-symbol needed to encode the source within that distortion is the rate-distortion function $R(D)$. Lossless compression is the special case $D = 0$. The vault may grow a [[Rate-Distortion Theory]] card eventually; for now, the takeaway is that lossy codecs throw away information humans don't perceive (sub-band audio that's masked by louder neighbours, JPEG's high-frequency DCT coefficients) and that the savings are huge — MP3 ≈ 10× over CD audio at "imperceptible" quality.
+> The source coding theorem bounds *lossless* compression — the original data is exactly recoverable. **Lossy** compression (MP3, JPEG, H.265, AV1) is a different game: you allow some information to be *discarded* in exchange for much smaller output. The theoretical framework for this is **rate-distortion theory** (Shannon 1959): given a tolerance $D$ for distortion, the minimum bits-per-symbol needed to encode the source within that distortion is the rate-distortion function $R(D)$. Lossless compression is the special case $D = 0$. In practice, the takeaway is that lossy codecs throw away information humans don't perceive (sub-band audio that's masked by louder neighbours, JPEG's high-frequency DCT coefficients) and that the savings are huge — MP3 ≈ 10× over CD audio at "imperceptible" quality.
 
 ---
 

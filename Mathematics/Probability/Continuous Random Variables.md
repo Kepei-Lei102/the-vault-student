@@ -1,5 +1,7 @@
 ---
 chinese: 连续随机变量 (liánxù suíjī biànliàng)
+aliases:
+  - 连续随机变量
 prerequisites:
   - "[[Discrete Random Variables]]"
   - "[[Integration]]"
@@ -18,7 +20,6 @@ tags:
   - level/A-Level
   - curriculum/Cambridge-9709
   - curriculum/Cambridge-9231
-  - curriculum/A-Level
   - curriculum/IB-AA
   - syllabus/9709-6-3
   - syllabus/9231-4-1
@@ -30,6 +31,7 @@ tags:
   - misconception/probability-zero-not-impossible
   - misconception/strict-vs-inclusive
   - misconception/transform-pdf-by-substitution
+  - type/deep
 ---
 
 # Continuous Random Variables 连续随机变量
@@ -37,6 +39,12 @@ tags:
 > *Ask the strangest question in the statistics course: what is the probability that a randomly chosen student is **exactly** 170 cm tall — not 170.0001, not 169.9999, but 170 point zero zero zero, forever? The honest answer is **zero**: an interval of heights holds infinitely many values, and no single exact one can claim a share. And yet somebody* is *that tall — zero-probability things happen all day. The way out of the paradox is the biggest change of viewpoint in the course: for continuous quantities, probability stops living at points and moves into **intervals**. It stops being a count and becomes an **area** — and the curve whose area it is, the probability density function, runs the rest of P6. If you have ever looked at a histogram's y-axis and wondered why it says frequency* density*, you have already met the idea.*
 
 ## 中文锚点
+
+在站台上等一趟每五分钟发一班的地铁，等待时长可以是任意一个值，落在钟面上的哪一刻都有可能。要是问「恰好等 $2.000000\dots$ 分钟、一丝不差」的概率是多少，答案只能是零——就像在尺子上戳一个没有宽度的点，它占不到任何长度。对连续变化的量来说，有意义的问题只能是「等 **2 到 3 分钟之间**」这样一段区间；概率不再取曲线在某一点的高度，而是取**概率密度曲线**在那段区间下方围出的**面积**。
+
+---
+
+## Key Vocabulary · 术语对照
 
 | English | 中文 | one-line meaning |
 |---|---|---|
@@ -49,6 +57,8 @@ tags:
 | variance $\mathrm{Var}(X)$ | 方差 | the spread of the chance-mass about its balance point |
 | uniform (rectangular) distribution | 均匀分布（矩形分布） | constant density — "completely random in $[a,b]$" made precise |
 | support | 支撑集 | the interval where $f(x) > 0$ — where the variable actually lives |
+
+---
 
 ## The dictionary — every discrete formula survives
 
@@ -67,7 +77,7 @@ One physical metaphor carries the whole card: **the density function is a mass d
 
 ## Where the discrete machinery breaks
 
-Why can't we keep the table? Because there is no table. The values in an interval like $[160, 190]$ cannot be listed — not even with an infinite list (the reals are *uncountable*, the deep fact behind [[Countability]]). And if every one of those values had some positive probability $p > 0$, any list of more than $1/p$ of them would already push the total past 1. The conclusion is forced, not chosen:
+Why can't we keep the table? Because there is no table. The values in an interval like $[160, 190]$ cannot be listed — not even with an infinite list (the reals are *uncountable*, the deep fact behind [[Cardinality|Countability]]). And if every one of those values had some positive probability $p > 0$, any list of more than $1/p$ of them would already push the total past 1. The conclusion is forced, not chosen:
 
 $$P(X = a) = 0 \quad \text{for every single value } a.$$
 
@@ -299,7 +309,7 @@ Writing $f_Y(y) = f_X(y^{1/3})$ — no. Densities are *rates*, and changing vari
 > Meet the family $f(x) = \tfrac{c}{x^n}$ on $x \geqslant 1$. Our specimen $n = 4$ has a mean and a variance. Drop to $n = 3$: the mean exists but $E(X^2) = \int 2x^{-1}dx$ diverges — **finite mean, infinite variance**. Drop to $n = 2$: not even the mean survives. These are the *Pareto* tails — income distributions, city sizes, insurance claims, market crashes — where "average" behaviour is dominated by rare enormous values, and the 80/20 rule lives. The small print this exposes: the Central Limit Theorem that will power [[Sampling and Estimation]] *demands finite variance* — heavy-tailed reality is exactly where naive averaging fails.
 
 > [!info] What "probability zero" really means
-> "Possible but probability zero" bothered mathematicians too. The modern resolution (Kolmogorov, 1933) defines probability as a *measure* — a generalised area — and areas simply ignore individual points, or even any countable set of points ([[Countability]] is the load-bearing wall: the rationals in $[0,1]$, infinitely many of them, still carry total probability zero under a uniform density). Events of probability 1 are said to happen *almost surely* — the "almost" being the measure-zero escape hatch. It is the same mathematics that makes "the area under a single point of a curve" zero in [[Integration]].
+> "Possible but probability zero" bothered mathematicians too. The modern resolution (Kolmogorov, 1933) defines probability as a *measure* — a generalised area — and areas simply ignore individual points, or even any countable set of points ([[Cardinality|Countability]] is the load-bearing wall: the rationals in $[0,1]$, infinitely many of them, still carry total probability zero under a uniform density). Events of probability 1 are said to happen *almost surely* — the "almost" being the measure-zero escape hatch. It is the same mathematics that makes "the area under a single point of a curve" zero in [[Integration]].
 
 ## Connections
 

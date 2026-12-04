@@ -1,5 +1,7 @@
 ---
 chinese: 对数 (duìshù)
+aliases:
+  - 对数
 prerequisites:
   - "[[Laws of Indices]]"
   - "[[Euler's Number]]"
@@ -20,7 +22,6 @@ tags:
   - level/pre-IB
   - level/pre-AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
   - syllabus/0606-6-1
   - syllabus/0606-6-2
@@ -36,6 +37,7 @@ tags:
   - misconception/log-of-a-sum
   - misconception/log-cancels-addition
   - misconception/ln-is-a-different-log
+  - curriculum/Cambridge-9709
 ---
 
 # Logarithms 对数
@@ -60,14 +62,9 @@ A second intuition that pays off later: logarithms turn **multiplication into ad
 
 ### 中文锚点
 
-**对数 (duìshù)** 就是**指数**的逆运算。$\log_b x = y$ 即 "以 $b$ 为**底 (dǐ)**，$x$ 是**真数 (zhēnshù)**，$y$ 是**对数值**"。它回答的是 "**$b$ 的几次方等于 $x$**？"
+拿一张纸反复对折，乘方问的是「折 $10$ 次有几层」（$2^{10} = 1024$），而**对数**反过来问：「要想叠出 $1024$ 层，得对折几次？」（$\log_2 1024 = 10$）。对数关心的不是最终有多大，而是**翻了多少番**；正因如此，两个天文数字相乘，在对数的眼里不过是把各自「翻番的次数」加起来——地震震级和声音分贝能把相差几百万倍的能量，收进人一眼能把握的日常刻度里，靠的就是这把尺子。
 
-三个关键中文术语：
-- **底 (dǐ)** = base ($b$)
-- **真数 (zhēnshù)** = argument / number ($x$) — "the real number"，即取对数的对象
-- **对数值 / 指数** = logarithm value ($y$)
-
-两个特殊底要记牢：**常用对数 $\lg x = \log_{10} x$**（十进制），**自然对数 $\ln x = \log_e x$**（以 $e$ 为底，微积分专用）。中国教材用 $\lg$，英国/国际教材更多用 $\log$（无下标默认十为底）。
+---
 
 ## Notation — three log symbols you will meet
 

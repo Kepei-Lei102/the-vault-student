@@ -1,12 +1,12 @@
 ---
 chinese: 声音编码 (shēngyīn biānmǎ)
+aliases:
+  - 声音编码
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Number Bases]]"
   - "[[Text Encoding]]"
   - "[[Storage Units (Vocab)]]"
-  - "[[One Take, Many Tracks]]"
-  - "[[The Loudness War]]"
 leads_to:
   - "[[Digital Audio Workstation]]"
   - "[[Compression]]"
@@ -165,7 +165,7 @@ The Fall 2025 CED does not prescribe audio sampling or sample-resolution/file-si
 - **Sibling:** [[Image Encoding]] — the same two dials in space instead of time; aliasing ↔ moiré; sample resolution ↔ colour depth. Read the two cards as one idea, sampled twice.
 - **Sequel:** [[Compression]] — sound is where compression gets *perceptual*: MP3 discards real data your ear masks anyway, the boldest version of "remove what won't be noticed."
 - **Cross-domain:** [[Information Theory]] — Shannon of Nyquist–Shannon; the sampling theorem is the bridge between continuous physics and discrete bits, and bits-per-second here is literally his channel currency. [[Floating-Point Representation]] — quantisation error *is* rounding error, caught at the microphone instead of the ALU.
-- **Physics:** [[Progressive Waves]] and [[Sound Waves]] — amplitude, frequency, superposition: the physical thing every sample measures. The microphone's diaphragm is doing mechanics before the ADC does mathematics.
+- **Physics:** [[Progressive Waves]] and [[Sound|Sound Waves]] — amplitude, frequency, superposition: the physical thing every sample measures. The microphone's diaphragm is doing mechanics before the ADC does mathematics.
 - **Mathematics:** [[Fourier Series]] — periodic waveforms described by harmonic coefficients, with explicit convergence conditions. [[Fourier Transform]] extends the frequency description used in sampling theory. [[Logarithms]] explains the decibel scale and the roughly 6 dB change in quantisation signal-to-noise ratio per additional bit under the usual ideal model.
 - **Story:** [[Stories/One Take, Many Tracks]] — a century of studios fighting for what these numbers finally delivered: random access to time. Wax discs allowed no mistakes; tape met the razor blade; Les Paul stacked a dozen guitars on parallel tracks; digital made every edit a reversible pointer. The reason samples-are-numbers mattered, told through the people who needed it.
 

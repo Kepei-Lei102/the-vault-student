@@ -1,5 +1,7 @@
 ---
 chinese: 粒子物理 (lìzǐ wùlǐ)
+aliases:
+  - 粒子物理
 prerequisites:
   - "[[Nuclear Physics]]"
   - "[[Special Relativity]]"
@@ -16,7 +18,7 @@ tags:
   - curriculum/Cambridge-9702
   - curriculum/AP-Physics-2
   - syllabus/9702-11-2
-  - type/theory
+  - type/concept
   - type/derivation
   - type/hands-on
   - type/visual-tool
@@ -26,6 +28,7 @@ tags:
   - misconception/particles-are-seen-directly
   - misconception/antimatter-is-negative-mass
   - misconception/forces-need-contact
+  - type/deep
 ---
 
 # Particle Physics 粒子物理

@@ -1,5 +1,7 @@
 ---
 chinese: 多重积分 (duōchóng jīfēn)
+aliases:
+  - 多重积分
 prerequisites:
   - "[[Integration]]"
   - "[[Partial Derivatives and the Gradient]]"
@@ -23,6 +25,8 @@ tags:
   - misconception/changing-order-means-swapping-the-limits
   - misconception/a-double-integral-is-always-a-volume
   - misconception/the-jacobian-can-be-negative
+  - level/enrichment
+  - type/deep
 ---
 
 # Multiple Integrals 多重积分

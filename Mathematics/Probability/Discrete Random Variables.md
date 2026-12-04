@@ -1,5 +1,7 @@
 ---
 chinese: 离散随机变量 (lísàn suíjī biànliàng)
+aliases:
+  - 离散随机变量
 prerequisites:
   - "[[Probability Basics]]"
   - "[[Combined Probability]]"
@@ -24,26 +26,24 @@ tags:
   - level/IB
   - level/AP
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
   - syllabus/9709-5-4
   - type/definition
   - type/methodology
-  - type/distribution
   - notation/random-variable
   - misconception/expected-value-as-likely-value
   - misconception/binomial-without-independence
   - misconception/geometric-counts-failures
+  - curriculum/AP-Statistics
 ---
 
 # Discrete Random Variables 离散随机变量
 
-## What this card is for
+## Motivation — From Events to Numbers
 
-So far in the probability cluster ([[Probability Basics]], [[Combined Probability]], [[Conditional Probability]]) we've answered "how likely is this *event*?" We've been computing $P(A)$ for a single event $A$.
+In [[Probability Basics]], [[Combined Probability]], and [[Conditional Probability]] we asked "how likely is this *event*?" — computing $P(A)$ for a single event $A$.
 
-The leap this card makes is small but transformative: instead of asking *whether* an outcome happens, ask *what numerical value the outcome takes* — and treat that value as the variable.
+The next step is small in notation and huge in reach: instead of asking *whether* an outcome happens, ask *what numerical value the outcome takes* — and treat that value as the variable.
 
 > "The number rolled on a die" is a quantity that takes values $1, 2, 3, 4, 5, 6$ — each with probability $\tfrac{1}{6}$.
 >
@@ -51,26 +51,20 @@ The leap this card makes is small but transformative: instead of asking *whether
 >
 > "The number of tosses until the first head" is a quantity that takes values $1, 2, 3, \dots$ — each with some probability.
 
-Each of those phrases names a **discrete random variable**. The whole P5 §5.4 syllabus row — expectation, variance, the binomial distribution, the geometric distribution — is a tour of what you can compute *about* such a variable.
+Each of those phrases names a **discrete random variable**. Expectation, variance, the binomial distribution, and the geometric distribution are all ways of summarising and computing with such a numerical variable.
 
 > [!info] What's discrete vs. what's continuous
-> *Discrete* means the values are *separated* — you can list them: $\{1, 2, 3, \dots\}$ or $\{0, 1, 2, \dots, n\}$. The number of cars passing in an hour is discrete. The number of phone calls a help desk receives is discrete. *Continuous* random variables (height, weight, time-until-failure) take values from an interval of $\mathbb{R}$ and are handled by [[Continuous Random Variables]] (P6 §6.3) — that card uses integrals where this one uses sums. The two stories run in parallel.
+> *Discrete* means the values are *separated* — you can list them: $\{1, 2, 3, \dots\}$ or $\{0, 1, 2, \dots, n\}$ (cars passing in an hour, phone calls arriving at a help desk). *Continuous* random variables (height, mass, time-until-failure) take values across an interval of $\mathbb{R}$ and are handled in [[Continuous Random Variables]] using integrals wherever discrete variables use sums.
 
 ### 中文锚点
 
-**离散** (lísàn) = 离散的、可数的（一个一个数得出来的）。
-**随机** (suíjī) = 随机的（结果不固定）。
-**变量** (biànliàng) = 变量（一个数值，取值会变）。
-
-把三件事并起来：**离散随机变量**就是「一个会随机取离散值的数」。例如：
-
-- 掷一颗骰子，结果是 1 到 6 中的某一个 — 一个离散随机变量 $X$。
-- 投硬币 5 次，正面次数是 0 到 5 中的某一个 — 一个离散随机变量。
-- 连续投硬币，直到第一次出现正面，所用次数是 $1, 2, 3, \dots$ 中的某一个 — 也是一个离散随机变量。
-
-考点四件套：**概率分布表 → 期望 $E(X)$ → 方差 $\text{Var}(X)$ → 两种命名分布（二项 + 几何）**。
+走到游园会的掷骰摊位前——掷出 6 点赢 10 元，掷出其余点数倒扣 2 元：决定玩不玩之前，你会先把「掷出六点」还是「不是六点」这类说法，翻译成一张「每种结果对应多少金额、概率多大」的收支表，这就是**离散随机变量**。把每种可能的结果按概率加权平均，算出的**数学期望** $E(X)$ 并不等于某一局最可能出现的结果（就像均匀骰子的期望点数是 $3.5$，却没有任何一面刻着 $3.5$），而是成百上千次重复下来，每局收益所围绕的那个平均重心；而**方差** $\text{Var}(X)$ 则衡量每一把的起伏离这个重心有多剧烈。一旦把随机事件变成了可计算的数，生活里最常见的两种计数场景就都有了现成的模型：固定独立尝试 $n$ 次、数一共成功了几次，是**二项分布**；不限次数一直试，直到第一次成功，数一共试了多少次，则是**几何分布**。
 
 ---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IB AA SL/HL (4.7–4.8):** read **the framework**, **Expected Value**, **Variance**, and **Binomial Distribution** ($X \sim B(n,p)$); skip **Geometric Distribution** (not on IB AA).
+> - **Cambridge 9709 Paper 5 (§5.4) & AP Statistics:** read the entire page through **Geometric Distribution** ($X \sim \text{Geo}(p)$), noting that MF19 prints $\mu = 1/p$ for $\text{Geo}(p)$ while leaving $\text{Var}(X) = (1-p)/p^2$ to memory.
 
 ## Discrete Random Variables — the framework
 
@@ -105,7 +99,7 @@ Cambridge problems often start with a table where one entry is missing, and you 
 > [!example] Worked — find a missing probability
 > Suppose $X$ takes values $1, 2, 3, 4$ with probabilities $0.1, 0.3, k, 0.4$. Find $k$.
 >
-> Forward read: distribution must sum to 1. So $0.1 + 0.3 + k + 0.4 = 1 \Rightarrow k = 0.2$. ✓
+> *Trigger:* one unknown probability $k$ in an exhaustive distribution table. *Tool:* total probability invariant $\sum p_i = 1 \Rightarrow 0.1 + 0.3 + k + 0.4 = 1 \Rightarrow k = 0.2$. ✓
 
 ### Forward-reading invariants for DRV problems
 
@@ -289,7 +283,7 @@ This proof is a beautiful example of forward reading: define the right indicator
 > [!example] Worked — binomial calculation
 > A biased coin lands heads with probability $0.3$. Toss it 10 times. Let $X$ be the number of heads.
 >
-> Forward read: 10 trials (fixed $n$), heads/tails (two outcomes), probability $0.3$ (constant), independent tosses. **All four conditions hold** ⟹ $X \sim B(10, 0.3)$.
+> *Trigger:* fixed $n = 10$ trials, binary outcomes (H/T), constant $p = 0.3$, independent tosses — all four conditions hold. *Tool:* binomial model $X \sim B(10, 0.3)$ with $P(X=r) = \binom{n}{r}p^r(1-p)^{n-r}$, $E(X)=np$, $\text{Var}(X)=np(1-p)$.
 >
 > - $P(X = 3) = \binom{10}{3}(0.3)^3 (0.7)^7 = 120 \cdot 0.027 \cdot 0.0824 \approx 0.267$
 > - $E(X) = 10 \cdot 0.3 = 3$
@@ -355,7 +349,7 @@ This sounds suspicious — surely after many failures you're "due" for a success
 > [!example] Worked — geometric calculation
 > A factory line produces an item; 4% of items are defective, 96% are good. An inspector picks items one at a time **until they find a defective**. Let $X$ be the number inspected (including the defective one).
 >
-> Forward read: independent trials (each item is independent), constant $p = 0.04$ (defect rate), trials continue **until first success**. ⟹ $X \sim \text{Geo}(0.04)$.
+> *Trigger:* independent items, constant $p = 0.04$, and sampling continues **until the first defective** (no fixed $n$). *Tool:* geometric model $X \sim \text{Geo}(0.04)$ with $P(X=r) = (1-p)^{r-1}p$, $E(X) = 1/p$, $\text{Var}(X) = (1-p)/p^2$.
 >
 > - $P(X = 5) = (0.96)^4 \cdot 0.04 \approx 0.0339$ (probability the 5th item is the first defective)
 > - $E(X) = \frac{1}{0.04} = 25$ (on average, 25 items inspected to find a defect)
@@ -430,6 +424,22 @@ A randomised algorithm in CS — quicksort with random pivots, randomised primal
 
 ---
 
+## Check your understanding
+
+> [!success]- 1. $X$ takes values $-1, 0, 2$ with probabilities $0.3, k, 0.5$. Find $k$, $E(X)$, and $\text{Var}(X)$.
+> Total probability: $0.3 + k + 0.5 = 1 \Rightarrow k = 0.2$.
+> - $E(X) = (-1)(0.3) + 0(0.2) + 2(0.5) = -0.3 + 1.0 = 0.7$.
+> - $E(X^2) = 1(0.3) + 0(0.2) + 4(0.5) = 0.3 + 2.0 = 2.3$.
+> - $\text{Var}(X) = E(X^2) - \{E(X)\}^2 = 2.3 - 0.7^2 = 2.3 - 0.49 = 1.81$.
+
+> [!success]- 2. Three cards are dealt **without replacement** from a standard 52-card deck, and $X$ counts the number of Aces. Why is $X \sim B(3, \tfrac{1}{13})$ **invalid**, whereas rolling a 13-sided fair die 3 times and counting 1s **is** $B(3, \tfrac{1}{13})$?
+> Dealing without replacement violates **independence** (and constant $p$ conditional on previous draws): if the first card is an Ace, the chance of an Ace on the second card drops from $\tfrac{4}{52}$ to $\tfrac{3}{51}$. Rolling a die resets every trial independently with $p = \tfrac{1}{13}$.
+
+> [!success]- 3. An archer hits a bullseye independently with probability $p = 0.2$ on each shot and shoots **until the first bullseye** ($X$ = total shots fired). Find $P(X > 4)$, $E(X)$, and $\text{Var}(X)$.
+> "$X > 4$" means the first 4 shots **all miss**: $P(X > 4) = (0.8)^4 = 0.4096$ (no infinite sum needed!). Mean $E(X) = \dfrac{1}{0.2} = 5$ shots; variance $\text{Var}(X) = \dfrac{1 - 0.2}{0.2^2} = \dfrac{0.8}{0.04} = 20$ (not printed on MF19!).
+
+---
+
 ## Exam Notes
 
 ### Cambridge 9709 Paper 5 (P&S 1) — §5.4
@@ -437,46 +447,22 @@ A randomised algorithm in CS — quicksort with random pivots, randomised primal
 - **The table is the machine:** draw up the probability distribution table, use $\sum p = 1$ to find the unknown (almost always the first mark), then $E(X) = \sum xp$ and $\text{Var}(X) = \sum x^2 p - \mu^2$ — the computing form, and the minus-$\mu^2$ is the classic dropped step.
 - **Binomial:** justify the model *in the scenario's words* (fixed $n$, two outcomes, constant $p$, independent trials), compute $P(X = x)$ from the pmf, and use $E(X) = np$, $\text{Var}(X) = npq$.
 - **Geometric:** "number of trials up to and including the first success" — $P(X = x) = q^{x-1}p$, $E(X) = 1/p$; the give-away phrase is *"until the first…"*, and $P(X > x) = q^x$ saves long sums.
-- The binomial pmf is on MF19; the geometric results and $\text{Var} = \sum x^2p - \mu^2$ are **not** — know them cold.
-- The linear-combination rules that build on these two numbers — $E(aX+b)$, sums, differences — are Paper 6 territory: [[Linear Combinations of Random Variables]].
+- **MF19 audit ([[MF19 Reference (9709)]]):** MF19 prints $E(X) = \sum xp$, $\text{Var}(X) = \sum x^2 p - \{E(X)\}^2$, the binomial pmf + $\mu = np, \sigma^2 = np(1-p)$, and the geometric pmf + $\mu = 1/p$. **MF19 omits geometric variance $\sigma^2 = (1-p)/p^2$ and the linear-scaling rules** $E(aX+b) = aE(X)+b$, $\text{Var}(aX+b) = a^2\text{Var}(X)$ — know those cold.
+- Full linear-combination rules for sums and differences of multiple random variables belong to Paper 6: [[Linear Combinations of Random Variables]].
 
-### IB AA / AP
+### IB AA / AP / Other boards
 
 - **IB AA (SL 4.7–4.8):** distribution tables, $E(X)$ (fair-game questions are the favourite costume), and the binomial with its mean and variance — GDC-first culture, so table lookups become calculator syntax. The geometric distribution is not an AA statement.
-- **AP Statistics** examines discrete RVs, binomial and geometric alike; AP Calculus does not touch them.
+- **AP Statistics** examines discrete RVs, binomial and geometric alike; **AP Calculus** and **IGCSE (0580 / 0606)** do not examine formal probability distributions or variance of random variables.
 
 ## Connections
 
 - **Prerequisites:** [[Probability Basics]] (the probability framework), [[Combined Probability]] (independence and multiplication for the binomial PMF), [[Conditional Probability]] (memoryless property), [[Permutations and Combinations]] (the $\binom{n}{r}$ in the binomial), [[Arithmetic and Geometric Progressions]] (the geometric series sum used to verify $\sum P(X=r) = 1$ for $\text{Geo}(p)$ and to derive $E(X) = 1/p$).
-- **Companion (philosophy):** [[Why Probability and Statistics]] — *why* statistics built variance the way it did, *why* the binomial earns its place despite four restrictive conditions, where Euler's number sneaks in via the Poisson limit, and (the harder half) when *not* to trust statistical thinking. The case for the tools and the case against the belief.
-- **Leads to — directly next on P5:** [[Normal Distribution]] (P5 §5.5) — continuous distribution, also has $E$ and $\text{Var}$, also has a "standard form" (the standard normal $Z$). The normal distribution **approximates** the binomial when $n$ is large (CLT preview).
-- **Leads to — P6:** [[Poisson Distribution]] (P6 §6.1) — third named discrete distribution, models event counts when there's no natural "$n$ trials" framing. Linked to binomial as a limit ($n \to \infty, p \to 0$, $np = \lambda$ fixed). [[Continuous Random Variables]] (P6 §6.3) — the integral version of this card.
-- **Application across the vault:** every place where "expected number of X" or "long-run average" matters — [[Relative and Expected Frequency]] is the freshman version of $E(X)$; this card is the calculus.
-- **Cross-domain (formal):** sums of independent DRVs (linearity + variance-addition) is the discrete version of the same machinery that runs through statistical inference, signal processing (where the DRV is a noise sample), queueing theory, randomized algorithms.
-
----
-
-## What's on the formula sheet — and what isn't
-
-> [!info] Formula-sheet status — Cambridge 9709 (List MF19)
-> The 9709 exam gives you **List MF19**, a printed booklet of formulas. Anything in MF19 you do **not** need to memorise — be familiar with how to use it, and treat the sheet as your in-exam reference. Anything **not** in MF19, *if you're taking 9709, you need to memorise it* (or be able to re-derive it under exam time).
->
-> **From this card, MF19 gives you (P&S 1 section):**
->
-> - $E(X) = \Sigma xp$
-> - $\text{Var}(X) = \Sigma x^2 p - \{E(X)\}^2$ — the **computational form** (the one you'll actually use)
-> - **Binomial $B(n,p)$:** $p_r = \binom{n}{r} p^r (1-p)^{n-r}$, $\mu = np$, $\sigma^2 = np(1-p)$
-> - **Geometric $\text{Geo}(p)$:** $p_r = p(1-p)^{r-1}$, $\mu = 1/p$
-> - $\binom{n}{r} = \dfrac{n!}{r!(n-r)!}$ (in the algebra section of MF19, used for the binomial PMF)
->
-> **From this card, MF19 does NOT give you:**
->
-> - **Geometric variance $\sigma^2 = \dfrac{1-p}{p^2}$** — *if you're taking 9709, memorise this.* It's the one variance the formula sheet leaves out from the discrete-distribution suite. The mean is given but the variance isn't. Cambridge has been known to ask for it.
-> - **Linearity properties:** $E(aX+b) = aE(X) + b$, $E(X+Y) = E(X) + E(Y)$, $\text{Var}(aX+b) = a^2\,\text{Var}(X)$ — *not on the sheet, but understand them well.* The exam may ask you to apply them without ever stating the rule.
-> - $\text{Var}(X) = E((X-\mu)^2)$ — the *defining* form of variance. The computational form $E(X^2) - (E(X))^2$ is what's on the sheet; this is the form you understand the meaning by.
-> - **The four conditions for the binomial.** Not formulas, but a checklist you absolutely have to know.
->
-> **Other exam boards have different formula booklets.** IB AA SL/HL, AP Statistics, A-Level (Edexcel/AQA/OCR) each provide their own. *Always check the formula booklet for your specific exam — what's free here may need memorising on a different paper, and vice versa.* See [[MF19 Reference (9709)]] for the full audit across 9709 P1, P4, P5.
+- **Companion (philosophy):** [[Why Probability and Statistics]] — *why* statistics built variance from squared deviations, *why* the binomial earns its place despite four restrictive conditions, and where Euler's number sneaks in via the Poisson limit.
+- **Leads to — directly next on P5:** [[Normal Distribution]] (P5 §5.5) — continuous distribution that **approximates** the binomial when $n$ is large.
+- **Leads to — P6:** [[Poisson Distribution]] (P6 §6.1, limit as $n \to \infty, p \to 0, np = \lambda$ fixed) and [[Continuous Random Variables]] (P6 §6.3, the integral counterpart).
+- **Foundation bridge:** [[Relative and Expected Frequency]] introduces $n \times p$ intuitively; $E(X)$ generalises it to arbitrary distributions.
+- **Formula-sheet reference:** [[MF19 Reference (9709)]] — full P&S 1 printed-vs-memorised breakdown.
 
 ---
 

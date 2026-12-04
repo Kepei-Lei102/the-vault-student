@@ -1,5 +1,7 @@
 ---
 chinese: 用整个身体学习 (yòng zhěnggè shēntǐ xuéxí)
+aliases:
+  - 用整个身体学习
 prerequisites:
   - "[[The Feynman Technique]]"
   - "[[Humans Are Story Animals]]"
@@ -11,7 +13,6 @@ tags:
   - domain/problem-solving
   - level/life
   - level/university
-  - type/meta
   - type/methodology
   - type/cross-domain
   - misconception/more-brain-activity-means-better-learning

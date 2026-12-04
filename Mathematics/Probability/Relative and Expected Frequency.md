@@ -1,5 +1,7 @@
 ---
 chinese: 相对频率与期望频率 (xiāngduì pínlǜ yǔ qīwàng pínlǜ)
+aliases:
+  - 相对频率与期望频率
 prerequisites:
   - "[[Probability Basics]]"
 leads_to:
@@ -9,7 +11,6 @@ tags:
   - subject/mathematics
   - domain/probability
   - domain/statistics
-  - level/GCSE
   - level/IGCSE
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
@@ -20,6 +21,7 @@ tags:
   - syllabus/0580-E8-2
   - type/concept
   - misconception/relative-frequency-equals-probability
+  - type/deep
 ---
 
 # Relative and Expected Frequency
@@ -38,11 +40,11 @@ $$\text{Expected frequency of } A = P(A) \times n$$
 
 ### Intuitive
 
-Relative frequency answers: **"What fraction of the time did it actually happen?"** — it's probability estimated from real data.
+Relative frequency answers: **"What fraction of the time did it actually happen?"** — a proportion $\dfrac{f}{n} \in [0, 1]$ estimated from real data.
 
-Expected frequency answers: **"How many times should it happen?"** — it's the theoretical prediction for a given number of trials.
+Expected frequency answers: **"How many times should it happen on average in $n$ trials?"** — a theoretical count $n \times P(A)$ (which need not be a whole number).
 
-They approach each other as the number of trials grows. This is the bridge between theory and experiment.
+As the number of independent trials $n$ grows, the **relative frequency** $\dfrac{f}{n}$ settles toward the theoretical probability $P(A)$ (equivalently, the ratio of observed count $f$ to expected count $nP(A)$ approaches $1$, even though the raw count difference $\lvert f - nP(A)\rvert$ typically fluctuates on the growing scale $\sqrt{n}$). This is the bridge between theory and experiment.
 
 > [!tip] Verify it yourself (Python)
 > If you know some programming, you can simulate this in a few lines:
@@ -54,17 +56,25 @@ They approach each other as the number of trials grows. This is the bridge betwe
 > ```
 > Run it a few times — you'll see the relative frequency hover close to 0.5, and get closer as you increase `n`.
 
-### 中文 Anchor
+### 中文锚点
+
+把一枚图钉随手扔到桌面上：它不像均匀硬币那样两面对称，光凭空想、靠几何对称是算不出「钉尖朝上」的概率的，唯一诚实的办法是连掷几百次，用钉尖朝上的次数除以总次数——这个从实验里量出来的比例就是**相对频率**。反过来，如果你已经知道均匀骰子掷出 6 点的概率是 $\tfrac16$，连掷 300 次时用 $300 \times \tfrac16 = 50$ 算出来的就是**期望频数**：它并不保证你这一轮正好不多不少掷出 50 个 6 点，而是标出实际次数围绕它上下波动的那个长期平均水平；随着试验次数不断增加，6 点出现次数与期望值的绝对偏差虽然还会起伏，但出现 6 点的**比例**却会越来越稳定地趋近 $\tfrac16$。
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|
 | relative frequency | 相对频率 | xiāngduì pínlǜ |
-| expected frequency | 期望频率 | qīwàng pínlǜ |
+| expected frequency | 期望频数 / 期望频率 | qīwàng pínshù |
 | experimental probability | 实验概率 | shíyàn gàilǜ |
 | theoretical probability | 理论概率 | lǐlùn gàilǜ |
 | trial | 试验 | shìyàn |
-| fair | 公平的 | gōngpíng de |
+| fair | 公平的 / 均匀的 | gōngpíng de |
 | biased | 有偏的 | yǒupiān de |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge 0580 (C8.2 / E8.2) & OxAQA 9260 (S10–S13):** read all core sections through **Worked Examples** and **Common Misconceptions** ($f/n$, $nP(A)$, fairness vs bias, and why larger samples give more reliable proportion estimates).
+> - **Cambridge 9709 P5 / 9231 P4 / IB / AP Statistics:** connect $nP(A)$ to formal binomial expectation in [[Discrete Random Variables]] and formal fairness testing in [[Chi-Squared Tests]].
 
 ---
 
@@ -130,10 +140,10 @@ $$\text{Expected sixes} = \dfrac{1}{6} \times 300 = 50$$
 
 This does **not** mean you will get exactly 50 sixes. It means 50 is the **long-run average** — the number you'd get if the experiment were repeated many times and you averaged the results.
 
-> [!warning] "Expected" doesn't mean "guaranteed"
-> Expected frequency is a prediction, not a promise. In 300 rolls, getting 42 sixes or 58 sixes is perfectly normal. Getting 10 sixes or 100 sixes would be surprising and might suggest the die is biased.
+> [!warning] "Expected" doesn't mean "guaranteed" — or even "most likely"
+> Expected frequency is a **long-run average**, not a promise — and it does not even have to be an integer (in $10$ rolls of a fair die, the expected number of sixes is $10 \times \tfrac16 = \tfrac53 \approx 1.67$, which no single experiment can ever hit!).
 >
-> Why is it called "expected"? If you repeated the 300-roll experiment thousands of times and plotted how many sixes you got each time, you'd see a bell-shaped curve — a **normal distribution** — centred on 50. The expected value sits at the **peak** of that bell curve: it's the single most likely neighbourhood of outcomes. Values close to 50 are common; values far from 50 are rare. The further you go from the centre, the less likely the result. This is the beginning of the idea behind the **central limit theorem** — see AP / IB / A-Level notes below.
+> For $n$ independent trials with constant probability $p$, the **exact** distribution of the count $X$ is the **binomial distribution** $B(n, p)$ ([[Discrete Random Variables]]), with mean $np$ and standard deviation $\sqrt{np(1-p)}$. In $300$ rolls ($np = 50$, $\sqrt{np(1-p)} \approx 6.45$), getting $42$ or $58$ sixes is routine, whereas $10$ or $100$ sixes strongly suggests bias. When both $np$ and $n(1-p)$ are large, that discrete binomial histogram is closely **approximated** by a bell-shaped **normal curve** centred on $np$ — a special case of the **Central Limit Theorem** (for sums/averages of independent, identically distributed variables with finite variance; see Cambridge 9231 in Exam Notes below). Note the subtle distinction between *mean* and *mode*: for $B(300, \tfrac16)$, $50$ happens to be the single most likely count ($P(X = 50) \approx 0.062$ — still only ~6.2%!), whereas for general discrete distributions the expected value is the balance point, not necessarily the most likely outcome.
 
 ### Using Relative Frequency to Test Fairness
 
@@ -160,7 +170,7 @@ But if the coin were flipped only 10 times and got 7 heads (relative frequency 0
 
 Two students each flip the same fair coin 50 times. Student A gets 23 heads. Student B gets 28 heads. This is **expected** — randomness means each run of an experiment gives slightly different results.
 
-The key insight: **variability decreases as sample size increases**. With 50 flips, outcomes can vary a lot. With 10,000 flips, both students would get relative frequencies very close to 0.5.
+The key insight: **variability of the relative frequency (proportion) decreases as sample size increases** (its standard deviation shrinks as $\sqrt{p(1-p)/n}$, even while the standard deviation of the raw *count* grows as $\sqrt{np(1-p)}$). With 50 flips, the proportion can swing noticeably; with 10,000 flips, both students' **proportions** will almost always sit very close to $0.5$.
 
 ---
 
@@ -176,9 +186,11 @@ A spinner is spun 80 times with these results:
 
 (a) Find the relative frequency of landing on red.
 
+*Trigger:* observed count ($24$) out of a stated total of trials ($80$). *Tool:* $\text{relative frequency} = f/n$.
+
 $$\text{Relative frequency of red} = \dfrac{24}{80} = 0.3$$
 
-(b) Is the spinner fair? A fair spinner with 4 equal sections would give $P(\text{each colour}) = 0.25$, so the expected frequency of each colour is $0.25 \times 80 = 20$.
+(b) Is the spinner fair? *Trigger:* asked to judge fairness from observed counts. *Tool:* compare observed counts against expected counts $n \times P(\text{colour})$ under the fair-spinner model ($P = 0.25$, so $E = 0.25 \times 80 = 20$).
 
 | Colour | Observed | Expected (if fair) |
 |--------|----------|-------------------|
@@ -193,6 +205,8 @@ The differences are small (at most 4 away from 20). With only 80 trials, this va
 
 The probability that a bus arrives late is 0.15. Over the next 60 days, how many days would you expect the bus to be late?
 
+*Trigger:* known probability ($0.15$) and number of trials ($60$ days). *Tool:* $\text{expected frequency} = n \times P(A)$.
+
 $$\text{Expected late days} = 0.15 \times 60 = 9$$
 
 ### Example 3: Estimating probability from relative frequency
@@ -201,9 +215,13 @@ A factory tests light bulbs. Out of 2000 bulbs tested, 34 are defective.
 
 (a) Estimate the probability that a randomly chosen bulb is defective.
 
+*Trigger:* no theoretical symmetry gives the defect rate; a large empirical sample ($n = 2000$) is given. *Tool:* estimate $P(\text{defective}) \approx f/n$.
+
 $$P(\text{defective}) \approx \dfrac{34}{2000} = 0.017$$
 
 (b) The factory produces 50,000 bulbs. How many defective bulbs should they expect?
+
+*Trigger:* extrapolate an estimated probability to a larger batch ($50{,}000$). *Tool:* $\text{expected count} = N \times \hat{p}$.
 
 $$\text{Expected defective} = 0.017 \times 50{,}000 = 850$$
 
@@ -217,7 +235,7 @@ A die is rolled 600 times. The results are:
 
 (a) What is the expected frequency of each score if the die is fair?
 
-$$\dfrac{1}{6} \times 600 = 100$$
+*Trigger:* fair 6-sided die ($P = \tfrac16$) rolled $n = 600$ times. *Tool:* $n \times P = \tfrac16 \times 600 = 100$.
 
 (b) Does the data suggest the die is biased?
 
@@ -279,6 +297,20 @@ $$\text{Relative frequency} = \dfrac{f}{n} = \dfrac{24}{80} = 0.3$$
 
 ---
 
+## Check your understanding
+
+> [!success]- 1. A biased spinner has $P(\text{blue}) = 0.35$ and is spun $30$ times. Find the expected frequency of blue, and explain why not getting that number on a single 30-spin trial does not make the formula wrong.
+> Expected frequency $= 30 \times 0.35 = 10.5$. Because $10.5$ is not even a whole number, no single 30-spin run can ever land on blue $10.5$ times — expected frequency is the **long-run average** across many repeated 30-spin experiments, not a single-run prediction.
+
+> [!success]- 2. Student $A$ tests a suspect coin with $20$ flips ($12$ heads, relative frequency $0.60$) and Student $B$ tests it with $2000$ flips ($1180$ heads, relative frequency $0.59$). Whose estimate of $P(\text{heads})$ is more reliable, and why?
+> **Student $B$'s** ($0.59$). Increasing the sample size $100$-fold shrinks the standard deviation of the **relative frequency** by $\sqrt{100} = 10$ (from $\approx 0.11$ down to $\approx 0.011$ for a fair coin), so $0.60$ in $20$ flips is ordinary random noise while $0.59$ in $2000$ flips is strong evidence of bias.
+
+> [!success]- 3. As you flip a fair coin $n = 100$, $10{,}000$, and $1{,}000{,}000$ times, what happens to (a) the spread of the **proportion** of heads around $0.5$, and (b) the spread of the **raw count** of heads around $0.5n$?
+> (a) The spread of the **proportion** $f/n$ **shrinks** toward $0$ (like $\tfrac{1}{2\sqrt{n}}$: $\pm 0.05$, $\pm 0.005$, $\pm 0.0005$).
+> (b) The spread of the **raw count** $f$ actually **grows** (like $\tfrac12\sqrt{n}$: $\pm 5$, $\pm 50$, $\pm 500$ heads) — the Law of Large Numbers guarantees convergence of the *average/proportion*, never that raw counts hit $0.5n$ on the nose!
+
+---
+
 ## Exam Notes
 
 ### OxAQA 9260
@@ -291,11 +323,12 @@ C8.2 and E8.2, Relative and expected frequencies, with identical wording on both
 
 ### Cambridge 9231 (Further Probability and Statistics)
 
-The formal follow-ons are here, not at IGCSE. The formula list states the Central Limit Theorem, $\bar X \sim N(\mu, \sigma^2/n)$, which says *how fast* relative frequency converges: the standard deviation of a sample mean is $\sigma/\sqrt n$, so quadrupling the sample size only halves the error. §4.3 sets the $\chi^2$ goodness-of-fit test, which makes "is the spinner fair?" a precise question, with the syllabus's rule that classes are combined so that each expected frequency is at least 5.
+The formal follow-ons live here, not at IGCSE. For independent identically distributed observations with mean $\mu$ and finite variance $\sigma^2$, the Central Limit Theorem gives $\bar X \;\dot\sim\; N(\mu, \sigma^2/n)$ for large $n$ — which explains *how fast* relative frequency (the sample mean of $0/1$ Bernoulli trials, $\sigma = \sqrt{p(1-p)}$) converges: its standard error is $\sqrt{p(1-p)/n}$, so quadrupling $n$ halves the typical proportion error. §4.3 sets the $\chi^2$ goodness-of-fit test ([[Chi-Squared Tests]]), turning "is the spinner fair?" into a quantitative test with expected frequencies $E_i \ge 5$.
 
-### Not on file
+### Other boards
 
-AP Statistics and the IB Mathematics guides are not held on file and are not summarised here.
+- **Cambridge 0606 / 9709:** `0606` carries no probability; `9709` Paper 5 treats formal expectation $E(X) = np$ inside [[Discrete Random Variables]] rather than as an experimental-frequency row.
+- **IB Mathematics / AP Statistics:** IB AA SL (4.5) and AI SL introduce experimental probability and expected number of occurrences $np$ (note that IB AA does **not** assess confidence intervals, and places the formal CLT only in AI HL 4.13); AP Statistics covers probability as long-run relative frequency in Unit 4.
 
 ### Beyond high school — University
 
@@ -308,13 +341,13 @@ AP Statistics and the IB Mathematics guides are not held on file and are not sum
 
 - **Foundation:** [[Probability Basics]] — theoretical probability, sample space, equally likely outcomes
 - **Application:** [[Combined Probability]] — expected frequency often uses combined probability to find $P(A)$ first
-- **Testing fairness:** [[Conditional Probability]] — comparing observed vs expected connects to the idea of evidence and updating beliefs
-- **Data collection:** [[Classifying Data]] — relative frequency tables are a key way to summarise experimental data
-- **Visualisation:** [[Statistical Charts]] — relative frequency can be displayed as bar charts or pie charts
-- **For 9709 students:** [[MF19 Reference (9709)]] — which formulas on this card are on the MF19 exam sheet vs need memorising. (Other boards have their own sheets.)
+- **Formalisation:** [[Discrete Random Variables]] — lifts $n \times P(A)$ into $E(X) = np$ and the exact binomial distribution $B(n, p)$; [[Chi-Squared Tests]] tests observed vs expected counts formally
+- **Testing fairness:** [[Conditional Probability]] — comparing observed vs expected connects to updating beliefs from evidence
+- **Data collection & display:** [[Classifying Data]] and [[Statistical Charts]] — summarising and plotting relative frequency distributions
+- **Formula-sheet reference:** [[MF19 Reference (9709)]] — neither $f/n$ nor $nP(A)$ is printed on formula sheets; both are foundational definitions.
 
-> [!info] Beyond syllabus — Why casinos always win
-> Casino games are designed so the house has a tiny edge — say $P(\text{house wins}) = 0.513$ in blackjack. On any single hand, the player might win. But the law of large numbers guarantees that over thousands of hands, the casino's relative frequency of winning will be very close to 0.513. That tiny edge, multiplied by millions of games, produces a reliable profit. Casinos don't gamble — they do maths.
+> [!info] Beyond syllabus — How casinos price the house edge
+> Casino profitability is governed by **expected net gain per unit wagered** (**house edge**), which combines probabilities *with payout ratios* — not win probability alone. On a single-zero European roulette wheel ($37$ pockets), an even-money bet on Red wins $\$1$ with probability $\tfrac{18}{37}$ and loses $\$1$ with probability $\tfrac{19}{37}$, giving the house an expected profit of $\tfrac{19}{37}(+1) + \tfrac{18}{37}(-1) = \tfrac{1}{37} \approx 2.70\%$ per dollar bet; a single-number bet loses $\tfrac{36}{37}$ of spins yet pays $35:1$ when it hits, producing the *exact same* $\tfrac{36}{37}(+1) + \tfrac{1}{37}(-35) = \tfrac{1}{37} \approx 2.70\%$ house edge! On one spin anything can happen, and the Law of Large Numbers never makes a casino loss logically *impossible* — rather, across millions of independent, bounded bets, the average profit per dollar converges **in probability** to $+2.70\,\text{cents}$ while its standard error shrinks like $1/\sqrt{n}$, making an overall loss across a year astronomically improbable.
 
 ---
 

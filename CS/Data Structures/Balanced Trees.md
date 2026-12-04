@@ -1,5 +1,7 @@
 ---
 chinese: 平衡树 (pínghéngshù)
+aliases:
+  - 平衡树
 prerequisites:
   - "[[Binary Trees]]"
   - "[[Big-O Notation]]"
@@ -14,6 +16,7 @@ tags:
   - misconception/balanced-means-perfect
   - misconception/avl-always-beats-red-black
   - misconception/b-tree-means-binary
+  - level/enrichment
 ---
 
 # Balanced Trees 平衡树

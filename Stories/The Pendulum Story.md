@@ -1,11 +1,13 @@
 ---
 chinese: 钟摆的故事 (zhōngbǎi de gùshì)
+aliases:
+  - 钟摆的故事
 prerequisites:
   - "[[Simple Harmonic Motion]]"
   - "[[Hooke's Law for Springs]]"
 leads_to:
   - "[[Calibration of Instruments]]"
-  - "[[Stories/Aristotle to Apollo]]"
+  - "[[Aristotle to Apollo]]"
 tags:
   - type/story
   - subject/physics
@@ -49,13 +51,9 @@ tags:
 
 ## 中文锚点
 
-**钟摆的故事**: 一个跨越 400 年的故事，串起了**计时、导航、共振灾难、和现代度量学**。
+传说年轻的医学生伽利略在比萨大教堂听讲走神，盯着头顶摇晃的吊灯，按着自己的脉搏数节拍，意外发现摆幅大一点和小一点来回一次花的时间居然差不多（**等时性**）；七十年后惠更斯把这份规律装进齿轮造出第一台精准摆钟，可摆钟一到颠簸的海上就失灵，又逼着英国木匠约翰·哈里森苦熬四十年，反复打磨航海摆轮钟，破解了关乎无数水手性命的海上经度难题，并一路演化成今天用来定义「一秒」的铯原子钟。然而这个故事还有惊心动魄的另一面：一个振子之所以能成为可靠的钟表，靠的是它只在一个固有频率上干净地储存能量；可一旦外界风力偏偏踩准同一个节奏，源源不断往里喂能量，守时的功臣瞬间就会变成毁灭性的**共振**——1940 年美国塔科马海峡大桥在并不算狂暴的风里像麻花一样扭曲、崩塌，展示的正是同一条物理规律的另一面。
 
-主线: 伽利略 1582 年在比萨大教堂注意到吊灯摆动 → 惠更斯 1656 年造出第一个能用的摆钟 → 哈里森 1730-1770 年代用平衡轮钟表 (摆钟在船上不能用) 解决了**经度问题** → 1940 年塔科马海峡大桥 (Tacoma Narrows) 共振崩塌 → 1955 年 NPL 第一台实用的**铯原子钟** → 1967 年「秒」正式重定义为铯-133 超精细跃迁的 9,192,631,770 个周期。
-
-**核心物理**: 摆是 SHM 的活生生的例子 (见 [[Simple Harmonic Motion]])。它的周期与振幅无关 ("等时性 isochronism"，伽利略的发现) — 这是它能用作时钟的原因。它的周期等于 $T = 2\pi\sqrt{\ell/g}$ — 只取决于摆长和重力加速度。**所有现代精确计时器都是这条思路的演化**: 摆 → 平衡轮 → 石英晶体 → 铯原子 → 现代光学晶格钟 (parts in $10^{18}$)。
-
-塔科马海峡大桥的故事是这条主线的暗面 — **共振** (resonance) 是等时性的孪生兄弟。一个能精确振荡的系统，如果被持续注入与其固有频率匹配的能量，就会把那些能量积累起来，振幅就会越长越大。摆钟里这叫"守时"; 在桥上这叫"灾难"。两者是同一个数学事实的两面。
+---
 
 ## Act I — The Cathedral Lamp, Pisa, c. 1582
 
@@ -63,7 +61,7 @@ Galileo was eighteen years old, enrolled as a medical student at the University 
 
 During a service in Pisa Cathedral one Sunday, he found himself watching an oil-lamp chandelier — recently lit by a sacristan, who had pushed it to one side to reach the wick. The chandelier was now swinging. Galileo, who was not paying any attention to the service, started **timing the swings against his own pulse**. As the chandelier slowed and the swings shrank in amplitude, the *time per swing* seemed to stay the same. He went home, set up two pendulums of equal length but different initial angles, and confirmed it.
 
-![[the-pendulum-story-chandelier-comic.png|560]]
+![[the-pendulum-story-chandelier-comic.webp|560]]
 
 This is the founding observation of the entire physics of timekeeping. **The period of a pendulum is (approximately) independent of amplitude.** Galileo had no theory yet for why; the why would wait for Newton and the calculus, more than a century later (see [[Simple Harmonic Motion]] §"The pendulum — and why 'small angles' matters" for the modern derivation). But the empirical fact was enough.
 
@@ -102,7 +100,7 @@ The fix needed a clock that kept absolute time, on a ship, through storms, tempe
 
 Harrison was forced to disassemble H4 in front of a Board committee. He had to build a fifth chronometer (H5) and submit to a second sea trial. Even then the prize was withheld. Harrison, in his late seventies, broke and bitter, appealed directly to **King George III**. The king tested H5 personally at the royal observatory at Kew, was satisfied, and reportedly told Harrison: *"By God, Harrison, I'll see you righted."* In June 1773 Parliament was forced to award Harrison the **remainder of the prize** (the bulk of the money had been doled out in pieces over the previous fifteen years to keep him working). He was **eighty years old**. He died three years later.
 
-![[the-pendulum-story-harrison-king-comic.png|620]]
+![[the-pendulum-story-harrison-king-comic.webp|620]]
 
 The marine chronometer revolutionised global navigation. Within a generation, every Royal Navy ship carried one; within two, every major cargo vessel. The British Empire — and global maritime trade — was built on Harrison's clock. **The physics underneath was still Huygens's** small-amplitude isochronism, transposed from a pendulum to a balance-wheel-and-hairspring. Galileo's cathedral observation had walked, in 190 years, from a chandelier in Pisa to a saucer-sized device that found ships.
 

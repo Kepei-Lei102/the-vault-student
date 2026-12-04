@@ -1,5 +1,7 @@
 ---
 chinese: 空集 (kōngjí)
+aliases:
+  - 空集
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
@@ -15,7 +17,6 @@ tags:
   - curriculum/Cambridge-0580
   - curriculum/IB-AA
   - curriculum/IB-AI
-  - curriculum/AP
   - syllabus/0580-E1-2
   - curriculum/OxAQA-9260
   - type/definition
@@ -42,6 +43,10 @@ Formally: there is no $x$ such that $x \in \emptyset$.
 The empty set is an empty bag. It's still a bag — it exists as a container — it just has nothing inside. Think of an empty box: the box is real, but if you open it, there's nothing there.
 
 ### 中文锚点 (Chinese Anchor)
+
+空笔袋也是笔袋：你可以拿着它，打开它，说一句"里面没笔"。空集就是这样：一个不含任何元素的集合，记作 $\emptyset$。它不是"什么都没有"，而是一个袋子，只不过恰好什么都没装，所以 $\{\emptyset\}$（一个装着空袋子的袋子）里有一个元素。而且空集只有一个，因为集合只认里面装了什么：两个都没装东西的袋子，装的东西一模一样，作为集合它们就是同一个。符号 $\emptyset$ 来自北欧字母 Ø，不是希腊字母 φ。
+
+#### 术语对照
 
 空集：不含任何元素的集合，记作 $\emptyset$ 或 $\{ \}$。
 
@@ -84,7 +89,7 @@ The empty set has zero elements. See [[Cardinality]].
 
 $$\text{Subsets of } \emptyset = \{ \emptyset \}$$
 
-That's $2^0 = 1$ subset: just the empty set itself. See [[Subset]] and [[Indices]].
+That's $2^0 = 1$ subset: just the empty set itself. See [[Subset]] and [[Laws of Indices|Indices]].
 
 ## Common Misconceptions (Teaching Notes)
 
@@ -145,7 +150,7 @@ Common notation error. Remind students: if the answer is "no elements," write $\
 - **Properties:** [[Cardinality]] — $n(\emptyset) = 0$
 - **Operations:** [[Set Operations]] — $A \cap A' = \emptyset$; $A \cup \emptyset = A$
 - **Visual:** [[Venn Diagram]] — empty intersections
-- **Number parallel:** [[Indices]] — $2^0 = 1$ (number of subsets of $\emptyset$)
+- **Number parallel:** [[Laws of Indices|Indices]] — $2^0 = 1$ (number of subsets of $\emptyset$)
 - **Logic:** Vacuous truth — any statement about "all elements of $\emptyset$" is true
 - **CS bridge:** `set()` in Python creates an empty set (not `{}`, which creates an empty dict!)
 

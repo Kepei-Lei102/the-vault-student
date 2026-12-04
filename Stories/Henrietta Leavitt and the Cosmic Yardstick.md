@@ -3,6 +3,7 @@ chinese: 亨丽埃塔·勒维特与宇宙标尺 (Hēnglì'āitǎ Lèwéitè yǔ 
 aliases:
   - Henrietta Leavitt
   - Henrietta Swan Leavitt
+  - 亨丽埃塔·勒维特与宇宙标尺
 prerequisites: []
 leads_to: []
 teach_together:
@@ -40,7 +41,7 @@ Among the Harvard astronomers' tools was a little piece of photographic glass on
 
 Its nickname was **a fly spanker**. The name suggests pest control on an exceptionally modest budget. Its actual business was photometry: measuring light. [Harvard's account of the measuring tools](https://platestacks.cfa.harvard.edu/henrietta-swan-leavitt/variable-stars); [photograph of a surviving example, Figure 1](https://manifold.umn.edu/read/operational-images/section/875b5991-44ad-426c-8152-e86612dbb2e7)
 
-![[leavitt-fly-spanker-comic.png|850]]
+![[leavitt-fly-spanker-comic.webp|850]]
 
 *An imagined editorial reconstruction, in the manner of an early twentieth-century illustrated magazine. The reference glass is real equipment; the talking fly, room, measuring ribbon and cosmic reveal are inventions. The ribbon represents the later distance ladder, not a direct measurement made with the handheld tool.*
 

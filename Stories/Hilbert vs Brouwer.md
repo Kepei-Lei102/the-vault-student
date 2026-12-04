@@ -1,5 +1,7 @@
 ---
-chinese: "希尔伯特与布劳威尔 (Xī'ěrbótè yǔ Bùláowēi'ěr) — 排中律之战"
+chinese: 希尔伯特与布劳威尔 (Xī'ěrbótè yǔ Bùláowēi'ěr) — 排中律之战
+aliases:
+  - 希尔伯特与布劳威尔 (Xī'ěrbótè yǔ Bùláowēi'ěr) — 排中律之战
 prerequisites:
   - "[[Cantor vs Kronecker]]"
   - "[[Russell's Paradox in the Post]]"
@@ -43,7 +45,9 @@ tags:
 
 ## 中文锚点
 
-这是[[Cantor vs Kronecker|康托尔与克罗内克之争]]的下一代：**大卫·希尔伯特**（David Hilbert，1862–1943）站在康托尔一边，**鲁伊兹·布劳威尔**（L. E. J. Brouwer，1881–1966）站在克罗内克一边，争的还是同一个问题——**什么叫"存在"**。希尔伯特 1888 年的第一个大定理就是一个纯粹的存在性证明：他证明某样东西一定存在，却一个都没造出来，老前辈戈丹说"**这不是数学，这是神学**"。希尔伯特的回答是：一套公理只要**不自相矛盾**，它定义的东西就存在。布劳威尔说：不，数学是心智**一步步建造**出来的，一个东西要存在，你得把它**造出来**；而"任何命题非真即假"这条**排中律**，对有限的东西成立，搬到无穷集合上就是一句没有根据的话——他 1908 年就这么写了。这不是空谈：这张卡跑了一遍那个著名的例子——"存在无理数 $a, b$ 使 $a^b$ 是有理数"，经典证法分两种情况讨论，证完了却**说不出到底是哪一对**；构造证法直接交出 $\sqrt2^{\,\log_2 9} = 3$。布劳威尔自己当年就是在世的最出色的拓扑学家（1911 年证明了维数不变性和不动点定理），随后却放弃了自己用过的那些方法。1921 年希尔伯特最得意的学生外尔倒戈："**布劳威尔——这就是革命！**"希尔伯特回击说那不过是"拿着旧手段重演一次的未遂政变"，并提出**希尔伯特纲领**：把全部数学写成形式符号，再用布劳威尔也认可的**有限方法**证明它永远不会推出矛盾——"**谁也别想把我们赶出康托尔为我们造的乐园**"。争论在 1928 年变成了一桩丑闻：希尔伯特自以为将死，把布劳威尔逐出《数学年刊》编委会；爱因斯坦拒绝签字，称之为"**青蛙和老鼠的战争**"。结局出人意料：1930 年 9 月 8 日希尔伯特在广播里说"**我们必须知道，我们终将知道**"，而就在前一天，同一座城里，24 岁的哥德尔宣布了不完备性定理——希尔伯特纲领按原样**做不成**。可布劳威尔也没赢：数学家至今照用排中律。真正的和解发生在计算机里：一个构造性证明**就是一个程序**（柯里–霍华德对应），今天的 Coq、Lean 证明检查器，内核用的正是布劳威尔的逻辑。
+数学里说一个东西「存在」，到底是什么意思？大卫·希尔伯特（David Hilbert）拍板说：只要一套公理系统不自相矛盾，它所描述的一切就都合法存在——哪怕证明绕了一圈只告诉你「解肯定有」、却一个具体例子都拿不出来（老前辈戈丹曾气得直骂「这不是数学，这是神学」）。年轻的拓扑学奇才布劳威尔（L. E. J. Brouwer）成名之后却掉头抛弃了自己用过的非构造性证明，坚持数学必须像工匠砌砖那样，一步一步、有限步地亲手造出来，「非真即假」的排中律搬到无穷集合上就是空头支票。两派越吵越僵，一直吵到 1928 年，希尔伯特一方索性把布劳威尔踢出了《数学年刊》编委会，连同为编委的爱因斯坦都拒绝奉陪，苦笑说这是「青蛙和老鼠的战争」。戏剧性的终局在 1930 年 9 月上演：就在希尔伯特对着广播念出那句豪迈的「我们必须知道，我们终将知道」前一天，二十四岁的哥德尔在同城宣布了不完备性定理；而半个世纪后，计算机科学意外促成了两派的握手——布劳威尔坚持的那种构造性证明，在今天 Coq 与 Lean 等证明助手里恰好就是一段**可以直接运行的程序**。
+
+---
 
 ## The Story
 
@@ -53,7 +57,7 @@ The story starts with a theorem that annoyed everyone. In 1888 David Hilbert, tw
 
 The reigning expert was **Paul Gordan** of Erlangen, who had spent twenty years computing such bases case by case, in papers that were pages of nothing but algebra, and had proved the binary case in 1868 with a method that ran to hundreds of pages. His verdict on the young man's proof was one sentence: *Das ist nicht Mathematik. Das ist Theologie.* This is not mathematics; this is theology.
 
-![[hilbert-brouwer-theology-comic.png|720]]
+![[hilbert-brouwer-theology-comic.webp|720]]
 
 *Erlangen, 1890. The box that exists but has never been opened. Gordan's remark reached the world through Hilbert's own circle, and Hilbert wore it as a badge: in 1893 he found a second, constructive proof, and Gordan is reported to have conceded that "theology also has its merits".*
 
@@ -105,7 +109,7 @@ The fuse was the International Congress of 1928 in **Bologna** — the first sin
 
 He had no power to do it alone. The *Annalen* had a masthead of principal editors — Hilbert, Blumenthal, Carathéodory, **Einstein** — and a wider board on which Brouwer sat. Carathéodory went to Brouwer's house in Blaricum to persuade him to resign quietly; Brouwer refused, and answered Blumenthal's circular with a furious letter to every member of the board. Einstein was asked to sign. He would not. It was, he wrote in November, a *Frosch-Mäusekrieg* — the Battle of the Frogs and the Mice, the mock-Homeric epic in which two armies of small animals fight to the death over nothing — and he begged to be left out of it; in the same weeks, van Dalen reports, he told Hilbert that Brouwer struck him as an involuntary witness for Lombroso's theory on the kinship of genius and madness.
 
-![[hilbert-brouwer-frogs-mice-comic.png|720]]
+![[hilbert-brouwer-frogs-mice-comic.webp|720]]
 
 *November 1928, as Einstein saw it. The frog with the Panama hat and the moustache is Hilbert; the barefoot mouse with the finger raised is Brouwer; the journal is in the water. The man with his back to it all is not neutral out of cowardice — he simply thought the whole thing beneath the people fighting it.*
 
@@ -119,7 +123,7 @@ Hilbert retired in 1930, and his home city of Königsberg gave him honorary citi
 
 The day before, in the same city, a smaller conference had been held on the foundations of the exact sciences — Carnap spoke for logicism, Heyting for intuitionism, von Neumann for Hilbert's formalism — and in the closing discussion on 7 September a thin young Viennese logician named **Kurt Gödel** remarked, almost in passing, that one could give examples of true arithmetical statements that are not provable in the formal system of *Principia Mathematica*. Only von Neumann understood what he had heard; he cornered Gödel afterwards, and within weeks had drawn the second consequence himself. Hilbert was not in the room. The two men never met that week.
 
-![[hilbert-brouwer-konigsberg-comic.png|720]]
+![[hilbert-brouwer-konigsberg-comic.webp|720]]
 
 *The old man at the microphone announcing there is nothing we shall not know; the young man at the café table, the day before, with the sentence that says otherwise. Hilbert's rays pass over Gödel's head. They did in life, too: the conferences were in different buildings.*
 

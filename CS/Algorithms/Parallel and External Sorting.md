@@ -1,12 +1,13 @@
 ---
 chinese: 并行排序与外部排序 (bìngxíng páixù yǔ wàibù páixù)
+aliases:
+  - 并行排序与外部排序
 prerequisites:
   - "[[Sorting]]"
   - "[[Recursion]]"
   - "[[Big-O Notation]]"
 leads_to:
   - "[[Concurrency]]"
-  - "[[Stories/Dual-Core Craft]]"
   - "[[Dual-Core Craft]]"
   - "[[The True IO Bound]]"
 teach_together:
@@ -44,6 +45,12 @@ Both problems have the same hero, and it is not the single-core champion quickso
 
 一大摞收据要按编号排好，可以请几个人各排一摞，最后再把几摞排好的收据合起来；要是桌子太小摆不下，就一次只摆一摞，排好一摞收起来，最后再一批批合并。一个办法是请更多帮手，另一个办法是绕开桌面大小的限制，但不管用哪种，最后都得想好怎么合。分堆、搬来搬去、等别人干完，这些都要花时间，所以收据只有十几张的时候，叫来一群人反而可能更慢。
 
+---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge 9618 (§15.1 MIMD/parallel processing) & AP CSP (Topic 4.3):** focus on **the crossover** (coordination overhead vs problem size), **Amdahl's law** (serial bottleneck ceiling), and **work vs wall-clock time**; implementing multiprocessing or heap-based external merge sort in code is enrichment.
+> - **Cambridge 0478 / IB CS / AP CSA:** sequential sorting only on exams ([[Sorting]]); read **External sorting** and **$k$-way merge** as the real-world systems bridge behind [[Heaps and Priority Queues]] and database `ORDER BY`.
+
 ## Why merge sort is the one that scales
 
 Recall from [[Sorting]] that merge sort **splits** the list in half, **recursively sorts each half**, then **merges** the two sorted halves. The split makes no decisions about *values* — it just cuts the array in two. So the two halves share nothing; sorting the left half cannot affect the right. That is exactly the property you need to hand the halves to different workers:
@@ -56,43 +63,43 @@ This is the **fork–join** pattern, and merge sort's recursion tree (see [[Recu
 
 ## Parallelism is not free — the crossover
 
-Here is the result that surprises everyone the first time. The plot below is **real data**: the *same* merge sort, run sequentially (one core) and in parallel (ten cores), across dataset sizes from 100 to 10 million. (Generate it yourself with [`parallel-sort-benchmark.py`](parallel-sort-benchmark.py).)
+Here is the result that surprises everyone the first time. The plot below is **measured data** from [`parallel-sort-benchmark.py`](parallel-sort-benchmark.py) on a 10-core Apple Silicon Mac running CPython 3.11 (`multiprocessing` with `spawn`): the *same* pure-Python merge sort run sequentially (one process) and in parallel (ten worker processes), across dataset sizes from $100$ to $10\text{ million}$.
 
 ![[parallel-sort-crossover.svg|680]]
 
-Read the two curves. The sequential line is almost straight on log–log axes — that is the familiar $n\log n$ cost growing steadily. The parallel line is the strange one: it is **flat** at about $0.07\,\text{s}$ for every small input. Sorting 100 numbers takes the parallel version the *same* time as sorting 10,000 — because at those sizes it is not really sorting. It is paying a **fixed overhead**: starting up ten worker processes, splitting the array, copying each chunk across to a worker, and merging the results back. That setup costs ~0.07 s whether the job is tiny or not.
+Read the two curves. The sequential line is almost straight on log–log axes — that is the familiar $n\log n$ cost growing steadily. The parallel line is **flat** at about $0.07\,\text{s}$ across every small input: sorting $100$ numbers takes this multiprocessing driver nearly the *same* time as sorting $10{,}000$, because at those sizes it is paying a **fixed coordination overhead** — spawning ten fresh Python interpreter processes, slicing the list, pickling and copying each chunk across inter-process pipes, and merging the results back.
 
-So for small data the overhead is the whole story and parallel **loses badly** — at $N=100$ it was about **880× slower** than just sorting on one core. The two lines cross near $N \approx 60{,}000$: below that, parallel is a waste; above it, the sorting work finally outgrows the fixed overhead and parallel pulls ahead, reaching about **5× faster** at 10 million.
+So for small data the setup dwarfs the sort: at $N=100$ this process-pool run was about **880× slower** than one core, and the two curves cross near $N \approx 60{,}000$, reaching **5.08× faster** at $10\text{ million}$.
 
-The animation makes the symmetry vivid — the *same ten cores*, 5× slower on a small job and 5× faster on a big one:
+The animation makes the symmetry vivid — the *same ten workers*, 5× slower on a small job and 5× faster on a big one:
 
 ![[parallel-sort-race.mp4]]
 
-This is why a task-management app should **never** parallelize its little sorts (a few dozen to-do items): you would pay 70 milliseconds of overhead to save microseconds. Parallelism is a tool for **big** data, and "big" here means *tens of thousands of elements at least*, measured — not assumed.
+**Separate the universal principle from the implementation numbers.** Every parallel system has *some* crossover $N_0$ below which coordination costs more than the saved work, so a UI sorting a few dozen to-do items should never spin up workers. Where $N_0$ sits, however, depends heavily on the runtime: CPython `multiprocessing` (`spawn` + pickle copying) pays $\sim 70\,\text{ms}$, pushing $N_0$ to $\sim 6 \times 10^4$, whereas a persistent shared-memory thread pool in C++, Rust, or Java (OpenMP, Rayon, `ForkJoinPool`) forks tasks in microseconds without copying the array, moving the crossover down by orders of magnitude (often $N_0 \sim 10^3$–$10^4$). Always **measure** the crossover on your actual stack rather than memorising one threshold.
 
 ## Amdahl's law — why ten cores don't give ten times
 
-If ten cores cooperate perfectly, the work should finish in one-tenth the time: a **10× speed-up**. The benchmark got **5×**. Where did the other half go?
+If ten cores cooperate perfectly, the work should finish in one-tenth the time: a **10× speed-up**. At $N = 10^7$ our benchmark reached **5.08×**. Where did the other half go?
 
 ![[parallel-sort-speedup.svg|680]]
 
-The answer is **Amdahl's law**, the single most important idea in parallel computing. Almost no task is *entirely* parallelizable: some fraction must run on one worker. In our sort, the final **merge of the ten sorted chunks happens in one process** — it cannot be split, because merging *is* the act of combining everyone's work. That serial tail sets a ceiling.
+The answer is **Amdahl's law**, the central ceiling of fixed-size parallel computing. Whenever some fraction $(1-p)$ of a program's execution remains **serial** — running on one worker while the other $c - 1$ wait — that serial step sets a hard upper bound on speed-up. In our simple benchmark driver (`list(heapq.merge(*sorted_chunks))`), both inter-process data copying and the **final 10-way merge run sequentially in the parent process** (a design choice of this naive driver — Beyond Syllabus below shows how a *parallel merge* splits the merge step too!).
 
-Write $p$ for the fraction of the work that can run in parallel and $(1-p)$ for the stubbornly serial part. With $c$ cores, the parallel part finishes in $p/c$ of its old time while the serial part is unchanged, so the speed-up is
+Write $p$ for the parallelisable fraction of runtime and $(1-p)$ for the serial fraction. With $c$ cores, the parallel part shrinks to $p/c$ while the serial part stays $(1-p)$, giving
 
 $$\boxed{\;S(c) = \dfrac{1}{(1-p) + \dfrac{p}{c}}\;}$$
 
-Back-solve from the measurement: $S = 5.08$ at $c = 10$ gives $p \approx 0.89$. So about **89% of the work parallelized and ~11% was stuck in the serial merge** — and that 11% is brutal. Take the cores to infinity ($c \to \infty$) and the formula collapses to
+Fitting the $N = 10^7$ measurement ($S = 5.08$ at $c = 10$) gives an effective $p \approx 0.89$: about **89% of runtime parallelised and ~11% remained serial** (merge + IPC). Send the core count to infinity ($c \to \infty$) and the formula hits a wall:
 
 $$S_{\max} = \frac{1}{1-p} \approx \frac{1}{0.11} \approx 9\times.$$
 
-A thousand cores would *still* only sort this about 9× faster than one. The serial fraction, not the core count, is the wall you hit. The whole craft of high-performance parallel code is **shrinking $1-p$** — here, by using a smarter *parallel* merge instead of a single-process one.
+With that sequential merge left untouched, even a thousand cores could never pass ~9×. The whole craft of high-performance parallel sorting is **shrinking $1-p$** — eliminating copies via shared memory and parallelising the merge itself.
 
-## The invariant: parallelism changes *time*, never *work*
+## Work versus wall-clock time — the information lower bound
 
-When a problem gets confusing, a [[Forward Reading and Problem Discovery|hunter asks what does not change]]. Add nine more cores to the sort and one thing stays exactly fixed: the **number of comparisons**. The benchmark counted them — about **18.7 million** comparisons to sort a million elements — and that figure is identical whether the work runs on one core or ten. Parallelism does not *delete* any work; it **redistributes the same work across time**, doing several comparisons at the same instant instead of one after another.
+When a problem gets confusing, [[Forward Reading and Problem Discovery|ask what cannot shrink]]. By the decision-tree lower bound of [[Sorting]] and [[Information Theory]], *any* comparison sort — on one core or a thousand — must perform $\Omega(n\log n)$ comparisons in the worst and average case. Adding cores **never reduces total comparisons below the optimal sequential work**; at best, a **work-efficient** parallel sort performs $\Theta(n\log n)$ total operations overlapped across cores.
 
-That reframes both kinds of sorting. Speed-up is never "fewer operations" — it is "the same operations, overlapped." And it explains the overhead penalty cleanly: overlapping work has a coordination cost (spawn, split, ship, merge), and if the work you saved by overlapping is smaller than that cost, you come out behind. The comparison count is the invariant; the wall-clock time is the variable you are trading for.
+In our fork–join merge sort, sequential merge sort on $N = 10^6$ random floats performed **$18.67\text{ million}$** comparisons; splitting into $10$ chunks and finishing with a $10$-way heap merge keeps total work in the exact same $\Theta(n\log n)$ regime (differing only slightly in how the top $\log_2 10$ levels compare elements inside the $10$-way min-heap versus binary merges). Some parallel algorithms even perform *more* total work than the sequential champion (for instance, bitonic sort below does $\Theta(n\log^2 n)$ comparisons) in exchange for shorter critical-path span or branch-free hardware execution. Parallelism buys **wall-clock time** by overlapping operations — never by escaping the work lower bound, and always at the price of coordination overhead.
 
 ## External sorting — when the data won't fit in memory
 
@@ -140,13 +147,13 @@ The animation traces the merge step by step: the heap's **root** is always the s
 Push further: the data is so big it does not fit on **one machine's disks**. Now you spread it across a cluster, and sorting becomes a *distributed* problem. The famous **MapReduce** model (and its descendants like Spark) has a hidden sort at its heart — the **shuffle** phase, which groups every key together, is a giant distributed sort across the network. The benchmark **TeraSort** measures exactly this: how fast a cluster can sort a terabyte (the record is seconds). The shape is *still* the same idea — partition the data across machines, sort each partition locally, merge — just with the network as the new bottleneck the way disk was for external sort and the merge was for parallel sort.
 
 > [!info] Credit
-> The thread running through this card — that parallel and external merge sort are the real reason industry leans on merge at scale — comes from **Modric Wang**, who first pushed the point in the [[Sorting]] card. Thanks, Modric.
+> The thread running through this page — that parallel and external merge sort are a primary reason industry leans on merge at scale — comes from **Modric Wang**, who first pushed the point in [[Sorting]]. Thanks, Modric.
 
 ## The benchmark, in numbers
 
-The data behind the plots (mean of repeated runs, 10 cores, pure-Python merge sort sequential vs across-process parallel). Comparisons are the *work*; seconds are the *time*.
+Data from `parallel-sort-benchmark.py` (mean of repeated runs, 10-core Apple Silicon Mac, CPython 3.11 `spawn` pool; sequential merge-sort comparison count shown in the right column):
 
-| N | sequential | parallel (10 cores) | speed-up | comparisons (either way) |
+| N | sequential | parallel (10 cores) | speed-up | sequential comparisons |
 |---:|---:|---:|---:|---:|
 | 100 | 0.00008 s | 0.071 s | 0.001× (880× slower) | 540 |
 | 10,000 | 0.014 s | 0.069 s | 0.20× (5× slower) | 120,000 |
@@ -154,24 +161,36 @@ The data behind the plots (mean of repeated runs, 10 cores, pure-Python merge so
 | 1,000,000 | 2.03 s | 0.47 s | 4.30× | 18,700,000 |
 | 10,000,000 | 24.9 s | 4.90 s | 5.08× | — |
 
-The flat parallel floor (small $N$), the crossover near 60,000, and the Amdahl ceiling at ~5× are all visible in one table.
+The ~70 ms `spawn`+IPC floor at small $N$, the crossover near $60{,}000$ for this Python driver, and the Amdahl ceiling from its sequential final merge are all visible in one table.
 
 ## Common Misconceptions
 
 ### 1. "More cores means proportionally more speed"
-Amdahl's law forbids it. The serial fraction caps the speed-up no matter how many cores you add; here 10 cores bought 5×, and infinite cores would buy only ~9×. Doubling cores past a point buys almost nothing.
+Amdahl's law forbids it whenever a serial bottleneck remains. If $(1-p) \approx 11\%$ of runtime stays serial, 10 cores buy ~5× and infinitely many cores cap out at ~9× — until you redesign the algorithm to shrink the serial part (e.g. parallelising the merge).
 
 ### 2. "Parallel is always faster — it's more power"
-Only above the crossover. Below it (small data) the fixed cost of spawning workers and shipping data dwarfs the work saved, and parallel is dramatically *slower* — 880× slower at $N=100$ in the benchmark. Parallelism is for big data, and you should **measure** the crossover, not guess it.
+Only above the runtime's crossover $N_0$. Below it, spawning/synchronising workers and moving data costs more than the overlapped work saves ($880\times$ slower at $N=100$ in CPython `multiprocessing`). Measure the crossover on your target language and hardware rather than guessing it.
 
-### 3. "Parallelism reduces the amount of work"
-No — it reduces *time*, not *work*. The same 18.7 million comparisons happen to sort a million elements whether on 1 core or 10; they are merely done at the same time instead of in sequence. Work is the invariant; time is what you trade.
+### 3. "Parallelism reduces total algorithmic work"
+Parallelism never beats the sequential $\Omega(n\log n)$ comparison lower bound: a work-efficient parallel sort still performs $\Theta(n\log n)$ total comparisons (and some data-parallel sorts like bitonic sort perform *more* work, $\Theta(n\log^2 n)$, to reduce span). Parallelism reduces **wall-clock time** by overlapping independent operations across cores.
 
-### 4. "I'll just use threads in Python to parallelize my sort"
-Python's **GIL** (Global Interpreter Lock) stops threads from running Python bytecode truly simultaneously, so threads give *no* speed-up for CPU-bound work like sorting. You must use **multiprocessing** (separate processes) — which is *why* the overhead is so high: each process is a fresh interpreter, and data must be **pickled** and copied across the process boundary. That copying cost is much of the flat floor in the plot.
+### 4. "Standard Python `threading` will parallelize my pure-Python sort"
+In **standard GIL-enabled CPython**, the **Global Interpreter Lock (GIL)** allows only one thread to execute Python bytecode at a time, so `threading` gives no multi-core speed-up on pure-Python CPU-bound code. To use multiple cores from Python you either call native C/Rust code that releases the GIL (such as `numpy`), use Python 3.13+'s optional free-threaded (`--disable-gil`) runtime, or use **`multiprocessing`** — whose separate processes and pickle copying explain the ~70 ms startup floor above.
 
 ### 5. "External sorting is just running a normal sort on a file"
-The point of external sorting is not the comparisons — it is **minimising disk passes**, because disk is thousands of times slower than RAM. An algorithm with more comparisons but fewer passes over the data wins. It is an I/O-cost problem wearing a sorting costume.
+The point of external sorting is not the comparisons — it is **minimising sequential disk passes**, because random disk/SSD page faults are orders of magnitude slower than streaming sequential runs through RAM buffers.
+
+## Check your understanding
+
+> [!success]- 1. A parallel program has $p = 0.80$ ($80\%$ parallelisable, $20\%$ strictly serial). Using Amdahl's law, find the speed-up on $c = 4$ cores and the maximum possible speed-up as $c \to \infty$.
+> - At $c = 4$: $S(4) = \dfrac{1}{(1 - 0.80) + 0.80/4} = \dfrac{1}{0.20 + 0.20} = \mathbf{2.5\times}$.
+> - As $c \to \infty$: $S_{\max} = \dfrac{1}{1 - 0.80} = \mathbf{5\times}$ — even a thousand cores can never exceed a $5\times$ speed-up unless the $20\%$ serial bottleneck is reduced.
+
+> [!success]- 2. You need to sort a $200\text{ GB}$ log file on a server with $8\text{ GB}$ of available RAM. Outline how external merge sort solves this and why a min-heap of size $k$ is used in Phase 2.
+> **Phase 1 (run generation):** read $8\text{ GB}$ chunks into RAM, sort each chunk in memory, and write $k \approx 25$ sorted run files back to disk. **Phase 2 ($k$-way merge):** open buffered readers on all $25$ runs simultaneously and push each run's front item into a $25$-element **min-heap**; repeatedly pop the global minimum to an output buffer and push the next item from that same run ($O(\log k)$ per item), sorting the entire $200\text{ GB}$ in just two full sequential read/write passes while using well under $8\text{ GB}$ of RAM.
+
+> [!success]- 3. Why did our 10-core Python `multiprocessing` sort run slower than 1 core for $N = 1000$, and why would a C++ shared-memory thread pool have a much lower crossover $N$?
+> Spawning 10 separate Python processes plus pickling/copying lists across process boundaries costs ~70 ms of fixed IPC/startup overhead, whereas sorting 1,000 items on 1 core takes ~1 ms. A C++ thread pool reuses already-running threads in shared memory (zero process creation, zero array copying), cutting coordination overhead from tens of milliseconds to microseconds.
 
 ## Exam Notes
 
@@ -218,19 +237,19 @@ Amdahl asks "fixed problem, more cores — how much faster?" and gives a gloomy 
 ### Work, span, and why the serial merge hurts
 Theorists measure a parallel algorithm by two numbers: **work** $W$ (total operations $= \Theta(n\log n)$, the same as the sequential cost) and **span** $T_\infty$ (the longest chain of dependent steps — the time on *infinitely many* cores). The best possible speed-up is the **parallelism** $W / T_\infty$. Merge sort with a *sequential* merge has span $\Theta(n)$ (the final merge alone touches all $n$ elements one after another), so its parallelism is only $\Theta(\log n)$ — which is why our single-process merge capped the gain. Replace it with a **parallel merge** (split both halves at the median and merge the quarters concurrently) and the span drops to $\Theta(\log^2 n)$, unlocking far more cores. Shrinking the span is shrinking Amdahl's $1-p$.
 
-### Bitonic sort and the GPU
-GPUs have thousands of tiny cores but hate branches and irregular memory access — so they don't run merge sort well. They use **sorting networks** like **bitonic sort**: a *fixed* pattern of compare-and-swap operations, identical regardless of the data, that a GPU can execute in lockstep. It does more comparisons than merge sort ($\Theta(n\log^2 n)$) but its perfectly regular, data-independent structure maps beautifully onto data-parallel hardware — a reminder that the "best" algorithm depends on the machine, not just the Big-O.
+### GPU sorting — networks, merge-path, and radix
+GPUs have thousands of SIMD lanes grouped into lockstep warps that penalise data-dependent branches and scattered memory reads — so a naive two-pointer merge sort stalls badly. Real GPU sorting libraries (such as NVIDIA CUB / Thrust) match the algorithm to the key type and scale: inside registers and shared-memory tiles they use branch-free **sorting networks** like **bitonic** or **odd-even merge sort** (fixed compare-and-swap patterns, $\Theta(n\log^2 n)$ comparisons across a full network), for general comparison sorts they partition merges evenly across threads via **merge-path** binary searches in $\Theta(n\log n)$ work, and for fixed-width integers or floats they default to **parallel radix sort** ($\Theta(n)$ work in a handful of digit-bucketing passes, avoiding key comparisons altogether). The "best" sort is a joint property of algorithm and hardware.
 
 ## Python / Notation Reference
 
 | Symbol / term | Meaning |
 |---|---|
 | fork–join | split work to many workers (fork), recombine results (join) |
-| $p$ | fraction of the work that can run in parallel |
+| $p$ | fraction of runtime that can run in parallel |
 | $S(c) = \dfrac{1}{(1-p)+p/c}$ | Amdahl's law — speed-up on $c$ cores |
 | $S_{\max} = \dfrac{1}{1-p}$ | the ceiling as $c \to \infty$ |
 | run | a sorted chunk written to disk in external sort |
 | $k$-way merge | merge $k$ sorted streams at once via a heap ($\log k$ per element) |
-| work $W$ | total operations $=\Theta(n\log n)$ — the invariant |
+| work $W$ | total operations ($\ge \Omega(n\log n)$ for comparison sorts) |
 | span $T_\infty$ | longest dependent chain — time on infinite cores |
-| GIL | Python's Global Interpreter Lock — why CPU-bound threads don't parallelize |
+| GIL | CPython's Global Interpreter Lock (default builds) — serialises pure-Python bytecode across threads |

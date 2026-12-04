@@ -1,5 +1,7 @@
 ---
 chinese: 二项级数 (èrxiàng jíshù)
+aliases:
+  - 二项级数
 prerequisites:
   - "[[Binomial Theorem]]"
   - "[[Partial Fractions]]"
@@ -18,7 +20,6 @@ tags:
   - level/A-Level
   - level/pre-IB
   - level/pre-AP
-  - curriculum/A-Level
   - curriculum/Edexcel-IAL
   - curriculum/OxAQA-9660
   - curriculum/IB-AA
@@ -32,6 +33,8 @@ tags:
   - misconception/integer-vs-noninteger-treatment
   - misconception/inside-coefficient-sign-error
   - misconception/early-truncation
+  - curriculum/Cambridge-9709
+  - type/deep
 ---
 
 # Binomial Series 二项级数

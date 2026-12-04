@@ -2,6 +2,7 @@
 chinese: 格蕾丝·霍珀与一纳秒 (Géléisī Huòpò yǔ yī nàmiǎo)
 aliases:
   - Grace Hopper
+  - 格蕾丝·霍珀与一纳秒
 prerequisites: []
 leads_to: []
 teach_together:
@@ -42,7 +43,7 @@ In her recorded 1982 NSA lecture, Hopper recounts asking the engineers: **“Ple
 
 The joke is good. The teaching is better.
 
-![[hopper-nanosecond-comic.png|850]]
+![[hopper-nanosecond-comic.webp|850]]
 
 *An imagined editorial reconstruction of Hopper's teaching demonstration, not a photograph of a particular lecture. The wire stands for light-travel distance in vacuum. The mountain of wire exaggerates the inconvenience, not the ratio: a microsecond really is 1,000 nanoseconds.*
 

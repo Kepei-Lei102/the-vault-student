@@ -1,5 +1,7 @@
 ---
 chinese: 正态的命名 (zhèngtài de mìngmíng)
+aliases:
+  - 正态的命名
 prerequisites:
   - "[[Normal Distribution]]"
 leads_to: []
@@ -31,9 +33,9 @@ tags:
 
 ## 中文锚点
 
-**正态分布**（zhèngtài fēnbù，normal distribution）的"正态"二字，和英文 "normal" 一样，**偷偷夹带了一个价值判断**——"正"是"正常、正确、正规"，言下之意偏离它的就"不正常"（abnormal）。这正是这张卡片要讲的故事：钟形曲线本身没有褒贬，但人类给它起名字、用它衡量人的时候，把"平均"和"正常""理想"划上了等号。
+一条原本只用来描述「许多独立的小随机误差叠加起来」的钟形曲线，为什么英文叫 **normal**、中文叫**正态分布**——等于往一个纯概率的概念里悄悄塞进「正常、标准」的道德判决，让落在分布两端的人听起来就「不正常」？回到十九世纪，两个人对着同一条曲线，生出了截然相反的执念：比利时天文学家凯特勒拿量星辰误差的办法去量士兵胸围，宣布曲线正中间的「平均人」才是造物主瞄准的完美之作，偏离均值全是没瞄准的误差；达尔文的表弟高尔顿看了一眼同一条曲线，却嫌弃正中间只是平庸大众，一门心思崇拜最右端那撮极少数的「天才尾巴」——相关性、回归线这些今天最常用的统计利器，正是高尔顿在推进他亲手造词的「优生学」（eugenics）的过程中一并发明出来的。曲线本身没有善恶，但人类给它起的名字里，至今还烙着那段越界丈量人的痕迹。
 
-核心戏剧：**同一条曲线，两种相反的读法。** 比利时人 Quetelet 把"平均人"（l'homme moyen，平均人）当作大自然的**理想**，偏离都是"误差"；而 Galton 把平均当作**平庸**，真正有意思的是分布的尾巴（天才、异禀）——这一念之转，直接通向了**优生学**（eugenics，优生学，Galton 1883 年造的词）。统计学最有用的工具（相关、回归）就是在这个项目里被发明出来的。这张卡片如实记录这段纠缠——既不洗白，也不假装数学本身有罪。
+---
 
 ## Act I — The curve before it had a name (1733–1809)
 
@@ -59,7 +61,7 @@ Then **Francis Galton** — polymath, geographer, Darwin's half-cousin — read 
 
 Galton was obsessed with the *exceptional*: genius, talent, "hereditary ability" (*Hereditary Genius*, 1869). When he looked at the same bell curve, he did not see an ideal at the centre. He saw **mediocrity** at the centre, and everything interesting out in the tails. Where Quetelet venerated the average man, Galton rather pitied him.
 
-![[naming-of-normal-two-readings-comic.png|620]]
+![[naming-of-normal-two-readings-comic.webp|620]]
 
 In pursuing how exceptional traits pass down generations, Galton discovered something genuinely deep. Measuring sweet-pea seeds (1875) and then the heights of parents and their grown children (*Regression towards Mediocrity in Hereditary Stature*, 1886), he found that **tall parents tend to have tall children — but closer to the average than the parents were**, and short parents likewise have short-but-closer-to-average children. He named the effect **regression** (originally "regression towards mediocrity"); it is the ancestor of the whole field of *regression analysis*, and of **correlation**, which he also invented.
 
@@ -76,7 +78,7 @@ The curve still had no settled name. Around 1875 three people reached for the sa
 
 Late in life Pearson saw the trap he had helped spring. He wrote that the name had the unfortunate effect of making people believe "*that all other distributions of frequency are in one sense or another 'abnormal.'*" He was right. The word smuggles a verdict. To call this one curve **normal** is to quietly imply that everything that isn't bell-shaped — and everyone who isn't near the average — is *abnormal*. A neutral name ("Gaussian") was available. The field chose the loaded one, and we have lived inside its connotations ever since. (Chinese inherited the same freight: **正态** literally means "the proper/upright state.")
 
-![[naming-of-normal-pearsons-regret-comic.png|560]]
+![[naming-of-normal-pearsons-regret-comic.webp|560]]
 
 ## Act V — The eugenics shadow (honest edges)
 

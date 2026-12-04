@@ -1,5 +1,7 @@
 ---
 chinese: 比热容与潜热 (bǐrèróng yǔ qiánrè)
+aliases:
+  - 比热容与潜热
 prerequisites:
   - "[[Internal Energy]]"
   - "[[Kinetic Theory and the Ideal Gas]]"
@@ -15,7 +17,6 @@ tags:
   - level/IGCSE-extension
   - curriculum/Cambridge-9702
   - curriculum/Cambridge-0625
-  - curriculum/A-Level
   - curriculum/IB-Physics
   - curriculum/AP-Physics-2
   - syllabus/9702-14-1
@@ -30,6 +31,7 @@ tags:
   - misconception/latent-heat-raises-temperature
   - misconception/specific-heat-is-extensive
   - misconception/all-substances-heat-equally
+  - type/deep
 ---
 
 # Specific Heat Capacity 比热容
@@ -256,17 +258,25 @@ Specific heat capacities vary by more than an order of magnitude — water $4200
 
 ## Exam Notes
 
-### Cambridge 9702 (A-Level Physics) — §14.3
-The core home. Define and use **specific heat capacity** ($Q = mc\Delta T$) and **specific latent heat** of fusion and vaporisation ($Q = mL$); explain, in molecular terms, why melting and boiling occur at constant temperature (energy raises molecular PE, not KE). The **electrical method** for measuring $c$ (a heater of known power $P$ for time $t$ delivers $Q = Pt = mc\Delta T$) and the **method of mixtures** are standard practical questions; the heat lost to surroundings is the expected source of systematic error. The gas $C_V$/$C_p$ split is **not** required at 9702 (it belongs to §16 thermodynamics and beyond) but the molecular reasoning here sets it up.
+### Cambridge 9702 (A Level Physics), §14.1 and §14.3
 
-### Cambridge 0625 (IGCSE Physics) — §2.2.2 and §2.2.3
-**§2.2.2.** Core: a rise in temperature increases internal energy. Supplement: the rise described as an increase in the **average kinetic energy of all the particles**; the definition "energy required per unit mass per unit temperature increase"; recall and use $c = \Delta E/(m\,\Delta\theta)$; **describe experiments** for a solid and a liquid. The experiment question recurs almost yearly and is marked on four things: a workable method, how the energy is found ($Pt$ or $IVt$), the measurements (mass, time, initial and final temperature), and the final equation. **§2.2.3.** Core: melting and boiling as energy input with no temperature change; 0 °C and 100 °C for water at standard atmospheric pressure; condensation and solidification in terms of particles; evaporation as the escape of more-energetic particles **from the surface**; evaporation cools. Supplement: the differences between boiling and evaporation; the effects of temperature, surface area and air movement; the cooling of an object in contact with an evaporating liquid. The syllabus does **not** name specific latent heat or $Q = mL$; that treatment is enrichment at this level. §2.2.1 is taught in [[Thermal Expansion]] and §2.3 in [[Heat Transfer]].
+§14.1: "understand that (thermal) energy is transferred from a region of higher temperature to a region of lower temperature" and "that regions of equal temperature are in thermal equilibrium". §14.3: "define and use specific heat capacity"; "define and use specific latent heat and distinguish between specific latent heat of fusion and specific latent heat of vaporisation". The molecular reason for a constant temperature during melting and boiling (energy raises potential energy, not kinetic) is Topic 16's internal-energy statement applied here.
 
-### IB Physics — Theme B (B.1.2)
-**Thermal energy transfer** between bodies to a common temperature; **phase change at constant $T$**; **specific heat capacity** $c$ and **specific latent heat** $L$ (fusion and vaporisation), with $Q = mc\Delta T$ and $Q = mL$. HL builds the molecular picture (the constant-$T$ plateau as molecular PE) on the [[Internal Energy]] foundation. (Conduction, convection and radiation are B.1.3 — see [[Temperature and Thermometry]] for equilibrium; transfer mechanisms are distinct.)
+### Cambridge 0625 (IGCSE Physics), §2.2.2 and §2.2.3
 
-### AP Physics 2 — Unit 9 (§9.5, specific-heat half)
-$Q = mc\Delta T$ and latent heat; the heating curve; calorimetry by energy conservation. AP often writes molar heat capacities for gases ($C_V = \tfrac{3}{2}R$ monatomic, $\tfrac{5}{2}R$ diatomic) and expects the constant-volume-vs-constant-pressure distinction. (The **thermal-conductivity** half of §9.5 — conduction, $H = kA\,\Delta T/L$ — is a separate strand, see [[Heat Transfer]].)
+§2.2.2 Core: "Know that a rise in the temperature of an object increases its internal energy". Supplement: "Describe an increase in temperature of an object in terms of an increase in the average kinetic energies of all of the particles in the object"; "Define specific heat capacity as the energy required per unit mass per unit temperature increase; recall and use the equation $c = \dfrac{\Delta E}{m\Delta\theta}$"; "Describe experiments to measure the specific heat capacity of a solid and a liquid". §2.2.3 Core: melting and boiling "in terms of energy input without a change in temperature"; the melting and boiling temperatures of water at standard atmospheric pressure; condensation and solidification in terms of particles; evaporation "in terms of the escape of more-energetic particles from the surface of a liquid" and that it cools the liquid. Supplement: the differences between boiling and evaporation; how temperature, surface area and air movement affect evaporation; the cooling of an object in contact with an evaporating liquid. Specific latent heat is not on 0625.
+
+### IB Physics, B.1 Thermal energy transfers (SL and HL)
+
+"That a phase change represents a change in particle behaviour arising from a change in energy at constant temperature"; "quantitative analysis of thermal energy transfers $Q$ with the use of specific heat capacity $c$ and specific latent heat of fusion and vaporization of substances $L$ as given by $Q = mc\Delta T$ and $Q = mL$"; conduction, convection and radiation are in the same 6-hour list. The internal-energy statement heads B.1 for both levels.
+
+### AP Physics 2, Unit 9 Thermodynamics
+
+$Q = mc\Delta T$, latent heat, the heating curve and calorimetry by energy conservation sit in Unit 9's heat and energy transfer topics; the molar heat capacities of gases and the constant-volume against constant-pressure distinction are examined with the first law. The topic number within Unit 9 was not verified in this sweep.
+
+### Where this is *not* examined, and what is unverified
+
+Cambridge 9709, AP Physics 1 and AP Physics C have no thermal physics. The earlier partial pass (2026-09-17) fixed the 0625 numbering; this pass adds the quoted rows and the latent-heat exclusion at IGCSE.
 
 ## Why Specific Heat Matters — College and Beyond
 

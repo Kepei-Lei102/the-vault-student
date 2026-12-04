@@ -3,6 +3,7 @@ chinese: 伊本·海赛姆与看见的疑问 (Yīběn Hǎisàimǔ yǔ kànjiàn 
 aliases:
   - Ibn al-Haytham
   - Alhazen
+  - 伊本·海赛姆与看见的疑问
 prerequisites: []
 leads_to: []
 teach_together:
@@ -45,7 +46,7 @@ But a theory must explain the dark room as well as the bright one.
 
 Around a thousand years ago, Ibn al-Haytham made the relationship between light and sight the subject of an extraordinary investigation. His seven-book *Optics*, written in Arabic, brought geometrical reasoning into sustained contact with the physical eye. Its reach extended far beyond his own language and lifetime. [The modern edition's introduction](https://uolpress.co.uk/book/the-optics-of-ibn-al-haytham-books-iv-v/)
 
-![[ibn-al-haytham-lamps-comic.png|900]]
+![[ibn-al-haytham-lamps-comic.webp|900]]
 
 *An imagined comic in a medieval manuscript-inspired style. The assistant, conversation, likenesses and room are inventions; the lamp-and-aperture investigation is documented. The painted light is illustrative: use the ray diagram below for the geometry. “Consult another book” is the assistant's invented joke, not the scholar's attitude to books.*
 

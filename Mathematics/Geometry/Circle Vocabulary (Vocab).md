@@ -1,5 +1,7 @@
 ---
 chinese: 圆的术语 (yuán de shùyǔ)
+aliases:
+  - 圆的术语
 prerequisites:
   - "[[Angle Properties (Vocab)]]"
 leads_to:
@@ -30,6 +32,10 @@ tags:
 A **circle** (圆 yuán) is the set of all points at a fixed distance from a centre point. Every term below names a specific part of the circle or a line related to it. You need these words to state and prove Circle Theorems.
 
 ### 中文锚点
+
+切一张披萨，圆的所有词汇你就都用上了。从圆心切到饼边的一刀是半径；穿过圆心、横着切过去的一刀是直径；横着切过去却没经过圆心的一刀是弦；一块披萨的饼边是弧；这一块本身——从圆心出发的两刀加上中间那段饼边——是扇形；没经过圆心的那一刀切下来的小块是弓形；把刀平放，让它只在一个点上碰到饼边，这把刀就是切线。所有这些都来自同一个事实：饼边上每一个点到圆心的距离都一样。这也是为什么直径是最长的弦：它就是两条半径首尾相接，别的直着切的一刀都不可能比它长。
+
+#### 术语对照
 
 圆 = 到圆心距离相等的所有点的集合。半径 = 圆心到圆上的线段，直径 = 穿过圆心的弦（最长的弦），弦 = 连接圆上两点的线段，弧 = 圆上的一段弧线，扇形 = 两条半径和弧围成的区域，弓形 = 弦和弧围成的区域，切线 = 与圆只有一个交点的直线。
 

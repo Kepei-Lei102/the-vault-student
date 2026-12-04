@@ -1,5 +1,7 @@
 ---
 chinese: 轨迹 (guǐjì)
+aliases:
+  - 轨迹
 prerequisites:
   - "[[Geometrical Constructions (Vocab)]]"
   - "[[Cartesian Coordinates (Vocab)]]"
@@ -25,6 +27,10 @@ A **locus** (plural: **loci**, 轨迹) is the **set of all points that satisfy a
 The Latin word *locus* means "place." The plural is *loci* (pronounced "low-sigh," not "low-key"). In Chinese, 轨迹 captures the idea of a "track" left by a moving point — but mathematically the locus is the **whole set of valid positions**, not the motion itself.
 
 ### 中文锚点
+
+一只山羊用 3 米长的绳子拴在一根木桩上。它能够到的草地边缘，是以木桩为圆心、半径 3 米的一个圆，圆里面就是它能吃到的那片区域。这个圆就是一个轨迹：所有满足同一个条件的点组成的集合，这里的条件是"离木桩恰好 3 米"。轨迹是点的集合，不是某个东西走过的路线；它可以是直线、曲线、一片区域，甚至只是一个点。条件一变，形状就跟着变："到两根木桩距离相等"得到一条直线，也就是垂直平分线；"离一道笔直的篱笆不超过 3 米"得到一条带状区域。要找一个轨迹，就对每一个点问一句：它符合条件吗？
+
+#### 术语对照
 
 轨迹 = 满足某个几何条件的所有点的集合。注意：是**集合**，不是路径。比如"到点 $A$ 距离为 $3$ 的所有点"是一个圆——这个圆就是这个条件的轨迹。轨迹可以是线、曲线、区域，甚至单点。
 

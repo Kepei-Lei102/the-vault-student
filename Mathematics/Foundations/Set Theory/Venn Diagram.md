@@ -1,5 +1,7 @@
 ---
 chinese: 韦恩图 (wéi'ēn tú)
+aliases:
+  - 韦恩图
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
@@ -24,7 +26,6 @@ tags:
   - curriculum/Edexcel-IAL
   - curriculum/IB-AA
   - curriculum/IB-AI
-  - curriculum/AP
   - syllabus/0580-E1-2
   - curriculum/OxAQA-9260
   - syllabus/9260-N9
@@ -48,6 +49,10 @@ A **Venn diagram** is a visual representation of sets and their relationships. S
 A Venn diagram is a map of sets. The rectangle is the whole world ($\xi$). Each circle is a set. Where circles overlap, elements belong to multiple sets. Where circles don't overlap, elements belong to only one set. Everything outside the circles (but inside the rectangle) belongs to no set — it's in the complement.
 
 ### 中文锚点 (Chinese Anchor)
+
+在班上问一问：谁养狗，谁养猫？在黑板上画一个长方形，里面画两个相交的圆。班上每个人都恰好有一个位置可以站：只养狗、只养猫、两样都养（两个圆重叠的那块），或者都不养（在长方形里、两个圆外）。这就是韦恩图全部的本事：两个集合把全集切成四块，每一块回答一个问题。这也是为什么填韦恩图要从里往外填：先把"两样都养"的人放进重叠区，不然他们会被数两遍。
+
+#### 术语对照
 
 韦恩图（又称文氏图）：用封闭曲线表示集合之间关系的图形。
 
@@ -93,7 +98,7 @@ For sets $A$, $B$, and $C$ inside $\xi$, there are exactly **8 regions** (Extend
 | ⑧ | $(A \cup B \cup C)'$ — none |
 
 > [!tip] Why 8?
-> Each element has 3 yes/no choices: in $A$? in $B$? in $C$? That gives $2^3 = 8$ combinations. See [[Indices]].
+> Each element has 3 yes/no choices: in $A$? in $B$? in $C$? That gives $2^3 = 8$ combinations. See [[Laws of Indices|Indices]].
 
 ## How to Solve Venn Diagram Problems
 

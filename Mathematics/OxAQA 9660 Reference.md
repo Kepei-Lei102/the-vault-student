@@ -1,5 +1,7 @@
 ---
 chinese: OxfordAQA 9660 公式表对照 (gōngshì biǎo duìzhào)
+aliases:
+  - OxfordAQA 9660 公式表对照
 prerequisites: []
 leads_to: []
 tags:
@@ -13,7 +15,7 @@ tags:
 
 # OxAQA 9660 Reference — what's given, what's yours
 
-## What this card is for
+## Scope and Strategy
 
 For students taking **Oxford International AQA (OxfordAQA) 9660 International AS / A-Level Mathematics**: what does the formula booklet hand you on exam day, and what do you have to bring in your head?
 
@@ -32,19 +34,11 @@ The pedagogical point: studying for OxAQA 9660 is largely about *technique* and 
 
 ### 中文锚点
 
-**OxAQA 9660 公式表是国际 A-Level 数学考试中最慷慨的**：
-
-- 反三角函数 $\sin^{-1}, \cos^{-1}, \tan^{-1}$ 的导数都在表上
-- 反三角函数所有积分都在表上 (剑桥 MF19 没给 $\arcsin$；Edexcel 把这些放到 FP3)
-- 双曲函数及其反函数的导数 + 积分都在表上 (剑桥放到 9231 Further，Edexcel 放到 FP3)
-- $\int \sec x$, $\int \csc x$ 给出两种等价形式
-- 三维旋转矩阵也在表上
-
-**结论**：9660 学生需要背的内容最少。备考重点是「技巧 + 形状识别」，不是「死记硬背」。
+走进一间把专用夹具配得极其齐全的木工坊——从反三角函数和双曲函数的导数、两种等价形式的标准积分，到常用级数展开都整整齐齐挂在墙上：这时候再花大把时间去死背每件夹具的尺寸纯属白费力气，真正的功夫在于低头看一眼手里的木料，立刻认出该从墙上摘哪一件来配。当手头的公式手册给得特别全时，解题的瓶颈就从「背没背熟」转向了**结构识别与代数变形**——怎么把一个看着陌生的积分式配方、拆项、换元，整理成册子上印着的标准模板；至于手册里仍然没有收录的少数几条核心法则，单独拎出来记准、记牢就够了。
 
 ---
 
-## How to use this card
+## How to use this reference
 
 For each section below:
 
@@ -217,12 +211,11 @@ That's it. Compare to ~70 items for AP Calculus — for OxAQA 9660 Pure, the mus
 
 ## Connections
 
-- **Sister cards for other boards:**
-  - [[MF19 Reference (9709)]] — Cambridge 9709
+- **Sister formula-sheet references:**
+  - [[MF19 Reference (9709)]] and [[MF19 Reference (9231)]] — Cambridge 9709 / 9231
   - [[Edexcel IAL Reference]] — Pearson Edexcel International A-Level
   - [[AP Calculus Reference]] — AP AB / BC (no formula sheet)
-- **Per-card cross-references:** All the calculus cards now have or will have 9660 callouts: [[Standard Integrals]], [[Differentiation Rules]], [[Implicit Differentiation]], [[Parametric Differentiation]], [[Integration]], [[Integration by Parts]], [[Integration by Substitution]].
-- **Topic map:** [[OxAQA-9660-Topic-Map]] — paper-by-paper coverage tracker.
+- **Core calculus topics:** [[Standard Integrals]], [[Differentiation Rules]], [[Implicit Differentiation]], [[Parametric Differentiation]], [[Integration]], [[Integration by Parts]], [[Integration by Substitution]].
 
 ---
 
@@ -230,4 +223,3 @@ That's it. Compare to ~70 items for AP Calculus — for OxAQA 9660 Pure, the mus
 
 - **Source:** *International AS and A-Level Mathematics: Formulae and Statistical Tables*, Oxford International AQA Examinations, 2016, 26 pages.
 - **Specification:** Oxford International AQA International A-Level Mathematics (9660) — for topic-coverage / syllabus-side claims.
-

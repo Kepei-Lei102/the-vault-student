@@ -1,5 +1,7 @@
 ---
 chinese: 多项式除法 (duōxiàngshì chúfǎ)
+aliases:
+  - 多项式除法
 prerequisites:
   - "[[Remainder and Factor Theorems]]"
   - "[[Algebraic Expressions (Vocab)]]"
@@ -9,7 +11,7 @@ leads_to:
   - "[[Symmetric Functions of Roots]]"
   - "[[Partial Fractions]]"
   - "[[Binomial Series]]"
-  - "[[Cubic Equations]]"
+  - "[[Cubic Graphs]]"
   - "[[Rational Functions and Graphs]]"
 tags:
   - subject/mathematics
@@ -18,9 +20,7 @@ tags:
   - level/pre-IB
   - level/pre-AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
   - syllabus/0606-3-1
   - syllabus/0606-3-2
   - syllabus/9709-3-1
@@ -31,6 +31,9 @@ tags:
   - misconception/skipping-missing-terms
   - misconception/sign-flip-in-subtraction
   - misconception/dividing-each-term
+  - curriculum/Cambridge-9709
+  - curriculum/AP-Calculus-BC
+  - type/deep
 ---
 
 # Polynomial Division 多项式除法
@@ -398,7 +401,7 @@ Not on **0580** or **0606** — IGCSE stops at factorising quadratics and the fa
 - **Prerequisite:** [[Algebraic Fractions (Vocab)]] — the proper-vs-improper distinction and the rational-expression vocabulary the card lives in.
 - **Leads to:** [[Partial Fractions]] — the headline application. Improper-fraction problems start with polynomial division.
 - **Leads to:** [[Binomial Series]] — partial fractions plus binomial expansion together cover most 9709 P3 §3.1 algebra questions.
-- **Leads to:** [[Cubic Equations]] — once you've factored out a linear factor via the Factor Theorem, polynomial division produces the quadratic quotient you then solve.
+- **Leads to:** [[Cubic Graphs|Cubic Equations]] — once you've factored out a linear factor via the Factor Theorem, polynomial division produces the quadratic quotient you then solve.
 - **Parallel:** [[Algebraic Proof]] — polynomial-identity reasoning ($P(x) \equiv D(x)Q(x) + R(x)$ as an identity in $x$) shares its logic with general algebraic-identity proofs.
 - **Corollary of:** the **Division Algorithm for polynomials** — the field-agnostic theorem that this section's $\boxed{P = DQ + R}$ identity is uniquely solvable. Itself an echo of the Division Algorithm for integers ($a = bq + r$, $0 \leq r < b$).
 - **For 9709 students:** [[MF19 Reference (9709)]] — polynomial division has nothing on the formula sheet; it's a procedural skill, no formula to give. The reference card lists what *is* available for the §3.1 algebra topics.

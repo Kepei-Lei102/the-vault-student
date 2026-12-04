@@ -1,5 +1,7 @@
 ---
 chinese: 分式方程 (fēnshì fāngchéng)
+aliases:
+  - 分式方程
 prerequisites:
   - "[[Linear Equations (Vocab)]]"
   - "[[Algebraic Fractions (Vocab)]]"

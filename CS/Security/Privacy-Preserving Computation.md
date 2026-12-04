@@ -6,6 +6,7 @@ aliases:
   - Federated Learning
   - Zero-Knowledge Proof
   - Secret Sharing
+  - 隐私计算
 prerequisites:
   - "[[Data Protection and Privacy]]"
   - "[[Encryption]]"

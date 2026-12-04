@@ -1,5 +1,7 @@
 ---
 chinese: 烧杯里的诺贝尔奖章 (shāobēi lǐ de nuòbèi'ěr jiǎngzhāng)
+aliases:
+  - 烧杯里的诺贝尔奖章
 prerequisites:
   - "[[Nuclear Physics]]"
 leads_to: []
@@ -60,7 +62,7 @@ Years before the medals, Hevesy had already learned to ask what a material would
 
 ## Act III — Gold, temporarily without a face
 
-![[nobel-prizes-beaker-comic.png|800]]
+![[nobel-prizes-beaker-comic.webp|800]]
 
 *Interpretive comic, not a reconstruction of the room or a record of dialogue. The sequence compresses the chemical change; the captions are ours.*
 

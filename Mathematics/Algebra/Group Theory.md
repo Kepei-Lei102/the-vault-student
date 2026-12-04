@@ -1,26 +1,24 @@
 ---
 chinese: 群论 (qúnlùn)
+aliases:
+  - 群论
 prerequisites:
   - "[[Symmetry (Vocab)]]"
-  - "[[Stories/Galois at Twenty]]"
-  - "[[Stories/Abel the Other Boy Who Died Young]]"
-  - "[[Abel the Other Boy Who Died Young]]"
-  - "[[Galois at Twenty]]"
 leads_to:
-  - "[[Roots of Unity]]"
+  - "[[Euler's Formula and De Moivre's Theorem]]"
 tags:
   - subject/mathematics
   - domain/algebra
   - level/A-Level
   - level/university
-  - curriculum/A-Level
-  - curriculum/Edexcel-Further
   - type/definition
   - type/theorem
   - notation/group
   - misconception/groups-must-be-numbers
   - misconception/groups-are-commutative
   - misconception/algebra-is-only-solving-equations
+  - level/enrichment
+  - type/deep
 ---
 
 # Group Theory 群论
@@ -37,16 +35,20 @@ The seed is the hunter's question from [[Forward Reading and Problem Discovery]]
 
 ---
 
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Edexcel 9FM0 FP2 / AQA & MEI Further Pure options:** read through **Isomorphism** and **Worked examples** (the four axioms, element/group order, cyclic groups, Cayley tables, subgroups, and Lagrange's theorem).
+> - **Cambridge 9231 / Edexcel IAL / IB / AP & University bridge:** pure enrichment — read the whole journey through **Galois groups** ($A_5$ and the quintic) and the **Rubik's cube** group.
+
 ## First — this is not "solve for $x$"
 
 If you arrived expecting quadratics and factorising, pause for one minute, because the mismatch hides one of the best ideas in mathematics. **The word "algebra" comes in two sizes.**
 
 - **Elementary (school) algebra** — the one you know. It was born as *al-jabr* ("restoration — the reunion of broken parts") in al-Khwārizmī's Baghdad around 820 CE: the craft of carrying an *unknown number* through the same arithmetic that ordinary numbers obey, and solving for it. Letters standing in for numbers. (His name also gives us the word *algorithm* — the man is load-bearing.)
-- **Abstract (modern) algebra** — the one on this page. Here the letters **no longer stand for numbers at all.** You keep only the *rules* an operation obeys — associativity, an identity, inverses — throw the numbers away, and study whatever **structure** those bare rules define. A group is the leanest such structure.
+- **Abstract (modern) algebra** — where the letters **no longer stand for numbers at all.** You keep only the *rules* an operation obeys — associativity, an identity, inverses — throw the numbers away, and study whatever **structure** those bare rules define. A group is the leanest such structure.
 
 Here is the bridge, and it is worth the detour: **you have been doing abstract algebra all along without noticing.** Every time you trusted that $x + y = y + x$, or rewrote $x(y+z) = xy + xz$, you were leaning on *rules the real numbers happen to satisfy* — you just never peeled the rules off the numbers. School algebra is, quietly, the study of **one** structure: the real numbers under $+$ and $\times$. Abstract algebra is what happens the instant you realise the structure can be **swapped out** — that a clock, the symmetries of a triangle, the roots of unity, and a Rubik's cube each run their own version of the same skeleton.
 
-So this *is* algebra — the original meaning, in fact. Al-Khwārizmī's *al-jabr* was never about the letter $x$; it was about **the moves you are allowed to make.** This is a card about the moves, and nothing else. And you already live inside one of these structures: $(\mathbb{Z}, +)$, the integers under addition, is a group. You have known a group your whole life.
+So this *is* algebra — the original meaning, in fact. Al-Khwārizmī's *al-jabr* was never about the letter $x$; it was about **the moves you are allowed to make.** Abstract algebra studies those moves, and nothing else. And you already live inside one of these structures: $(\mathbb{Z}, +)$, the integers under addition, is a group. You have known a group your whole life.
 
 ---
 
@@ -78,7 +80,7 @@ Abstraction is worthless without examples. You have been computing in groups you
 
 - **$(\mathbb{Z}, +)$** — the integers under addition. Identity $0$; inverse of $n$ is $-n$; associative and closed. **Abelian, infinite.** (Note $(\mathbb{Z}, \times)$ is *not* a group — $2$ has no integer inverse.)
 - **$(\mathbb{Z}_n, +)$** — integers modulo $n$, i.e. clock arithmetic. On a $12$-hour clock, $9 + 5 = 2$. Identity $0$, inverses wrap around ($9^{-1} = 3$ since $9+3=12\equiv 0$). **Abelian, order $n$.** This is the **cyclic group** $C_n$.
-- **The $n$-th roots of unity** $\{1, \omega, \omega^2, \dots, \omega^{n-1}\}$, $\omega = e^{2\pi i/n}$, under multiplication (see [[Complex Numbers]], [[Roots of Unity]]). Multiplying two of them adds their exponents mod $n$ — *the very same arithmetic as the clock.* Another copy of $C_n$.
+- **The $n$-th roots of unity** $\{1, \omega, \omega^2, \dots, \omega^{n-1}\}$, $\omega = e^{2\pi i/n}$, under multiplication (see [[Complex Numbers]], [[Euler's Formula and De Moivre's Theorem|Roots of Unity]]). Multiplying two of them adds their exponents mod $n$ — *the very same arithmetic as the clock.* Another copy of $C_n$.
 - **Symmetries of a shape** — the rotations and reflections that map a regular polygon onto itself (see [[Symmetry (Vocab)]]). This is where groups become *non-abelian*, and it deserves its own picture.
 
 ---
@@ -305,15 +307,21 @@ The conclusion is absolute: **no tower of $+, -, \times, \div, \sqrt[n]{\;}$ can
 
 ## Group theory in your hands — solving a Rubik's cube
 
-Set the abstractions aside for a problem millions of people actually meet: you have solved most of a Rubik's cube, and now you must fix the **last few pieces without wrecking everything you already did.** Turn faces at random and you destroy your progress. So how do the tutorials' memorised "algorithms" move three pieces and leave the other fifty-odd untouched? Group theory — the exact ideas on this page.
+Set the abstractions aside for a problem millions of people actually meet: you have solved most of a $3\times 3\times 3$ Rubik's cube, and now you must fix the **last few pieces without wrecking everything you already placed.** Turn faces at random and you destroy your progress. How do structured solving sequences move three pieces (or twist two in place) while leaving the rest of the cube untouched? Group theory.
 
-**The cube is a group.** Each move (a quarter-turn of one face) is an element; doing moves in sequence is the operation; undoing a move is its inverse; the solved cube is the identity $e$. A scramble is just some element $g$, and *solving* is finding a sequence of moves whose product is $g^{-1}$ — a word in the six face-turn generators that returns you to $e$. The whole group has about $4.3 \times 10^{19}$ elements, so blind trial is hopeless; you need structure.
+**Cubies versus stickers — what the group acts on.** A standard cube shows $54$ coloured *stickers* ($6$ fixed centre caps plus $48$ moving facelets), which ride on **$20$ movable physical pieces ("cubies")**: **$8$ corners** (3 stickers each, so each corner carries an orientation mod $3$) and **$12$ edges** (2 stickers each, carrying an orientation mod $2$). Each face quarter-turn is a generator; composing moves is the group operation; reversing a sequence is its inverse; the solved cube is $e$. Accounting for the three group invariants below cuts the naive $8!\,3^8\,12!\,2^{12}$ arrangements by a factor of $12$ to $\lvert G\rvert = 43{,}252{,}003{,}274{,}489{,}856{,}000 \approx 4.3 \times 10^{19}$ reachable states.
 
-**The trick every method uses is the commutator.** Do a short sequence $A$, then $B$, then undo $A$ (that is $A^{-1}$), then undo $B$ ($B^{-1}$): written out, $[A, B] = A\,B\,A^{-1}B^{-1}$. If $A$ and $B$ *commuted*, this would collapse to the identity — nothing would happen. They don't (the cube group is wildly non-abelian), and the beauty is that the *leftover* is **tiny and local**: a well-chosen commutator disturbs only a handful of pieces — often it cycles exactly **three** of them — and leaves the entire rest of the cube untouched. That is precisely the surgical tool the endgame needs. Every "algorithm" a speedcuber drills is a commutator, or a **conjugate** $A B A^{-1}$ ("set the pieces up, do the move, undo the setup") — the same two constructions, doing real work in your hands.
+**Surgical endgame moves — commutators and conjugates.** Perform a short sequence $A$, then $B$, then undo $A$ ($A^{-1}$), then undo $B$ ($B^{-1}$): that is the **commutator** $[A, B] = A\,B\,A^{-1}B^{-1}$. If $A$ and $B$ commuted, $[A, B]$ would collapse to $e$. Because the cube group is non-abelian, it does not — yet when the regions affected by $A$ and $B$ overlap on only one piece, almost everything cancels and the leftover is **tiny and local**, cleanly cycling **three** corners or **three** edges (or twisting a pair in opposite directions) while fixing the rest of the cube. Wrapping a commutator in a setup move $C$ gives a **conjugate** $C\,[A, B]\,C^{-1}$ ("bring target pieces into the working slot, apply the surgical move, put them back"). Intuitive and blindfolded ("3-style") solving methods are built systematically from such commutators and conjugates, whereas many speedcubing OLL/PLL tables and two-phase computer solvers also use non-commutator generator words optimised directly for move count or finger-trick speed.
 
-**And parity returns to tell you what is impossible.** You can *never* find a legal sequence that swaps just two pieces and fixes everything else — for the very same reason the [[Stories/Galois at Twenty|15-puzzle]] cannot swap its 14 and 15. A single swap is an **odd** permutation; legal cube moves only ever build **even** rearrangements of the pieces, so the smallest thing available is a $3$-cycle. If you have ever solved a cube down to exactly two swapped corners and been certain it was broken — it *was*: someone had popped a piece out and pushed it back wrong, landing the cube in a state the group forbids. Group theory told you, before you touched it, which end-states are reachable and which cannot exist.
+**Coupled parity — why two pieces alone cannot swap, yet two pairs can.** What does a single $90°$ turn of one face actually do to the cubies? It cycles **$4$ corners** in a 4-cycle — which is an **odd** permutation ($3$ swaps, sign $-1$) — and *at the exact same moment* cycles **$4$ edges** in another 4-cycle (also **odd**, sign $-1$). On the combined set of all $20$ cubies, the product of two odd permutations is **even** ($(-1)\times(-1) = +1$). Every sequence of face turns therefore preserves **equal parity between corners and edges**:
 
-That is group theory as a *tool*, not decoration: it hands you the exact moves that solve the cube, and explains why a "stuck" position genuinely cannot be solved. (And the same $\mathbb{Z}_{12}$ that runs the clock runs **music** too — transposing a song into a singable key is adding a constant mod $12$ to every note. You compute in a cyclic group every time you move a capo.)
+$$\operatorname{sgn}(\sigma_{\text{corners}}) = \operatorname{sgn}(\sigma_{\text{edges}}).$$
+
+After an even number of quarter-turns both are even; after an odd number of quarter-turns *both* are odd! That single equation explains two facts every cuber meets:
+1. You **can** legally swap two corners *provided you simultaneously swap two edges* (odd $\times$ odd $=$ even — the famous **T-perm** and **J-perm** do exactly this!).
+2. You can **never** swap **just two corners alone** (edges fixed) or **just two edges alone** (corners fixed), just as the [[Stories/Galois at Twenty|15-puzzle]] cannot swap 14 and 15 alone. Together with zero net corner twist ($\pmod 3$) and zero net edge flip ($\pmod 2$), parity tells you before a single turn whether a reassembled cube is solvable or physically impossible.
+
+(And the same $\mathbb{Z}_{12}$ that runs the clock runs **music** too — transposing a song into a singable key is adding a constant mod $12$ to every semitone. You compute in a cyclic group every time you move a capo.)
 
 ---
 
@@ -330,13 +338,35 @@ That is group theory as a *tool*, not decoration: it hands you the exact moves t
 
 ## Worked examples
 
-**Example 1 — a full small group.** Take $(\mathbb{Z}_6, +)$, order $6$. Element orders: $0$ has order $1$; $1$ and $5$ have order $6$ (generators); $2$ and $4$ have order $3$; $3$ has order $2$. Every one of these — $1, 2, 3, 6$ — **divides $6$**, as Lagrange demands. The subgroups are $\{0\}$ (order 1), $\{0,3\}$ (order 2), $\{0,2,4\}$ (order 3), and all of $\mathbb{Z}_6$ (order 6): exactly one for each divisor of $6$, a special feature of cyclic groups.
+**Example 1 — element orders and subgroups in a finite cyclic group.**
+*Trigger:* asked to list element orders and all subgroups of $(\mathbb{Z}_6, +)$. *Tool:* iterate $g + g + \cdots \equiv 0 \pmod 6$ for each element, and check divisors of $\lvert G\rvert = 6$ via Lagrange's theorem.
+Element orders: $0$ has order $1$; $1$ and $5$ have order $6$ (generators); $2$ and $4$ have order $3$; $3$ has order $2$. Every one — $1, 2, 3, 6$ — **divides $6$**. The subgroups are $\{0\}$ (order 1), $\{0,3\}$ (order 2), $\{0,2,4\}$ (order 3), and all of $\mathbb{Z}_6$ (order 6): one for each divisor of $6$.
 
-**Example 2 — non-abelian in two lines.** In $S_3$, let $r = (1\,2\,3)$ and $s = (1\,2)$. Then $rs = (1\,2\,3)(1\,2) = (1\,3)$, while $sr = (1\,2)(1\,2\,3) = (2\,3)$. Since $(1\,3) \ne (2\,3)$, $\;rs \ne sr$ — the group is non-abelian. (Compose right-to-left; check by tracking where each number goes.)
+**Example 2 — proving a group is non-abelian in two lines.**
+*Trigger:* asked to show $(S_3, \circ)$ is non-abelian. *Tool:* exhibit one explicit pair $(r, s)$ with $rs \ne sr$, composing permutations right-to-left.
+Let $r = (1\,2\,3)$ and $s = (1\,2)$. Then $rs = (1\,2\,3)(1\,2) = (1\,3)$, while $sr = (1\,2)(1\,2\,3) = (2\,3)$. Since $(1\,3) \ne (2\,3)$, $\;rs \ne sr$.
 
-**Example 3 — spotting an isomorphism.** The fourth roots of unity $\{1, i, -1, -i\}$ under multiplication and $(\mathbb{Z}_4, +)$ under addition are isomorphic via $i^k \mapsto k$: multiplying roots adds exponents mod $4$, which is exactly addition mod $4$. Both are $C_4$.
+**Example 3 — spotting an isomorphism.**
+*Trigger:* two groups of order $4$ with different notation — $\{1, i, -1, -i\}$ under $\times$ and $(\mathbb{Z}_4, +)$. *Tool:* match generators of order $4$ via a bijection $\varphi$ satisfying $\varphi(ab) = \varphi(a) + \varphi(b) \pmod 4$.
+Map $\varphi(i^k) = k \pmod 4$: multiplying $i^a \cdot i^b = i^{a+b}$ adds exponents mod $4$, matching $(\mathbb{Z}_4, +)$ — both are $C_4$.
 
-**Example 4 — Lagrange as a lock.** A group of order $7$ has no proper non-trivial subgroup, because the only divisors of $7$ are $1$ and $7$. Therefore any non-identity element generates the whole group: **every group of order $7$ is cyclic**, isomorphic to $C_7$. The same holds for any prime order.
+**Example 4 — Lagrange as a structural lock.**
+*Trigger:* group $G$ has prime order $\lvert G \rvert = 7$. *Tool:* Lagrange's theorem ($\lvert\langle g\rangle\rvert$ divides $\lvert G\rvert$).
+The only divisors of $7$ are $1$ and $7$, so any $g \ne e$ has $\lvert\langle g\rangle\rvert = 7$, generating all of $G$: **every group of order $7$ is cyclic** ($\cong C_7$).
+
+---
+
+## Check your understanding
+
+> [!success]- 1. Does the set $\{1, 2, 3, 4\}$ under multiplication modulo $5$ form a group? What about $\{1, 2, 3\}$ under multiplication modulo $4$?
+> - **$\{1, 2, 3, 4\} \bmod 5$:** **Yes** (order $4$, cyclic: $2^1=2, 2^2=4, 2^3=3, 2^4=1 \pmod 5$; identity $1$, inverses $1^{-1}=1, 2^{-1}=3, 4^{-1}=4$).
+> - **$\{1, 2, 3\} \bmod 4$:** **No** — closure and inverses fail at $2$: $2 \times 2 = 4 \equiv 0 \notin \{1, 2, 3\}$.
+
+> [!success]- 2. A finite group $G$ has order $15$. Can $G$ contain an element of order $6$?
+> **No.** By Lagrange's theorem, the order of every element divides $\lvert G \rvert = 15$, whose divisors are $1, 3, 5, 15$ — and $6 \nmid 15$.
+
+> [!success]- 3. On a $3\times 3\times 3$ Rubik's cube, why can a legal sequence swap two corners **and** two edges at the same time, yet never swap two corners alone?
+> Each $90°$ face turn applies a $4$-cycle (odd, sign $-1$) to corners and simultaneously a $4$-cycle (odd, sign $-1$) to edges, locking $\operatorname{sgn}(\sigma_{\text{corners}}) = \operatorname{sgn}(\sigma_{\text{edges}})$. Swapping two corners and two edges makes both odd (matching signs ✓), whereas swapping two corners with edges fixed gives $(-1) \neq (+1)$ (impossible ✗).
 
 ---
 
@@ -361,12 +391,12 @@ A first abstract-algebra course develops normal subgroups, quotient groups, the 
 - **Prerequisite:** [[Symmetry (Vocab)]] — the concrete rotations/reflections of polygons, turned here from "the symmetries of a shape" into $D_n$, $C_n$, and the abstract group.
 - **Prerequisite / motivation:** [[Stories/Galois at Twenty]] + [[Stories/Abel the Other Boy Who Died Young]] — the human origin; the two boys who opened the door and the theorem ($A_5$ unsolvable) their deaths bought.
 - **Foundational bridge:** [[Forward Reading and Problem Discovery]] — a group *is* the hunter's "what doesn't change?" made into an object; invariance as a computable structure.
-- **Components:** [[Roots of Unity]] — the $n$-th roots as the cyclic group $C_n$; [[Complex Numbers]] — where those roots live.
+- **Components:** [[Euler's Formula and De Moivre's Theorem|Roots of Unity]] — the $n$-th roots as the cyclic group $C_n$; [[Complex Numbers]] — where those roots live.
 - **Application (physics):** [[Angular Momentum]] — the Noether trio; continuous symmetry groups and conservation laws.
 - **Application (constructibility):** [[Heptadecagon]] — a regular $n$-gon is constructible iff the Galois group of $x^n-1$ is a $2$-group; Gauss's 17-gon is proto-group-theory.
 - **Application (the quintic):** [[Cubic Graphs]] §"The Galois Bombshell" — solvability by radicals as a statement about the Galois group.
 - **Application (CS):** finite fields $\mathrm{GF}(2^n)$ (additive groups) are the arithmetic under Reed–Solomon and AES — the cash-out detailed in [[Stories/Galois at Twenty]].
-- **Cross-domain:** [[Information Theory]] — the vault's information-and-coding half, where structure like this guards modern communication.
+- **Cross-domain:** [[Information Theory]] — the information-and-coding counterpart, where algebraic structure guards modern communication.
 - **Eponymy:** [[Stories/Stigler's Law of Eponymy]] — "abelian," the honest lowercase eponym for the commutative case.
 
 ---

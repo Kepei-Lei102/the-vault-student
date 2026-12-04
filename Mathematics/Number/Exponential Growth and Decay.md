@@ -1,5 +1,7 @@
 ---
 chinese: 指数增长与衰减 (zhǐshù zēngzhǎng yǔ shuāijiǎn)
+aliases:
+  - 指数增长与衰减
 prerequisites:
   - "[[Simple and Compound Interest (Vocab)]]"
   - "[[Laws of Indices]]"
@@ -26,7 +28,6 @@ tags:
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-0606
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - syllabus/9260-N20
   - syllabus/9260-N20-Ext
   - syllabus/0580-E1-17
@@ -56,7 +57,9 @@ All three describe the same curve in different clothing. The rest of this card i
 
 ### 中文锚点
 
-指数增长/衰减：**变化率 ∝ 当前数量**。银行利息、放射性衰变、牛顿冷却、药物代谢 —— 都共享这一结构。离散复利 $(1+r)^n$ 在连续化极限下变为 $e^{rt}$，其中 $e = \lim_{n\to\infty}(1+1/n)^n \approx 2.71828$。这是自然界最常见的增长模式。关键工具：取对数 $\ln$ 可以从指数里解出 $t$ 或 $k$。
+桌上放一杯刚泡好的热茶，头两分钟降温快得像飞一样，二十分钟后接近室温时却凉得极慢——因为**每一刻降温的快慢，都正比于它和室温还差多少度**。无论是培养皿里成倍增殖的酵母细胞，还是血液里按半衰期清除的咖啡因，只要「变化率正比于当前剩下的量」，每过一段固定时间就会把现有数量乘上同一个倍数；而要想反过来算出「还要等多久才降到目标值」，取对数就能把时间从指数位置上解出来。
+
+---
 
 ## 1. From Compound Interest to Continuous Growth
 

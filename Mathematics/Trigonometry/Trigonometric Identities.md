@@ -1,5 +1,7 @@
 ---
 chinese: 三角恒等式 (sānjiǎo héngděngshì)
+aliases:
+  - 三角恒等式
 prerequisites:
   - "[[Trigonometric Functions]]"
   - "[[Trigonometric Ratios]]"
@@ -24,16 +26,16 @@ tags:
   - level/pre-AP
   - curriculum/Cambridge-0606
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
+  - curriculum/Edexcel-IAL
+  - curriculum/OxAQA-9660
   - syllabus/0606-10-4
   - syllabus/0606-10-6
   - syllabus/9709-1-5
   - syllabus/9709-3-3
   - syllabus/9709-2-3
   - type/deep
-  - type/identity
+  - type/theorem
   - type/proof
   - notation/sin
   - notation/cos
@@ -63,10 +65,15 @@ This is true for **every** real number $x$. Plug in $x = 0$, $x = \pi/4$, $x = \
 
 盯着钟表的指针尖看：它一会儿向上，一会儿向左，可离表盘中心的距离始终没变。横着偏了多少、竖着偏了多少，看似各自在变，其实被指针的长度绑在一起。把指针长度算作“1”，横向、纵向的偏移量就分别是余弦和正弦；勾股定理说，它们的平方加起来永远是一。这里记录的不是指针停在某个位置的巧合，而是它怎么转都改不了的关系——这就是恒等式的意思。
 
+---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge `9709` Paper 1 (§1.5):** Focus on $\sin^2 x + \cos^2 x \equiv 1$ and $\tan x \equiv \dfrac{\sin x}{\cos x}$ in simplifying expressions, proving identities, and solving equations.
+> - **Cambridge `0606` (§10.4, §10.6):** Add the reciprocal definitions ($\sec, \csc, \cot$), the two corollary Pythagorean identities ($\tan^2 x + 1 \equiv \sec^2 x$, $1 + \cot^2 x \equiv \csc^2 x$), and **Worked Identity Proofs**; stop before Sum and Difference Formulas.
+> - **A-Level Pure (`9709` P2 §2.3 / P3 §3.3, Edexcel IAL P2/P3, OxAQA `9660`):** Read the full card including **Sum and Difference**, **Double-Angle**, and the **$R$-formula** ($a\sin\theta + b\cos\theta$). (`0580` and `9260` do not examine trigonometric identities.)
+
 > [!tip] Identity vs equation — keep them separate
 > $\sin^2 x + \cos^2 x = 1$ is an **identity** — universally true. $\sin x = \tfrac{1}{2}$ is an **equation** — true only at $x = \pi/6, 5\pi/6, \pi/6 + 2\pi, \dots$ When 0606 §10.6 says *"prove that …"*, they want an identity argument: start with one side, use known identities, transform it into the other side. Solving for $x$ would be the wrong response.
-
----
 
 ## The Pythagorean Identity — Three Derivations
 
@@ -306,19 +313,29 @@ The four standard tactics covered above: (1) convert to $\sin$ and $\cos$; (2) c
 4. **Sign drift in sum/difference formulas.** $\cos(A + B) = \cos A\cos B - \sin A\sin B$ (minus). $\cos(A - B) = \cos A\cos B + \sin A\sin B$ (plus). The cos formulas *flip* the sign; the sin formulas *keep* it. The mnemonic: "**c**os contradicts, **s**in stays."
 5. **Domain blindness.** Identities like $\tan x = \sin x / \cos x$ hold *where both sides are defined* — at $x = \pi/2$, both sides are undefined and the identity is silent there. In a proof you don't normally need to flag this, but for a *rigorous* proof on a high-mark question, mention "for $\cos x \neq 0$" to be safe.
 
+## Check your understanding
+
+1. Simplify $\sin x \tan x + \cos x$ to a single trigonometric function (stating where it is defined).
+   > [!success]- Check your reasoning
+   > Convert $\tan x = \dfrac{\sin x}{\cos x}$ (for $\cos x \neq 0$) and put over the common denominator $\cos x$:
+   > $$\sin x \cdot \frac{\sin x}{\cos x} + \cos x = \frac{\sin^2 x + \cos^2 x}{\cos x} = \frac{1}{\cos x} = \mathbf{\sec x}.$$
+
+2. Without a calculator, evaluate $\cos 75°$ in exact surd form.
+   > [!success]- Check your reasoning
+   > Split $75° = 45° + 30°$ and apply $\cos(A + B) = \cos A\cos B - \sin A\sin B$ (remembering $\cos$ flips the sign):
+   > $$\cos 75° = \cos 45°\cos 30° - \sin 45°\sin 30° = \frac{\sqrt{2}}{2}\cdot\frac{\sqrt{3}}{2} - \frac{\sqrt{2}}{2}\cdot\frac{1}{2} = \mathbf{\frac{\sqrt{6} - \sqrt{2}}{4}}.$$
+
+3. A student attempts to prove $\sec^2 x - \tan^2 x = 1$ by starting from $\sec^2 x - \tan^2 x = 1$, multiplying both sides by $\cos^2 x$ to write $1 - \sin^2 x = \cos^2 x$, and concluding $\sin^2 x + \cos^2 x = 1\;\checkmark$. Why does an examiner withhold the final proof mark unless the direction is reversed?
+   > [!success]- Check your reasoning
+   > Starting from the target equality **assumes what is to be proved** ($P \Rightarrow \text{True}$ does not prove $P$ unless reversibility and $\cos x \neq 0$ are explicitly argued). Instead, start from $\text{LHS} = \sec^2 x - \tan^2 x = \dfrac{1 - \sin^2 x}{\cos^2 x} = \dfrac{\cos^2 x}{\cos^2 x} = 1 = \text{RHS}$ (for $\cos x \neq 0$).
+
 ---
 
 ## Exam Notes
 
-### Cambridge 0606
+### Cambridge 0606 (Additional Mathematics), §10.4 and §10.6
 
-**Syllabus refs:** §10.4 (use of identities) and §10.6 (proofs of identities). The Pythagorean trio is examined explicitly:
-
-- $\sin^2 x + \cos^2 x = 1$
-- $\sec^2 x = 1 + \tan^2 x$
-- $\csc^2 x = 1 + \cot^2 x$
-
-Plus reciprocal and quotient identities. **Sum/difference and double-angle formulas are not on 0606** — but they're prerequisites for the harder [[Trigonometric Equations]] problems (multiple-angle reductions, $R\sin(x+\alpha)$ form).
+10.4 "Use the relationships: $\sin^2 A + \cos^2 A = 1$; $\sec^2 A = 1 + \tan^2 A$; $\operatorname{cosec}^2 A = 1 + \cot^2 A$", with the note "Trigonometric identities are given in the List of formulas". 10.6 "Prove trigonometric relationships involving the six trigonometric functions", including the use of 10.4, with the syllabus's examples $\sin x \tan x + \cos x = \sec x$ and $\dfrac{\sin\theta}{1 + \cos\theta} + \dfrac{1 + \cos\theta}{\sin\theta} = 2\operatorname{cosec}\theta$. Plus the reciprocal and quotient definitions from 10.1. **Sum, difference and double-angle formulae are not in 0606.**
 
 ### Memorise? — per board
 
@@ -352,17 +369,18 @@ The four-board exam-strategy table for trig identities. Same legend as [[Standar
 >
 > **Net for trig identities:** the must-memorise list compresses to the master Pythagorean ($\sin^2 + \cos^2 = 1$), reciprocal/quotient/even-odd/co-function definitions (all of which are visually obvious from the unit circle), the R-formula transformation skill, and the triangle rules. Sum/difference, double-angle, sum-to-product are all formula-derivable from one master sum formula — see the section above on "the whole table from one master formula". *Memorise the master sum formula and the Pythagorean; everything else falls out by sub or division.*
 
-### A-Level (Pure Mathematics)
+### Cambridge 9709 (AS and A Level)
 
-Sum/difference, double-angle, half-angle, and the $R\sin(x + \alpha)$ form (writing $a\sin x + b\cos x$ as a single sinusoid) are A-Level Year 2 content. The dot-product proof of $\cos(A - B)$ is sometimes given as bookwork.
+- **Paper 1, §1.5:** "use the identities $\dfrac{\sin\theta}{\cos\theta} \equiv \tan\theta$ and $\sin^2\theta + \cos^2\theta \equiv 1$", "e.g. in proving identities, simplifying expressions and solving equations".
+- **Paper 2, §2.3 and Paper 3, §3.3:** "use trigonometrical identities for the simplification and exact evaluation of expressions, and in the course of solving equations, and select an identity or identities appropriate to the context", naming $\sec^2\theta \equiv 1 + \tan^2\theta$ and $\operatorname{cosec}^2\theta \equiv 1 + \cot^2\theta$, "the expansions of $\sin(A \pm B)$, $\cos(A \pm B)$ and $\tan(A \pm B)$", "the formulae for $\sin 2A$, $\cos 2A$ and $\tan 2A$", and "the expression of $a\sin\theta + b\cos\theta$ in the forms $R\sin(\theta \pm \alpha)$ and $R\cos(\theta \pm \alpha)$". The examples: simplify $\cos(x - 30°) - 3\sin(x - 60°)$; solve $\tan\theta + \cot\theta = 4$, $2\sec^2\theta - \tan\theta = 5$, $3\cos\theta + 2\sin\theta = 1$.
 
-### IB AA / IB AI
+### Edexcel IAL and OxfordAQA 9660
 
-IB AA HL covers compound-angle identities, double-angle identities, and the trig-equation applications in depth. IB AI keeps the trig identities lighter — Pythagorean trio plus reciprocal/quotient.
+Both list trigonometry in their P2/P3 (IAL) and PP1.2/P2.4 (9660) units and print the sum, difference and factor formulae in their formula booklets, as the table above records. The identity rows themselves were not quoted in this sweep; treat the table's ✅/📝 entries, drawn from [[Edexcel IAL Reference]] and [[OxAQA 9660 Reference]], as the verified part.
 
-### AP
+### Where this is *not* examined, and what is unverified
 
-AP Precalculus covers the Pythagorean trio, reciprocal/quotient, sum/difference, and double-angle. AP Calculus AB and BC use them constantly in trig integrals and trig substitutions.
+Cambridge 0580 and OxfordAQA 9260 examine no identities beyond what a right-angled triangle makes obvious. The IB Mathematics guides and the AP Precalculus course description are not on file; the AP Calculus description assumes the identities rather than examining them. The earlier IB AA/AI and AP paragraphs are withdrawn rather than left unverified.
 
 ---
 

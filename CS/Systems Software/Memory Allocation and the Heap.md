@@ -1,5 +1,7 @@
 ---
 chinese: 内存分配与堆 (nèicún fēnpèi yǔ duī)
+aliases:
+  - 内存分配与堆
 prerequisites:
   - "[[Recursion]]"
   - "[[Linked List]]"
@@ -7,7 +9,7 @@ prerequisites:
   - "[[Operating Systems]]"
 leads_to: []
 tags:
-  - subject/cs
+  - subject/computer-science
   - domain/systems-software
   - domain/programming
   - level/A-Level
@@ -16,7 +18,7 @@ tags:
   - curriculum/Cambridge-9618
   - curriculum/IB-CS
   - curriculum/AP-CSA
-  - type/theory
+  - type/concept
   - type/hands-on
   - type/visual-tool
   - notation/malloc-free
@@ -24,6 +26,7 @@ tags:
   - misconception/garbage-collection-is-free
   - misconception/free-space-means-room
   - misconception/python-has-no-memory-bugs
+  - type/deep
 ---
 
 # Memory Allocation and the Heap 内存分配与堆

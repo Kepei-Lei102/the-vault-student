@@ -1,5 +1,7 @@
 ---
 chinese: 极限 (jíxiàn)
+aliases:
+  - 极限
 prerequisites:
   - "[[Arithmetic and Geometric Progressions]]"
 leads_to:
@@ -50,18 +52,12 @@ Think of walking toward a cliff edge. The limit describes where you're *heading*
 
 ### 中文锚点 (Chinese Anchor)
 
-极限："无限接近但不一定到达。"
-
-核心问题：当$x$越来越接近$a$时，$f(x)$越来越接近哪个值？
-
-关键词：**任意**（arbitrary）。不是"很近"，不是"非常近"，而是"想要多近就有多近"——这就是$\varepsilon$-$\delta$定义的精髓。
-
-$$\lvert f(x) - L \rvert < \varepsilon$$
-
-翻译：$f(x)$和$L$之间的距离小于$\varepsilon$。而$\varepsilon$可以是**任意小**的正数。
+你朝一扇门走过去，不用真的迈过门槛，就能准确说出自己要到哪里。极限就是那个目的地：当 $x$ 逼近 $a$ 时 $f(x)$ 所趋向的值，不管在 $a$ 这一点上发生了什么，或者什么都没发生。为了把"逼近"说精确，数学玩了一个游戏。挑战者说出任意一个"近"的标准 $\varepsilon$，想多小就多小；你必须找出一个距离 $\delta$，使得离 $a$ 不到 $\delta$ 的每一个点，都落在离目的地不到 $\varepsilon$ 的范围里。每一回合你都能赢，极限就是 $L$。关键词是"任意"：不是"很近"就够了，而是对方要求多近，你就得做到多近。
 
 > [!tip] 为什么叫"极限"？
 > "极"是极端、极致的意思——取到极端的边界值。英文 limit 也是"边界"的意思。名字本身就在说：我们在看一个过程走到极端时会趋近什么值。
+
+**离线试玩 · Play offline**　[光路维修夜班 · Night Shift Optics](../../Explorables%20离线互动馆/光学与精度/光路维修夜班.html)。接收器允许的偏差变小了。输入端还能留多少调节余量？
 
 ## Notation
 

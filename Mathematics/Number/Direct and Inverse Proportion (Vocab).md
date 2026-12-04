@@ -1,5 +1,7 @@
 ---
 chinese: 正比例和反比例 (zhèng bǐlì hé fǎn bǐlì)
+aliases:
+  - 正比例和反比例
 prerequisites:
   - "[[Ratio (Vocab)]]"
   - "[[Laws of Indices]]"
@@ -18,7 +20,6 @@ tags:
   - level/pre-AP
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
-  - curriculum/Cambridge-0606
   - syllabus/9260-A18
   - syllabus/9260-A18-Ext
   - syllabus/9260-N20
@@ -37,7 +38,9 @@ Two variables are in **proportion** when one is a fixed multiple of the other (o
 
 ### 中文锚点
 
-正比例：$y = kx$，即 **$y$ 与 $x$ 成正比**。反比例：$y = \dfrac{k}{x}$，即 **$y$ 与 $x$ 成反比**。中国学生对这两个关系非常熟悉 — 难点是英文术语：$\propto$ 读作 "is proportional to"，$k$ 叫 **constant of proportionality (比例常数)**。
+去水果店按斤称苹果，重量翻倍，总价也跟着翻倍，每斤的单价 $y/x = k$ 始终锁死，这就是**正比例**（$y = kx$）；反过来，几个人拼一辆出租车平摊固定车费，人数翻倍，每人掏的钱就减半，乘积 $xy = k$ 始终锁死，这就是**反比例**（$y = k/x$）。遇到两个量一起变化时，先别急着套式子，先问一句：到底锁死的是「单价」，还是「大家分摊的那笔总钱数」？
+
+---
 
 ## Core Forms
 
@@ -111,7 +114,7 @@ Top row: $y\propto x$ is a straight line through the origin; $y\propto 1/x$ is a
 **(c)** Gradient of that straight line = $\dfrac{12 - 0}{4 - 0} = 3$. So $k = 3$ and $T = 3\sqrt{L}$.
 
 > [!tip] Why this trick works — and when to use it
-> If $y = k\sqrt{x}$, substitute $u = \sqrt{x}$ to get $y = ku$. That is a straight line in the $(u, y)$ plane with gradient $k$ and $y$-intercept $0$. Same idea works for any $y = kx^n$: plot $y$ against $x^n$ and you should get a straight line if the claimed power is correct. It's the simplest case of the wider A-Level technique of plotting against a transformed variable to straighten out curved data — at A-Level and beyond, this generalises to taking logs of both sides (see [[Laws of Logarithms]] family). Many physics experiments live or die by this step.
+> If $y = k\sqrt{x}$, substitute $u = \sqrt{x}$ to get $y = ku$. That is a straight line in the $(u, y)$ plane with gradient $k$ and $y$-intercept $0$. Same idea works for any $y = kx^n$: plot $y$ against $x^n$ and you should get a straight line if the claimed power is correct. It's the simplest case of the wider A-Level technique of plotting against a transformed variable to straighten out curved data — at A-Level and beyond, this generalises to taking logs of both sides (see [[Logarithms|Laws of Logarithms]] family). Many physics experiments live or die by this step.
 
 ## Exam Notes
 

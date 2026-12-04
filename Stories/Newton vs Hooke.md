@@ -1,9 +1,11 @@
 ---
 chinese: 牛顿与胡克之争 (Niúdùn yǔ Húkè zhī zhēng)
+aliases:
+  - 牛顿与胡克之争
 prerequisites:
-  - "[[Stories/The Calculus Priority Dispute]]"
+  - "[[The Calculus Priority Dispute]]"
 leads_to:
-  - "[[Stories/Stigler's Law of Eponymy]]"
+  - "[[Stigler's Law of Eponymy]]"
 tags:
   - type/story
   - subject/physics
@@ -40,16 +42,9 @@ tags:
 
 ## 中文锚点
 
-**牛顿与胡克之争**：牛顿一生最长、最毒、也最被低估的一场科学优先权战争。比起后来与莱布尼茨那场关于微积分的国际大战，**牛顿 vs 胡克才是牛顿的训练场** —— 他在这场战争里发明了他的全套战术：拖延发表、匿名指控、利用学会权力打压对手、死后系统性地抹去对方痕迹。
+早在微积分那场举世皆知的大战里把莱布尼茨彻底压垮之前，艾萨克·牛顿就已经拿皇家学会那位才华横溢、驼背的实验管理员罗伯特·胡克（Robert Hooke）练熟了全套打压对手的招数。1672 年胡克当众把青年牛顿的第一篇棱镜光学论文贬得一文不值，气得牛顿缩回剑桥闭口不发论文多年；1679 年胡克主动写信求和，在信里点破了最关键的物理直觉——行星绕日轨道根本不是什么离心平衡，而是**沿切线方向的惯性直线运动，被指向中心的平方反比引力不断拉弯**。胡克猜到了物理图景却证不出椭圆，牛顿拿出了气势恢宏的严格证明；等到 1687 年《自然哲学的数学原理》付印时，胡克向他讨一句致谢，牛顿非但怒火中烧地逐页删净胡克的名字，还硬是拖到胡克去世的 1703 年才接任皇家学会会长——不久学会搬迁，馆藏里唯一一幅胡克肖像就此人间蒸发，让这位全才实验家至今没留下一张确认无疑的画像。
 
-战场两个：
-
-1. **光学战 (1672)** —— 牛顿向皇家学会展示他的棱镜实验和粒子说光学理论；胡克立刻批评，说这些「不新」、粒子说错了。牛顿大怒，退出公开发表二十年。
-2. **引力战 (1679-1687)** —— 胡克 1679 年写信给牛顿，明确提出**轨道运动 = 直线惯性 + 中心吸引**这个核心想法，并猜测引力遵循距离平方反比律。牛顿私下接受了想法，但拒绝公开承认。1687 年《自然哲学的数学原理》(Principia) 出版时，胡克的贡献被系统性地抹去。
-
-胡克 1703 年去世。牛顿当年被选为皇家学会会长。**胡克的肖像从此再没有出现** —— 没有一幅确认过的胡克画像传到今天，这在胡克这种级别的科学家身上极为反常。是牛顿主动销毁还是单纯被时间遗忘，史学界至今没有定论，但**机会和动机都明明白白**。
-
-这场战争还教给牛顿一招他后来用在莱布尼茨身上的杀手锏：**用匿名报告作伪中立**。1712 年皇家学会指控莱布尼茨剽窃的「中立委员会报告」是牛顿亲笔起草的；他在跟胡克的战争里就练过类似的招数 (1675 年的反驳是匿名发到学会公告里的)。
+---
 
 ## Why Hooke is the dress rehearsal for Leibniz
 
@@ -101,7 +96,7 @@ The phrase *itself* is ancient: it appears in John of Salisbury's *Metalogicon* 
 
 This reading isn't a recent revisionism. Stephen Hawking and Stephen Inwood (Hooke's biographer) both make the case. The letter's surrounding sentences are technically correct flattery about Hooke's earlier work, but the giants line itself reads, in period, as a needle.
 
-![[newton-vs-hooke-giants-letter-comic.png|620]]
+![[newton-vs-hooke-giants-letter-comic.webp|620]]
 
 > [!tip] The deeper joke
 > Robert Hooke was the curator of *experiments* at the Royal Society — he set up the apparatus, ran demonstrations, kept the records. Standing on a giant's shoulders is the kind of thing an experimenter literally does in a chair-on-a-table apparatus when reaching for a high cabinet. Newton was very probably making a joke that worked on at least three levels: (i) the medieval cliché, (ii) Hooke's stature, (iii) Hooke's actual job. *Newton at 33 was already an operator.*
@@ -155,7 +150,7 @@ What happened next is partly documented, partly inferred, and partly legend. Sor
 
 **Documented:** Newton's *Opticks* was published in 1704, the year after Hooke's death — having been suppressed for 32 years. Newton's preface explicitly noted that he had delayed publication to "avoid being engaged in disputes."
 
-![[newton-vs-hooke-opticks-drawer-comic.png|560]]
+![[newton-vs-hooke-opticks-drawer-comic.webp|560]]
 
 **Strongly inferred:** *No confirmed portrait of Robert Hooke survives.* For a scientist of his rank — Curator of Experiments, Royal Society Secretary, architect of post-fire London, author of one of the bestselling scientific books of the century — the absence is bizarre. Other scientists of comparable stature have multiple surviving portraits. Hooke's only surviving image is a 2003 reconstruction based on contemporary descriptions. **Whether Newton actively destroyed a portrait when the Society moved is unproven. That the most likely person to have done so was on the premises during the move, with motive, is fact.**
 

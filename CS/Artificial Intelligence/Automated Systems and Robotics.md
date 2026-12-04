@@ -1,5 +1,7 @@
 ---
 chinese: 自动化系统与机器人 (zìdònghuà xìtǒng yǔ jīqìrén)
+aliases:
+  - 自动化系统与机器人
 prerequisites:
   - "[[Sensors and Control Systems]]"
   - "[[Embedded Systems]]"

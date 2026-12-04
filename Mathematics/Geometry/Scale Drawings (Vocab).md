@@ -1,5 +1,7 @@
 ---
 chinese: 比例尺图 (bǐlìchǐ tú)
+aliases:
+  - 比例尺图
 prerequisites:
   - "[[Plans and Elevations]]"
   - "[[Ratio (Vocab)]]"
@@ -15,6 +17,7 @@ tags:
   - syllabus/9260-G12
   - type/vocabulary
   - notation/scale-ratio
+  - curriculum/OxAQA-9260
 ---
 
 # Scale Drawings 比例尺图
@@ -33,17 +36,21 @@ All three express the same scale; choose whichever is convenient for the problem
 
 ### 中文锚点
 
-**比例尺图 (bǐlìchǐ tú)** = 按一定比例缩小（或放大）画出的实物图。**比例尺 (bǐlìchǐ)** = scale.
-
-| 形式 | 中文 | 示例 |
-|---|---|---|
-| 比 | 比例尺 $1:50000$ | 图上 $1$ 厘米代表实际 $50000$ 厘米 = $500$ 米 |
-| 分数 | 缩小 $\dfrac{1}{50000}$ | "缩小为原来的五万分之一" |
-| 文字陈述 | "$1$ cm 代表 $500$ m" | direct unit form |
-
-注意：比例尺**两边单位必须一致**（都是 cm 或都是 m）才能写成纯数字比 $1 : n$。
+装修前看户型图，如果把客厅的长缩到原来的百分之一，宽、门洞和过道也必须同步缩到百分之一，房间才不会在纸上走样。比例尺干的就是这件事：图上任何一段长度，都是对应实际长度乘上同一个倍数。写成“1 : 50000”这样不带单位的纯数字比时，两边必须先换成同一种单位——图上 1 厘米对应实地 50000 厘米，也就是 500 米。分母越小，比例尺反而越大：同样一栋楼在纸上占的地方越大，细节也越清楚；而边长一旦缩到原来的百分之一，面积就会顺着长和宽两个方向同时缩小，变成原来的一万分之一。
 
 ---
+
+### Key Vocabulary · 术语对照
+
+| 形式 / English | 中文 | 示例 |
+|---|---|---|
+| Scale drawing | 比例尺图 (bǐlìchǐ tú) | 按固定比例缩放画出的平面图或地图 |
+| Scale (ratio form) | 比例尺 $1 : 50{,}000$ | 两边同单位：图上 $1\,\text{cm}$ 对应实际 $50{,}000\,\text{cm} = 500\,\text{m}$ |
+| Representative fraction | 代表分数 $\dfrac{1}{50{,}000}$ | 图上长度为实际长度的五万分之一 |
+| Statement form | 文字比例 "$1\,\text{cm}$ represents $500\,\text{m}$" | 直接带不同单位的换算口令 |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE (`0580` E4.3 / `9260` G12) core:** master converting between statement form (`1 cm represents 500 m`) and unit-free ratio form (`1 : 50,000`), plus **area scaling by $k^2$**.
 
 ## Three Forms — convertible
 
@@ -101,6 +108,18 @@ This is a common confusion: a $1:1000$ map is *larger-scale* (more detail) than 
 2. **Multiplying by the wrong direction.** Drawing → real: *multiply* by the scale. Real → drawing: *divide* by the scale.
 3. **Forgetting area scales by the square.** A $1:100$ scale model has $\dfrac{1}{10{,}000}$ the surface area of the original (not $\dfrac{1}{100}$).
 4. **Forgetting volume scales by the cube.** A $1:100$ scale model has $\dfrac{1}{1{,}000{,}000}$ the volume — and *that's* why a photographed insect can look the size of a dog but its weight scaled to dog-size would be enormous.
+
+## Check your understanding
+
+> [!question]- Checkpoint 1 — Writing a mixed-unit scale in $1 : n$ form
+> On a hike map, $4~\text{cm}$ represents $1.2~\text{km}$. Write the map's scale in the form $1 : n$.
+>
+> **Answer:** Convert both sides to centimetres first: $1.2~\text{km} = 1200~\text{m} = 120{,}000~\text{cm}$. Then $4~\text{cm} : 120{,}000~\text{cm}$ simplifies on dividing by $4$ to **$1 : 30{,}000$**.
+
+> [!question]- Checkpoint 2 — Real lake area from a map measurement
+> A lake covers $6.5~\text{cm}^2$ on a $1 : 20{,}000$ map. Find the actual area of the lake in $\text{km}^2$.
+>
+> **Answer:** $1~\text{cm}$ on the map represents $20{,}000~\text{cm} = 0.2~\text{km}$, so $1~\text{cm}^2$ on the map represents $(0.2~\text{km})^2 = 0.04~\text{km}^2$. Actual lake area $= 6.5 \times 0.04 = \mathbf{0.26~\text{km}^2}$.
 
 ---
 

@@ -1,5 +1,7 @@
 ---
 chinese: 幂法则 (mì fǎzé)
+aliases:
+  - 幂法则
 prerequisites:
   - "[[Differentiation]]"
   - "[[Limit]]"
@@ -32,6 +34,10 @@ tags:
   - type/definition
   - type/proof
   - notation/derivative
+  - curriculum/Cambridge-9709
+  - curriculum/Edexcel-IAL
+  - curriculum/OxAQA-9660
+  - type/deep
 ---
 
 # Power Rule 幂法则
@@ -58,13 +64,11 @@ The proof below covers positive integers first, then extends to all rationals.
 
 ## 中文锚点 (Chinese Anchor)
 
-幂法则：**指数降下来当系数，指数减一**。
+取一个边长为 $x$ 的正方形，让边长长出一根头发丝那么多。新的面积是原来的正方形，加上沿两条边的一条细带——$2x$ 乘以头发丝——再加一个小到不值一提的角落。所以面积以 $2x$ 的速率增长：$x^2$ 的导数是 $2x$。让一个立方体同样地长，三个面各长出一层皮，所以 $x^3$ 以 $3x^2$ 增长。幂法则——把指数搬下来当系数，指数本身再减一——数的就是面：$n$ 维的盒子有 $n$ 个面，每个面的大小是 $x$ 的 $n - 1$ 次方，而新长出来的部分彼此交叠的那些碎块，随着头发丝一起消失。
 
-$$x^n \to nx^{n-1}$$
+### 术语对照
 
-例如：$x^5 \to 5x^4$，$3x^2 \to 6x$，$7 = 7x^0 \to 0$（常数的导数为零）
-
-为什么指数会"降下来"？因为$(x+h)^n$展开后，$x^n$消掉了，剩下的最大项是$nx^{n-1}h$，除以$h$就得到$nx^{n-1}$。这就是证明的核心——下面有完整推导。
+幂法则：power rule，$x^n \to nx^{n-1}$；例如 $x^5 \to 5x^4$，$3x^2 \to 6x$，常数 $7 = 7x^0 \to 0$。
 
 ## Proof — Positive Integer Case
 

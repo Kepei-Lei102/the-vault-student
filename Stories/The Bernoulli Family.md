@@ -1,10 +1,13 @@
 ---
 chinese: 伯努利家族 (bónǔlì jiāzú) — 一个家族，两百年，八位数学家
+aliases:
+  - 伯努利家族 (bónǔlì jiāzú) — 一个家族，两百年，八位数学家
 prerequisites:
-  - "[[Stories/The Hidden Number]]"
-  - "[[Stories/The Calculus Priority Dispute]]"
+  - "[[The Hidden Number]]"
+  - "[[The Calculus Priority Dispute]]"
   - "[[L'Hôpital's Rule]]"
-leads_to: []
+leads_to:
+  - "[[Stigler's Law of Eponymy]]"
 tags:
   - type/story
   - subject/mathematics
@@ -50,20 +53,7 @@ tags:
 
 ## 中文锚点
 
-**伯努利家族**（bónǔlì jiāzú）：从 1654 到 1789 年，一个 Basel（瑞士巴塞尔）的家族产出了**八位重量级数学家**。横跨三代人，跨越 135 年。
-
-家族母线（Jacob → Johann → Daniel）的故事尤其精彩：
-
-- **第一代**：父亲 Niklaus 是商人，禁止儿子学数学。Jacob 偷偷自学，后来教弟弟 Johann。
-- **第二代**：兄弟 Jacob 与 Johann，本来是亲密合作者，后来在公开期刊上互相攻击二十年。1696 年 Johann 向牛顿挑战 brachistochrone 问题（最速降线），被牛顿一夜解出。1694 年 Johann 把自己的定理卖给法国侯爵 L'Hôpital，于是"洛必达法则"其实是 Bernoulli 法则。
-- **第三代**：Johann 的儿子 Daniel 写了《流体动力学》(1738)，**伯努利方程** $P + \tfrac12 \rho v^2 + \rho gh = \text{const}$ 是现代流体力学的基础。**父亲 Johann 嫉妒儿子的成就**：1734 年 Daniel 跟父亲共享巴黎奖时，Johann 把他赶出家门。1739 年 Johann 出版《流体力学》（*Hydraulica*）并**伪造日期为 1732 年**，企图压过 Daniel 的优先权。
-
-故事的精神：**数学天才常常不是孤立现象，而是家族传承现象**。比 Bach 家族（音乐）还要密集，比 Curie 家族（物理）更早。但天才的传承也带来了天才的内斗。
-
-故事跟其他三张 Stories 卡片直接相连：
-- [[Stories/The Hidden Number|《隐藏的数》]]：Jacob 1683 年算 $\lim_n(1+1/n)^n$ 那一幕，就是 $e$ 故事的第四幕。
-- [[Stories/The Calculus Priority Dispute|《微积分优先权之争》]]：兄弟俩是 Leibniz 阵营在牛顿争议中的主力。Brachistochrone 战役是这场战争的重要一仗。
-- [[Stories/The Argument for i|《i 的辩护词》]]：18 世纪复分析的形成有 Bernoulli 家族的贡献，特别是在级数和复变函数发展中的早期工作。
+十七世纪瑞士巴塞尔的香料商人老尼古拉斯·伯努利立下规矩：儿子们要么经商、要么从医，就是不许碰没前途的数学；结果长子雅各布（Jacob）背着父亲偷偷啃下微积分，又手把手教会弟弟约翰（Johann），一不小心带出了一个三代走出八位顶尖数学家的传奇家族——也开启了科学史上最狗血的家庭内斗。雅各布和约翰两兄弟先是亲密战友，成名后却在欧洲学术期刊上公开互撕了二十年；约翰为了每年那笔酬金，把自己求极限的新法则打包卖给了法国侯爵洛必达，成就了写着别人名字的「洛必达法则」。更荒唐的还在下一代：1734 年约翰的亲生儿子丹尼尔（Daniel，流体力学奠基之作《流体动力学》的作者，伯努利方程就以他命名）与父亲同获巴黎科学院大奖，妒火中烧的老父亲觉得儿子居然敢跟自己平起平坐，当场把丹尼尔赶出家门，五年后还出了一部《水力学》，把扉页上的出版年份倒填回 1732 年，只为抢在儿子前面拿到优先权。
 
 ---
 
@@ -107,7 +97,7 @@ His most enthusiastic student was **Guillaume François Antoine, Marquis de l'H�
 
 In 1694, after Johann had returned to Basel, L'Hôpital made him an offer that was, even by 17th-century standards, *unusual*. The letter survives:
 
-![[the-bernoulli-family-lhopital-letter.png|620]]
+![[the-bernoulli-family-lhopital-letter.webp|620]]
 
 > *"I shall give you with pleasure a pension of three hundred livres, beginning with the first day of January of this year... I am not so unreasonable as to demand all your time for this; but I shall ask you to give me at intervals some hours of your time, to work on what I shall ask you, and also to communicate to me your discoveries, asking you not to mention any of them to others. I beg you also to send me neither M. de Varignon nor anyone else any copies of those writings you have already given me; if they should be published, that would not please me at all. Reply to me regarding all this..."*
 >
@@ -147,7 +137,7 @@ Johann opened the letter. Read the solution. Recognised the handwriting *and* th
 >
 > *(I recognise the lion by its paw.)*
 
-![[the-bernoulli-family-lions-paw.png|520]]
+![[the-bernoulli-family-lions-paw.webp|520]]
 
 Five solutions arrived altogether: Newton's, Leibniz's, Jacob's, Johann's own, and L'Hôpital's (probably with Johann's help). All five solutions converged on the same curve: the **cycloid** — the curve traced by a point on the rim of a rolling circle.
 
@@ -246,7 +236,7 @@ When Daniel left St Petersburg in 1733, the Academy needed a replacement. Daniel
 
 The Euler-Daniel friendship is one of the great friendships in the history of mathematics. Euler had been **Johann's most diligent student** at Basel from age 14 — but Johann was 60 by then and had thirty years of accumulated bitterness; Daniel was Euler's age and could engage as a peer rather than a deity. They studied together in Basel through Euler's late teens. When Daniel went to St Petersburg in 1725, Euler stayed in correspondence; when the Academy job opened, Daniel pulled the strings to bring his friend over. Euler arrived in 1727. They worked side-by-side for six years until Daniel left in 1733, then continued the correspondence by post for the next half-century until Daniel's death in 1782. Surviving Euler-Daniel letters — over 200 of them — show *the warmth that's missing from Johann-Daniel correspondence*. Daniel found in Euler the intellectual companion his father refused to be.
 
-![[the-bernoulli-family-daniel-and-euler.png|640]]
+![[the-bernoulli-family-daniel-and-euler.webp|640]]
 
 Euler stayed at St Petersburg for fourteen years, then moved to Berlin (1741), then back to St Petersburg (1766). (See [[Stories/The Hidden Number]] Acts V–VII for what he did with the time.) He became, in effect, the heir of the Bernoulli mathematical tradition — **Johann's pupil, Daniel's friend, working in the institution Daniel had helped build**. The torch had passed not to a Bernoulli son but to a Bernoulli adopted son.
 

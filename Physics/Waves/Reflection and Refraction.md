@@ -3,6 +3,7 @@ chinese: 反射与折射 (fǎnshè yǔ zhéshè)
 aliases:
   - Snell's Law
   - Total Internal Reflection
+  - 反射与折射
 prerequisites:
   - "[[Progressive Waves]]"
 leads_to:

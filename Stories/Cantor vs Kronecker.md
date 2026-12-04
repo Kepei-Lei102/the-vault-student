@@ -1,10 +1,12 @@
 ---
-chinese: "康托尔与克罗内克 (Kāngtuō'ěr yǔ Kèluónèikè) — 无穷有大小"
+chinese: 康托尔与克罗内克 (Kāngtuō'ěr yǔ Kèluónèikè) — 无穷有大小
+aliases:
+  - 康托尔与克罗内克 (Kāngtuō'ěr yǔ Kèluónèikè) — 无穷有大小
 prerequisites:
   - "[[Number Sets (Vocab)]]"
 leads_to:
   - "[[Russell's Paradox in the Post]]"
-  - "[[Countability]]"
+  - "[[Cardinality]]"
   - "[[Hilbert vs Brouwer]]"
 tags:
   - type/story
@@ -38,7 +40,9 @@ tags:
 
 ## 中文锚点
 
-**格奥尔格·康托尔**（Georg Cantor，1845–1918）是第一个证明**无穷有大小之分**的人；**利奥波德·克罗内克**（Leopold Kronecker，1823–1891）是他在柏林的老师，也是后半生一直坚持"这不是数学"的人。争的是**什么算一个数**。克罗内克说：**整数是上帝造的，其余都是人的作品**——一个数学对象只有能用有限步构造出来才算存在。康托尔说：把全体整数当作一个**完成了的整体**来看，和它的任何一个成员一样名正言顺；一旦允许这一点，就可以把无穷集合的元素**一一配对**来比大小。1873 年他证明分数可以和整数一一配对（这张卡把他的"之字形"走法正着算、反着算了一遍），接着证明实数**不能**：不管多聪明地把实数列成一张表，总有实数不在表上——**一条线上的点比整数多**。1877 年他证明一个正方形里的点和它一条边上的点一样多，写信给戴德金说："**我看见了，但我不相信。**"1891 年他给出**对角线论证**：三行字，把表上第 $k$ 个数的第 $k$ 位改掉，就得到一个不在任何一张表上的数（这张卡真的跑了一遍）；还有那个定理：**没有一个集合能和自己的全体子集配对**——所以**没有最大的无穷**。克罗内克压他的论文、堵他去柏林的路、叫他"**败坏青年的人**"；康托尔一辈子困在哈勒这所小大学，为了摆脱柏林那帮人的掣肘，他参与创办了德国数学家联合会，从 1884 年起反复进出哈勒的疗养院——今天会诊断为**双相障碍**，这场争斗加重了病，但不是病因。他最后一个解不开的问题是**连续统假设**：整数和直线之间，还有没有一种中间大小的无穷？他既证不了也推翻不了；1940 年哥德尔和 1963 年科恩证明，标准的集合论公理**两边都定不了**。这张卡也还克罗内克一个公道：他对"构造"的坚持后来成了布劳威尔的直觉主义，又在图灵手里成了**可计算性理论**——而图灵证明"大多数实数算不出来"，用的正是康托尔的对角线，对准的正是克罗内克的整数。
+1873 年，年轻的格奥尔格·康托尔（Georg Cantor）用「一一配对」做出了一个连他自己写信给戴德金时都惊呼「我看到了，但我不相信」的发现：无穷和无穷居然有大小之分——全体分数能和整数一一配对、排成一列，一条直线上的点却无论如何也排不成一列，只需把表上第 $k$ 个数的小数点后第 $k$ 位改掉（**对角线法**），就能当场造出一个漏网之鱼。他昔日在柏林的恩师克罗内克（Leopold Kronecker）却对此深恶痛绝，留下一句名言：「整数是上帝造的，其余全是人的作品。」在克罗内克眼里，只有能有限步构造出来的东西才配叫数学，康托尔偏偏把「完成了的无穷」当成实实在在的对象；他压论文、堵教职，骂康托尔是「毒害青年的异端」，这场决裂让康托尔受伤极深，也把他大半辈子困在哈勒小城。谁也没想到，半个多世纪后，两人针锋相对的路数在计算机里意外地和解了：图灵正是拿起康托尔的对角线武器，对准克罗内克坚持的有限步规则，证明了「绝大多数实数连程序都算不出来」。
+
+---
 
 ## The Story
 
@@ -64,7 +68,7 @@ He published it in 1874 in Crelle's journal, under a title chosen with Weierstra
 
 The next question was dimension. A line has one, a square two; surely the square has "more" points. In 1877 Cantor found a pairing between the points of a unit square and the points of a unit segment — interleave the decimal digits of the two coordinates into one number, and un-interleave to go back — and on 29 June 1877 wrote to Dedekind, in French, the sentence every mathematician knows: *"Je le vois, mais je ne le crois pas."* I see it, but I do not believe it.
 
-![[cantor-i-see-it-comic.png|720]]
+![[cantor-i-see-it-comic.webp|720]]
 
 *Halle, June 1877. The pairing that should not exist, drawn on the page; the letter half-written. Dedekind found a flaw in the first version — decimals like $0.4999\ldots$ and $0.5000\ldots$ are the same number — and Cantor patched it. The theorem survived: dimension is not about how many points there are.*
 
@@ -76,7 +80,7 @@ Kronecker's objection was not personal to begin with. He believed that a mathema
 
 > *Die ganzen Zahlen hat der liebe Gott gemacht, alles andere ist Menschenwerk.* — God made the whole numbers; all the rest is the work of man.
 
-![[cantor-kronecker-integers-comic.png|720]]
+![[cantor-kronecker-integers-comic.webp|720]]
 
 *Berlin, 1886. The integers with a halo; everything Cantor had built, crossed out. The sentence was reported by Heinrich Weber in his obituary of Kronecker in 1893, and has been quoted in every direction since.*
 
@@ -104,7 +108,7 @@ The same paper contains the deeper theorem, and its proof is the diagonal in dis
 
 One rung of the tower would not hold still. $\aleph_0$ is the size of the whole numbers; $2^{\aleph_0}$, the size of the line. Is the line the *very next* size, $\aleph_1$, or is there something in between? Cantor was sure there was not — the **continuum hypothesis** — and in 1884 he announced a proof, then a disproof, then withdrew both, then broke down. Hilbert made it the first of his twenty-three problems in Paris in 1900. In August 1904, at the International Congress in Heidelberg, **Julius König** read a paper proving the hypothesis *false* in a stronger form — the continuum could not even be well-ordered — to a hall that contained Cantor and his two daughters. Cantor, who had come to the congress against his doctors' advice, sat through it; within a day Zermelo had found the error, a lemma of Bernstein's used outside its range, but Cantor took it as a public humiliation before his children and believed for the rest of his life that God had let it happen to test him.
 
-![[cantor-heidelberg-comic.png|720]]
+![[cantor-heidelberg-comic.webp|720]]
 
 *Heidelberg, August 1904. König at the lectern; Cantor, fifty-nine, between his daughters in the front row. The refutation lasted twenty-four hours. The humiliation, in his own account, lasted the rest of his life.*
 
@@ -129,7 +133,7 @@ Hilbert's verdict, in a 1926 lecture, is the one that stuck: *"No one shall expe
 
 ## Where this surfaces in the vault
 
-- **[[Number Sets (Vocab)]]** — the countability of the algebraic numbers and the uncountability of the reals, stated there, proved here; [[Countability]] carries the full arguments.
+- **[[Number Sets (Vocab)]]** — the countability of the algebraic numbers and the uncountability of the reals, stated there, proved here; [[Cardinality]] carries the set-theoretic companion.
 - **[[Russell's Paradox in the Post]]** — the diagonal pointed at the set of all sets; Cantor's own "inconsistent multiplicities" of 1899 are the same discovery a year before Russell.
 - **[[Gödel's Incompleteness Theorems]]** and **[[Turing Machine]]** — the diagonal pointed at proofs and at programs; Turing's computable numbers are Kronecker's numbers, and the uncomputable ones are found by Cantor's method.
 - **[[Hilbert vs Brouwer]]** — the same argument a generation later, with Kronecker's position in Brouwer's hands and Cantor's in Hilbert's.

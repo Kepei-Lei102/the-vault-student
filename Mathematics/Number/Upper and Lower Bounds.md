@@ -1,14 +1,15 @@
 ---
 chinese: 上界与下界 (shàngjiè yǔ xiàjiè)
+aliases:
+  - 上界与下界
 prerequisites:
   - "[[Rounding (Vocab)]]"
 leads_to:
   - "[[Differentiation]]"
-  - "[[Error Analysis]]"
   - "[[Error Propagation]]"
   - "[[Accuracy vs Precision]]"
   - "[[Calibration of Instruments]]"
-  - "[[Floating-Point Arithmetic]]"
+  - "[[Floating-Point Representation]]"
 teach_together:
   - "[[Estimation (Vocab)]]"
 tags:

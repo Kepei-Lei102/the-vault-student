@@ -1,5 +1,7 @@
 ---
 chinese: A 盘的幽灵 (A pán de yōulíng) — 兼容性不许任何东西死去
+aliases:
+  - A 盘的幽灵 (A pán de yōulíng) — 兼容性不许任何东西死去
 prerequisites:
   - "[[Operating Systems]]"
   - "[[CISC vs RISC]]"
@@ -33,7 +35,9 @@ tags:
 
 ## 中文锚点
 
-为什么 Windows 的硬盘是 **C 盘**?先讲那个最要紧的反转:**C 盘和 C 语言毫无关系**——它只是排在第三。A 和 B 曾经是两个软盘驱动器(1981 年的 IBM PC 就靠它们);1983 年硬盘成为标配时,只能领到下一个没被占用的字母。软驱死了二十多年,可 A 和 B 至今仍然为它们空着——**两个为再也不会回来的机器保留的车位**。这张卡片是一座"化石博物馆":Excel 至今坚持 **1900 年 2 月 29 日存在**(Lotus 1-2-3 为了简化算法,假装 1900 年是闰年,微软为了兼容 Lotus 的文件**故意抄了这个 bug**,而今天它已被写进国际文件标准——修复它会让世上所有表格的日期集体倒退一天);Windows 的文本文件每行末尾多一个字符,因为打字机上的"回车"其实是两个物理动作:**滑架归位 + 走纸一行**,六十年代的电传打字机照抄,CP/M 照抄电传,DOS 照抄 CP/M,于是 2026 年的 git 还在为 1960 年代打字滑架的移动时间报 warning;代码"每行不超过 80 字符"来自 1928 年 IBM 打孔卡的宽度,而打孔卡的尺寸(据 IBM 自己的档案)来自 **1887 年的美元钞票**——为了能装进财政部原本用来放钞票的现成柜子;你手机玻璃屏上的键盘没有任何机械部件,却忠实复刻着 1873 年为防止铅字杆卡住而设计的 QWERTY;今天的孩子第一次见到真软盘,会由衷地赞叹"哇,你把保存按钮做成实物了!"——图标活得比实物久,久到**因果在下一代人眼里倒了过来**;而每台 Intel 电脑开机的第一个瞬间,在长达四十年的时间里都假装自己是 1978 年那颗只认 1 MB 内存的 8086——负责这场假装的开关,竟接在**键盘控制器**的一个闲置引脚上。寓意:**兼容性是对过去许下的、要由未来来偿还的承诺**;今天维持它永远比打破它便宜,所以它永远不会被打破。
+为什么每一台 Windows 电脑的主硬盘都叫 **C 盘**，而不叫 A 盘？答案和 C 语言半点关系都没有——纯粹是因为它排在第三位：1981 年第一代 IBM 个人电脑把 **A** 和 **B** 分给了两台软盘驱动器，1983 年内置硬盘登场，就顺势领走了下一个还没用过的字母。软驱淘汰已经二十多年，A 和 B 这两个车位却一直空着，留给那些再也不会回来的旧机器。细看身边的数字世界，到处都是这种活化石：Excel 至今仍把根本不存在的「1900 年 2 月 29 日」当成真的，只是因为 1983 年要兼容对手 Lotus 1-2-3，把对方当年图省事留下的漏洞原样照抄了过来，如今反倒不能改了，一改全球旧表格的日期全得乱套；手机玻璃屏幕上连半个齿轮都没有，键位却原封不动沿用着 1873 年那套为防止打字机字锤卡死而设计的 QWERTY 布局；小孩第一次见到真软盘，甚至会惊喜地喊「哇，你把保存图标做成实物了！」——**兼容性就是向过去许下的承诺，只是利息要一代代后人替它还**，因为今天继续迁就旧约定，几乎总比明天打碎所有人手里的旧文件来得便宜。
+
+---
 
 ## The Story
 
@@ -53,7 +57,7 @@ In the early 1970s Gary Kildall wrote **CP/M**, the operating system that made m
 
 The IBM PC of 1981 ran PC DOS, which was built in CP/M's image, and shipped with one or two floppy drives: A: and B:. Machines with a single physical drive still had *both letters* — DOS simply mapped A: and B: to the same drive and paused with the era's most honest error message, `Insert diskette for drive B: and press any key when ready`, whenever a program wanted "the other disk". One drive, two names, and a human being serving as the robot arm.
 
-![[ghost-drive-a-swap-comic.png|640]]
+![[ghost-drive-a-swap-comic.webp|640]]
 
 Then, in March 1983, the IBM PC XT shipped with a **10-megabyte hard disk as standard equipment**. The disk needed a letter. The first two were taken. It became **C:** — not a decision, just the next slot in a queue.
 
@@ -91,11 +95,11 @@ A quick walk past the smaller display cases. The **save icon** is a 3.5-inch flo
 
 And right here the ghost story reaches its best scene, because for anyone born this century the causality now runs **backwards**. Hand a student an actual floppy disk and the reaction — reported by a generation of teachers and parents in a hundred tellings, the best-known version being the child who congratulated a parent for having *3D-printed the save icon* — is delight at the tribute: *cool, you made the save button real!* Stop and look at what just happened. The object the icon was copied *from* is now read as a copy *of the icon*. The sign didn't merely outlive its referent; it got promoted to **original**, and reality is now graded on how well it resembles the symbol. Archaeologists know this failure mode — future generations mistaking the thing for a replica of its own image — but computing achieved it in a single human lifetime, fast enough that the person being congratulated once carried the disks.
 
-![[ghost-drive-a-save-button-comic.png|640]]
+![[ghost-drive-a-save-button-comic.webp|640]]
 
 The rest of the aisle runs the same way, just less spectacularly. The **phone icon** is the handset of a desk telephone no longer on desks; you "hang up" a call because ending one used to mean physically hanging a receiver on a hook. Email's **CC** field is *carbon copy* — a sheet of carbon paper between two pages in a typewriter, ghost-writing the duplicate. None of these are jokes about designers being lazy. An icon's job is to be recognised, and the most recognisable picture is always yesterday's object — so interfaces are, by their nature, museums.
 
-![[ghost-drive-a-archaeologist-comic.png|640]]
+![[ghost-drive-a-archaeologist-comic.webp|640]]
 
 ### Wing 7 — the deepest stratum: the first second of boot
 

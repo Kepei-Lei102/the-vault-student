@@ -1,5 +1,7 @@
 ---
 chinese: 计数问题 (jìshù wèntí)
+aliases:
+  - 计数问题
 prerequisites:
   - "[[Permutations and Combinations]]"
   - "[[Factorial Notation]]"
@@ -12,9 +14,11 @@ tags:
   - level/pre-IB
   - level/pre-AP
   - curriculum/Cambridge-0606
+  - curriculum/Cambridge-9709
   - syllabus/0606-11-3
-  - type/strategy
+  - type/technique
   - misconception/overcounting
+  - type/deep
 ---
 
 # Counting Problems
@@ -43,7 +47,11 @@ The two big questions every time:
 1. **Does order matter?** → permutation or combination?
 2. **Are there constraints?** → handle the constraint first, then count the rest.
 
-### 中文 Anchor
+### 中文锚点
+
+三件上衣配两条裤子，能穿出六套，而不是五套，因为每件上衣都能配任意一条裤子：一步接一步地做选择，数目是相乘的。几乎所有的计数问题，靠的就是这一个事实，外加一个问题。这个问题是：顺序重要吗？四位密码把数字倒过来，就成了另一个密码，所以每一种排法都要分开算；四个朋友组成的队伍，不管名单怎么排都是同一支队伍，所以光是把同一批人换个顺序的那些排法，只算一次。剩下的功夫是把问题切成可以相乘的几块：先安顿好那位挑剔的客人，再排其他人；或者先数你不想要的排法，从总数里减掉。计数题难的从来不是算术，而是找到那一刀——把一个缠在一起的问题切成几个互不干扰的选择。
+
+### 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|

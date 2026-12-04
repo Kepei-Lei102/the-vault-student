@@ -1,5 +1,7 @@
 ---
 chinese: 独立磁盘冗余阵列 (dúlì cípán rǒngyú zhènliè)
+aliases:
+  - 独立磁盘冗余阵列
 prerequisites:
   - "[[Secondary Storage]]"
   - "[[Bitwise Operations]]"
@@ -16,6 +18,7 @@ tags:
   - misconception/redundancy-is-backup
   - misconception/parity-is-a-copy
   - misconception/raid-levels-rank-quality
+  - level/enrichment
 ---
 
 # RAID 独立磁盘冗余阵列

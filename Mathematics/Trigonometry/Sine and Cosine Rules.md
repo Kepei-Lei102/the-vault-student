@@ -1,5 +1,7 @@
 ---
 chinese: 正弦定理与余弦定理 (zhèngxián dìnglǐ yǔ yúxián dìnglǐ)
+aliases:
+  - 正弦定理与余弦定理
 prerequisites:
   - "[[Trigonometric Ratios]]"
   - "[[Trigonometric Functions]]"
@@ -9,7 +11,6 @@ prerequisites:
 leads_to:
   - "[[3D Trigonometry]]"
   - "[[Vectors]]"
-  - "[[Circle Theorems I]]"
 tags:
   - subject/mathematics
   - domain/trigonometry
@@ -19,7 +20,6 @@ tags:
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-AI
   - syllabus/9260-G20
@@ -30,6 +30,8 @@ tags:
   - misconception/sine-rule-ambiguous-case
   - misconception/cosine-rule-sign-error
   - misconception/area-formula-wrong-angle
+  - curriculum/OxAQA-9660
+  - type/deep
 ---
 
 # Sine and Cosine Rules 正弦定理与余弦定理
@@ -50,11 +52,7 @@ In any triangle $ABC$, the **lowercase** letter names the side **opposite** the 
 
 ### 中文锚点
 
-正弦定理 = $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C}$，用于"已知一对对边对角"的情况。
-
-余弦定理 = $a^2 = b^2 + c^2 - 2bc\cos A$，是勾股定理的推广。当 $A = 90°$ 时，$\cos A = 0$，退化为 $a^2 = b^2 + c^2$。
-
-面积公式 = $\text{面积} = \frac{1}{2}ab\sin C$，不需要知道高。
+隔着池塘要量对岸两棵树的距离，岸边偏偏凑不出直角三角形，但三角形三条边和三个角之间的锁死关系一点没松：如果手里有一对已知的「角和它的对边」，三条边就分别跟各自对角的正弦成正比（**正弦定理**）；如果手里攥着两条边和它们夹住的那个角（夹角），**余弦定理** $a^2 = b^2 + c^2 - 2bc\cos A$ 其实就是勾股定理的升级版——当夹角正好是 $90^\circ$ 时修正项归零回到勾股定理，夹角合拢成锐角或张开成钝角时，就靠 $-2bc\cos A$ 把对边收进去或撑出来。
 
 ---
 

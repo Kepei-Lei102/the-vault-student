@@ -1,5 +1,7 @@
 ---
 chinese: Java 的类 (Java de lèi)
+aliases:
+  - Java 的类
 prerequisites:
   - "[[Java Control Flow]]"
   - "[[Object-Oriented Programming]]"
@@ -391,7 +393,7 @@ Cambridge 0478 has no classes.
 
 - **The concepts, taught in Python:** [[Object-Oriented Programming]] (class, object, encapsulation, and the inheritance this companion stops short of), [[User-Defined Data Types]].
 - **Earlier companions:** [[Java Values and Expressions]] (types and defaults), [[Java Objects, References and Strings]] (references, aliases, call by value, using a class), [[Java Control Flow]] (the `if`s and loops inside the methods).
-- **Where the locals live and die:** [[The Call Stack]]; the frames are introduced in [[Recursion]].
+- **Where the locals live and die:** [[Recursion|The Call Stack]]; the frames are introduced in [[Recursion]].
 - **Next:** [[Java Arrays and ArrayList]].
 
 ## Notation Reference

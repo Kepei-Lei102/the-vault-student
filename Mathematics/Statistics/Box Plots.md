@@ -1,5 +1,7 @@
 ---
 chinese: 箱线图 (xiāngxiàn tú)
+aliases:
+  - 箱线图
 prerequisites:
   - "[[Averages and Spread]]"
   - "[[Cumulative Frequency]]"
@@ -11,7 +13,6 @@ leads_to:
 tags:
   - subject/mathematics
   - domain/statistics
-  - level/GCSE
   - level/IGCSE
   - level/pre-IB
   - level/pre-AP
@@ -22,6 +23,8 @@ tags:
   - type/visual-tool
   - misconception/box-plot-symmetry
   - misconception/whisker-length
+  - curriculum/Cambridge-9709
+  - type/deep
 ---
 
 # Box Plots 箱线图
@@ -42,7 +45,13 @@ A box plot is a snapshot of how your data is spread out. The box in the middle c
 
 What makes box plots powerful is that they compress a whole data set into five numbers you can draw in seconds — and when you put two box plots side by side, you can instantly compare two groups.
 
-### 中文 Anchor
+### 中文锚点
+
+想一眼对比三家快递公司送货稳不稳，摆出一千单原始耗时只会让人眼花，只报一个平均耗时，又会把最严重的延误藏起来。把排好序的耗时在 $25\%$、正中间、$75\%$ 处各切一刀，把中间一半装进「箱子」、两头拉出「触须」连到最值，就画成了**箱线图**：并排放在同一把刻度尺上，谁通常送得更快（中位数）、谁发挥更稳（箱子长短）、谁偶尔会拖出长尾巴（偏态），一秒钟就能看清。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|
@@ -332,7 +341,7 @@ Median $-$ $Q_1$ $= 18 - 12 = 6$. $Q_3$ $-$ Median $= 23 - 18 = 5$. These are si
 - The $1.5 \times \text{IQR}$ rule was proposed by John Tukey in 1977 as part of his influential *Exploratory Data Analysis* (EDA) approach. The factor 1.5 is deliberately arbitrary — a judgment call, not a theorem. Tukey also defined "far outliers" beyond $3 \times \text{IQR}$. For normally distributed data, $1.5 \times \text{IQR}$ captures approximately 99.3% of values, so roughly 0.7% would be flagged as outliers by chance. The rule works well in practice, which is why it stuck — but there is no mathematical proof that 1.5 is "correct."
 
 > [!tip] Interactive exploration
-> Box plots can be explored interactively using Python/Jupyter — try `matplotlib.pyplot.boxplot()` or `seaborn.boxplot()` to generate box plots from data arrays. Compare with `seaborn.violinplot()` to see the full distribution shape. See [[Jupyter Notebooks]].
+> Box plots can be explored interactively using Python/Jupyter — try `matplotlib.pyplot.boxplot()` or `seaborn.boxplot()` to generate box plots from data arrays. Compare with `seaborn.violinplot()` to see the full distribution shape.
 
 ---
 

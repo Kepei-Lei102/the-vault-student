@@ -1,5 +1,7 @@
 ---
 chinese: 循环小数 (xúnhuán xiǎoshù)
+aliases:
+  - 循环小数
 prerequisites:
   - "[[Decimals (Vocab)]]"
   - "[[Fractions (Vocab)]]"
@@ -19,6 +21,7 @@ tags:
   - type/technique
   - notation/recurring-decimal
   - misconception/0.999-vs-1
+  - curriculum/OxAQA-9260
 ---
 
 # Recurring Decimals 循环小数
@@ -35,18 +38,7 @@ The bar (or dots in UK convention) marks the **repeating block** — the sequenc
 
 ### 中文锚点
 
-**循环小数 (xúnhuán xiǎoshù)** = 数字到某一位后出现重复模式，永远循环下去。
-
-记号：
-
-| 写法 | 例 |
-|---|---|
-| **横线** (英美主流) | $0.\overline{3}$ — 整体加横线表示循环节 |
-| **小圆点** (英国传统) | $0.\dot{3}$ — 在循环节首末打点 |
-
-每个循环小数 = 有理数（即可写成 $p/q$）。**"$10x-x$" 技巧**把循环小数变成分数。
-
-著名等式：$0.\overline{9} = 1$（不是"接近 1"，是**等于** 1）。
+三个人平摊 $10$ 块钱的点心钱，手机计算器上算出一长串停不下来的 $3.333333\dots$——小数写不完并不是因为这笔钱有多玄妙，只是因为用十进制写，三等份没法写成有限小数；它背后其实就是干净利落的分数 $\tfrac{10}{3}$。只要把循环小数的小数点向右挪一位（也就是乘以 $10$，正好错开一个循环节）再减去原数，那条无穷无尽的尾巴就会整个抵消（$9x = 10$），说明任何**循环小数**骨子里都是两个整数之比。
 
 ---
 

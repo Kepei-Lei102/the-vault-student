@@ -1,17 +1,16 @@
 ---
 chinese: 逻辑 (luójí)
+aliases:
+  - 逻辑
 prerequisites:
   - "[[Set]]"
   - "[[Set Operations]]"
-  - "[[Chain of Thought]]"
+  - "[[Euler's Number]]"
+  - "[[Surds]]"
 leads_to:
   - "[[Algebraic Proof]]"
   - "[[Geometrical Proof]]"
-  - "[[Proof by Contradiction]]"
   - "[[Proof by Induction]]"
-  - "[[Proof by Contrapositive]]"
-  - "[[Proof by Exhaustion]]"
-  - "[[Disproof by Counterexample]]"
   - "[[Recursion]]"
   - "[[Logic Gates]]"
   - "[[Boolean Algebra]]"
@@ -29,7 +28,6 @@ tags:
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-0606
   - curriculum/IB-AA
-  - curriculum/AP
   - type/definition
   - type/methodology
   - notation/implies
@@ -64,6 +62,10 @@ When you write "if $x > 3$ then $x^2 > 9$," you're using logic — specifically,
 Logic has been there all along, hiding inside every proof in this vault. This card makes it visible.
 
 ### 中文锚点 (Chinese Anchor)
+
+妈妈说：“如果你考了全班第一，我就给你买手机。”结果有四种可能。你考了第一，也拿到了手机：说话算数。你考了第一，却什么也没拿到：妈妈食言了。你没考第一，也没拿到手机：理所当然。你没考第一，妈妈还是给你买了手机：她算不算食言？不算。她从来没说过没考第一会怎样。逻辑里的“如果 p，那么 q”正是这样：只有一种情况它是假的，就是 p 成立而 q 不成立。逻辑就是这样一套规则：简单的判断用“且”“或”“非”“如果……那么”连起来之后，整句话是真是假，由它来决定。所以一个推理对不对，只看它的形式就能检查，不用听谁的。
+
+#### 术语对照
 
 逻辑：**数学的语法。** 它告诉你怎样把"真"和"假"的判断组合成可靠的推理。
 

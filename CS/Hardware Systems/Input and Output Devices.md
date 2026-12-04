@@ -1,5 +1,7 @@
 ---
 chinese: 输入与输出设备 (shūrù yǔ shūchū shèbèi)
+aliases:
+  - 输入与输出设备
 prerequisites:
   - "[[CPU Architecture and the Fetch-Execute Cycle]]"
   - "[[Secondary Storage]]"
@@ -101,7 +103,7 @@ The laser printer's five electrostatic stages, animated — charge, write, dust,
 
 And the 3-D printer as the pulps would have covered it — the cosmic promise, the fourteen-hour boat:
 
-![[io-3d-printer-comic.png|500]]
+![[io-3d-printer-comic.webp|500]]
 
 **Screens — emit, or shutter?** The key distinction the syllabus hides:
 

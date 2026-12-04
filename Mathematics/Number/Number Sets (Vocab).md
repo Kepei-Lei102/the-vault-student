@@ -1,5 +1,7 @@
 ---
 chinese: 数集 (shùjí)
+aliases:
+  - 数集
 prerequisites:
   - "[[Set]]"
   - "[[Factors and Multiples (Vocab)]]"
@@ -10,7 +12,6 @@ leads_to:
   - "[[Prime Numbers]]"
   - "[[Natural Numbers]]"
   - "[[Integers]]"
-  - "[[Decimals (Vocab)]]"
   - "[[Ordering and Inequalities Notation (Vocab)]]"
   - "[[Set-Builder Notation]]"
   - "[[Cantor vs Kronecker]]"
@@ -21,7 +22,6 @@ tags:
   - level/A-Level
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-AI
   - curriculum/OxAQA-9260
@@ -138,7 +138,7 @@ A real number is **rational** if and only if its decimal expansion **terminates*
 
 ## The √2 Irrationality Proof (Pythagoras's school, ~500 BC)
 
-This is the **classical first proof of irrationality** in the history of mathematics. The technique is **proof by contradiction** (see [[Proof by Contradiction]]) — assume the *opposite* of what you want to prove (that $\sqrt{2}$ *is* rational), follow the consequences, and arrive at a logical impossibility. That impossibility forces the original assumption to be false, which proves the theorem.
+This is the **classical first proof of irrationality** in the history of mathematics. The technique is **proof by contradiction** (see [[Logic|Proof by Contradiction]]) — assume the *opposite* of what you want to prove (that $\sqrt{2}$ *is* rational), follow the consequences, and arrive at a logical impossibility. That impossibility forces the original assumption to be false, which proves the theorem.
 
 **Theorem.** $\sqrt{2}$ is irrational.
 
@@ -177,7 +177,7 @@ Within the irrationals, there's a finer distinction:
 - **Transcendental number**: a real number that is *not* algebraic — no polynomial with integer coefficients has it as a root. $\pi$ is transcendental (Lindemann 1882). $e$ is transcendental (Hermite 1873). Almost every real number is transcendental, but proving any *specific* number is transcendental is famously hard.
 
 > [!info] How can "almost every real number" be transcendental, yet so few are known?
-> Cantor showed in 1874 that the set of algebraic numbers is **countable** — they can be put into a one-to-one list with $\mathbb{N}$. The set of all real numbers is **uncountable** — there's no such list, no matter how clever. So the algebraic numbers are a vanishingly small minority of $\mathbb{R}$, and picking a real number "at random" lands you on a transcendental almost surely. The full machinery — countable vs uncountable, Cantor's diagonal argument, the cardinalities $\aleph_0$ and $\mathfrak{c}$ — lives in [[Countability]].
+> Cantor showed in 1874 that the set of algebraic numbers is **countable** — they can be put into a one-to-one list with $\mathbb{N}$. The set of all real numbers is **uncountable** — there's no such list, no matter how clever. So the algebraic numbers are a vanishingly small minority of $\mathbb{R}$, and picking a real number "at random" lands you on a transcendental almost surely. The full machinery — countable vs uncountable, Cantor's diagonal argument, the cardinalities $\aleph_0$ and $\mathfrak{c}$ — is developed in [[Cardinality]] and [[Cantor vs Kronecker]].
 >
 > But constructing or recognising *specific* transcendentals is hard. Liouville built the first explicit transcendental in 1844 ($\sum 10^{-k!}$). Hermite proved $e$ is transcendental in 1873; Lindemann did $\pi$ in 1882. **We still don't know** whether $\pi + e$ is transcendental, or whether Euler's constant $\gamma$ is even *irrational*. The transcendentals are everywhere and almost completely unmapped.
 
@@ -227,8 +227,8 @@ Real-number and algebra fluency supports the course, but the inspected CED does 
 - **Forward:** [[Surds]] — manipulating irrational $\sqrt{n}$ expressions
 - **Forward:** [[Recurring Decimals (Vocab)|Recurring Decimals]] — converting repeating decimals to fractions
 - **Forward:** [[Complex Numbers]] — the level above $\mathbb{R}$
-- **Forward:** [[Proof by Contradiction]] — the technique used in the $\sqrt{2}$ proof; the same template proves $\sqrt{p}$ irrational for every prime $p$
-- **Forward:** [[Countability]] — Cantor's diagonal argument that $\mathbb{R}$ is "bigger" than $\mathbb{N}$, the formal sense in which "almost every real is transcendental"
+- **Forward:** [[Logic|Proof by Contradiction]] — the technique used in the $\sqrt{2}$ proof; the same template proves $\sqrt{p}$ irrational for every prime $p$
+- **Forward:** [[Cardinality|Countability]] — Cantor's diagonal argument that $\mathbb{R}$ is "bigger" than $\mathbb{N}$, the formal sense in which "almost every real is transcendental"
 - **Beyond syllabus:** *Liouville's transcendental construction*, *the still-open question whether $\pi + e$ is irrational*
 
 ---

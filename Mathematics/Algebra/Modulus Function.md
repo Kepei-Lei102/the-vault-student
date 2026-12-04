@@ -1,5 +1,8 @@
 ---
 chinese: 绝对值函数 (juéduìzhí hánshù) / 模函数 (mó hánshù)
+aliases:
+  - 绝对值函数 (juéduìzhí hánshù)
+  - 模函数
 prerequisites:
   - "[[Graphs of Functions]]"
   - "[[Quadratic Equations]]"
@@ -17,9 +20,7 @@ tags:
   - level/AP
   - curriculum/Cambridge-0606
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
   - syllabus/0606-1-4
   - syllabus/0606-4-1
   - syllabus/0606-4-2
@@ -27,11 +28,15 @@ tags:
   - syllabus/9709-3-1
   - syllabus/9231-1-2
   - type/deep
-  - type/function
+  - type/definition
   - notation/absolute-value
   - misconception/modulus-inequality-direction
   - misconception/modulus-equation-extraneous-roots
   - misconception/f-of-mod-x-vs-mod-of-f
+  - curriculum/Cambridge-9231
+  - curriculum/AP-Calculus-AB
+  - curriculum/AP-Calculus-BC
+  - curriculum/Edexcel-IAL
 ---
 
 # Modulus Function 绝对值函数
@@ -52,17 +57,17 @@ $$
 
 (Both definitions agree because $\sqrt{}$ returns the *non-negative* root.) The **modulus function** is $y = |x|$ — a V-shaped graph reflecting the negative half of $y = x$ above the $x$-axis.
 
-This card covers what you need for 0606 §1.4 (the relationship between $y = f(x)$ and $y = |f(x)|$), §4.1 (solving $|ax + b| = c$), and §4.2 (modulus inequalities — and the *direction-flip* trap that makes them hard).
+The sections below build the graph relationship between $y = f(x)$, $y = |f(x)|$, and $y = f(|x|)$, the two-case and squaring methods for modulus equations, and the direction-flip discipline for modulus inequalities.
 
 ### 中文锚点
-
-问一座城离家多远，没有人会因为它在西边而回答"负十二公里"。距离没有正负。绝对值 $|x|$ 就是数轴上的这个意思：$x$ 离 0 有多远，不管它在哪一边，所以 $|-7| = 7$，$|7| = 7$。$y = |x|$ 的图像是一个 V 形：把直线 $y = x$ 左边那一半沿 $x$ 轴折到上面去，关于绝对值的所有道理，都藏在这一折里。$|x - 3|$ 是 $x$ 到 3 的距离。像 $|x - 3| = 2$ 这样的方程有两个解，1 和 5，因为离 3 距离为 2 的点有两个。像 $|x - 3| < 2$ 这样的不等式，说的是离 3 不到 2 的所有数，也就是从 1 到 5 这一段；而 $|x - 3| > 2$ 说的是外面的两条尾巴。心里装着"离……的距离"这个念头，分两种情况、折起来的图像、不等式的"里面还是外面"，就全都成了同一幅画。
-
-### 术语对照 (Terms)
 
 从门口沿直线向东走三米，或向西走三米，你站的位置不同，离门口却一样远。带正负号的位置记着你在哪一边，绝对值只问“隔了多远”。往门口走，距离越来越小；走到门口是零，再继续穿过去，距离又开始变大。把这段路上各个位置对应的距离画出来，就是一个V形：方向可以变，距离不会因此变成负数。
 
 ---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE Additional & A-Level Pure (`0606` §1.4, §4.1–4.2; `9709` P2 §2.1 / P3 §3.1):** Focus on **$y = |f(x)|$** (`9709` examines linear $y = |ax + b|$; `0606` extends to quadratic, cubic, and trig $|f(x)|$), **Solving $|ax + b| = c$** (case-split and squaring), and **Modulus Inequalities**.
+> - **Further Maths, Edexcel IAL & IB AA HL (`9231` FP1 §1.2; IAL P3 §1.3, FP2 §1.1; `IB AA HL` Topic 2):** Add **$y = f(|x|)$** (right-half mirror) alongside $y = |f(x)|$ and rational/polynomial modulus inequalities. (`0580` does not examine modulus functions; `AP Calculus AB/BC` uses $|x|$ for sharp-corner non-differentiability and total distance $\int |v(t)|\,dt$.)
 
 ## Properties of |x|
 
@@ -92,9 +97,9 @@ Cambridge 0606 §1.4 distinguishes between two transformations that look superfi
 
 Take any graph $y = f(x)$. Wherever $f(x) \ge 0$, leave it alone. Wherever $f(x) < 0$, **flip that piece across the $x$-axis** (negate the $y$-coordinate). The result is always above (or on) the $x$-axis.
 
-**Example.** $y = x^2 - 3$ dips below the $x$-axis between $x = -\sqrt{3}$ and $x = \sqrt{3}$. The graph $y = |x^2 - 3|$ has that dip *flipped up* — it becomes a "tent" between the two roots, joined smoothly to the parabola arms outside.
+**Example.** $y = x^2 - 3$ dips below the $x$-axis between $x = -\sqrt{3}$ and $x = \sqrt{3}$. The graph $y = |x^2 - 3|$ has that dip *flipped up* — it becomes an arch between the two roots, meeting the outer parabola arms at **sharp corners** at $x = \pm\sqrt{3}$ (at $x = \sqrt{3}$, the left-hand derivative from $3 - x^2$ is $-2\sqrt{3}$ whereas the right-hand derivative from $x^2 - 3$ is $+2\sqrt{3}$, so the join is continuous but **not** smooth).
 
-The corners (where $f$ crosses zero) become **kinks** in the modulus graph — the function is continuous but not differentiable there. Sharp V-shapes at the zeros of $f$.
+**When does a zero produce a corner?** Suppose $f$ is differentiable at a root $x_0$ ($f(x_0) = 0$). If $f$ crosses the $x$-axis **transversely** ($f$ changes sign and $f'(x_0) \neq 0$), flipping the negative branch negates its gradient from $f'(x_0)$ to $-f'(x_0)$, so $y = |f(x)|$ has a **non-differentiable corner (kink)** at $x_0$. By contrast, if $f(x_0) = 0$ **and** $f'(x_0) = 0$, both one-sided slopes vanish and $|f(x)|$ stays differentiable at $x_0$ — counterexample: $f(x) = x^3$ changes sign at $x = 0$, yet $|x^3|$ has derivative $0$ from both left and right and is **smooth** at the origin.
 
 ### $y = f(|x|)$ — make it even by mirroring the right half
 
@@ -118,9 +123,13 @@ $$
 
 **Worked example 1.** Solve $|2x - 5| = 7$.
 
+*Trigger:* Single modulus equal to a positive constant $c = 7 > 0$. *Tool:* Symmetric distance split $ax + b = c$ or $ax + b = -c$.
+
 $2x - 5 = 7 \Rightarrow x = 6$, or $2x - 5 = -7 \Rightarrow x = -1$. **Two solutions: $x = 6, -1$.**
 
 **Worked example 2 — both sides modular.** Solve $|2x + 1| = |x - 4|$.
+
+*Trigger:* Modulus on **both** sides ($|f(x)| = |g(x)|$), so both sides are guaranteed non-negative for every real $x$. *Tool:* Equivalence $|f| = |g| \iff f^2 - g^2 = 0$, factored immediately via difference of two squares $(f + g)(f - g) = 0$.
 
 Squaring both sides (since $|u|^2 = u^2$):
 
@@ -162,18 +171,22 @@ The geometric intuition: $|x|$ is distance from $0$. "Distance less than $c$" me
 
 **Worked example 3.** Solve $|3x - 1| < 5$.
 
+*Trigger:* Strict "less than" modulus inequality $|ax + b| < c$ with $c = 5 > 0$ (bounded distance from $0$). *Tool:* Single sandwich compound inequality $-c < ax + b < c$.
+
 $$-5 < 3x - 1 < 5 \;\Longrightarrow\; -4 < 3x < 6 \;\Longrightarrow\; -\dfrac{4}{3} < x < 2.$$
 
 A single interval. ✓
 
 **Worked example 4.** Solve $|2x + 3| \ge 7$.
 
+*Trigger:* "Greater than or equal to" modulus inequality $|ax + b| \ge c$ with $c = 7 > 0$ (distance beyond $c$). *Tool:* Disjoint two-ray split $ax + b \ge c$ **or** $ax + b \le -c$.
+
 $$2x + 3 \ge 7 \;\text{or}\; 2x + 3 \le -7 \;\Longrightarrow\; x \ge 2 \;\text{or}\; x \le -5.$$
 
 Two rays. ✓ (Note the "$\le$" partner of "$\ge$" — keep the same inequality direction within each branch.)
 
 > [!tip] Mnemonic for direction
-> "$<$ becomes between, $>$ becomes branches" — both start with the same letter as their geometric outcome. **B**etween for **B**ounded; **B**ranches for **B**eyond.
+> Underlying principle: $|u|$ is distance from $0$, so $|u| < c$ keeps $u$ inside $(-c, c)$ whereas $|u| > c$ pushes $u$ outside onto two separate rays. Memory hook sorting that principle: "$<$ becomes **b**etween (**b**ounded), $>$ becomes **b**ranches (**b**eyond)" — when ambiguous, draw a 3-second number line and fall back on distance.
 
 ---
 
@@ -187,7 +200,9 @@ The **graphical interpretation** is often the fastest route. To solve $|f(x)| = 
 
 **Worked example 5 — graphical.** Solve $|x^2 - 4| = 3$.
 
-Sketch $y = |x^2 - 4|$: parabola flipped up between $x = -2$ and $x = 2$, normal parabola outside. The horizontal line $y = 3$ meets this graph at:
+*Trigger:* Nonlinear expression inside the modulus ($x^2 - 4$) equated to a positive constant $3$, where an unreflected parabola vs reflected arch determines how many roots appear. *Tool:* Sketch $y = |x^2 - 4|$ against $y = 3$ to count intersections first (4 intersections since $3 < 4$, the arch peak), then solve $x^2 - 4 = +3$ (outer arms) and $-(x^2 - 4) = 3$ (reflected arch).
+
+Sketch $y = |x^2 - 4|$: parabola flipped up between $x = -2$ and $x = 2$ (arch peak at $(0, 4)$), normal parabola outside. The horizontal line $y = 3$ meets this graph at:
 
 - $x^2 - 4 = 3$ on the outer arms: $x^2 = 7 \Rightarrow x = \pm\sqrt{7}$
 - $-(x^2 - 4) = 3$ on the flipped middle: $x^2 = 1 \Rightarrow x = \pm 1$
@@ -210,11 +225,28 @@ Algebraically the same answer comes from $|x^2 - 4| = 3 \Leftrightarrow x^2 - 4 
 
 ---
 
+## Check your understanding
+
+1. At $x = 0$, both $f(x) = x$ and $g(x) = x^3$ cross the $x$-axis from negative to positive. Why does $y = |x|$ have a sharp non-differentiable corner at $x = 0$, whereas $y = |x^3|$ is differentiable at $x = 0$?
+   > [!success]- Check your reasoning
+   > Because $f'(0) = 1 \neq 0$, reflecting the left half of $y = x$ flips the left-hand slope to $-1 \neq +1$, creating a kink. For $g(x) = x^3$, $g'(0) = 0$: the left branch $-x^3$ has derivative $-3x^2 \to 0$ as $x \to 0^-$ and the right branch $x^3$ has derivative $3x^2 \to 0$ as $x \to 0^+$, so both one-sided derivatives agree at $0$.
+
+2. Explain without expanding why $|2x - 1| < x - 3$ **cannot** be solved simply by squaring both sides to write $(2x - 1)^2 < (x - 3)^2$. What is the solution set?
+   > [!success]- Check your reasoning
+   > Squaring preserves `$<$' only when **both** sides are non-negative, and $x - 3$ is negative whenever $x < 3$. Imposing $x - 3 > 0 \Rightarrow x > 3$ first, on $x > 3$ we already have $2x - 1 > 5 > 0$, so $2x - 1 < x - 3 \Rightarrow x < -2$, which contradicts $x > 3$. Hence there are **no real solutions** (whereas blind squaring gives $3x^2 + 2x - 8 < 0 \Rightarrow -2 < x < \tfrac{4}{3}$, every point of which makes $x - 3 < 0$!).
+
+3. For $f(x) = 2x - 4$, state the vertex coordinates of $y = |f(x)|$ and of $y = f(|x|)$.
+   > [!success]- Check your reasoning
+   > - $y = |2x - 4|$ reflects the negative part across the $x$-axis, so its V-vertex sits at the root **$(2, 0)$**.
+   > - $y = 2|x| - 4$ keeps the right half ($x \ge 0$) and mirrors it across the $y$-axis, so its V-vertex sits on the $y$-axis at **$(0, -4)$**.
+
+---
+
 ## Exam Notes
 
 ### Cambridge 0606
 
-**Syllabus refs:** §1.4 (relationship between $y = f(x)$ and $y = |f(x)|$ for linear, quadratic, cubic, and trig $f$), §4.1 (solve modulus equations), §4.2 (solve modulus inequalities). Expect 4–8 mark questions:
+**Syllabus refs:** §1.4 (relationship between $y = f(x)$ and $y = |f(x)|$ for linear, quadratic, cubic, and trig $f$), §4.1 (solve modulus equations), §4.2 (solve modulus inequalities). Representative tasks:
 
 - "Sketch $y = |2x - 1|$" — the V-graph
 - "Solve $|3x + 2| = 5$" — two-case algebra
@@ -224,7 +256,7 @@ Algebraically the same answer comes from $|x^2 - 4| = 3 \Leftrightarrow x^2 - 4 
 
 ### Cambridge 9709 (P2 §2.1 and P3 §3.1)
 
-Named in the algebra row of both papers: understand the meaning of $\lvert x\rvert$, sketch $y = \lvert ax + b\rvert$, and solve $\lvert ax+b\rvert = \lvert cx+d\rvert$ and $\lvert ax + b\rvert < c$ — the two-case and squaring methods above are exactly the P2/P3 marks; a modulus equation or inequality is a near-certain short question.
+Named in the algebra row of both papers: understand the meaning of $\lvert x\rvert$, sketch the graph of $y = \lvert ax + b\rvert$, and use relations such as $\lvert a\rvert = \lvert b\rvert \Leftrightarrow a^2 = b^2$ and $\lvert x - a\rvert < b \Leftrightarrow a - b < x < a + b$ when solving equations and inequalities of the forms $\lvert ax + b\rvert = c$, $\lvert ax + b\rvert = \lvert cx + d\rvert$, $\lvert ax + b\rvert > c$, $\lvert ax + b\rvert < c$, and $\lvert ax + b\rvert < \lvert cx + d\rvert$ (Paper 3 §3.1 adds the quadratic-or-linear-partner case such as $\lvert ax + b\rvert = cx + d$, where checking candidate roots against $cx + d \ge 0$ is essential).
 
 ### Cambridge 9231 (FP1 §1.2)
 
@@ -232,21 +264,25 @@ The Further board wants the *graph relatives*: given $y = f(x)$, sketch $y = \lv
 
 ### Edexcel IAL (P3 §1.3; FP2 §1.1)
 
-P3 §1.3 is the modulus function with the graphs of $\lvert f(x)\rvert$ and $f(\lvert x\rvert)$; FP2 §1.1 uses modulus inside inequalities alongside rational functions — the graphical-or-algebraic choice, with the squaring route needing the "both sides non-negative" check.
+P3 §1.3 covers the modulus function together with combinations of transformations including $y = \lvert f(x)\rvert$ and $y = f(\lvert x\rvert)$; FP2 §1.1 uses modulus inside algebraic and graphical inequalities alongside rational functions — where squaring requires verifying that both sides are non-negative.
 
-### Beyond the rows
+### IB Mathematics: Analysis and Approaches (HL Topic 2 & Topic 1)
 
-$\lvert x - a\rvert < \epsilon$ is the language of *limits and convergence* (introductory analysis) — see [[Limit]].
+At **AA HL**, Topic 2 includes sketching both $y = \lvert f(x)\rvert$ and $y = f(\lvert x\rvert)$ from $y = f(x)$ and solving modulus equations and inequalities graphically or analytically (AA SL does not examine $y = f(\lvert x\rvert)$ or algebraic modulus-inequality manipulation).
 
-### IB AA HL & AP
+### AP Calculus AB & BC
 
-Same content. AP includes the modulus function as a piecewise example when defining continuity, differentiability ($|x|$ is continuous everywhere but *not* differentiable at $x = 0$), and as a stepping stone to absolute-value series in BC.
+AP Calculus treats $\lvert x\rvert$ and $\lvert f(x)\rvert$ as piecewise functions to test one-sided limits, continuity without differentiability at sharp corners ($f'(x_0) \neq 0$ at a zero), net displacement $\int_a^b v(t)\,dt$ versus total distance travelled $\int_a^b \lvert v(t)\rvert\,dt$, and (in BC) absolute convergence $\sum \lvert a_n\rvert$; standalone modulus-equation drills belong to precalculus background.
+
+### Beyond the rows & where it is *not* examined
+
+$\lvert x - a\rvert < \epsilon$ is the language of *limits and convergence* (introductory analysis) — see [[Limit]]. **Not examined** in Cambridge IGCSE `0580`, OxAQA `9260`, or Cambridge `9709` Paper 1 (AS Pure 1).
 
 ---
 
 ## Connections
 
-- **Prerequisite:** [[Graphs of Functions]] — the $y = af(b(x-c))+d$ transformation framework; this card is the modulus instance
+- **Prerequisite:** [[Graphs of Functions]] — the $y = af(b(x-c))+d$ transformation framework extended here to modulus reflections
 - **Prerequisite:** [[Quadratic Equations]] — the squaring trick for $|f| = |g|$ produces a polynomial equation
 - **Prerequisite:** [[Linear Equations (Vocab)]] and [[Linear Inequalities (Vocab)]] — the linear cases of modulus problems
 - **Sibling:** [[Sketching Curves (Vocab)|Sketching Curves]] — modulus is one of the standard transformations students sketch

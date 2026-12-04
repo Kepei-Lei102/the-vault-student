@@ -1,5 +1,7 @@
 ---
 chinese: 质数 (zhìshù)
+aliases:
+  - 质数
 prerequisites:
   - "[[Number Sets (Vocab)]]"
   - "[[Prime Factorisation (Vocab)]]"
@@ -15,7 +17,6 @@ tags:
   - level/university
   - curriculum/Cambridge-0580
   - curriculum/OxAQA-9260
-  - curriculum/A-Level
   - curriculum/IB-AA
   - syllabus/0580-E1-1
   - syllabus/9260-N4
@@ -26,6 +27,8 @@ tags:
   - misconception/one-is-prime
   - misconception/euclid-number-always-prime
   - misconception/primality-is-factorisation
+  - curriculum/Edexcel-IAL
+  - type/deep
 ---
 
 # Prime Numbers 质数

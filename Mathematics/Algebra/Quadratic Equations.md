@@ -1,5 +1,7 @@
 ---
 chinese: 二次方程 (èrcì fāngchéng)
+aliases:
+  - 二次方程
 prerequisites:
   - "[[Completing the Square]]"
   - "[[Factorising (Vocab)]]"
@@ -41,6 +43,9 @@ tags:
   - type/proof
   - misconception/lost-root
   - misconception/wrong-formula-substitution
+  - curriculum/Cambridge-9709
+  - curriculum/Cambridge-9231
+  - type/deep
 ---
 
 # Quadratic Equations 二次方程

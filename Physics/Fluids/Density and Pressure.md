@@ -1,5 +1,7 @@
 ---
 chinese: 密度与压强 (mìdù yǔ yāqiáng)
+aliases:
+  - 密度与压强
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[Forces and Equilibrium]]"
@@ -7,12 +9,13 @@ prerequisites:
   - "[[Error Propagation]]"
 leads_to:
   - "[[Kinetic Theory and the Ideal Gas]]"
-  - "[[Drag and Terminal Velocity]]"
+  - "[[Linear Motion under a Variable Force]]"
   - "[[Braking Systems]]"
   - "[[Archimedes and the Soldier]]"
   - "[[A Letter from the Kitchen]]"
   - "[[Sound]]"
   - "[[The Solar System]]"
+  - "[[The Spine Under Load]]"
 tags:
   - subject/physics
   - domain/fluids
@@ -70,9 +73,11 @@ Put an ice cube in a glass. It floats with about a tenth showing. Put a steel sp
 
 ### 中文锚点
 
-**密度 (mìdù)** = 单位体积的质量，$\rho = m/V$，是**材料**的性质而不是某一块东西的性质。**压强 (yāqiáng)** = 单位面积上受到的垂直压力，$p = F/A$，单位帕斯卡；它是一个**标量**，本身没有方向，却会对碰到的任何表面产生垂直于该表面的力。
+潜到三米深的泳池底，耳朵会明显发胀：耳膜感到的压强，说到底就来自头顶那柱水的重量；水受挤压后，会向四面八方同等施加压力，某处压强比水面大多少只看它离水面多深和液体密度（$\Delta p = \rho g \Delta h$），跟泳池是窄得像水井，还是宽得像大海，毫无关系。正因为越深的地方往上推得越狠，浸在水里的物体底面受的向上推力总比顶面受的向下推力大，这个差值就是**浮力**；一把实心钢勺会沉底，十万吨级的钢制集装箱船却稳稳浮在海面，因为决定它沉不沉的，不是钢材本身的密度，而是船壳连同肚子里那一大团空气算在一起的**整体平均密度**，再拿去跟水的密度比。
 
-潜到三米深的泳池底，耳朵会疼。压你耳朵的只有水，而水并不是在故意挤你——它只是被**上面的水压着**，于是也朝各个方向压回去——朝侧面、朝上都是，所以你松开的气泡会往上跑。每往下十米，就多整整一个大气压。往杯子里放一块冰，它浮着，露出大约十分之一；放一把钢勺，直接沉底。可一艘十万吨钢铁的集装箱船却浮在海上——决定沉浮的不是**材料**，而是**整个形状连同里面空气的平均密度**：船壳裹住了那么多空气，"船加空气"比它排开的水轻。这张卡的三个等式一脉相承：**静水压强** $\Delta p = \rho g \Delta h$ 是把液柱切成薄片、一层层加上重量得来的（这张卡真的用十万片算了一遍）；**浮力** $F = \rho g V$ 不是新定律，只是同一条式子分别用在物体的底面和顶面——底面更深、被推得更狠，差值就是浮力，而且跟物体浸在多深没有关系；**漂浮**则是浮力和重力的平衡，物体下沉到"排开的水恰好和自己一样重"为止。所以海里的冰山露出 11%，肺里吸满气的人只露出 2%，热气球靠的是热空气比冷空气轻。压强不看容器的宽窄——只看深度和密度，这是很多人第一次听时不肯信的一点。
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Symbol / idea |
 |---|---|---|
@@ -222,7 +227,7 @@ Bernoulli's equation assumes steady, incompressible, non-viscous flow along one 
 
 > *A sphere of radius 2.1 mm and weight $7.2 \times 10^{-4}$ N falls at constant velocity through a liquid; the upthrust on it is $4.8 \times 10^{-4}$ N and the viscous force is $F_V = krv$ with $k = 17$ in SI units. (a) Determine the base units of $k$. (b) Use the upthrust to calculate the density of the liquid. [3] (c)(ii) Determine the terminal velocity.* [2]
 
-**(a) Tool: dimensional homogeneity, [[Physical Quantities and Units]].** $k = F/(rv)$: $\text{kg m s}^{-2} / (\text{m} \cdot \text{m s}^{-1}) = \text{kg m}^{-1}\text{ s}^{-1}$. **(b) Tool: $F = \rho g V$ with a sphere's volume.** $V = \tfrac43\pi(2.1 \times 10^{-3})^3 = 3.88 \times 10^{-8}\ \text{m}^3$; $\rho = 4.8 \times 10^{-4}/(9.81 \times 3.88 \times 10^{-8}) = 1\,300\ \text{kg m}^{-3}$ [C1 C1 A1]. **(c)(ii) Tool: constant velocity → forces balance.** Trigger: "constant velocity" is the whole hint. $F_V = W - U = 2.4 \times 10^{-4}$ N; $v = F_V/(kr) = 2.4 \times 10^{-4}/(17 \times 2.1 \times 10^{-3}) = 6.7 \times 10^{-3}\ \text{m s}^{-1}$ [C1 A1]. The rest of that story — why the viscous force grows with speed until it balances — is [[Drag and Terminal Velocity]]'s.
+**(a) Tool: dimensional homogeneity, [[Physical Quantities and Units]].** $k = F/(rv)$: $\text{kg m s}^{-2} / (\text{m} \cdot \text{m s}^{-1}) = \text{kg m}^{-1}\text{ s}^{-1}$. **(b) Tool: $F = \rho g V$ with a sphere's volume.** $V = \tfrac43\pi(2.1 \times 10^{-3})^3 = 3.88 \times 10^{-8}\ \text{m}^3$; $\rho = 4.8 \times 10^{-4}/(9.81 \times 3.88 \times 10^{-8}) = 1\,300\ \text{kg m}^{-3}$ [C1 C1 A1]. **(c)(ii) Tool: constant velocity → forces balance.** Trigger: "constant velocity" is the whole hint. $F_V = W - U = 2.4 \times 10^{-4}$ N; $v = F_V/(kr) = 2.4 \times 10^{-4}/(17 \times 2.1 \times 10^{-3}) = 6.7 \times 10^{-3}\ \text{m s}^{-1}$ [C1 A1]. The rest of that story — why the viscous force grows with speed until it balances — is [[Linear Motion under a Variable Force|Drag and Terminal Velocity]]'s.
 
 ### Example 5 — a window, a pressure difference, a vacuum tube (Cambridge 0625, March 2021 Paper 42, Q1)
 
@@ -319,7 +324,7 @@ It does not meet it; the air over the top arrives *earlier*. The equal-transit-t
 - **Children:**
   - [[The Solar System]] — average density, computed from mass and radius, is what sorts the planets into rock and gas.
    - [[Kinetic Theory and the Ideal Gas]] — pressure again, now from molecular impacts; the atmosphere's exponential in Part III is the gas law meeting hydrostatics.
-   - [[Drag and Terminal Velocity]] — Example 4's viscous force, and why it grows until the three forces balance.
+   - [[Linear Motion under a Variable Force|Drag and Terminal Velocity]] — Example 4's viscous force, and why it grows until the three forces balance.
    - [[Braking Systems]] — Pascal's principle at the pedal.
    - [[Archimedes and the Soldier]] — the crown, the bath, and Syracuse in 212 BC.
 
@@ -337,7 +342,7 @@ Recall that $\Delta p = \rho g \Delta h$ assumed $\rho$ constant. Water's bulk m
 
 ### Viscosity: Stokes' law and Example 4's constant
 
-The viscous force on a slow sphere is Stokes' law, $F = 6\pi\eta r v$, so the exam's $k = 17$ is $6\pi\eta$ and the liquid's viscosity is $\eta = 17/6\pi = 0.90\ \text{Pa s}$ — glycerol at room temperature, which is exactly what a "sphere falling slowly through a liquid of density 1300" experiment uses. Terminal velocity, and the drag that does *not* obey Stokes at speed, is [[Drag and Terminal Velocity]].
+The viscous force on a slow sphere is Stokes' law, $F = 6\pi\eta r v$, so the exam's $k = 17$ is $6\pi\eta$ and the liquid's viscosity is $\eta = 17/6\pi = 0.90\ \text{Pa s}$ — glycerol at room temperature, which is exactly what a "sphere falling slowly through a liquid of density 1300" experiment uses. Terminal velocity, and the drag that does *not* obey Stokes at speed, is [[Linear Motion under a Variable Force|Drag and Terminal Velocity]].
 
 ### Surface tension: the exception to Archimedes
 

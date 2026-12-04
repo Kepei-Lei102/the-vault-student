@@ -1,5 +1,7 @@
 ---
 chinese: 大O记号 (dà-O jìhào)
+aliases:
+  - 大O记号
 prerequisites:
   - "[[Searching]]"
   - "[[Sorting]]"

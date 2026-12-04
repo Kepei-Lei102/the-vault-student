@@ -1,5 +1,7 @@
 ---
 chinese: 汇编语言 (huìbiān yǔyán)
+aliases:
+  - 汇编语言
 prerequisites:
   - "[[CPU Architecture and the Fetch-Execute Cycle]]"
   - "[[Number Bases]]"
@@ -212,4 +214,3 @@ The exam's favourite exercise is *being* the assembler: given a short program, p
 - **Leads to:** [[CISC vs RISC]] — why instruction sets themselves disagree, and the war over what an instruction should be; [[Compilers and Interpreters]] — the translators that *design* machine code instead of transcribing it, where the one-to-one rule breaks and the interesting choices begin.
 - **Kindred:** [[Embedded Systems]] — where hand-written assembly still earns its keep (boot code, tight ISRs); [[Interrupt Handling]] — the return-from-interrupt and state-saving this card's instructions implement; [[Von Neumann machine]] — code-as-numbers is the stored-program idea, and assembly is its human handle.
 - **Leads to:** [[Programming Paradigms]] — the low-level paradigm beside the other three, and the five addressing modes run on a register machine.
-

@@ -1,5 +1,8 @@
 ---
 chinese: 核物理 (hé wùlǐ)
+aliases:
+  - Radioactive Decay
+  - 核物理
 prerequisites:
   - "[[Wave-Particle Duality]]"
   - "[[Energy Levels and Line Spectra]]"
@@ -10,7 +13,6 @@ leads_to:
   - "[[PET Scanning]]"
   - "[[Quantum Tunnelling]]"
   - "[[Particle Physics]]"
-  - "[[Energy Resources]]"
   - "[[Stellar Evolution]]"
 tags:
   - subject/physics
@@ -349,7 +351,7 @@ Core includes nuclear composition, isotopes and notation, background sources and
 - **Same equation, different cause:** [[Capacitors]] — charge leaks continuously; a radioactive population loses whole nuclei at random.
 - **Extensions:** [[Quantum Tunnelling]] — how a nucleus can decay through a barrier; [[Particle Physics]] — deeper interactions and particle families.
 - **In the sky:** [[Stellar Evolution]] — the binding-energy curve run as a life story: hydrogen to helium for billions of years, and iron as the fuel that pays nothing.
-- **Applications:** [[Energy Resources]], [[Entropy and the Second Law]] — nuclear heat still has to pass through a real heat engine.
+- **Applications:** [[Work, Energy and Power|Energy Resources]], [[Entropy and the Second Law]] — nuclear heat still has to pass through a real heat engine.
 
 ## LaTeX Reference
 

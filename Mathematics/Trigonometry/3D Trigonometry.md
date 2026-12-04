@@ -1,5 +1,7 @@
 ---
 chinese: 立体三角学 (lìtǐ sānjiǎoxué)
+aliases:
+  - 立体三角学
 prerequisites:
   - "[[Trigonometric Ratios]]"
   - "[[Sine and Cosine Rules]]"
@@ -21,6 +23,8 @@ tags:
   - type/technique
   - type/application
   - misconception/3d-angle-by-eye
+  - curriculum/OxAQA-9260
+  - curriculum/Cambridge-9709
 ---
 
 # 3D Trigonometry 立体三角学
@@ -39,11 +43,11 @@ This card covers:
 
 ### 中文锚点
 
-**立体三角学 (lìtǐ sānjiǎoxué)** = 在三维立体（长方体、棱锥、棱柱等）中应用三角函数。新东西不多——还是勾股、SOH-CAH-TOA、正弦/余弦定理；难点在**找对那个直角三角形**。
+搬家时手里有一根长画筒，想知道它能不能斜着塞进纸箱对角并合上盖子：三维空间里的斜线和夹角看着让人眼花，其实只要每次从箱子里**切出一个平面上的直角三角形**，问题就全解开了——先在箱底平面上用长和宽算出底面对角线，再把这条底面对角线和箱子的高搭成第二个直角三角形，体对角线立刻就能算出来。算斜线与底面的夹角也是同一招：从斜线顶端像吊铅锤一样竖直向平面作垂线，得到垂足，空间角当场就变成平面直角三角形里的锐角。
 
-核心技巧：**作辅助线 (zuò fǔzhùxiàn) "drop a perpendicular"** —— 把 3D 问题变成 2D 直角三角形。
+---
 
-四个标准问题：
+### Key Vocabulary · 术语对照
 
 | 类型 | 中文 | 方法 |
 |---|---|---|

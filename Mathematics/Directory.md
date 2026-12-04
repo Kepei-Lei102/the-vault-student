@@ -7,6 +7,11 @@
 
 See also: [[Physics/Directory|Physics]] · [[CS/Directory|Computer Science]] · [[Stories/Directory|Stories]] · [[Meta/Directory|Meta]].
 
+**Where to start (reading ladders).** Follow each card's `prerequisites` / `leads_to` graph, or enter through these spines:
+- **IGCSE Foundations (`0580` / `9260`):** [[Set]] → [[Laws of Indices]] → [[Pythagoras Theorem]] → [[Completing the Square]] → [[Quadratic Equations]] → [[Vectors]] → [[Trigonometric Ratios]] → [[Probability Basics]] → [[Averages and Spread]].
+- **AS / A-Level / IB / AP Calculus (`0606` / `9709`):** [[Function]] → [[Radians]] → [[Euler's Number]] → [[Logarithms]] → [[Limit]] → [[Differentiation]] → [[Chain Rule]] → [[Integration]] → [[Differential Equations]].
+- **Further & University Bridge (`9231`):** [[Logic]] → [[Proof by Induction]] · [[Complex Numbers]] → [[Euler's Formula and De Moivre's Theorem]] · [[Matrix]] → [[Eigenvalues and Eigenvectors]] · [[Maclaurin Series]] → [[Fourier Series]].
+
 ---
 
 ## Foundations / Set Theory (12)

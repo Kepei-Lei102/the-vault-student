@@ -1,5 +1,7 @@
 ---
 chinese: 文件处理 (wénjiàn chǔlǐ)
+aliases:
+  - 文件处理
 prerequisites:
   - "[[Arrays]]"
   - "[[Secondary Storage]]"

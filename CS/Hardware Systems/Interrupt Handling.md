@@ -1,5 +1,7 @@
 ---
 chinese: 中断处理 (zhōngduàn chǔlǐ)
+aliases:
+  - 中断处理
 prerequisites:
   - "[[CPU Architecture and the Fetch-Execute Cycle]]"
   - "[[Input and Output Devices]]"
@@ -81,7 +83,7 @@ Here is the full sequence, the exam's favourite six-marker, told once with every
 1. **The signal is raised.** A device pulls the interrupt line on the control bus. Nothing else happens yet — the CPU is mid-instruction and pays no attention.
 2. **The current instruction completes.** In this teaching model, the CPU completes the current instruction before servicing the interrupt, leaving a well-defined state to save. This is not a universal claim that every real instruction is indivisible.
 3. **The check.** At the end of **every** fetch–decode–execute cycle, the CPU examines the interrupt flag. The cycle you learned is really fetch → decode → execute → ***check*** — a fourth beat so routine it is drawn as part of the loop, and the honest answer to "*when* are interrupts detected?"
-4. **The scene is protected (现场保护).** If the flag is set (and not masked), the CPU pushes its state onto [[The Stack|the stack]]: the program counter — the bookmark itself — plus the working registers and status flags. Everything needed to stand in this exact spot again.
+4. **The scene is protected (现场保护).** If the flag is set (and not masked), the CPU pushes its state onto [[Stacks and Queues|the stack]]: the program counter — the bookmark itself — plus the working registers and status flags. Everything needed to stand in this exact spot again.
 5. **The vector table is consulted.** Each interrupt source has a number; the number indexes the **interrupt vector table** in memory, which holds the *address* of the matching **ISR**. The CPU loads that address into the PC and jumps. (A table, not wiring — adding a new device means writing one address into memory, the stored-program idea paying out again.)
 6. **The ISR runs, then returns.** The routine does its short, specific job — read the scan code, acknowledge the disk — and ends with a return-from-interrupt instruction: the saved state pops off the stack, the PC gets its old value back, and the original program resumes **as if nothing had happened**. It never knows it was paused.
 
@@ -104,7 +106,7 @@ One doorbell was easy. Real machines have dozens, and the interesting rules are 
 - **Masking.** Some work must not be interrupted — an ISR updating the very queue that interrupts use, for example. The CPU can temporarily **mask** (disable) interrupts for a few instructions. Requests raised meanwhile are not lost; they wait, flagged, until the mask lifts.
 - **NMI.** And one signal ignores the mask entirely: the **non-maskable interrupt**, reserved for events where "not now" is meaningless — the power is dying, memory is corrupt. If the alarm is a fire alarm, you answer mid-sentence after all.
 
-Look closely and you will see **two different data structures quietly running this show** — and telling them apart is the mark of real understanding. Interrupts *waiting to be served* sit in a **priority queue**: new arrivals join by rank, and the highest rank is served next, whatever order the bells rang in. Programs and ISRs *already suspended* pile on [[The Stack|the stack]]: strictly last-suspended, first-resumed, no exceptions. One structure decides **who rings next**; the other decides **who resumes next** — jump-the-line for the waiting, perfect symmetry for the waited-on.
+Look closely and you will see **two different data structures quietly running this show** — and telling them apart is the mark of real understanding. Interrupts *waiting to be served* sit in a **priority queue**: new arrivals join by rank, and the highest rank is served next, whatever order the bells rang in. Programs and ISRs *already suspended* pile on [[Stacks and Queues|the stack]]: strictly last-suspended, first-resumed, no exceptions. One structure decides **who rings next**; the other decides **who resumes next** — jump-the-line for the waiting, perfect symmetry for the waited-on.
 
 ![[interrupt-stack-queue.svg|697]]
 
@@ -116,7 +118,7 @@ Its ISR is the **scheduler**. Each tick: protect the current program's scene, de
 
 The retro-gaming version is too good to skip: on the NES, the graphics chip interrupted the CPU at every screen refresh — sixty times a second — and games ran their *entire logic* inside that ISR. *Super Mario Bros.* is, structurally, an interrupt service routine.
 
-![[interrupt-magician-comic.png|640]]
+![[interrupt-magician-comic.webp|640]]
 
 ## The price tag
 

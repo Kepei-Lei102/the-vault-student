@@ -1,5 +1,7 @@
 ---
 chinese: 太空旅行 (tàikōng lǚxíng) — 一局 75 美元的游戏，和它换来的操作系统
+aliases:
+  - 太空旅行 (tàikōng lǚxíng) — 一局 75 美元的游戏，和它换来的操作系统
 prerequisites:
   - "[[Operating Systems]]"
 leads_to:
@@ -38,11 +40,11 @@ tags:
 
 In 1969, Ken Thompson wrote a video game. Not a toy: *Space Travel* was, in Dennis Ritchie's words, "nothing less than a simulation of the movement of the major bodies of the Solar System, with the player guiding a ship here and there, observing the scenery, and attempting to land on the various planets and moons." Real orbits, real gravity — the same $GM/r^2$ that [[Gravitational Fields]] derives — with the player as a one-person space program. Hold the date in mind: the summer Thompson was making simulated landings in a New Jersey basement was the summer Apollo 11 made the real one. Two landings, July 1969.
 
-![[space-travel-two-landings.png|620]]
+![[space-travel-two-landings.webp|620]]
 
 The game ran first on Multics, then — after Bell Labs abandoned that project — was rewritten in Fortran for GECOS on the big GE 635 mainframe, where it developed two fatal problems. Ritchie recorded both with an engineer's precision: "the display of the state of the game was jerky and hard to control because one had to type commands at it, and second, a game cost about $75 for CPU time on the big computer." Seventy-five 1969 dollars — several hundred today — *per game*, billed to the department, for the privilege of flying a spaceship badly by typewriter.
 
-![[space-travel-invoice.png|620]]
+![[space-travel-invoice.webp|620]]
 
 ### Act II — The cast-off with the beautiful screen
 

@@ -1,5 +1,7 @@
 ---
 chinese: 堆与优先队列 (duī yǔ yōuxiān duìliè)
+aliases:
+  - 堆与优先队列
 prerequisites:
   - "[[Binary Trees]]"
   - "[[Graphs]]"
@@ -18,6 +20,7 @@ tags:
   - misconception/heap-is-a-bst
   - misconception/heapify-is-n-log-n
   - misconception/priority-queue-is-fifo
+  - level/enrichment
 ---
 
 # Heaps and Priority Queues 堆与优先队列

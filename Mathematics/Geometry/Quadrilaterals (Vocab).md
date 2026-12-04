@@ -1,5 +1,7 @@
 ---
 chinese: 四边形 (sìbiānxíng)
+aliases:
+  - 四边形
 prerequisites:
   - "[[Angle Properties (Vocab)]]"
   - "[[Angles in Parallel Lines (Vocab)]]"
@@ -30,9 +32,12 @@ A **quadrilateral** (四边形) is a polygon with exactly four sides and four an
 
 ### 中文锚点
 
-四边形 = 四条边的多边形。英文名称和中文有些差异：梯形在英式英语是 trapezium，美式是 trapezoid（正好反过来）。考试用英式。"平行四边形"不是"长方形"——长方形多了"四个直角"的条件。
+用四根木条首尾铰接成一个闭合的四边框架：不管你怎么推拉让它变形，只要沿任意一条对角线切开，它都恰好分成两个三角形，所以内角和永远锁死在 $2 \times 180° = 360°$。从最普通的**四边形**出发，看对边有几组平行就分出了两条支路：如果**只有一组**对边平行，它是**梯形**（英式英语叫 trapezium，美式叫 trapezoid）；而一旦让**两组**对边都平行，就进入了可以左右推斜的**平行四边形**家族——在此基础上，把四个角扶正成直角就是**长方形**，把四根木条截成等长就是**菱形**；如果既要四角方正又要四边等长，图形就锁定为**正方形**。正因为它是平行四边形家族层层加条件得来的后代，正方形天生继承了平行四边形、长方形和菱形的全部性质。
 
 ---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge 0580 (E4.1) & OxAQA 9260 (G5):** learn all six special quadrilaterals (`square`, `rectangle`, `parallelogram`, `rhombus`, `trapezium`, `kite`), their side/angle/diagonal properties, and British `trapezium` terminology.
 
 ## Key Vocabulary — The Family Tree
 
@@ -79,11 +84,44 @@ Each shape below is a **special case** of the ones above it. Moving down adds co
 
 ---
 
+## Worked Examples
+
+### Example 1 — Diagonal test to identify a quadrilateral
+
+A quadrilateral has diagonals of lengths $10~\text{cm}$ and $24~\text{cm}$ that bisect each other at $90°$. Name the quadrilateral most specifically and find its perimeter.
+
+*Trigger:* diagonals bisect each other ($\Rightarrow$ parallelogram) **at right angles** ($\Rightarrow$ rhombus), with unequal diagonal lengths ($\neq$ square).
+*Tool:* rhombus diagonal property + Pythagoras on one of the four congruent right-angled triangles (legs $5~\text{cm}$ and $12~\text{cm}$).
+
+Side length $= \sqrt{5^2 + 12^2} = 13~\text{cm}$, so the shape is a **rhombus** with perimeter $4 \times 13 = 52~\text{cm}$.
+
+### Example 2 — Angles in a trapezium
+
+In trapezium $ABCD$, $AB \parallel DC$, $\angle A = 112°$, and $\angle C = 65°$. Find $\angle D$ and $\angle B$.
+
+*Trigger:* one pair of parallel sides $AB \parallel DC$ cut by side $AD$ and side $BC$.
+*Tool:* co-interior angles between parallel lines sum to $180°$ ([[Angles in Parallel Lines (Vocab)]]).
+
+$\angle D = 180° - 112° = 68°$, and $\angle B = 180° - 65° = 115°$. (Check total: $112° + 115° + 65° + 68° = 360°$ ✓.)
+
+---
+
 ## Common Mistakes
 
 1. **Saying "a square is not a rectangle."** It is — a square is a special rectangle where all sides are also equal. The hierarchy is inclusive.
 2. **Confusing kite and rhombus.** A rhombus has opposite sides equal and parallel. A kite has adjacent sides equal and is generally not a parallelogram (unless it's a rhombus).
 3. **Using "trapezoid" in a Cambridge exam.** Use "trapezium" — the British convention.
+
+---
+
+## Check your understanding
+
+> [!success]- 1. Which quadrilaterals ALWAYS have diagonals that cross at $90°$? Which ALWAYS have diagonals of equal length?
+> - Diagonals cross at $90°$: **square, rhombus, and kite**.
+> - Diagonals have equal length: **square and rectangle** (an isosceles trapezium also has equal diagonals, though not a general trapezium). Only a **square** appears on both lists unconditionally.
+
+> [!success]- 2. True or false: "Every rhombus is a parallelogram, and every kite with all four sides equal is a rhombus."
+> **Both true.** A rhombus has two pairs of parallel sides, so it sits inside the parallelogram family; and if a kite's two pairs of adjacent equal sides are all equal to one another, all four sides are equal, making it a rhombus.
 
 ---
 

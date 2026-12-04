@@ -1,5 +1,7 @@
 ---
 chinese: 物理量与单位 (wùlǐliàng yǔ dānwèi)
+aliases:
+  - 物理量与单位
 prerequisites:
   - "[[Units of Measure (Vocab)]]"
   - "[[Standard Form (Vocab)]]"
@@ -47,7 +49,7 @@ tags:
 
 ## Hunter trace — a $327M lesson in why units matter
 
-**23 September 1999.** The Mars Climate Orbiter — a $327.6 million NASA spacecraft — fires its main engine to enter Mars orbit. The burn was supposed to bring the spacecraft into a $110~\text{km}$ orbital altitude. Instead the spacecraft descends to $57~\text{km}$, dips into the upper Martian atmosphere, and burns up.
+**23 September 1999.** The Mars Climate Orbiter — a $327.6 million NASA spacecraft — fires its main engine to enter Mars orbit. Its first pass was meant to be $226~\text{km}$ above the surface, and $80~\text{km}$ was the lowest it could survive. Instead the spacecraft descends to about $57~\text{km}$, dips into the upper Martian atmosphere, and burns up.
 
 The post-mortem investigation traced the failure to a single line of code. Lockheed Martin's ground-control software output thruster impulse in **pound-seconds (lbf·s)**, an imperial unit. The JPL trajectory-correction software, which read those numbers, was written assuming **newton-seconds (N·s)**, the SI unit. Pound-seconds and newton-seconds are *both* units of impulse — they measure the same physical quantity, "change in momentum" — but $1~\text{lbf·s} = 4.45~\text{N·s}$. Every thruster burn was reading low by exactly that factor. The trajectory drifted. The orbiter died.
 

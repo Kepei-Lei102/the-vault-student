@@ -1,5 +1,7 @@
 ---
 chinese: 查找 (cházhǎo)
+aliases:
+  - 查找
 prerequisites:
   - "[[Arrays]]"
   - "[[Recursion]]"
@@ -10,6 +12,7 @@ leads_to:
   - "[[Sorting]]"
   - "[[Big-O Notation]]"
   - "[[Binary Trees]]"
+  - "[[Version Control]]"
 tags:
   - subject/computer-science
   - subject/mathematics
@@ -240,7 +243,7 @@ The deepest version of the idea: binary search works on **any monotonic yes/no q
 
 ### git bisect
 
-When a bug appears somewhere in thousands of commits, `git bisect` binary-searches your project's history: check the middle commit, ask "is the bug here?", discard half the timeline, repeat. ~20 checks locate the guilty commit among a million. It is the phone-book trick aimed at *time* — and a perfect example of [[Forward Reading and Problem Discovery]]'s causal-tracing, made $\log n$ instead of $n$.
+When a bug appears somewhere in thousands of commits, `git bisect` ([[Version Control]]) binary-searches your project's history: check the middle commit, ask "is the bug here?", discard half the timeline, repeat. ~20 checks locate the guilty commit among a million. It is the phone-book trick aimed at *time* — and a perfect example of [[Forward Reading and Problem Discovery]]'s causal-tracing, made $\log n$ instead of $n$.
 
 ## Python / Notation Reference
 

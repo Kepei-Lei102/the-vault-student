@@ -1,5 +1,7 @@
 ---
 chinese: 余式定理与因式定理 (yúshì dìnglǐ yǔ yīnshì dìnglǐ)
+aliases:
+  - 余式定理与因式定理
 prerequisites:
   - "[[Quadratic Equations]]"
   - "[[Factorising (Vocab)]]"
@@ -8,8 +10,6 @@ prerequisites:
   - "[[Algebraic Fractions (Vocab)]]"
 leads_to:
   - "[[Polynomial Division]]"
-  - "[[Factorising Polynomials]]"
-  - "[[Cubic Equations]]"
   - "[[Cubic Graphs]]"
   - "[[Graphs of Functions]]"
 tags:
@@ -19,7 +19,6 @@ tags:
   - level/pre-IB
   - level/pre-AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - syllabus/0606-3-1
   - syllabus/0606-3-2
   - syllabus/0606-3-3
@@ -34,6 +33,7 @@ tags:
   - notation/polynomial
   - misconception/sign-in-divisor
   - misconception/skipping-missing-terms
+  - type/deep
 ---
 
 # Remainder and Factor Theorems 余式定理与因式定理
@@ -67,11 +67,11 @@ The Factor Theorem then says: if that remainder is zero, $(x - a)$ divided evenl
 
 ### 中文锚点
 
-**余式定理**：多项式 $f(x)$ 除以 $(x - a)$ 的余数等于 $f(a)$。不需要做长除法，代入即可。
+想知道 91 能不能被 7 整除，你不会摆开竖式，而是试着除一下，看余数。多项式有一个更省事的试法：想知道 $f(x)$ 除以 $(x - 3)$ 剩下什么，直接算 $f(3)$ 就行。为什么代一个数进去就能顶替整个除法？因为 $f(x) = (x - 3)\,q(x) + R$ 对每一个 $x$ 都成立，而在 $x = 3$ 这一点，前面那一项恰好是零，剩下的只有 $R$。如果 $f(3) = 0$，那就是一点余数都没有：$(x - 3)$ 能把 $f(x)$ 整除，3 是一个根。所以分解三次多项式的时候，像侦探排查嫌疑人一样，把 1、−1、2、−2 挨个代进去，谁让结果为零，谁就交出一个因式。
 
-**因式定理**：$(x - a)$ 是 $f(x)$ 的因式 $\iff f(a) = 0$。这是余式定理在余数为零时的推论。
+### 术语对照
 
-这组定理是处理三次及更高次多项式的核心工具。二次方程我们有三种方法（因式分解、配方法、求根公式，见 [[Quadratic Equations]]），但三次方程没有学生会真用的公式——取而代之的是因式定理，像侦探一样一次猜一个根。
+余式定理：remainder theorem；因式定理：factor theorem；余数：remainder；因式：factor；根：root。
 
 ---
 
@@ -322,8 +322,8 @@ In ring theory, the Remainder Theorem generalises to polynomial rings $F[x]$ ove
 - **Prerequisite:** [[Factorising (Vocab)]] — the general factoring vocabulary (HCF, DOTS, trinomial, cross method)
 - **Prerequisite:** [[Expanding Brackets (Vocab)]] — needed to check factorisations and do division-by-inspection
 - **Parallel:** [[Algebraic Proof]] — the Remainder and Factor Theorems are textbook examples of *identity + clever substitution* proofs
-- **Leads to:** [[Factorising Polynomials]] — the syllabus's next step: use these theorems systematically on cubics and beyond
-- **Leads to:** [[Cubic Equations]] — solving $ax^3 + bx^2 + cx + d = 0$ starts with finding one root by the Factor Theorem
+- **Leads to:** Factorising Polynomials — the syllabus's next step: use these theorems systematically on cubics and beyond
+- **Leads to:** [[Cubic Graphs|Cubic Equations]] — solving $ax^3 + bx^2 + cx + d = 0$ starts with finding one root by the Factor Theorem
 - **Leads to:** [[Cubic Graphs]] — the roots you find are the $x$-intercepts of the sketch
 - **Leads to:** [[Graphs of Functions]] — *roots ↔ $x$-intercepts ↔ factors* is the through-line for every polynomial
 - **Generalises into:** [[Polynomial Division]] — the general long-division algorithm for any divisor, not just linear; this card's $f(x) = (x-a)q(x) + R$ is the linear special case where the shortcut $R = f(a)$ exists. For 9709 P3 §3.1 partial-fractions setup, the general card is the workhorse.

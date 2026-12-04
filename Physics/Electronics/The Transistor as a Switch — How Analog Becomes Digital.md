@@ -5,6 +5,7 @@ aliases:
   - MOSFET
   - Digital Abstraction
   - Noise Margin
+  - 晶体管开关与数字信号
 prerequisites:
   - "[[Electric Field]]"
   - "[[Capacitors]]"
@@ -21,6 +22,7 @@ tags:
   - notation/noise-margin
   - misconception/digital-means-two-physical-voltages
   - misconception/threshold-means-fully-on
+  - level/enrichment
 ---
 
 # The Transistor as a Switch — How Analog Becomes Digital 晶体管开关与数字信号

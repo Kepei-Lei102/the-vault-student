@@ -1,5 +1,7 @@
 ---
 chinese: Java 的值与表达式 (Java de zhí yǔ biǎodáshì)
+aliases:
+  - Java 的值与表达式
 prerequisites:
   - "[[Programming Fundamentals]]"
   - "[[Compilers and Interpreters]]"

@@ -4,6 +4,7 @@ aliases:
   - Pauli Principle
   - Fermi Gas
   - Degeneracy Pressure
+  - 泡利不相容原理
 prerequisites:
   - "[[Wave-Particle Duality]]"
   - "[[Energy Levels and Line Spectra]]"
@@ -25,6 +26,7 @@ tags:
   - misconception/same-state-means-same-place
   - misconception/two-electrons-per-energy
   - misconception/exclusion-is-electric-repulsion
+  - level/enrichment
 ---
 
 # Pauli Exclusion Principle 泡利不相容原理

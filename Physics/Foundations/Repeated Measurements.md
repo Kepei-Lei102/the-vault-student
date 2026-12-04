@@ -1,5 +1,7 @@
 ---
 chinese: 重复测量 (chóngfù cèliáng)
+aliases:
+  - 重复测量
 prerequisites:
   - "[[Accuracy vs Precision]]"
   - "[[Error Propagation]]"
@@ -8,7 +10,7 @@ prerequisites:
   - "[[Discrete Random Variables]]"
 leads_to:
   - "[[Calibration of Instruments]]"
-  - "[[Stories/The 1919 Eclipse]]"
+  - "[[The 1919 Eclipse]]"
   - "[[Planning an Experiment]]"
   - "[[Recording and Analysing Experimental Data]]"
 teach_together:

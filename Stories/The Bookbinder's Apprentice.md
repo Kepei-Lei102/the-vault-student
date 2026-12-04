@@ -1,10 +1,12 @@
 ---
 chinese: 装订工学徒 (zhuāngdìnggōng xuétú)
+aliases:
+  - 装订工学徒
 prerequisites:
   - "[[Electromagnetic Induction]]"
 leads_to:
   - "[[Maxwell's Equations]]"
-  - "[[Stories/The War of the Currents]]"
+  - "[[The War of the Currents]]"
 tags:
   - type/story
   - cast/faraday
@@ -18,7 +20,7 @@ tags:
 
 > The most consequential physicist of the nineteenth century could not do algebra. He was a blacksmith's son who left school at thirteen, learned his science from the books other people paid him to bind, and got his break by gift-wrapping a great man's own words and handing them back to him. He was made to eat with the servants on the very tour of Europe where he met the age's greatest minds. And when he finally found the thing he had hunted for ten years — magnetism turned into electricity — he drew what he could not calculate: curved lines in empty space that every mathematician of his day politely despised, and that every physicist since has lived inside. This is the story of Michael Faraday, who invented the **field** — arguably the deepest idea in physics — because he was too poor to be taught the wrong one.
 
-![[faraday-bound-application-comic.png|697]]
+![[faraday-bound-application-comic.webp|697]]
 
 ## Cast of Characters
 
@@ -60,7 +62,7 @@ In 1812 a customer of the shop, William Dance, gave the earnest apprentice ticke
 
 It is, read plainly, one of the great job applications in history: *here are your own words, sir, returned to you as a finer object than you spoke them — judge from the workmanship whether I might be useful.* Davy's reply was kind but deflating: science, he warned, was "a harsh mistress" that poorly rewarded her servants; stay in the trade. Then fate intervened twice. An explosion of nitrogen trichloride (Davy was fearless with dangerous chemistry, which is to say reckless) temporarily damaged Davy's eyes, and he remembered the young man with the beautiful handwriting, hiring him for a few days as an amanuensis. Months later the Royal Institution's laboratory assistant was dismissed for brawling, and Davy sent for the bookbinder. In March 1813, at twenty-one, Faraday became a **bottle-washer** at twenty-five shillings a week, with two rooms at the top of the building. He would live inside the Royal Institution for most of the next fifty years.
 
-![[faraday-harsh-mistress-comic.png|640]]
+![[faraday-harsh-mistress-comic.webp|640]]
 
 ## Act III — The valet's grand tour (1813–1815)
 
@@ -92,9 +94,9 @@ The vindication arrived politely, from Scotland. In 1856 a Cambridge prodigy in 
 
 The last act is a study in refusals, all of them rooted in his plain-living Sandemanian faith. He declined a knighthood — resolved, as the accounts have it, to remain "plain Michael Faraday to the last." He declined the presidency of the Royal Society. Twice. Asked during the Crimean War about producing poison gas for the siege of Sebastopol, he replied that it was certainly *feasible* — and that he would have nothing whatever to do with it. He gave forty years of **Christmas Lectures** for children at the Royal Institution (founded 1825, still running every December), including the most famous science lectures ever delivered, on the chemistry of a single candle. Meanwhile his memory crumbled through his final two decades — the notebooks fill with apologies for forgetting — until he could no longer lecture at all; Prince Albert gave him a grace-and-favour house at Hampton Court, and he died quietly in his study chair in 1867. He had declined, in advance, a grave in Westminster Abbey. He lies under a plain Sandemanian headstone in Highgate; the Abbey settled for a plaque near Newton.
 
-![[faraday-christmas-lecture.png|640]]
+![[faraday-christmas-lecture.webp|640]]
 
-![[faraday-christmas-lecture.png|640]]
+![[faraday-christmas-lecture.webp|640]]
 
 ## Honest edges
 

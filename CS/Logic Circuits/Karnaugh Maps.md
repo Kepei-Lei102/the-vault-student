@@ -1,5 +1,7 @@
 ---
 chinese: 卡诺图
+aliases:
+  - 卡诺图
 prerequisites:
   - "[[Boolean Algebra]]"
   - "[[Logic Gates]]"
@@ -14,7 +16,6 @@ tags:
   - domain/digital-circuits
   - level/A-Level
   - curriculum/Cambridge-9618
-  - curriculum/A-Level
   - syllabus/9618-15-2
   - type/deep
   - type/visual-tool
@@ -161,20 +162,17 @@ And that selection is the catch flagged in [[Boolean Algebra]]: choosing the sma
 
 ## Exam Notes
 
-### Cambridge 9618 (A Level, §15.2)
-Directly examined, for **2-, 3-, and 4-variable** maps. Expect: fill a K-map from a truth table or a Boolean expression; loop it; write the **minimal sum-of-products**; and sometimes handle **don't-care** conditions. Marks are for *maximal* groups (a non-minimal but correct expression is penalised) and for covering every 1. Gray-code axis ordering and wrap-around adjacency are the two things most often slipped. Pairs with algebraic simplification ([[Boolean Algebra]]) — the map is faster, the algebra is the justification.
+### Cambridge 9618 (A Level), §15.2
 
-### Cambridge 0478 (IGCSE)
-Not examined — IGCSE stops at gates and truth tables ([[Logic Gates]]). Karnaugh maps are an A-Level escalation.
+"Show understanding of Karnaugh maps (K-map)": "Understand the benefits of using Karnaugh maps" and "Solve logic problems using Karnaugh maps". In practice: fill a 2-, 3- or 4-variable map from a truth table or expression, loop it, and write the minimal sum of products; marks are for maximal loops and the correct minimal expression, and don't-care conditions appear in the harder questions. The same row carries Boolean algebra ([[Boolean Algebra]]), adders and flip-flops.
 
-### Other A-Level boards (AQA / OCR / Edexcel)
-All examine K-maps up to four variables, essentially identically; some also want Quine–McCluskey by name.
+### IB Computer Science (2027 guide), A1.2.4
 
-### AP
-Neither AP CSA nor AP CSP covers circuit minimisation. This is a Cambridge/UK-A-Level and first-year-university (digital logic) topic.
+"Construct and analyse truth tables" lists "Karnaugh maps and algebraic simplification to simplify output expressions". Examined by name, at the same size as 9618.
 
-### IB Computer Science
-Examined, by name. In the guide for first assessment 2027, **A1.2.4** (construct and analyse truth tables) lists "Karnaugh maps and algebraic simplification to simplify output expressions", and A1.2.5 asks for Boolean algebra rules to simplify logic diagrams. Both statements are common to standard and higher level. The guide does not say how many variables a map may have; the two-, three- and four-variable maps here cover any reasonable reading.
+### Where this is *not* examined, and what is unverified
+
+Cambridge 0478 stops at gates and truth tables drawn "without simplification". AP Computer Science A has no circuit minimisation; the AP Computer Science Principles description is not on file. The domestic UK A-level boards named in an earlier version are not on file and their Quine–McCluskey mention is withdrawn as unverified.
 
 ---
 

@@ -1,5 +1,7 @@
 ---
 chinese: 位运算 (wèi yùnsuàn)
+aliases:
+  - 位运算
 prerequisites:
   - "[[Logic Gates]]"
   - "[[Number Bases]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 估算 (gūsuàn)
+aliases:
+  - 估算
 prerequisites:
   - "[[Rounding (Vocab)]]"
   - "[[Standard Form (Vocab)]]"
@@ -15,6 +17,7 @@ tags:
   - syllabus/9260-N11
   - type/vocabulary
   - notation/approx
+  - curriculum/OxAQA-9260
 ---
 
 # Estimation 估算

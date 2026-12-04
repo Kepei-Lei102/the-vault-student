@@ -1,5 +1,7 @@
 ---
 chinese: 摩擦力 (mócā lì)
+aliases:
+  - 摩擦力
 prerequisites:
   - "[[Normal Force (Vocab)]]"
   - "[[Newton's Laws of Motion]]"
@@ -18,7 +20,6 @@ tags:
   - curriculum/Cambridge-9709
   - curriculum/Cambridge-9702
   - curriculum/Cambridge-0625
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-Physics
   - curriculum/AP-Physics-1
@@ -65,17 +66,18 @@ There are two kinds:
 
 ### 中文锚点
 
-**摩擦力 (mócā lì)** = 沿接触面方向、与（趋势中的）相对运动**反向**的力。
+在教室里推一张很重的讲台。轻轻一推，它纹丝不动：说明地面正用一样大的力往回顶，摩擦力刚好和你的推力抵消。再用力一点，还是不动，摩擦力跟着变大，又刚好抵消。所以静摩擦力不是一个固定的数，它会自己调到正好让物体不滑动的大小，但它有一个上限：讲台把地面压得越紧，两个表面越咬得住，上限就越高。推力一超过这个上限，讲台就猛地一下滑出去了；而且滑起来以后反而省力，因为滑动摩擦力比那个上限小一点，而且不管你推多大劲，这个滑动摩擦力都差不多不变。这就是为什么第一下最难推。
+
+#### 术语对照
+
+**摩擦力 (mócā lì)** = friction：沿接触面方向、与（趋势中的）相对运动**反向**的力。
 
 | 类型 | 中文 | 数学条件 |
 |---|---|---|
 | 静摩擦 | 静摩擦力 (jìng mócā lì) | $F \leq \mu_s R$，未滑动 |
 | 动摩擦 | 动摩擦力 (dòng mócā lì) | $F = \mu_k R$，正在滑动 |
 
-考试关键：
-- 静摩擦**不是固定值**！它**自适应**到刚好阻止滑动的大小，最大值才是 $\mu_s R$。
-- 一旦开始滑动 → 切换到动摩擦 $F = \mu_k R$。
-- $\mu$ 是**无量纲**的（**dimensionless**）— 表面材料对之间的属性。
+$\mu$ 是**无量纲**的 (dimensionless)，是一对表面材料的属性。
 
 ---
 

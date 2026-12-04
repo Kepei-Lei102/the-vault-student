@@ -1,5 +1,7 @@
 ---
 chinese: 指数函数图像 (zhǐshù hánshù túxiàng)
+aliases:
+  - 指数函数图像
 prerequisites:
   - "[[Laws of Indices]]"
   - "[[Sketching Curves (Vocab)]]"

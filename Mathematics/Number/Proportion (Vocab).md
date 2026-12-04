@@ -1,5 +1,7 @@
 ---
 chinese: 比例 (bǐlì)
+aliases:
+  - 比例
 prerequisites:
   - "[[Ratio (Vocab)]]"
   - "[[Direct and Inverse Proportion (Vocab)]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 向量几何 (xiàngliàng jǐhé)
+aliases:
+  - 向量几何
 prerequisites:
   - "[[Vectors]]"
   - "[[Cartesian Coordinates (Vocab)]]"
@@ -9,7 +11,7 @@ prerequisites:
   - "[[Magnitude of a Vector (Vocab)]]"
 leads_to:
   - "[[Matrix Transformations]]"
-  - "[[3D Vectors]]"
+  - "[[3D Vectors and the Scalar Product]]"
   - "[[Vector Equations of Lines]]"
 tags:
   - subject/mathematics
@@ -21,7 +23,6 @@ tags:
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-0606
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-AI
   - syllabus/9260-G22
@@ -34,6 +35,7 @@ tags:
   - notation/position-vector
   - misconception/section-formula-weights
   - misconception/direction-of-AB
+  - type/deep
 ---
 
 # Vector Geometry 向量几何
@@ -48,11 +50,16 @@ tags:
 
 Classical Euclidean geometry reasons from angles and lengths using [[Congruence]], [[Similarity]], and the parallel postulate. Vector geometry reasons from **displacements**. Instead of "triangles ABC and DEF are congruent by SAS," we write "$\vec{AB} = \vec{DE}$ and $\vec{AC} = \vec{DF}$" and the conclusion follows by algebra. The same theorem, two different languages — and the vector language is usually shorter.
 
-### 中文锚点 (Chinese Anchor)
+### 中文锚点
 
-向量几何：**用向量的代数运算来证明和求解几何问题。**
+在广场入口立一根旗杆当起点，广场上每一棵树、每一盏路灯，都可以用一个从旗杆指向它的箭头来表示——这就是它的位置向量。现在想直接求出从咖啡馆到书店的位移，不用拿量角器去量夹角：先把“从旗杆去咖啡馆”那段路倒着退回旗杆，再顺着“从旗杆去书店”的路走过去，合起来就是“终点位置减起点位置”。一旦把点与点之间的线段都表示成这种位移向量，原本要添辅助线的几何证明就变成了干净的向量加减：平行就是两支向量成非零倍数（同向或反向都算），共线只需再共享一个公共点，对角线互相平分则是算出的两个中点位置向量完全相等。
 
-Chinese physics already treats displacement (位移), velocity (速度), and force (力) as vectors. What's new here is the idea that **positions themselves** (not just motions between positions) can be represented as vectors — and that a whole diagram of points and lines can be turned into a single algebraic expression.
+---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE Extended (`0580` E7.4 / `9260` G22):** master **The Bridge** (point vs position vector), **$\vec{AB} = \mathbf{b} - \mathbf{a}$**, **parallel & collinearity proofs**, and **Examples 1–3**.
+> - **Cambridge `0606` (§13):** add **Velocity vectors & relative velocity** ($\mathbf{v}_{A\text{ rel }B} = \mathbf{v}_A - \mathbf{v}_B$) and nested ratio problems (**Example 4**).
+> - **Cambridge `9709` (Paper 3 §3.7):** note that `9709` expects the midpoint $\tfrac{1}{2}(\mathbf{a}+\mathbf{b})$ and $\vec{AB}=\mathbf{b}-\mathbf{a}$ as launchpad for 3D lines and scalar products ([[3D Vectors and the Scalar Product]], [[Vector Equations of Lines]]).
 
 ## The Bridge: Cartesian Coordinates ↔ Position Vectors
 
@@ -72,7 +79,7 @@ $$P = (3, 4) \quad \longleftrightarrow \quad \vec{OP} = \begin{pmatrix} 3 \\ 4 \
 
 Both systems describe the same plane. Coordinates are fine for naming points; vectors are fine for **doing algebra with displacements between points**. Vector geometry is what happens when you switch from the left column to the right column. Every formula in this card can be re-derived from coordinate geometry alone, but the vector formulas are shorter and generalise to 3D without change.
 
-**Convention.** In this card, lowercase bold letters $\mathbf{a}$, $\mathbf{b}$, $\mathbf{p}$ are the position vectors of capital-letter points $A$, $B$, $P$ respectively: $\mathbf{a} = \vec{OA}$, $\mathbf{b} = \vec{OB}$, etc.
+**Convention.** Lowercase bold letters $\mathbf{a}$, $\mathbf{b}$, $\mathbf{p}$ denote the position vectors of capital-letter points $A$, $B$, $P$ relative to a fixed origin $O$: $\mathbf{a} = \vec{OA}$, $\mathbf{b} = \vec{OB}$, $\mathbf{p} = \vec{OP}$.
 
 ![[vectors-position-vectors.svg]]
 
@@ -84,7 +91,7 @@ $$\boxed{\vec{AB} = \mathbf{b} - \mathbf{a}}$$
 
 **Why?** Walk from $A$ to $B$ via the origin: $\vec{AB} = \vec{AO} + \vec{OB} = -\vec{OA} + \vec{OB} = -\mathbf{a} + \mathbf{b} = \mathbf{b} - \mathbf{a}$. Just a triangle law around the origin.
 
-This formula is the most-used identity in all of vector geometry. Circle it in the student's notes. **"Head minus tail"** in English, **"终点减起点"** in Chinese.
+This formula is the single most-used identity in vector geometry: **"end minus start"** in English, **"终点减起点"** in Chinese.
 
 ### 2. Parallel vectors
 
@@ -144,9 +151,9 @@ $$\mathbf{v}_{\text{resultant}} = \mathbf{v}_1 + \mathbf{v}_2$$
 
 $$\mathbf{v}_{A \text{ rel } B} = \mathbf{v}_A - \mathbf{v}_B$$
 
-Subtraction again — the "head minus tail" identity in disguise.
+Subtraction again — the **"end minus start"** identity in velocity space.
 
-This content appears in Cambridge 0606 13.4, A-Level Mechanics, and GCSE/A-Level physics. Unified vector framework, three exam boards.
+This framework connects Cambridge `0606` §13.4 directly to A-Level Mechanics and physics kinematics.
 
 ## Strategy: Vector Proofs in Three Steps
 
@@ -170,6 +177,9 @@ Points $A(1, 2)$, $B(4, 5)$, $C(10, 11)$ are given. Show that $A$, $B$, $C$ are 
 
 ![[vectors-example-1.svg]]
 
+- *Trigger:* "Show that three points $A, B, C$ are collinear."
+- *Tool:* Compute two displacement vectors sharing a point ($\vec{AB} = \mathbf{b} - \mathbf{a}$ and $\vec{AC} = \mathbf{c} - \mathbf{a}$), verify $\vec{AC} = k\,\vec{AB}$, and state both **parallelism** and the **shared point $A$**.
+
 **Solution.**
 
 Position vectors: $\mathbf{a} = \begin{pmatrix} 1 \\ 2 \end{pmatrix}$, $\mathbf{b} = \begin{pmatrix} 4 \\ 5 \end{pmatrix}$, $\mathbf{c} = \begin{pmatrix} 10 \\ 11 \end{pmatrix}$.
@@ -187,6 +197,9 @@ Step 3 — read the conclusion: the two vectors are parallel and share the point
 $OABC$ is a parallelogram with $\vec{OA} = \mathbf{a}$ and $\vec{OC} = \mathbf{c}$. $M$ is the midpoint of diagonal $OB$. Show that $M$ is also the midpoint of diagonal $AC$.
 
 ![[vectors-example-2.svg]]
+
+- *Trigger:* Prove two line segments bisect each other (their midpoints coincide).
+- *Tool:* Express the position vector of each midpoint independently using $\mathbf{m} = \tfrac{1}{2}(\mathbf{p} + \mathbf{q})$ and show the two position vectors are identical.
 
 **Solution.**
 
@@ -206,6 +219,9 @@ This is a **vector proof** of a classical Euclidean theorem. Vectors reduce a ge
 
 Points $A$ and $B$ have position vectors $\mathbf{a}$ and $\mathbf{b}$. Point $P$ divides $AB$ in the ratio $2 : 3$. Express $\vec{OP}$ in terms of $\mathbf{a}$ and $\mathbf{b}$.
 
+- *Trigger:* A point $P$ divides a segment $AB$ in a given internal ratio $m : n$.
+- *Tool:* Start at $\mathbf{a}$ and walk $\frac{m}{m+n}$ of $\vec{AB} = \mathbf{b} - \mathbf{a}$ (equivalent to the swapped-weight section formula $\frac{n\mathbf{a} + m\mathbf{b}}{m+n}$).
+
 **Solution.**
 
 $AP : PB = 2 : 3$, so $P$ is $\tfrac{2}{5}$ of the way from $A$ to $B$:
@@ -222,6 +238,9 @@ Same answer. Notice the 3 sits with $\mathbf{a}$ and the 2 sits with $\mathbf{b}
 
 In triangle $OAB$, $\vec{OA} = \mathbf{a}$ and $\vec{OB} = \mathbf{b}$. $M$ is the midpoint of $AB$, and $N$ lies on $OM$ such that $ON : NM = 2 : 1$. Show that $N$ is the **centroid** of triangle $OAB$ (the intersection of the three medians).
 
+- *Trigger:* Nested ratio division along a median ($M$ midpoint of $AB$, then $N$ dividing $OM$ in $2:1$).
+- *Tool:* Midpoint average $\mathbf{m} = \tfrac{1}{2}(\mathbf{a}+\mathbf{b})$ followed by $\mathbf{n} = \tfrac{2}{3}\mathbf{m}$, compared against the symmetric vertex average $\tfrac{1}{3}(\mathbf{0}+\mathbf{a}+\mathbf{b})$.
+
 **Solution.**
 
 Midpoint $M$: $\quad \mathbf{m} = \tfrac{1}{2}(\mathbf{a} + \mathbf{b})$.
@@ -234,7 +253,24 @@ $$\mathbf{g} = \frac{\mathbf{0} + \mathbf{a} + \mathbf{b}}{3} = \frac{\mathbf{a}
 
 $\mathbf{n} = \mathbf{g}$, so $N$ is the centroid. $\blacksquare$
 
-Bonus observation: $N$ is $\tfrac{2}{3}$ of the way from vertex $O$ along the median to $M$. The **2:1 centroid property** of medians — each median is divided by the centroid in the ratio 2:1 from vertex to opposite side — falls out naturally.
+Bonus observation: because $\tfrac{1}{3}(\mathbf{a} + \mathbf{b})$ is symmetric in $\mathbf{a}$ and $\mathbf{b}$ (and $\tfrac{1}{3}(\mathbf{a}+\mathbf{b}+\mathbf{c})$ is symmetric in all three vertices for general $C$), the $2:1$ point on *every* median is the exact same point — proving in three lines of algebra that the three medians of any triangle are concurrent!
+
+## Check your understanding
+
+> [!question]- Checkpoint 1 — Why "parallel" alone does not prove collinearity
+> A student computes $\vec{AB} = 2\mathbf{p} - \mathbf{q}$ and $\vec{CD} = 6\mathbf{p} - 3\mathbf{q} = 3\vec{AB}$, and concludes "$A, B, C, D$ are collinear." What is missing?
+>
+> **Answer:** $\vec{CD} = 3\vec{AB}$ only proves that segments $AB$ and $CD$ lie on **parallel lines** (like opposite sides of a trapezium)! To prove **collinearity**, the two parallel vectors must **share a common point** (e.g. $\vec{AC} = k\,\vec{AB}$, sharing $A$).
+
+> [!question]- Checkpoint 2 — External extension along a segment
+> Points $A$ and $B$ have position vectors $\mathbf{a}$ and $\mathbf{b}$. Point $Q$ lies on $AB$ **produced** (extended beyond $B$) such that $AB : BQ = 2 : 1$. Express $\vec{OQ}$ in terms of $\mathbf{a}$ and $\mathbf{b}$.
+>
+> **Answer:** Since $Q$ is $1$ part beyond $B$ where $AB$ is $2$ parts, $\vec{AQ} = \tfrac{3}{2}\vec{AB}$. Starting at $A$: $\vec{OQ} = \mathbf{a} + \tfrac{3}{2}(\mathbf{b} - \mathbf{a}) = \mathbf{-\tfrac{1}{2}\mathbf{a} + \tfrac{3}{2}\mathbf{b}}$. (Notice the coefficients $-\tfrac{1}{2} + \tfrac{3}{2} = 1$ still sum to $1$, as they do for *every* point on the line through $A$ and $B$!)
+
+> [!question]- Checkpoint 3 — Equating coefficients of non-parallel vectors
+> Suppose $\mathbf{a}$ and $\mathbf{b}$ are non-zero, non-parallel vectors, and two routes to the same intersection point give $\vec{OX} = \lambda\mathbf{a} + (1 - \lambda)\mathbf{b}$ and $\vec{OX} = \tfrac{1}{2}\mu\mathbf{a} + \tfrac{1}{3}\mu\mathbf{b}$. Find $\lambda$ and $\mu$.
+>
+> **Answer:** Because $\mathbf{a}$ and $\mathbf{b}$ are non-parallel in 2D, coefficients of $\mathbf{a}$ and $\mathbf{b}$ match uniquely: $\lambda = \tfrac{1}{2}\mu$ and $1 - \lambda = \tfrac{1}{3}\mu$. Adding gives $1 = \tfrac{5}{6}\mu \Rightarrow \mathbf{\mu = \tfrac{6}{5}}$ and $\mathbf{\lambda = \tfrac{3}{5}}$.
 
 ## Common Misconceptions (Teaching Notes)
 
@@ -298,7 +334,7 @@ The IB Mathematics guides are not on file, so no topic numbers are claimed. The 
 - **Bridge:** [[Cartesian Coordinates (Vocab)]] — position vectors ARE coordinates wearing vector clothes
 - **Proof technique:** [[Geometrical Proof]] — classical Euclidean arguments translated into vector algebra
 - **Application:** [[Matrix Transformations]] — matrices act on position vectors to produce rotations, reflections, enlargements
-- **Extensions:** [[3D Vectors]] — same algebra, third component $z$
+- **Extensions:** [[3D Vectors and the Scalar Product|3D Vectors]] — same algebra, third component $z$
 - **Related tools:** [[Similarity]] — scalar multiplication is the vector form of enlargement; [[Congruence]] — equal vectors encode side-and-angle equality
 - **Physics bridge:** velocity, force, momentum, torque — vector geometry is the mathematical backbone of mechanics
 

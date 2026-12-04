@@ -1,13 +1,16 @@
 ---
 chinese: 1919年的日食 (yī jiǔ yī jiǔ nián de rìshí)
+aliases:
+  - 1919年的日食
 prerequisites:
   - "[[Accuracy vs Precision]]"
   - "[[Error Propagation]]"
   - "[[Significant Figures]]"
   - "[[Newton's Laws of Motion]]"
-  - "[[Stories/Aristotle to Apollo]]"
+  - "[[Aristotle to Apollo]]"
+  - "[[Repeated Measurements]]"
 leads_to:
-  - "[[Stories/Stigler's Law of Eponymy]]"
+  - "[[Stigler's Law of Eponymy]]"
 tags:
   - type/story
   - subject/physics
@@ -50,20 +53,9 @@ tags:
 
 ## 中文锚点
 
-**1919年的日食观测**是物理学史上最戏剧性的一次单一实验。**爱因斯坦广义相对论** (1915) 预测：星光经过太阳附近时会被引力弯曲，偏转角应为 **1.75 角秒** —— 整整是牛顿引力理论 (将光看作粒子) 预测的 **0.87 角秒** 的两倍。这个差距非常小，但**一次完整的日全食**会让太阳完全被月亮遮住，露出旁边的星星，于是就能拍下来精确比较。
+第一次世界大战停火才半年，差点因贵格会的反战信仰被英国政府关进拘留营的天文学家爱丁顿（Arthur Eddington），带着望远镜远赴西非普林西比岛，去替敌国柏林一位名叫爱因斯坦的物理学家检验他挑战英国国宝牛顿的预言：星光擦过太阳边缘时，偏折角究竟是牛顿引力算出的 $0.87$ 角秒，还是广义相对论弯曲时空预言的 $1.75$ 角秒——整整两倍？只有趁日全食把刺眼的阳光完全遮住的那四分钟，才能拍到太阳旁边的背景恒星。1919 年 5 月 29 日当天普林西比阴云密布，爱丁顿只抢拍到两张勉强能用的底片，而派往巴西索布拉尔的后备分队，两台望远镜测出的数据却互相矛盾：四英寸镜支持爱因斯坦，主天体照相镜因受热失焦偏向牛顿并被团队作为系统误差剔除。那年十一月伦敦宣布相对论获胜，四十岁的爱因斯坦在一夜之间从当年专利局的小职员变成全球偶像；而当年删掉那批底片的那一手，到底是精湛的仪器诊断，还是无意识的偏见，至今仍是实验物理史上被反复审视的经典案例。
 
-牛顿用了 200 年的物理学，是否会在这一张照相底片上被推翻？
-
-英国天文学家 **爱丁顿 (Eddington)** —— 一个贵格会教徒、反战主义者，几乎差点被英国政府送进劳改营 —— 在战争结束半年后率队前往非洲西海岸的 **普林西比岛 (Príncipe)**；另一队由 **克罗梅林 (Crommelin)** 带队前往巴西的 **索布拉尔 (Sobral)**。1919年5月29日日全食发生时，普林西比天上有云，索布拉尔晴朗。爱丁顿的底片只有几张可用 —— 但够了。
-
-测量结果：
-- 普林西比 (爱丁顿)：$1.61 \pm 0.30$ 角秒
-- 索布拉尔 4 英寸镜头：$1.98 \pm 0.18$ 角秒
-- 索布拉尔天体照相镜头：被作为"系统误差污染"剔除 (注意这一步)
-
-两个保留的结果都更接近爱因斯坦的 1.75 角秒，远离牛顿的 0.87 角秒。**1919年11月6日**，皇家学会和皇家天文学会的联合会议正式宣布：广义相对论得到证实。第二天《泰晤士报》头版：「**科学革命**」；几天后《纽约时报》：「**星光在天空中歪了**」。爱因斯坦从一个 40 岁的瑞士专利局前职员变成了世界名人，整个过程不到 24 小时。
-
-这个故事还有一条暗线 —— **1980 年的重新分析**质疑爱丁顿是不是"挑选"了符合广义相对论的数据。这是一个测量精度的故事 (见 [[Accuracy vs Precision]])，所以这张卡片同时是 Foundations 测量三部曲的故事伴侣。
+---
 
 ## Act I — Two Predictions for the Same Photograph (1801, 1911, 1915)
 
@@ -109,7 +101,7 @@ The hard part was not the eclipse photograph. The hard part was *the night compa
 
 **29 May 1919.** Príncipe began cloudy. Eddington wrote in his observing log: *"Through clouds. Hopeful."* The Sun broke through near the start of totality; Eddington exposed 16 plates over six minutes; only 6 of them showed usable stars. Sobral had perfect weather. Crommelin and Davidson exposed 27 plates.
 
-![[the-1919-eclipse-principe-clouds-comic.png|560]]
+![[the-1919-eclipse-principe-clouds-comic.webp|560]]
 
 Of the Sobral plates, two telescopes captured the eclipse on the same field. Here is where the story gets uncomfortable.
 
@@ -151,7 +143,7 @@ J. J. Thomson, Royal Society President — *discoverer of the electron, conserva
 
 Thomson then conceded — visibly, in the room — that the result *had* held. The man whose career was built on Newtonian electron mechanics declared, in 1919, the end of the unconditional Newtonian universe. *That* is what gave the announcement its electric charge: the Newtonian establishment, in Newton's own learned society, formally yielding.
 
-![[the-1919-eclipse-burlington-house-comic.png|560]]
+![[the-1919-eclipse-burlington-house-comic.webp|560]]
 
 The *Times of London* led the next morning with **"Revolution in Science / New Theory of the Universe / Newton's Ideas Overthrown."** Three days later the *New York Times*, working from telegrams, got the headline wrong in the most famous way the press has ever served physics: **"Lights All Askew in the Heavens / Men of Science More or Less Agog Over Results of Eclipse Observations / EINSTEIN THEORY TRIUMPHS."**
 

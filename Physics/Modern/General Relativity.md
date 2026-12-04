@@ -1,5 +1,7 @@
 ---
 chinese: 广义相对论 (guǎngyì xiāngduìlùn)
+aliases:
+  - 广义相对论
 prerequisites:
   - "[[Special Relativity]]"
   - "[[Gravitational Fields]]"
@@ -16,7 +18,7 @@ tags:
   - level/university
   - curriculum/AP-Physics-1
   - curriculum/AP-Physics-C-Mechanics
-  - type/theory
+  - type/concept
   - type/derivation
   - type/visual-tool
   - notation/schwarzschild-radius
@@ -25,6 +27,7 @@ tags:
   - misconception/the-rubber-sheet-is-the-explanation
   - misconception/black-holes-suck-things-in
   - misconception/general-relativity-replaces-newton
+  - type/deep
 ---
 
 # General Relativity 广义相对论

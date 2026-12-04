@@ -1,7 +1,8 @@
 ---
 chinese: 冯·诺依曼机 (Féng·Nuòyīmàn jī)
-prerequisites:
-  - "[[Turing Machine]]"
+aliases:
+  - 冯·诺依曼机
+prerequisites: []
 leads_to:
   - "[[CPU Architecture and the Fetch-Execute Cycle]]"
   - "[[The Feynman Technique]]"
@@ -116,11 +117,23 @@ The honest picture is messy. Von Neumann did not claim sole invention, and the i
 
 ## Exam Notes
 
-The **examinable** content — "the von Neumann architecture: one memory for program and data; ALU, CU, registers, buses; the fetch-decode-execute cycle" — is delivered and closed by the [[CPU Architecture and the Fetch-Execute Cycle]] card (IGCSE 0478 §3.1, AS 9618 §4.1). This card is the **history and the why** behind that one syllabus phrase, and is the best material for the higher-mark "explain the significance of the stored-program concept" style questions.
+The **examinable** content — one memory for program and data, ALU, CU, registers, buses, the fetch–decode–execute cycle — is delivered by [[CPU Architecture and the Fetch-Execute Cycle]], which carries the register-level rows. This card supplies the idea behind it and the one-line answer the boards want.
 
-- **Cambridge 0478 / 9618** — be able to state that a von Neumann machine holds **program and data in the same memory** and that this is what makes a stored-program computer *general-purpose*. The one-line exam answer: *"instructions are stored as data, so the computer can run any program loaded into memory without being rewired."*
-- **IB CS (2027)** — the von Neumann *model* is A1.1 working vocabulary, delivered (with the IB tags) by [[CPU Architecture and the Fetch-Execute Cycle]]; this card's historical and theoretical depth — First Draft, EDVAC, code-as-data — is **not separately examined**.
-- **A-Level depth / university** — the **von Neumann bottleneck**, the **Harvard** alternative, and the code-as-data consequences (compilers, bootstrapping, security) are standard in any first architecture course.
+### Cambridge 0478 (IGCSE), §3.1
+
+2(a) asks for "the purpose of the components in a CPU, in a computer that has a Von Neumann architecture". The phrase is the syllabus's; what it means for an answer is that program and data share one memory, so the same fetch cycle reads either, and "instructions are stored in memory as data" is the sentence that earns the mark.
+
+### Cambridge 9618 (AS Level), §4.1
+
+"Show understanding of the basic Von Neumann model for a computer system and the stored program concept." The stored-program concept is named explicitly, so a definition question can ask for it directly: instructions and data held in the same memory, fetched in sequence, the program itself changeable like data. The von Neumann bottleneck and the Harvard alternative are not named on 9618; they are A-level depth and first-year architecture.
+
+### IB Computer Science (2027 guide), A1.1
+
+A1.1.1 and A1.1.5 list the components and the fetch–decode–execute cycle without using the phrase "von Neumann". The model is the working vocabulary for those statements, delivered by the CPU card.
+
+### Where this is *not* examined
+
+AP Computer Science A has no architecture content. This card's history (the First Draft, EDVAC, code as data, bootstrapping and its security consequences) is enrichment on every board.
 
 ## Connections
 

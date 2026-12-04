@@ -1,12 +1,12 @@
 ---
 chinese: 正态分布 (zhèngtài fēnbù)
+aliases:
+  - 正态分布
 prerequisites:
   - "[[Probability Basics]]"
   - "[[Discrete Random Variables]]"
-  - "[[Why Probability and Statistics]]"
   - "[[Averages and Spread]]"
   - "[[Euler's Number]]"
-  - "[[Laplace and Napoleon]]"
 leads_to:
   - "[[Poisson Distribution]]"
   - "[[Repeated Measurements]]"
@@ -27,16 +27,15 @@ tags:
   - level/IB
   - level/AP
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
   - syllabus/9709-5-5
-  - type/distribution
+  - type/definition
   - type/methodology
   - notation/normal
   - misconception/normal-distribution-as-belief
   - misconception/standardisation-direction
   - misconception/forgetting-continuity-correction
+  - curriculum/AP-Statistics
 ---
 
 # Normal Distribution 正态分布
@@ -61,16 +60,7 @@ This card also carries the warning from [[Why Probability and Statistics]]: the 
 
 ### 中文锚点
 
-**正态分布 (zhèngtài fēnbù)** = 正态分布、钟形曲线 (bell curve)。
-
-**核心 4 步法** (P5 §5.5)：
-
-1. **标准化 (biāozhǔnhuà)**：把 $X \sim N(\mu, \sigma^2)$ 化为 $Z \sim N(0, 1)$，公式：$Z = \dfrac{X - \mu}{\sigma}$。
-2. **查表算概率**：用 MF19 上的 $\Phi(z)$ 表查出 $P(Z \le z)$。
-3. **反查**：给出概率求 $z$，用 MF19 上的临界值表。
-4. **二项近似**：$n$ 大时，$B(n, p) \approx N(np, np(1-p))$，连续性修正 ($\pm 0.5$)。
-
-**警告**：正态分布是一个*模型*，不是*真理*。请配合 [[Why Probability and Statistics]] 一起看。
+让几千颗钢珠从钉满一排排小钉子的木板上方落下；每颗钢珠每撞上一颗钉子，往左还是往右偏，都是一次独立的小随机偏折：要想落到最边上的槽里，几十次偏折必须次次都朝同一边偏，概率微乎其微；而左一下、右一下互相抵消的路径占了绝大多数，自然在正中间堆成一座对称的钟形小山。现实世界里，人的身高、传感器的噪声、零件的制造公差，背后都是无数独立小因素叠加的结果，所以最终都会趋于由均值 $\mu$ 和标准差 $\sigma$ 完全决定的**正态分布**。
 
 ---
 

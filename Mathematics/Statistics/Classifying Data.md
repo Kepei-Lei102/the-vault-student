@@ -1,5 +1,7 @@
 ---
 chinese: 数据分类 (shùjù fēnlèi)
+aliases:
+  - 数据分类
 prerequisites:
   - "[[Relative and Expected Frequency]]"
 leads_to:
@@ -13,12 +15,12 @@ leads_to:
 tags:
   - subject/mathematics
   - domain/statistics
-  - level/GCSE
   - level/IGCSE
   - level/pre-IB
   - level/pre-AP
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
+  - curriculum/Cambridge-9709
   - syllabus/9260-S1
   - syllabus/9260-S3
   - syllabus/0580-E9-1
@@ -47,7 +49,13 @@ Before you can draw a chart, calculate an average, or spot a trend, you need to 
 
 Think of it as sorting your toolbox before building something. You wouldn't use a hammer on a screw. Similarly, you wouldn't draw a histogram for shoe sizes or calculate a mean for favourite colours.
 
-### 中文 Anchor
+### 中文锚点
+
+看一眼运动会报名表上的三栏信息——队服颜色、每人报了几项比赛、百米跑了多少秒：颜色只是分类标签，没法加起来求平均，属于**定性数据**；报名项数只能是 $1, 2, 3$ 这样的整数，中间不存在「报了 $1.4$ 项」，属于**离散数据**；百米用时在时间轴上连成一片，相邻两个用时之间还能再分出毫秒、微秒，只受秒表精度限制，属于**连续数据**。拿不准数据归哪一类时，只需问一句：相邻两个数正中间还能不能再塞进一个有意义的值？这个答案也决定了该用哪种数学、配哪种图表。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|

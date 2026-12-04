@@ -1,5 +1,7 @@
 ---
 chinese: 加密 (jiāmì) — 对称加密、非对称加密与数字签名
+aliases:
+  - 加密 (jiāmì) — 对称加密、非对称加密与数字签名
 prerequisites:
   - "[[Data Security]]"
   - "[[Information Theory]]"

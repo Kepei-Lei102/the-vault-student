@@ -1,5 +1,7 @@
 ---
 chinese: 当模型失灵时 (dāng móxíng shīlíng shí)
+aliases:
+  - 当模型失灵时
 prerequisites:
   - "[[Laws and Theorems]]"
   - "[[Learning as Verification]]"
@@ -14,7 +16,6 @@ tags:
   - domain/problem-solving
   - level/life
   - level/university
-  - type/meta
   - type/methodology
   - type/cross-domain
   - misconception/correct-calculation-means-correct-model

@@ -1,5 +1,7 @@
 ---
 chinese: 逆运算 (nì yùnsuàn)
+aliases:
+  - 逆运算
 prerequisites:
   - "[[Four Operations (Vocab)]]"
 leads_to:

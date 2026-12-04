@@ -1,5 +1,7 @@
 ---
 chinese: 偏振 (piānzhèn)
+aliases:
+  - 偏振
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Electromagnetic Spectrum]]"

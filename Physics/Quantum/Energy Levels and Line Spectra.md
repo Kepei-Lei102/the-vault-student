@@ -1,5 +1,7 @@
 ---
 chinese: 能级与线状光谱 (néngjí yǔ xiànzhuàng guāngpǔ)
+aliases:
+  - 能级与线状光谱
 prerequisites:
   - "[[Electric Potential]]"
   - "[[Wave-Particle Duality]]"

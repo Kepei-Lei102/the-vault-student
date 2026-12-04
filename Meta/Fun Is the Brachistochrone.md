@@ -1,5 +1,7 @@
 ---
 chinese: 乐趣是最速降线 (lèqù shì zuìsù jiàngxiàn) — 而乐趣来自于狩猎感
+aliases:
+  - 乐趣是最速降线 (lèqù shì zuìsù jiàngxiàn) — 而乐趣来自于狩猎感
 prerequisites:
   - "[[Forward Reading and Problem Discovery]]"
   - "[[Inertia and Bootstrapping]]"
@@ -7,6 +9,7 @@ prerequisites:
 leads_to:
   - "[[The Love of Wisdom]]"
   - "[[You Are a Reinforcement Learner]]"
+  - "[[God Syndrome]]"
 tags:
   - subject/methodology
   - subject/philosophy
@@ -15,7 +18,6 @@ tags:
   - domain/game-design
   - level/life
   - type/methodology
-  - type/meta
   - type/cross-domain
 ---
 
@@ -24,27 +26,29 @@ tags:
 > *乐趣是最速降线，而乐趣来自于狩猎感。最速降线是弯路。*
 > *Fun is the brachistochrone — and fun comes from the feeling of hunting. The brachistochrone is, to every appearance, a detour.*
 
-## What this card is for
+## Why the fastest path looks like a detour
 
-Every card in this vault is built under one operating rule: *rigor is table stakes; fun is the bar.* Stories are the third leg of the whole structure, not a garnish; worked examples are allowed to be a game mechanic; a comic is required in every historical card. Those are decisions, and until now the reason for them lived only in the builders' heads. This card states the reason as a thesis with a mechanism, so that it can be argued with — and so that a student can use it on themselves.
+Good teaching and deep self-study obey one operating rule: *rigor is table stakes; fun is the bar.* Historical stories sit alongside theorems as a structural leg, not a garnish; worked examples can run like a game mechanic; a visual scene belongs wherever human drama shaped an idea. Here is that rule stated as an explicit thesis with a physical and cognitive mechanism, so that you can test it, argue with it, and use it on your own learning.
 
 The thesis has two halves, and each is a claim about *speed*, not about pleasure:
 
-1. **Fun is the fastest path to the goal, and it does not look like it.** The straight line from where you are to what you must learn is *not* the quickest route. The quickest route dips below it first. That is a theorem about beads on wires, and this card argues it is also true of minds.
+1. **Fun is the fastest path to the goal, and it does not look like it.** The straight line from where you are to what you must learn is *not* the quickest route. The quickest route dips below it first. That is a theorem about beads on wires, and the argument below shows why it holds for minds too.
 2. **Fun has a source, and the source is the feeling of hunting** — which comes from having chosen your target, or at least believing you did. Assigned targets do not produce it, however worthy. The best game designers, the best teachers and the best labs all know this, and all of them *hide the hints* so that the choice feels like yours.
 
 ### 中文锚点
 
-你站在《旷野之息》(Breath of the Wild) 的一座高塔上，远处有一座神庙在发橙光。**没有人叫你去**——你就去了。路上一块石头摆得不太对劲，你把它翻开，一个呀哈哈跳出来。三个小时后，你学会了这张地图的地形、天气、敌人的巡逻路线、怎么用磁铁开桥。**没有人布置过作业，你却把一门课学完了。** 反过来，几乎每一部 JRPG 都有这样的时刻：一个 NPC 拦住你，说"帮我通一下马桶"（找十条老鼠尾巴、送一封信）——同样是"去某个地方做某件事"，你却只想按跳过键。区别不在任务，在于**目标是谁选的**。同一座游乐园，敞开心扉到处逛的人带着一肚子故事回家；拿着小红书攻略一条条打勾的人，勾完了，却没有玩到。这张卡讲两件事：第一，**乐趣是最速降线**——从起点到终点，最快的路不是直线，而是先向下俯冲、看起来绕远的那条曲线（1696 年伯努利的题，牛顿一夜解出，答案是摆线）；把学习画在同一张图上，"直线"是硬啃大纲，"俯冲"是先玩起来——玩看起来是绕路，而且它**确实是弯路**——最速降线本来就是弯路；玩是**先把速度攒起来**。第二，**乐趣来自狩猎感**，而狩猎感来自**自愿选定的目标**——猎人是不停追溯因果的人，但没有人追溯自己被指派的因果。好的游戏把提示藏起来（神庙的光、呀哈哈的石头），让你以为是自己发现的；好的老师把谜题先于概念摆出来；现实世界里帮助别人之所以像狩猎，正因为它是自愿的。**把"通马桶"变成狩猎的办法只有一个：在任务里面，找到一个你自己想追的问题。**
+走进一座巨大的科技馆，或一张开放世界地图，手里只有两个小时：有人攥着陌生人列好的“十大必看清单”，按顺序挨个打卡，吃晚饭时已经忘掉大半；另一个人远远瞥见地平线上有一座古怪的发光高塔，顺着心头冒出的好奇，一头扎进最勾住自己的那个问题，一路追问，出来时反倒沿途把半座展馆的门道都摸透了。一头扎进真正勾住你的问题，乍看像绕了大远路，而不是沿着笔直坡道硬磨；但最初那一下猛扎所积累的思维速度，会推着你飞快掠过后面最难啃的地段——前提是：在别人给定的任务里，那个非弄明白不可的落点是你亲手挑中的，而不是别人直接塞给你的。
 
-| English | 中文 | 一句话 |
+### Key Vocabulary · 术语对照
+
+| English | 中文 | Core idea |
 |---|---|---|
-| Brachistochrone | 最速降线 | 两点之间**用时最短**的路，不是直线 |
-| Cycloid | 摆线 | 最速降线的形状：滚动的轮子边缘一点画出的曲线 |
-| The feeling of hunting | 狩猎感 | 追一个**自己选的**目标时的那种劲 |
-| Hidden hint / shrine | 藏起来的提示 / 神庙 | 设计者放好、让你以为是你发现的东西 |
-| Fetch quest / 通马桶 | 跑腿任务 | 别人指派的目标——同一件事，却没有狩猎感 |
-| Overjustification | 过度理由效应 | 给自选的事发奖励，它就变成了指派的事 |
+| Brachistochrone | 最速降线 | 两点之间用时最短的曲线，比直线更陡地先往下俯冲 |
+| Cycloid | 摆线 | 最速降线的形状：滚动圆轮边缘一点画出的曲线 |
+| The feeling of hunting | 狩猎感 | 追逐一个自己选定目标时的主动因果追踪感 |
+| Hidden hint / shrine | 藏起来的提示 / 神庙 | 设计者精心安放、让探索者自己发现的引子 |
+| Fetch quest / 通马桶 | 跑腿任务 | 别人纯指派的目标——动作相同，却没有狩猎感 |
+| Overjustification | 过度理由效应 | 给自选的热爱挂上外部奖赏，反而把它变成差事 |
 
 ---
 
@@ -82,14 +86,14 @@ The straight-line learner is not lazy; they are *slow at the start* for the same
 
 ### Where the metaphor stops
 
-Three honest limits, so the card is a claim and not a slogan.
+Three honest limits, so the thesis stays a testable claim and not a slogan.
 
 - **Not every detour is a cycloid.** A path that dips *too* far — that spends its whole length on play and never turns toward $B$ — loses. The cycloid *bends back up*. Fun that never reconnects to the goal is a different curve, and a slower one.
-- **The bead is frictionless; you are not.** [[Inertia and Bootstrapping]] is the card on what it costs to *start* — the static friction that every real mind pays before the first metre. The brachistochrone says nothing about that cost; it only says that once moving, the plunging path wins. The two cards are companions: bootstrapping gets you off $A$; the brachistochrone tells you which way to fall.
+- **The bead is frictionless; you are not.** [[Inertia and Bootstrapping]] covers what it costs to *start* — the static friction that every real mind pays before the first metre. The brachistochrone says nothing about that cost; it only says that once moving, the plunging path wins. Read the two together: bootstrapping gets you off $A$; the brachistochrone tells you which way to fall.
 - **The line is sometimes the only path you are allowed.** An exam three days away has no room for a plunge. Then the straight line is correct — as triage, not as pedagogy. The mistake is teaching a *year* as if it were three days.
 
 > [!info] The tautochrone, for the curious
-> The same curve has a second property, discovered by Huygens thirty years earlier: a bead released from *anywhere* on an inverted cycloid reaches the bottom in the *same* time. Start high, start low — you arrive together. [[The Pendulum Story]] tells why Huygens wanted that. For this card it is a grace note: on the right curve, where a learner starts matters less than most people fear.
+> The same curve has a second property, discovered by Huygens thirty years earlier: a bead released from *anywhere* on an inverted cycloid reaches the bottom in the *same* time. Start high, start low — you arrive together. [[The Pendulum Story]] tells why Huygens wanted that. Here it adds a grace note: on the right curve, where a learner starts matters less than most people fear.
 
 ---
 
@@ -97,7 +101,7 @@ Three honest limits, so the card is a claim and not a slogan.
 
 ### The hunter, and the one thing hunting requires
 
-[[Forward Reading and Problem Discovery]] defines the vault's central figure: *a hunter is someone who can constantly trace causality.* That card is about the *act* — following the thread. This card is about the *feeling* that makes a person want to follow it, and the feeling has a precondition the definition leaves implicit:
+[[Forward Reading and Problem Discovery]] defines a central figure: *a hunter is someone who can constantly trace causality.* That piece is about the *act* — following the thread. What follows here is about the *feeling* that makes a person want to follow it, and the feeling has a precondition the definition leaves implicit:
 
 > **Nobody hunts a target they were handed.** The feeling of hunting arises only when the target was chosen — or when the hunter believes it was.
 
@@ -111,7 +115,7 @@ The first walks in with no plan and an open door where a plan would be. They wan
 
 The second walks in with a phone. On it is a list — the ten *must-dos* and *must-haves* someone on 小红书 or Facebook compiled — and they move through the park ticking it off, one line to the next, in the order the list gives. They pass the rabbit without seeing him. They stand in the long queue the list says to stand in. They leave with every box ticked, and they were not happy, and if you ask them what they saw they will read you the list.
 
-![[fun-is-the-brachistochrone-theme-park.png|720]]
+![[fun-is-the-brachistochrone-theme-park.webp|720]]
 
 Look at the two routes drawn on the ground. The second visitor's is a straight line from gate to exit — the shortest path, and the slowest way to actually *have* the park. The first visitor's is a loop that dips into every corner: a brachistochrone, to every appearance a detour. Same park, same afternoon, same entry ticket. The difference is that one of them **chose every target** and the other **was handed a list by strangers** — and the list was written by people who had, themselves, once been the first kind of visitor. Opening your heart to the whole park is not a personality trait; it is the precondition for the hunting feeling, and the checklist is the toilet.
 
@@ -132,13 +136,13 @@ A classroom can be built the same way, and the good ones are:
 - **The mystery before the concept.** A lesson that opens with a real aviation directive — *this aircraft must be powered down every 248 days* — and lets the class hunt for why, arrives at 32-bit signed overflow as *the answer to a question they asked*, not as item 4.1 on a list. The syllabus content is the same. The order is reversed, and the order is everything.
 - **Puzzles left lying around.** A cipher on the board with no instructions. A "rabbit hole" marker on a slide that says, in effect, *this is off the exam, genuinely fun, and entirely up to you* — with the class holding the veto. Korok seeds.
 - **Real choices, both branches built.** *Do we do this in Java or Python? I prepared both* — and the class votes. The choice is real (either answer was available) and the lesson is the same lesson either way. Autonomy fed; content unchanged.
-- **This vault's own seeds.** A dangling `[[link]]` is a rock that looks wrong: the material expects something that is not there yet. A *Beyond syllabus* section is a shrine glowing off the path, marked optional. A Story card is the thing you were not asked to read. None of them is on any exam. All of them are why a student keeps walking.
+- **Self-study trailheads.** An unfamiliar cross-link `[[...]]` is a rock that looks slightly out of place: a thread leading somewhere unexpected. A *Beyond syllabus* callout is a shrine glowing off the main path, marked optional. A historical narrative is the story nobody assigned you to read — and often the reason you keep walking.
 
 ### The real world: why helping is a hunt and chores are not
 
 The clearest case is outside games and classrooms. Helping another person is, almost by definition, voluntary — nobody can assign you to care — and that is exactly why it produces the hunting feeling rather than the chore feeling, even when the work itself is unglamorous. The doctor tracing a symptom to its cause ([[Forward Reading and Problem Discovery]]'s Leorio) is doing a hunt *because they chose the patient's problem as their target*. The same doctor filling in a form the hospital requires is unclogging a toilet.
 
-The vault's own histories are full of this. Unix was built because one programmer wanted to play a game for free and *chose* to make a cast-off machine run it ([[Space Travel]]) — nobody assigned the file system; it was the next rock that looked wrong. The engineers at Xerox PARC were the most gifted hunters of their decade and their own company never asked them for anything ([[A Rich Neighbor Named Xerox]]) — invention with no one to deliver it to. And this vault exists because its builders kept noticing what was missing and going after it; no syllabus assigned a single card. Exams only ever decided the *order*.
+Scientific and engineering history is full of this. Unix was built because one programmer wanted to play a game for free and *chose* to make a cast-off machine run it ([[Space Travel]]) — nobody assigned the file system; it was the next rock that looked wrong. The engineers at Xerox PARC were the most gifted hunters of their decade and their own company never asked them for anything ([[A Rich Neighbor Named Xerox]]) — invention with no one to deliver it to.
 
 ---
 
@@ -155,7 +159,7 @@ Two failure modes follow, and both are common:
 
 ### The move
 
-There is exactly one way to turn an assigned target into a chosen one, and every hunter in the vault's stories does it: **find a target inside the assignment that you actually want.** Not *instead of* the assignment — inside it.
+There is exactly one way to turn an assigned target into a chosen one, and every great problem-solver does it: **find a target inside the assignment that you actually want.** Not *instead of* the assignment — inside it.
 
 - The syllabus says *elastic potential energy, $\lambda x^2/2L$*. The hunter asks: *why is there a half? Why does the same half appear in $\tfrac12 kx^2$ and $\tfrac12 mv^2$ and the area of a triangle?* That question was not assigned. Answering it covers the syllabus row on the way through, at speed.
 - The mark scheme says *show that*. The hunter asks: *what would break if the claim were false?* — and now the proof is a hunt for the load-bearing step.
@@ -168,28 +172,37 @@ This is not a trick to make homework palatable. It is the method of [[Forward Re
 
 ---
 
-## How to use this card
+## How to put this to work
 
 1. **Before starting anything you were assigned**, spend five minutes finding the target inside it that you would chase unassigned. If there is none, look harder; there is almost always a *why* that nobody has answered for you. That five minutes is the plunge.
 2. **Never put a reward on a thing you already enjoy.** Not for yourself, not for anyone you teach. The certificate kills the drawing.
-3. **Plant your own rocks.** Leave a question unanswered at the end of a session on purpose. Keep the *Beyond syllabus* sections for when you are tired of the path. Read the Story before the card when you can — that is the cycloid's early drop, and it is the reason the vault has Stories at all.
+3. **Plant your own rocks.** Leave a question unanswered at the end of a session on purpose. Keep *Beyond syllabus* sections for when you are tired of the straight path. Read the historical story before the technical derivation when you can — that is the cycloid's early drop.
 4. **When you notice the fetch-quest feeling**, treat it as diagnostic, not moral: it means the target is not yours yet. Change the target, not your character.
+
+## Check your understanding
+
+1. Two detours both leave the straight-line syllabus early: Learner A spends two hours chasing why complex numbers turn trig identities into exponent addition and then works five required exercises; Learner B spends three weeks watching tangentially related pop-science videos without ever writing an equation. In the brachistochrone picture, what distinguishes A's curve from B's?
+   > [!success]- Check your reasoning
+   > The cycloid **bends back up to hit the goal $B$**, turning the speed gained during the steep plunge into rapid progress across the required ground (Learner A). A curve that plunges downward forever and never turns back toward $B$ (Learner B) misses the target altogether.
+
+2. You already enjoy solving geometry puzzles on Sunday evenings, and you decide to pay yourself ¥50 per puzzle to "motivate yourself to do even more." Predict what happens once you stop paying yourself, and name the psychological mechanism.
+   > [!success]- Check your reasoning
+   > You will likely solve **fewer** puzzles than before you started paying yourself. By the **overjustification effect** (Lepper, Greene & Nisbett, 1973), attaching an extrinsic reward re-labels a self-chosen hunt as an externally paid chore, eroding autonomous motivation.
 
 ---
 
 ## Connections
 
 - **Parents:**
-   - [[Forward Reading and Problem Discovery]] — the hunter's *act*; this card supplies the hunter's *motive*, and the precondition (a chosen target) the definition leaves implicit.
-   - [[Inertia and Bootstrapping]] — the static friction of starting, which the brachistochrone does not model; that card gets you off $A$, this one says which way to fall.
+   - [[Forward Reading and Problem Discovery]] — the hunter's *act*; here is the hunter's *motive*, and the precondition (a chosen target) the definition leaves implicit.
+   - [[Inertia and Bootstrapping]] — the static friction of starting, which the brachistochrone does not model; bootstrapping gets you off $A$, while the brachistochrone says which way to fall.
 
 - **Child:**
-   - [[The Love of Wisdom]] — *philo-sophia* is the hunting feeling grown up: a reaching toward something not possessed. This card is the mechanism; that one is the meaning.
+   - [[The Love of Wisdom]] — *philo-sophia* is the hunting feeling grown up: a reaching toward something not possessed. Here is the mechanism; there is the meaning.
 
 - **The mathematics and its history:** [[The Bernoulli Family]] carries the 1696 challenge, Newton's overnight solution and the cycloid; [[The Pendulum Story]] the tautochrone Huygens found first; [[Optimisation]] and [[Differential Equations]] the calculus that makes "fastest curve" a computable question at all.
 
-- **Worked instances of the thesis:** [[Space Travel]] (a game as the chosen target that built an operating system); [[A Rich Neighbor Named Xerox]] (hunters with no one to deliver to); [[Vectors in Physics]] (the river current you already solved in *Breath of the Wild* — a shrine placed in a physics card); [[Credit Is the Currency]] (the teacher's side of the ledger: promises kept are what let a student trust a placed hint).
+- **Worked instances of the thesis:** [[Space Travel]] (a game as the chosen target that built an operating system); [[A Rich Neighbor Named Xerox]] (hunters with no one to deliver to); [[Vectors in Physics]] (the river current you already solved in *Breath of the Wild* — a shrine placed inside mechanics); [[Credit Is the Currency]] (the partner side of the ledger: promises kept are what let a learner trust a placed hint).
 
 - **Misconception traps cleared:** the fastest path is the shortest; fun is a reward for work rather than the engine of it; any task can be gamified with points; the fetch-quest feeling is a character flaw rather than a diagnostic.
 - **Leads to:** [[You Are a Reinforcement Learner]] — fun as the intrinsic reward that keeps exploration alive, from the reinforcement-learning side.
-

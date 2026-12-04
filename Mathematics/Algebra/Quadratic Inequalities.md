@@ -1,5 +1,7 @@
 ---
 chinese: 二次不等式 (èrcì bùděngshì)
+aliases:
+  - 二次不等式
 prerequisites:
   - "[[Quadratic Equations]]"
   - "[[Discriminant]]"
@@ -16,9 +18,7 @@ tags:
   - level/IB
   - level/AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
   - syllabus/0606-2-5
   - syllabus/9709-1-1
   - curriculum/Cambridge-9709

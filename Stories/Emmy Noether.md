@@ -1,5 +1,7 @@
 ---
 chinese: 埃米·诺特 (Āimǐ Nuòtè)
+aliases:
+  - 埃米·诺特
 prerequisites:
   - "[[Angular Momentum]]"
   - "[[General Relativity]]"
@@ -55,7 +57,7 @@ In 1915 Hilbert and Klein invited her to Göttingen. Weyl recorded the reason wi
 
 Then Hilbert tried to get her a *Habilitation*, the licence to lecture under her own name, and ran into the philologists and historians of the Philosophical Faculty. Weyl told the story at her funeral twenty years later: Hilbert declared at the faculty meeting, "I do not see that the sex of a candidate is an argument against her admission as *Privatdozent*. After all, we are a university, not a bathing establishment." His exact words were not minuted, and Alexandrov later added that the opposition was not only to her sex but to her social-democratic politics and her Jewish family. Hilbert lost. The faculty would not license a woman.
 
-![[emmy-noether-bathhouse-comic.png|640]]
+![[emmy-noether-bathhouse-comic.webp|640]]
 
 So Hilbert cheated. For four years Noether's courses appeared in the Göttingen catalogue under his name: *Mathematical Physics Seminar: Professor Hilbert, with the assistance of Dr E. Noether, Mondays from 4 to 6, no tuition.* She wrote the courses, she gave them, and the university's records say Hilbert did. She was not paid. She was thirty-three.
 
@@ -90,7 +92,7 @@ The Law for the Restoration of the Professional Civil Service was passed on 7 Ap
 
 Then she carried on. The students came to her flat, and the seminar on class field theory continued in her sitting room through the summer. One of them turned up in the brown uniform of the SA; she showed no sign of agitation and, by the accounts that survive, laughed about it afterwards. Weyl, who spent that "stormy summer" in Göttingen with her, said at her funeral what he had seen: "your heart knew no malice; you did not believe in evil, indeed it never occurred to you that it could play a role in the affairs of man."
 
-![[emmy-noether-flat-comic.png|640]]
+![[emmy-noether-flat-comic.webp|640]]
 
 That is the choice the whole story turns on. The state had removed her name from the university, as the faculty had in 1915. Both times she kept doing the thing under whatever name, in whatever room, was left.
 

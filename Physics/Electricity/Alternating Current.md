@@ -1,5 +1,7 @@
 ---
 chinese: 交变电流 (jiāobiàn diànliú) — 有效值、整流与滤波、相量与阻抗
+aliases:
+  - 交变电流 (jiāobiàn diànliú) — 有效值、整流与滤波、相量与阻抗
 prerequisites:
   - "[[Electromagnetic Induction]]"
   - "[[Resistance]]"
@@ -18,7 +20,6 @@ tags:
   - level/A-Level
   - curriculum/Cambridge-9702
   - curriculum/Cambridge-0625
-  - curriculum/A-Level
   - syllabus/9702-21-1
   - syllabus/9702-21-2
   - syllabus/0625-4-2

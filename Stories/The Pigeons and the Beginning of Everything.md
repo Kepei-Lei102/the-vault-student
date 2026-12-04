@@ -1,5 +1,7 @@
 ---
 chinese: 鸽子与宇宙的回声 (gēzi yǔ yǔzhòu de huíshēng)
+aliases:
+  - 鸽子与宇宙的回声
 prerequisites:
   - "[[Hubble's Law and the Expanding Universe]]"
 leads_to: []
@@ -73,7 +75,7 @@ Wilson later described the coating as:
 
 They removed the pigeons and cleaned the mess. The antenna temperature fell only slightly. Further cleaning, checks of the throat and attention to the metal seams still did not account for the excess. [Wilson's Nobel lecture, p.475](https://www.nobelprize.org/uploads/2018/06/wilson-lecture-1.pdf)
 
-![[pigeons-antenna-comic.png|700]]
+![[pigeons-antenna-comic.webp|700]]
 
 *Imagined reconstruction in a 1960s magazine-comic style. The antenna geometry, poses and meter are simplified; these are not documentary images or historical readings. The documented joke is that cleaning the apparatus did not make the unexplained signal go away.*
 

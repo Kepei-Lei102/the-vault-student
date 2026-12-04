@@ -1,5 +1,7 @@
 ---
 chinese: 概率基础 (gàilǜ jīchǔ)
+aliases:
+  - 概率基础
 prerequisites:
   - "[[Set]]"
   - "[[Venn Diagram]]"
@@ -22,6 +24,7 @@ tags:
   - type/vocabulary
   - notation/probability
   - misconception/probability-as-certainty
+  - curriculum/Cambridge-9709
 ---
 
 # Probability Basics 概率基础

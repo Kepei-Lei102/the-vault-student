@@ -1,5 +1,7 @@
 ---
 chinese: 制动系统 (zhìdòng xìtǒng)
+aliases:
+  - 制动系统
 prerequisites:
   - "[[The Friction Limit]]"
   - "[[Newton's Laws of Motion]]"
@@ -10,7 +12,6 @@ prerequisites:
   - "[[Circular Motion]]"
   - "[[Density and Pressure]]"
 leads_to:
-  - "[[Stories/From the Grid to the Garage]]"
   - "[[From the Grid to the Garage]]"
 tags:
   - subject/physics
@@ -29,8 +30,7 @@ tags:
   - syllabus/AP-Physics-1-2-7
   - syllabus/AP-Physics-C-Mech-2-7
   - type/deep
-  - type/engineering
-  - type/glamour
+  - type/application
   - notation/slip-ratio
   - notation/brake-bias
   - misconception/abs-stops-faster-always
@@ -53,7 +53,11 @@ The card you are reading is, in a sense, *the* glamour card of the friction seri
 
 ### 中文锚点
 
-**制动系统 (zhìdòng xìtǒng)** = 把动能转换成热能、并把这个过程**控制在轮胎与地面之间的摩擦极限以内**的整套机械与电子装置。
+雨天开车遇到突发状况一脚急刹，刹车片死死夹住刹车盘把动能磨成滚烫的热量；可要是刹车踩得太猛，把车轮抱死，轮胎像雪橇板一样在湿滑路面上拖滑，刹车距离反而更长，转向也会立刻失控——因为轮胎抱死拖滑时，抓地力反而不如处在临滑未滑状态的滚动轮胎。一整套现代**制动系统**——从把脚力放大的液压系统、重心前移时偏向前轮的制动力分配、每秒点刹几十次守住抓地力峰值的 **ABS**，到靠电机回收动能发电的再生制动——干的都是同一件事：在不突破轮胎与地面抓地力上限的前提下，尽可能快而可控地把动能卸掉。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | 备注 |
 |---|---|---|
@@ -71,8 +75,6 @@ The card you are reading is, in a sense, *the* glamour card of the friction seri
 | Brake bias | 制动力分配 (zhìdòng lì fēnpèi) | Front-vs-rear braking force ratio |
 | Slip ratio | 滑移率 (huáyí lǜ) | Difference between wheel surface speed and road speed |
 | Stoppie | 前轮抬起急刹 (qián lún tái qǐ jí shā) | Motorcycle pivoting forward over front wheel under hard braking |
-
-中文物理教材通常把制动只讲到 $F = \mu N$ 这一层。**真实工程**远比公式复杂——从踏板到轮胎之间隔着液压、几何、热力学、控制理论、电磁感应五层独立系统，每一层都有自己的极限。这张卡讲的是这五层如何**协同**工作，并且如何在驾驶员意图与摩擦极限之间架起一座可控的桥。
 
 ---
 

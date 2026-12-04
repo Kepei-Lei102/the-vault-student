@@ -1,5 +1,7 @@
 ---
 chinese: 部分分式 (bùfèn fēnshì)
+aliases:
+  - 部分分式
 prerequisites:
   - "[[Polynomial Division]]"
   - "[[Algebraic Fractions (Vocab)]]"
@@ -16,9 +18,7 @@ tags:
   - level/A-Level
   - level/pre-IB
   - level/pre-AP
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
   - syllabus/9709-3-1
   - type/technique
   - type/algorithm
@@ -28,6 +28,12 @@ tags:
   - misconception/repeated-factor-two-pieces
   - misconception/quadratic-factor-shape
   - misconception/skipping-cover-up-when-applicable
+  - curriculum/Cambridge-9709
+  - curriculum/AP-Calculus-BC
+  - curriculum/Edexcel-IAL
+  - curriculum/OxAQA-9660
+  - curriculum/Cambridge-9231
+  - type/deep
 ---
 
 # Partial Fractions 部分分式

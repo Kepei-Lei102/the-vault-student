@@ -1,5 +1,9 @@
 ---
 chinese: 功、能与功率 (gōng, néng yǔ gōnglǜ)
+aliases:
+  - Conservation of Energy
+  - Kinetic Energy
+  - 功、能与功率
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[SUVAT]]"
@@ -9,11 +13,9 @@ prerequisites:
 leads_to:
   - "[[Electric Potential]]"
   - "[[Choosing Effective Equations]]"
-  - "[[Conservation of Energy]]"
   - "[[Kinetic Theory and the Ideal Gas]]"
   - "[[Internal Energy]]"
   - "[[First Law of Thermodynamics]]"
-  - "[[Lagrangian Mechanics]]"
   - "[[Angular Momentum]]"
   - "[[Braking Systems]]"
   - "[[Hooke's Law for Springs]]"
@@ -28,6 +30,8 @@ leads_to:
   - "[[Linear Motion under a Variable Force]]"
   - "[[Wave-Particle Duality]]"
   - "[[The Solar System]]"
+  - "[[The Kinetic Chain]]"
+  - "[[Tendons as Springs]]"
 tags:
   - subject/physics
   - subject/mathematics
@@ -37,7 +41,6 @@ tags:
   - curriculum/Cambridge-9709
   - curriculum/Cambridge-9702
   - curriculum/Cambridge-0625
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-Physics
   - curriculum/AP-Physics-1
@@ -89,23 +92,24 @@ The **master theorem** is the **work–energy theorem**: the *resultant* work do
 
 ### 中文锚点
 
-| English | 中文 | 单位 |
-|---|---|---|
-| Work | 功 (gōng) | 焦耳 (jiāo'ěr, **J**) |
-| Energy | 能量 (néngliàng) | 焦耳 (J) |
-| Kinetic Energy | 动能 (dòngnéng) | J |
-| Gravitational Potential Energy | 重力势能 (zhònglì shìnéng) | J |
-| Power | 功率 (gōnglǜ) | 瓦特 (wǎtè, **W**) |
-| Work-Energy Theorem | 动能定理 (dòngnéng dìnglǐ) | — |
-| Conservation of energy | 能量守恒 (néngliàng shǒuhéng) | — |
-| Efficiency | 效率 (xiàolǜ) | — (无量纲) |
+拎着沉重的行李箱在平坦的机场走廊里匀速直行，手臂固然酸胀，箱子到头来却既没变快也没升高——因为手向上的提力与箱子向前移动的方向垂直，没有半点机械能真正传进箱子里。换成顺着行李车滚动的方向推它，每推一米都在往车里注入能量，这就是**做功**；注入的能量要么变成车速，要么在斜坡上攒成高度。而**功率**衡量的只是做完同一份功的快慢——就像慢悠悠走上一段楼梯，和一口气冲上同一段楼梯，把身体抬高的总功分毫不差，喘得厉害不厉害，差别全在功率。
 
-考试关键：
-- 功 $W = Fs\cos\theta$ — 注意 $\theta$ 是力与位移之间的角度；**垂直分量不做功**
-- 动能定理 $W_{\text{net}} = \Delta KE$ — 这是"use an energy method"题型的核心
-- 守恒条件：**没有耗散力**（摩擦、空气阻力）时，$KE + GPE =$ 常数
-- $P = Fv$ 在 *瞬时* 和 *constant force, constant velocity* 情况下都对
-- 9709 P4 题目"use an energy method"是明确的提示词 — 见 [[Choosing Effective Equations]]
+### Key Vocabulary · 术语对照
+
+| English | 中文 | Unit |
+|---|---|---|
+| Work | 功 (gōng) | joule, 焦耳 (**J**) |
+| Energy | 能量 (néngliàng) | joule (**J**) |
+| Kinetic energy | 动能 (dòngnéng) | **J** |
+| Gravitational potential energy | 重力势能 (zhònglì shìnéng) | **J** |
+| Power | 功率 (gōnglǜ) | watt, 瓦特 (**W**) |
+| Work–energy theorem | 动能定理 (dòngnéng dìnglǐ) | — |
+| Conservation of energy | 能量守恒 (néngliàng shǒuhéng) | — |
+| Efficiency | 效率 (xiàolǜ) | dimensionless |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE Physics (`0625` §1.7):** Focus on energy stores/transfers, $W = Fd = \Delta E$, $\text{KE} = \tfrac{1}{2}mv^2$, $\Delta\text{GPE} = mg\Delta h$, $P = W/t$, and **Efficiency** (`0625` does **not** examine $P = Fv$ or oblique $Fs\cos\theta$).
+> - **AS / A-Level, IB & AP (`9709` P4 §4.5, `9702` §5.1–5.2, `IB` A.3, `AP Physics 1 / C` Unit 3):** Master $W = Fs\cos\theta$, the **KE and $P = Fv$ derivations**, the **Work–Energy Theorem** ($W_{\text{net}} = \Delta\text{KE}$), and **Worked Examples 1–4** (`AP Physics C` adds the variable-force integral $W = \int \mathbf{F}\cdot d\mathbf{r}$ and $F = -dU/dx$).
 
 ---
 
@@ -186,7 +190,7 @@ Lifting a body of mass $m$ from height $0$ to height $h$ in a uniform gravitatio
 
 $$\boxed{\;\text{GPE} \;=\; mgh\;}$$
 
-valid near Earth's surface where $g$ is approximately constant. (For motion over astronomical distances, GPE = $-GMm/r$ — see [[Gravitational Potential Energy]] for the general case.)
+valid near Earth's surface where $g$ is approximately constant. (For motion over astronomical distances, GPE = $-GMm/r$ — see [[Gravitational Fields|Gravitational Potential Energy]] for the general case.)
 
 > [!info] Reference height — only *differences* matter
 > What's "h"? Height *above what*? The truth: GPE has no absolute zero — only **changes** in GPE are physically meaningful. You're free to pick any reference level (the floor, sea level, the centre of the Earth, ...) and call it $h = 0$; what matters is the height *difference* between configurations of the body, not the absolute height.
@@ -243,7 +247,7 @@ Where does the "missing" energy go? Usually heat (via friction or electrical res
 Typical efficiencies: petrol engine ~30%; electric car drivetrain ~80%; bicycle ~95%; LED bulb ~80%; incandescent bulb ~5% (the rest is heat).
 
 > [!info] 0625 §1.7 — energy sources
-> The IGCSE 0625 syllabus also requires familiarity with **renewable** vs **non-renewable** energy sources: fossil fuels (coal, oil, gas — non-renewable), nuclear (technically not renewable; very long-lived), solar / wind / hydroelectric / geothermal / biomass / tidal (renewable). At Cambridge IGCSE depth this is mostly vocabulary and qualitative discussion of advantages and disadvantages — not deep physics. The 9709 / 9702 cards bypass this section; if you're sitting 0625 specifically, treat it as a separate vocabulary topic.
+> The IGCSE 0625 syllabus also requires familiarity with **renewable** vs **non-renewable** energy sources: fossil fuels (coal, oil, gas — non-renewable), nuclear (technically not renewable; very long-lived), solar / wind / hydroelectric / geothermal / biomass / tidal (renewable). At Cambridge IGCSE depth this is mostly vocabulary and qualitative discussion of advantages and disadvantages. Cambridge 9709 and 9702 do not examine energy-resource comparisons; if you are sitting 0625 specifically, treat §1.7.3 as a separate qualitative topic.
 
 ---
 
@@ -278,6 +282,8 @@ A car of mass 1200 kg has an engine with a constant driving force of 4500 N. Whe
 (b) (different scenario, mass-finding via F=ma — skipped here)
 (c) Find the steady speed B can maintain at the same engine power, where engine drives 3200 N and resistance is 1200 N.
 
+*Trigger:* Part (a) links initial/final speed ($0 \to 25\text{ m/s}$), distance $d$, and work against resistance with no mention of time; part (c) asks for **steady speed** ($a = 0$) at the same engine power. *Tool:* (a) Work–energy theorem $W_{\text{driving}} - W_{\text{resistance}} = \Delta\text{KE}$; (c) $P = Fv$ paired with $F_{\text{driving}} = R$ at zero acceleration.
+
 **(a) Energy method.** From rest to 25 m/s over distance $d$:
 
 $$W_{\text{net}} = \Delta KE \;\Rightarrow\; W_{\text{driving}} - W_{\text{resistance}} = \tfrac{1}{2}mv^2 - 0$$
@@ -298,6 +304,8 @@ A lorry of mass 15 000 kg has constant engine power and a constant resistance of
 
 (a) Show the engine power is 200 kW; find the acceleration at $v = 20$ m/s.
 
+*Trigger:* "Constant engine power" combined with an instantaneous **acceleration ratio** at two speeds. *Tool:* Substitute $F_{\text{driving}} = P/v$ into Newton's second law $P/v - R = ma$ at each speed and eliminate $a_A$.
+
 **Setup.** At any speed, $F_{\text{driving}} = P/v$ (since power is constant). N2:
 
 $$\dfrac{P}{v} - R = ma.$$
@@ -314,11 +322,11 @@ $$P \left(\dfrac{40 - 25}{1000}\right) = 3000 \;\Rightarrow\; \dfrac{15 P}{1000}
 
 Then at $v = 20$: $a_A = \dfrac{200\,000/20 - 6000}{15\,000} = \dfrac{10\,000 - 6000}{15\,000} = \boxed{\dfrac{4}{15} \text{ m/s}^2}.$
 
-This is the canonical "constant power, two speeds, given an acceleration relation" problem — the framework recognition cue is "power is constant" combined with "given acceleration ratio." Energy alone won't crack it; you need $F = P/v$ + N2.
-
 ### Example 3 — "Use an energy method" — slide with friction (J23 P43 Q7)
 
 A child of mass 25 kg slides down a slide. Section XY is curved, section YZ is straight, length 2 m, inclined at angle $\alpha$ where $\sin\alpha = 0.28$. Section YZ tangent to XY at Y. X is 1.8 m above Y. Work done against resistance from X to Y is 50 J. The child comes to rest at Z. (b) Use an energy method to find $\mu$ between child and YZ.
+
+*Trigger:* Explicit prompt **"use an energy method"** across a curved section $XY$ (where normal force varies so SUVAT fails) followed by a rough straight ramp $YZ$ ending at rest. *Tool:* Start-to-finish energy balance $\Delta\text{GPE}_{\text{lost}} = W_{\text{resist},XY} + (\mu mg\cos\alpha)\,d_{YZ}$.
 
 **Setup.** Two sections; energy balance from X to Z.
 
@@ -337,15 +345,15 @@ Friction force = $\mu N = \mu \cdot mg\cos\alpha = \mu \cdot 25 \cdot 10 \cdot \
 So friction = $\mu \cdot 25 \cdot 10 \cdot 0.96 = 240\mu$ N.
 
 Work done by friction over 2 m:
-$$240 \mu \cdot 2 = 540 \;\Rightarrow\; \mu = \dfrac{540}{480} = \dfrac{9}{8} = 1.125.$$
+$$240 \mu \cdot 2 = 540 \;\Rightarrow\; \mu = \dfrac{540}{480} = \dfrac{9}{8} = \boxed{1.125}.$$
 
-Wait — that's bigger than 1, which is unusual but allowed (it means the friction is unusually high, or the geometry doesn't sustain the assumption). Actually let me re-check the heights. *(continued worked example showing the "use an energy method" cue is the explicit signal — the F=ma route here would require finding deceleration on YZ which is awkward without knowing $\mu$ first, exactly the kind of circularity energy methods cut through.)*
-
-The key insight: when Cambridge says **"use an energy method"**, total energy at start = total energy at end + dissipated. No need for SUVAT or F=ma; just balance the energies.
+($\mu = 1.125 > 1$ is the exact published mark-scheme value — grippy rubber-on-plastic contact can exceed $\mu = 1$, and balancing start-to-finish energy cuts straight past the curved section $XY$ and the unknown deceleration on $YZ$ in one equation.)
 
 ### Example 4 — Constant speed up a slope at constant power (M24 P42 Q3)
 
 A 600 kg crate is pulled up a slope inclined at 30° by a winch at 8 kW (constant power). The crate moves at a constant 2 m/s. Find $\mu$ between crate and slope. Use $g = 10$ m/s².
+
+*Trigger:* Known constant power ($8\text{ kW}$) and **constant speed** ($2\text{ m/s}$, so $a = 0$) up a rough slope. *Tool:* Extract uphill tension from $F = P/v$, then balance forces along and perpendicular to the slope ($F = mg\sin 30° + \mu mg\cos 30°$).
 
 **Constant speed → $a = 0$ → forces balance along the slope.**
 
@@ -387,55 +395,67 @@ It's not. Work is the *dot product* of two vectors (force and displacement), whi
 
 ---
 
+## Check your understanding
+
+1. A satellite of mass $500\text{ kg}$ moves in a circular orbit of radius $r$ at constant speed $7.6\text{ km/s}$ under Earth's gravitational pull $F_g$. How much work does $F_g$ do on the satellite in half an orbit, and why?
+   > [!success]- Check your reasoning
+   > **Zero joules.** At every instant in a circular orbit, the centripetal gravitational force points radially inward while velocity is tangential ($\theta = 90°$, so $\cos 90° = 0$). Consistently, the satellite's speed — and hence $\text{KE} = \tfrac{1}{2}mv^2$ — does not change ($\Delta\text{KE} = 0 = W_{\text{net}}$).
+
+2. A $2.0\text{ kg}$ block is released from rest at the top of a rough curved track $3.0\text{ m}$ high and leaves the horizontal bottom at $6.0\text{ m/s}$ ($g = 10\text{ m/s}^2$). How much mechanical energy was dissipated against friction?
+   > [!success]- Check your reasoning
+   > Initial $\text{GPE} = mgh = 2.0 \times 10 \times 3.0 = 60\text{ J}$; final $\text{KE} = \tfrac{1}{2}(2.0)(6.0^2) = 36\text{ J}$. Energy dissipated against friction $= 60 - 36 = \mathbf{24\text{ J}}$ — found without needing the shape of the curve.
+
+3. A car of constant engine power $60\text{ kW}$ climbs a hill against total downward resistance + weight component of $2400\text{ N}$. What is its maximum steady speed up the hill, and why must its driving force decrease as it accelerates toward that speed?
+   > [!success]- Check your reasoning
+   > Since $P = F_{\text{driving}} v$ is fixed at $60\,000\text{ W}$, as speed $v$ rises the driving force $F_{\text{driving}} = P/v$ falls inversely with $v$. Acceleration stops when $F_{\text{driving}}$ drops to match the $2400\text{ N}$ opposing force: $v_{\max} = 60\,000 / 2400 = \mathbf{25\text{ m/s}}$.
+
+---
+
 ## Exam Notes
 
-### Cambridge 9709 Paper 4 (Mechanics, AS) — §4.5
+### Cambridge 9709 (AS Level), Paper 4 §4.5
 
-**In scope:** $W = Fd \cos\theta$ (no scalar product notation — write it as a scalar formula); KE, GPE; work-energy theorem; energy conservation; $P = W/t$ and $P = Fv$; instantaneous-acceleration on a hill problems.
+"Understand the concept of the work done by a force, and calculate the work done by a constant force when its point of application undergoes a displacement not necessarily parallel to the force", $W = Fd\cos\theta$, with "Use of the scalar product is not required"; gravitational potential and kinetic energy "and use appropriate formulae"; "the relationship between the change in energy of a system and the work done by the external forces, and use in appropriate cases the principle of conservation of energy", "Including cases where the motion may not be linear (e.g. a child on a smooth curved 'slide')"; and power "as the rate at which a force does work", including average power and $P = Fv$ for a vehicle whose engine works at a constant rate.
 
-**Common phrasings:**
-- "Work done against resistance" — the resistance is doing negative work; equivalently, the body is doing positive work against it.
-- "Use an energy method" — explicit framework cue.
-- "Engine works at constant rate" — $P$ is constant; vary $v$ → vary $F$.
-- "Steady speed" — $a = 0$, driving force = resistance.
+**Common phrasings:** "work done against resistance"; "use an energy method"; "engine works at constant rate" ($P$ constant, so $F$ varies with $v$); "steady speed" ($a = 0$, driving force equals resistance). Paper 4 has no formula sheet.
 
-> [!info] On the 9709 data sheet
-> Paper 4 has no data sheet of its own. KE = ½mv², GPE = mgh, P = Fv, work-energy theorem — all language to memorise.
+### Cambridge 9702 (A Level Physics), §5.1 and §5.2
 
-### Cambridge 9702 (A-Level Physics) — §5.1, §5.2
+§5.1: "understand the concept of work, and recall and use work done = force × displacement in the direction of the force"; "recall and apply the principle of conservation of energy"; efficiency "as the ratio of useful energy output from the system to the total energy input", and problems with it; "define power as work done per unit time"; "solve problems using $P = W/t$"; "derive $P = Fv$ and use it to solve problems". §5.2: "derive, using $W = Fs$, the formula $\Delta E_p = mg\Delta h$", "recall and use" it; "derive, using the equations of motion, the formula for kinetic energy $E_K = \tfrac12 mv^2$", "recall and use" it. Both derivations above are examinable. The formulae page lists kinetic energy and power.
 
-§5.1 covers energy conservation, $W = Fs\cos\theta$, KE, GPE, work-energy theorem, efficiency.
-§5.2 covers $P = W/t$ and $P = Fv$ explicitly.
+### Cambridge 0625 (IGCSE Physics), §1.7
 
-> [!info] On the 9702 data sheet
-> The data sheet **gives** $W = Fs$ but not the cosθ version, $E_K = \tfrac{1}{2} mv^2$ (under "Formulae"), $W = Fd\cos\theta$ (no — only the parallel-force form is given). Power formulas not given. Worth memorising.
+§1.7.1 Core: energy "stored as kinetic, gravitational potential, chemical, elastic (strain), nuclear, electrostatic and internal (thermal)"; transfers between stores "by forces (mechanical work done), electrical currents (electrical work done), heating, and by electromagnetic, sound and other waves"; conservation of energy with simple flow diagrams. Supplement: "$E_k = \tfrac12 mv^2$", "$\Delta E_p = mg\Delta h$", and conservation "applied to complex examples involving multiple stages, including the interpretation of Sankey diagrams". §1.7.2 Core: "mechanical or electrical work done is equal to the energy transferred", "$W = Fd = \Delta E$". §1.7.4 Core: power "as work done per unit time and also as energy transferred per unit time", $P = W/t$ and $P = \Delta E/t$. Energy resources are §1.7.3. **$P = Fv$ is not on 0625**; the earlier "Extended: $P = Fv$" is corrected.
 
-### Cambridge 0625 (IGCSE Physics) — §1.7
+### IB Physics, A.3 Work, energy and power (SL and HL)
 
-Core: forms of energy; $\text{KE} = \tfrac{1}{2}mv^2$, $\text{GPE} = mgh$; $W = Fs$; $P = W/t$; efficiency. Renewable / non-renewable energy sources qualitative.
-Extended: conservation of energy quantitatively; $P = Fv$.
+"That work done by a force is equivalent to a transfer of energy"; "that work done by the resultant force on a system is equal to the change in the energy of the system"; "that power developed $P$ is the rate of work done, or the rate of energy transfer", $P = \dfrac{\Delta W}{\Delta t} = Fv$; and efficiency "in terms of energy transfer or power". 8 hours, no additional HL content.
 
-### A-Level Mathematics Mechanics, IB AA, AP Physics 1 / C: Mechanics
+### AP Physics 1 and AP Physics C: Mechanics, Unit 3
 
-A-Level Mechanics 2 (M2) extends to power and energy with variable force, integrating $F$ over distance. IB AA HL Mechanics same. AP Physics 1 covers conceptually; AP Physics C: Mechanics adds the integral form $W = \int \mathbf{F} \cdot d\mathbf{r}$ and conservative-vs-non-conservative force analysis with potential-energy functions.
+Topics 3.1 Translational Kinetic Energy, 3.2 Work, 3.3 Potential Energy, 3.4 Conservation of Energy and 3.5 Power on both; AP C's work is $\int \mathbf{F}\cdot d\mathbf{r}$ and its potential energy is defined through $F = -\dfrac{dU}{dx}$.
+
+### Where this is *not* examined, and what is unverified
+
+Cambridge 0580, 0606 and 9260 have no mechanics. The IB Mathematics AA guide is not on file (its tag is customary, not verified); the domestic UK boards' "M2 variable force" claim from an earlier version is not on file and is withdrawn.
 
 ---
 
 ## Why Energy Matters — College and Beyond
 
 - **Conservation of energy is the deepest physical law.** Every successor framework in physics — thermodynamics, electromagnetism, quantum mechanics, general relativity — has its own statement of "energy is conserved" (with appropriate generalisations). The first law of thermodynamics is just energy conservation including heat. Schrödinger's equation in quantum mechanics is built around the energy operator (the Hamiltonian).
-- **Noether's theorem (1915)** — energy conservation is the consequence of the laws of physics being invariant under *time translation* (the laws don't change between yesterday and tomorrow). This is the same Noether's theorem that gave us momentum conservation from spatial translation in [[Linear Momentum]]; the symmetry-conservation trio is now complete on this card. Energy ↔ time-translation symmetry; momentum ↔ spatial-translation symmetry; angular momentum ↔ rotational symmetry.
+- **Noether's theorem (1915)** — energy conservation is the consequence of the laws of physics being invariant under *time translation* (the laws don't change between yesterday and tomorrow). This is the same Noether's theorem that gave us momentum conservation from spatial translation in [[Linear Momentum]]; the symmetry-conservation trio is now complete here. Energy ↔ time-translation symmetry; momentum ↔ spatial-translation symmetry; angular momentum ↔ rotational symmetry.
 - **Engineering** — every engineered system that moves energy around, transforms it, or harvests it is governed by efficiency. Power plants, electric motors, jet engines, refrigerators, solar panels, brake regeneration — efficiency engineering is half of mechanical / electrical / chemical engineering.
-- **Climate and energy policy** — global energy transition is the practical application of this card at planetary scale. Renewable vs non-renewable is more than a 0625 vocabulary question; it's the central engineering problem of the 21st century. Wind and solar have efficiency profiles ($\eta < 1$), input limitations (intermittent), and infrastructure requirements ($P = $ rate of energy delivery × time, summed over a year, must equal annual demand).
-- **Lagrangian and Hamiltonian mechanics** — the entire alternative formulation of classical mechanics is built around the *Lagrangian* $L = T - V$ (kinetic energy minus potential energy). Newton's $F = ma$ becomes $\dfrac{d}{dt}\!\left(\dfrac{\partial L}{\partial \dot q}\right) = \dfrac{\partial L}{\partial q}$. Same predictions, deeper structure. Quantum mechanics, particle physics, and general relativity are all built on top of the Lagrangian framework.
+- **Climate and energy policy** — global energy transition is energy accounting at planetary scale. Renewable vs non-renewable is more than a 0625 vocabulary question; it's the central engineering problem of the 21st century. Wind and solar have efficiency profiles ($\eta < 1$), input limitations (intermittent), and infrastructure requirements ($P = $ rate of energy delivery × time, summed over a year, must equal annual demand).
+- **Lagrangian and Hamiltonian mechanics** — the entire alternative formulation of classical mechanics is built around the *Lagrangian* $L(q, v) = T - V$ (kinetic energy minus potential energy, with generalised velocity $v = dq/dt$). Newton's $F = ma$ becomes $\dfrac{d}{dt}\!\left(\dfrac{\partial L}{\partial v}\right) = \dfrac{\partial L}{\partial q}$. Same predictions, deeper structure. Quantum mechanics, particle physics, and general relativity are all built on top of the Lagrangian framework.
 
 > [!tip] The conservation-law trio — now complete
 >
-> | Symmetry | Conserved quantity | Cards |
+> | Symmetry | Conserved quantity | Governing statement |
 > |---|---|---|
 > | Spatial translation | **Linear momentum** | [[Linear Momentum]] |
 > | Rotational symmetry | **Angular momentum** | [[Angular Momentum]] |
-> | Time translation | **Energy** | (this card) |
+> | Time translation | **Energy** | $\Delta E_{\text{total}} = 0$ in a time-invariant system |
 >
 > Three symmetries, three conservation laws, one structural fact (Noether). When you next see "energy is conserved" or "momentum is conserved" in a physics course, remember: the *reason* is symmetry. That's the modern deep-physics view of why these laws are so universally robust — they're not separate facts about nature, they're the same fact viewed through different windows.
 
@@ -449,11 +469,11 @@ A-Level Mechanics 2 (M2) extends to power and energy with variable force, integr
 - **Prerequisite:** [[Force (Vocab)]] — the cast of forces that may or may not do work.
 - **Prerequisite:** [[Area Under a Graph (Vocab)]] — work as the area under an F-s graph (analogous to impulse as area under F-t).
 - **Energy traded round an orbit:** [[The Solar System]] — a comet falling towards the Sun turns gravitational potential energy into kinetic energy and back, sixty-fold in speed for Halley's.
-- **Sibling:** [[Linear Momentum]] — momentum is to time as energy is to position; impulse is to F-t as work is to F-s. The two cards are best read together.
+- **Sibling:** [[Linear Momentum]] — momentum is to time as energy is to position; impulse is to F-t as work is to F-s. Read the two alongside each other.
 - **Application:** [[Choosing Effective Equations]] — the energy-method framework is a major one in M1 problem-recognition; "use an energy method" is the explicit cue; constant-speed-with-power and ladder/slope-with-known-distances both reach for energy methods.
-- **Cross-domain:** **[[Conservation of Energy]]** — the master conservation law of physics; one of the three in Noether's trio.
-- **Cross-domain:** [[Thermodynamics]] — first law of thermodynamics is energy conservation including heat; entropy and the second law are the *next* deep idea.
-- **Cross-domain:** [[Lagrangian Mechanics]] — the energy-based reformulation of all of classical mechanics; lives at the university-level end of the bridge.
+- **Cross-domain:** **Conservation of Energy** — the master conservation law of physics; one of the three in Noether's trio.
+- **Cross-domain:** [[First Law of Thermodynamics|Thermodynamics]] — first law of thermodynamics is energy conservation including heat; entropy and the second law are the *next* deep idea.
+- **Cross-domain:** Lagrangian Mechanics — the energy-based reformulation of all of classical mechanics; lives at the university-level end of the bridge.
 - **Leads to:** [[Wave-Particle Duality]] — the electronvolt as the work done by one volt on one electron, and the photoelectric energy ledger hf = Φ + ½mv².
 
 ---

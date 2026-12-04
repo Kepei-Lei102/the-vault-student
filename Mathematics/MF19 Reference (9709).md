@@ -1,5 +1,7 @@
 ---
 chinese: MF19 公式表对照 (gōngshì biǎo duìzhào)
+aliases:
+  - MF19 公式表对照
 prerequisites: []
 leads_to: []
 tags:
@@ -13,44 +15,33 @@ tags:
 
 # MF19 Reference (9709) — what to memorise, what's free
 
-## What this card is for
+## Scope and Strategy
 
 The Cambridge 9709 exam gives you **List MF19** — a printed booklet of formulas, distributed with every exam paper. You will have it in front of you for every question.
 
-This card is the **map** of MF19 against the vault's content for Papers 1, 3, 4, 5 and 6. (Paper 2 is the AS-only route — Paper 3 is the A Level one — so it gets no separate treatment here.) The booklet's Further pages, which serve 9231, are audited in [[MF19 Reference (9231)]]. For every formula you'd learn from a vault card, this card tells you:
+Here is the complete **map** of MF19 for Papers 1, 3, 4, 5 and 6. (Paper 2 is the AS-only Pure route whose content is a subset of Paper 3.) The booklet's Further Mathematics pages, which serve 9231, are audited in [[MF19 Reference (9231)]]. For every topic, formulas split into two buckets:
 
 - ✅ **Given** — it's on MF19. Don't memorise it; just be familiar with how to use it.
 - ❌ **Not given** — *if you're taking 9709, you need to memorise this* (or be able to re-derive it quickly). The exam room has no internet, no AI, no notes.
 
-The pedagogical point: studying for an exam is not memorising every formula in every card. It's *understanding* every formula in every card, then memorising the small subset that the formula sheet doesn't carry. This document tells you which subset that is.
+The pedagogical point: studying for an exam is not memorising every formula in every topic. It's *understanding* every formula's derivation and meaning, then memorising the focused subset that the formula sheet doesn't carry.
 
 > [!info] Other boards have different sheets
-> **MF19 is for Cambridge 9709 + 9231 only.** Edexcel, AQA, OCR, IB AA SL/HL, AP Calculus AB/BC, AP Statistics each have their own formula booklets — sometimes more generous, sometimes less. *Always check the booklet for your specific exam board.* What's free here may need memorising on a different paper, and what you have to memorise here may be free elsewhere.
+> **MF19 is for Cambridge 9709 + 9231 only.** Edexcel, OxfordAQA, OCR, IB AA SL/HL, AP Calculus AB/BC, and AP Statistics each have their own formula policies — sometimes more generous, sometimes less. *Always check the booklet for your specific exam board.*
 
 ### 中文锚点
 
-**MF19** 是 Cambridge 9709 + 9231 考试用的公式表，考试时会发给你。
-
-- ✅ **表上有的** — 不用背，但要熟练地用。
-- ❌ **表上没有的** — 如果你考的是 9709，**这部分必须背下来**（或者考场上能现推出来）。
-
-老师 / AI / 网络在考场都用不上，能用的就是这张 MF19 + 你自己的脑子。这张卡片的作用：把每个 vault 卡片里的公式与 MF19 对照，告诉你哪些必须记，哪些不用记。
+借一只公用工具箱出门干活，稳妥的做法是头一天晚上先掀开盖子清点一遍：套筒扳手已经在格子里，就不用自己再带一把，但得摸熟它摆在哪一格、拿到手就会用；内六角扳手不在箱子里，就必须提前装进自己的口袋。随手可翻的公式手册也是这样一只工具箱——手册上印好的公式能替你省掉死记硬背，却仍要求你一眼认出该用哪条；而许多最基本的导数公式、乘积法则和商法则、最大静摩擦力、几何分布的方差，偏偏没有印在上面，必须自己记牢，或者几秒钟内现推出来。先把所有公式清清楚楚分成「箱子里现成有」和「必须自己带着」两堆，力气才不会花错地方。
 
 ---
 
-## How to use this card
+## How to use this reference
 
 For each paper section below:
 
 1. **Read the "given on MF19" list first.** These are formulas you should *understand*, *be familiar with*, and *practice with* — but you don't need to memorise them. The exam will hand them to you on the day.
 2. **Read the "must memorise" list second.** These are the formulas, identities, and definitions that 9709 expects you to bring into the exam room. Memorise or re-derive — your choice, but they have to come from somewhere.
 3. **Spend more practice time on the must-memorise list.** Rote-recall problems on those formulas are pure marks if you can summon them on demand.
-
-> [!tip] The vault's role
-> Vault cards explain the *why* and the *how* of every formula — derivations, intuitions, worked examples. The *what* (the formula itself) is on MF19 if it's there. So:
->
-> - For a free-on-MF19 formula: read the card to understand *why* it's true and *when* to use it. Don't rote-memorise; you have the sheet.
-> - For a not-on-MF19 formula: read the card to understand it, then commit it to memory (or commit a derivation strategy to memory). The vault card usually contains the derivation, so re-deriving is your fallback.
 
 ---
 
@@ -407,17 +398,7 @@ A 9709 candidate needs nothing from those pages. Turning to them is allowed and 
 
 ## Connections
 
-- **The active card this references most:** [[Discrete Random Variables]] (P5 §5.4) — has its own per-card MF19 callout pointing back here.
-- **Related across the vault:** every card with a "LaTeX Reference" table touches MF19 in some way. This card is the index that maps card-formulas to MF19 pages.
-- **Future companion cards (when other boards' formula sheets are imported):** IB AA SL/HL formula booklet reference, AP Calculus AB/BC formula reference, AP Statistics formula reference, A-Level Edexcel formula booklet reference. Each will follow the same template — given/not-given audit per paper, with the "if you're taking [board], you need to memorise" framing.
-- **Methodology connection:** [[Forward Reading and Problem Discovery]] — *knowing what's on the formula sheet is itself a forward-reading skill*. The first thing the exam hands you is the sheet; treating it as a passive crutch wastes the moves it gives you.
-
----
-
-## A note on philosophy
-
-This card exists because — as a teacher — I use AI and the internet constantly, and I rarely memorise formulas. Students don't have those tools in the exam room. They have MF19 and their own brain.
-
-So the question this card answers is: **"What's the smallest set of formulas you have to commit to memory to pass 9709 cleanly?"** Not "what should you understand" — that's every formula in every vault card, and *understanding* is non-negotiable. But *memorisation* is a finite, expensive operation, and the formula sheet means you don't have to spend that operation on items that are free.
-
-Use the vault to build *understanding* (every card; every derivation). Use this card to direct your *memorisation effort* (the focused subset above). And use MF19 in the exam itself as the index you flip to under pressure.
+- **Further Mathematics half of the same booklet:** [[MF19 Reference (9231)]] — audits the Further Pure, Further Mechanics, and Further Probability & Statistics pages (including the $t$, $\chi^2$, and Wilcoxon tables).
+- **Sister formula-sheet references:** [[Edexcel IAL Reference]], [[OxAQA 9660 Reference]], and [[AP Calculus Reference]] — compare how much each board prints versus requires from memory.
+- **High-traffic lookups:** [[Discrete Random Variables]] (P5 §5.4 — geometric variance omitted), [[Trigonometric Identities]] (P1/P3), [[Standard Integrals]] (P3), [[SUVAT]] and [[The Friction Limit]] (P4 — only SUVAT is printed).
+- **Methodology connection:** [[Forward Reading and Problem Discovery]] — *knowing what's on the formula sheet is itself a forward-reading skill*: recognise printed templates quickly, and focus memorisation on the unprinted essentials above.

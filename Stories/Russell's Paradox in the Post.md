@@ -1,5 +1,7 @@
 ---
 chinese: 罗素悖论
+aliases:
+  - 罗素悖论
 prerequisites:
   - "[[Cantor vs Kronecker]]"
 leads_to:
@@ -39,12 +41,7 @@ tags:
 
 ## 中文锚点
 
-**罗素悖论 (luósù bèilùn)**：设 $R$ 是"所有不以自身为元素的集合"所组成的集合。问：$R \in R$ 吗?
-
-- 若 $R \in R$：那么 $R$ 以自身为元素，违反了 $R$ 的定义 → 所以 $R \notin R$。
-- 若 $R \notin R$：那么 $R$ 恰好满足"不以自身为元素"的条件 → 所以 $R \in R$。
-
-两条路都自相矛盾。这个一行的问题击碎了弗雷格用纯逻辑推导全部算术的毕生工程，逼出了**公理化集合论**（ZFC）与**类型论**——也预告了哥德尔。
+1902 年 6 月 16 日，德国逻辑学家弗雷格（Gottlob Frege）耗费半生心血想把全部算术建立在纯逻辑地基上的巨著《算术基本法则》第二卷刚刚送进印刷厂，信箱里却躺着一封信：三十岁的英国青年伯特兰·罗素（Bertrand Russell）寄来的，只有一页，措辞极其客气。罗素只问了一句：把「所有不属于自身的集合」收集起来组成集合 $R$，那么 $R$ 属不属于它自己？说「属于」，它就违反了自己订的那条规矩；说「不属于」，它又正好符合条件，非得把自己收进来——就像村里那位宣称「只给所有不给自己刮脸的人刮脸」的理发师，刮与不刮都自相矛盾。面对一剑封喉的死结，弗雷格做出了科学史上最体面的选择：没有掩饰也没有拖延，连夜给正在排印的新书补写了一篇坦率到让人心酸的附录，公开承认大厦竣工之际地基塌了一角；而正是这封信掀开的那道裂缝，后来长出了公理化集合论（ZFC）和类型论。
 
 ---
 
@@ -80,7 +77,7 @@ Frege replied on **22 June**, six days later. He saw at once that it was fatal �
 
 > *"Hardly anything more unwelcome can befall a scientific writer than to have one of the foundations of his edifice shaken after the work is finished. I was placed in this position by a letter from Mr Bertrand Russell, just as the printing of this volume was nearing completion."*
 
-![[russell-frege-jena-1902.png|697]]
+![[russell-frege-jena-1902.webp|697]]
 
 No evasion, no burying it in a footnote. He laid the wound open on the page and then spent the appendix trying, honestly and unsuccessfully, to save what he could.
 

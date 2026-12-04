@@ -1,5 +1,7 @@
 ---
 chinese: 金融常识 (jīnróng chángshí)
+aliases:
+  - 金融常识
 prerequisites:
   - "[[Percentages (Vocab)]]"
   - "[[Percentage Calculations (Vocab)]]"
@@ -12,13 +14,14 @@ tags:
   - subject/mathematics
   - domain/number
   - syllabus/0580-E1-16
-  - type/life-card
-  - topic/finance
-  - topic/financial-literacy
+  - type/life
+  - domain/finance
   - misconception/apr-vs-apy
   - misconception/advertised-vs-guaranteed-rate
   - misconception/equal-installment-vs-equal-principal
   - misconception/insurance-illustrated-vs-guaranteed-return
+  - curriculum/Cambridge-0580
+  - level/life
 ---
 
 # Financial Literacy 金融常识
@@ -31,10 +34,9 @@ The underlying maths is nothing new — it's percentages, multipliers, and compo
 
 ### 中文锚点
 
-金融产品的 *语言* 常与 *数学实质* 不对应。广告打出的是 *年化 / 演示 / 预期*，合同里落字的是 *实际 / 预定 / 保证*。学会辨认这两层差别，就是金融常识的核心。
+走在街上常能看到这样的对比：借钱广告最爱写「日息万五」，卖理财的页面最爱标「预期年化 $6\%$」——宣传语总会挑对自己有利的口径，要么换个时间单位，要么用「预期」「示例」这类不具约束力的词，让利息显得最轻、收益显得最丰厚；而真正签字的合同里写的，却是复利到底怎么滚、哪些收益是「保证」的、哪些只是「预期」。金融常识的核心不在于背多少金融黑话，而在于养成一个习惯：把五花八门的日息、手续费、分期费率和演示收益，统统换算回同一把尺子（真实年化利率与有保证的现金流）再做比较。
 
-> [!info] A note on types
-> This is the first `type/life-card` in the vault. Life cards live in their natural mathematical domain (`domain/number` here) but carry no syllabus tag. They are written for the student who needs to read a real-world document, not pass an exam.
+---
 
 > [!tip] Going abroad? Read the regional companion.
 > This card covers universal concepts and Chinese-specific vocabulary. If you're heading overseas for study or work, pair it with the companion card for your destination — the banking apps, tax forms, and insurance vocabulary you'll meet there are **different**, sometimes radically so (US healthcare in particular).
@@ -42,6 +44,8 @@ The underlying maths is nothing new — it's percentages, multipliers, and compo
 > - 🇺🇸 [[Additional Financial Literacy — US (Life)]] — FICO, US healthcare vocab, 401(k)/IRA/HSA, W-2/1099, F-1 tax corner
 > - 🇬🇧 [[Additional Financial Literacy — UK (Life)]] — ISA ecosystem, NI, PAYE + tax codes, Plan 2/5 student loan, NHS
 > - 🇦🇺 [[Additional Financial Literacy — Australia (Life)]] — compulsory Super, HECS-HELP, franking credits, LHC loading, offset accounts
+
+---
 
 ## 1. Rate family — 利率 vs 年利率 vs 年化
 
@@ -254,7 +258,7 @@ Risk ladder, roughly ascending: 活期 → 国债 → 定期 → 货币基金 �
 - **Prerequisite:** [[Percentage Calculations (Vocab)|Percentage Calculations]] — multiplier method, percentage change, reverse percentage
 - **Prerequisite:** [[Simple and Compound Interest (Vocab)|Simple and Compound Interest]] — the math engine underneath APR / APY / IRR
 - **Related:** [[Laws of Indices]] — $(1 + r)^n$ and logs for solving for $n$ in retirement-goal problems
-- **Leads to — reserved:** [[Exponential Growth and Decay]] — continuous compounding and $Pe^{rt}$; the mathematical limit of APY as compounding frequency → ∞
+- **Leads to:** [[Exponential Growth and Decay]] — continuous compounding and $Pe^{rt}$; the mathematical limit of APY as compounding frequency → ∞
 
 ## Closing note
 

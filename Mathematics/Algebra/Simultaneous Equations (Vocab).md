@@ -1,5 +1,7 @@
 ---
 chinese: 联立方程 (liánlì fāngchéng)
+aliases:
+  - 联立方程
 prerequisites:
   - "[[Linear Equations (Vocab)]]"
   - "[[Equation of a Straight Line (Vocab)]]"
@@ -44,7 +46,7 @@ The solution $(x, y) = (3, 1)$ satisfies both equations at once.
 
 ### 中文锚点
 
-联立方程 = 多个方程同时成立，求同一组未知数的值。"联立"就是"联合起来一起解"。两种方法：消元法（elimination）和代入法（substitution）。
+两杯奶茶加一块蛋糕 22 元，一杯奶茶加一块蛋糕 15 元。单看任何一张小票都只能猜：只看第二张，奶茶可能 5 元、蛋糕 10 元，也可能奶茶 8 元、蛋糕 7 元。但两张小票必须同时成立，能活下来的价格只有一组：两张小票的差别只是多了一杯奶茶，也就是 7 元，所以蛋糕是 8 元。"联立"说的就是这个：每一个方程都会放过许多答案，而解是那个能同时通过所有方程的答案。消元法（elimination）把两张小票相减，抵消掉一个未知数；代入法（substitution）则用一张小票改写另一张。
 
 ---
 

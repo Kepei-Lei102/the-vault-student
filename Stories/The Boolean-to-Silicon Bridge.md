@@ -1,11 +1,14 @@
 ---
 chinese: 布尔到硅的百年桥梁 (Bù'ěr dào guī de bǎi nián qiáoliáng)
+aliases:
+  - 布尔到硅的百年桥梁
 prerequisites:
   - "[[Logic Gates]]"
   - "[[Logic]]"
   - "[[Recursion]]"
 leads_to:
   - "[[Information Theory]]"
+  - "[[Turing at Bletchley]]"
 tags:
   - type/story
   - subject/computer-science
@@ -46,11 +49,7 @@ tags:
 
 ## 中文锚点
 
-**布尔到硅的百年桥梁**：这是一个数学比工程早 24 年的故事。1913 年 Sheffer 在哈佛证明了一件纯逻辑的事——NAND 这一个二元运算就够表达整个命题逻辑。当时没有人在意，因为还没有什么"电路"需要这件事。1937 年 Shannon 在 MIT 写硕士论文时发现，电话继电器的开关代数*就是*布尔代数。这一刻把 Sheffer 抽象的定理变成了可以制造的东西，被史学界公认为「**二十世纪最重要的硕士论文**」。
-
-后面的故事是工程的事：1947 年贝尔实验室发明晶体管，1958–59 年 Kilby 和 Noyce 各自发明集成电路，1971 年 Intel 4004 把 2,300 个晶体管串起来组成第一个商业微处理器，2024 年 NVIDIA H100 上的 800 亿个晶体管几乎都是 NAND 门的变体。**算法不变，规模变七个数量级。** 2021 年 Dario 和 Daniela Amodei 创立 Anthropic，给模型起名 Claude，正是 Shannon 的名字。
-
-一百一十二年的弧线，从一个 Harvard 的逻辑论文到一个旧金山的 AI 实验室，是一条直线。
+1913 年，31 岁的哈佛逻辑学讲师亨利·谢弗在纸上证出了一条看似毫无实用价值的纯逻辑定理：只要一个「并非两者都真」（与非，NAND）运算，就足以把命题逻辑里的所有联结词都表示出来；这份简洁的证明既没给他带来名声，也没帮他评上正教授，随后静静躺了二十四年。直到 1937 年，21 岁的麻省理工硕士生克劳德·香农站在满屋咔嗒作响的电话继电器前，做出了别人没做过的那个选择——拒绝把「书斋里的纯逻辑」和「机房里的金属开关」分装进两个互不相干的抽屉，一眼认出继电器的通断正是布尔代数里的真与假。一个被冷落的学者留下的最简积木，遇上一个年轻人跨界架起的那座桥，让黑板上的逻辑符号第一次变成了能通电、能造出来的实体电路。
 
 ## The Story
 
@@ -58,7 +57,7 @@ tags:
 
 Henry Maurice Sheffer was 31 years old in 1913, working at Harvard in an era when logic was a subset of philosophy, not yet a subset of mathematics. His paper, "A set of five independent postulates for Boolean algebras, with application to logical constants," set out to prove that Boolean algebra could be axiomatised from a *single* binary operation.
 
-![[sheffer-harvard-1913.png|600]]
+![[sheffer-harvard-1913.webp|600]]
 
 The single operation Sheffer chose was what we now call NAND — in his notation, the **Sheffer stroke** `|` (also written `↑`). He proved that every standard propositional operation — AND, OR, NOT, implication, biconditional, the lot — could be derived from NAND alone. The proof itself fits on a page. It's not difficult.
 
@@ -98,13 +97,13 @@ Shannon's thesis, *"A Symbolic Analysis of Relay and Switching Circuits,"* set o
 
 > *"It is shown that the algebra of relay and switching circuits is identical to a calculus of propositions."*
 
-![[shannon-mit-1937.png|640]]
+![[shannon-mit-1937.webp|640]]
 
 Three things became true at once when this paper landed:
 
 1. **Telephone engineers could now design relay circuits by algebra**, not trial-and-error. Bell Labs immediately retooled its switching-system design methodology around Shannon's approach. The phone network you used in 1955 was, indirectly, an artefact of this MIT thesis.
 
-2. **Logicians' results — including Sheffer's — applied to electrical circuits.** Sheffer's 1913 theorem now said *"a circuit using only NAND gates can compute any switching function."* This was no longer abstract; it was a hardware blueprint. The 24-year-old proof from Harvard was suddenly an engineering target.
+2. **Logicians' results — including Sheffer's — applied to electrical circuits.** Sheffer's 1913 theorem now guaranteed **functional completeness**: *in principle, a circuit built from NAND gates alone (or NOR gates alone) can compute any switching function.* That turned an abstract existence proof into a guarantee that digital hardware needs only a tiny, manufacturable vocabulary of primitive switching cells.
 
 3. **The notion of a "circuit that computes logical expressions" became formalisable.** Computer science as a discipline becomes thinkable. Every CS department in the world traces its institutional ancestry to this 78-page document.
 
@@ -112,27 +111,23 @@ Shannon's MIT thesis is now widely called **"the most important Master's thesis 
 
 ### Act V — The Transistor (1947) and the Integrated Circuit (1958–9)
 
-By December 1947, Bell Labs had a problem and a solution to it. The problem: **vacuum tubes**, the only known electronic switches, were big, hot, expensive, and unreliable. The solution: the **point-contact transistor**, demonstrated on 23 December 1947 by **William Shockley, John Bardeen, and Walter Brattain**. A semiconductor crystal could switch electrical current the same way a relay did, but a million times smaller and a thousand times faster.
+By December 1947, Bell Labs had a problem and a solution to it. The problem: **vacuum tubes**, the only known electronic switches, were big, hot, expensive, and unreliable. The solution: the **point-contact transistor**, demonstrated on 23 December 1947 by **William Shockley, John Bardeen, and Walter Brattain**. A semiconductor crystal could switch electrical current the same way a relay did, but far smaller, cooler, and faster.
 
-![[bell-labs-transistor-1947.png|600]]
+![[bell-labs-transistor-1947.webp|600]]
 
-The transistor is *electrically* a switch. From Shannon's 1937 thesis we know that switches implement Boolean algebra. From Sheffer's 1913 paper we know that one switch type — the NAND — is sufficient for all of logic. **Now just build it small.**
+The transistor is *electrically* a controllable switch ([[The Transistor as a Switch — How Analog Becomes Digital|The Transistor]]). From Shannon's 1937 thesis we know that networks of switches implement Boolean algebra; from Sheffer's 1913 paper (and its dual for NOR) we know that even a single inverting gate family suffices to build all combinational logic.
 
-In 1958 at Texas Instruments and independently in 1959 at Fairchild Semiconductor, **Jack Kilby and Robert Noyce** figured out how to put multiple transistors on a single piece of silicon: **the integrated circuit (IC).** From then on the question wasn't "can we build a NAND gate" — it was "how many can we fit?"
+In 1958 at Texas Instruments and independently in 1959 at Fairchild Semiconductor, **Jack Kilby and Robert Noyce** figured out how to fabricate multiple transistors and their wiring on a single piece of semiconductor: **the integrated circuit (IC).** When MIT's Instrumentation Lab built the Block II **Apollo Guidance Computer** (1966) that flew astronauts to the Moon, engineers cashed in universality almost literally — constructing the entire computer out of ~5,600 identical dual 3-input **NOR** ICs so one ultra-tested chip design could do every job. **Moore's Law** (Gordon Moore, 1965) observed that the economical component count per chip was doubling roughly every year (later revised to roughly every two years) — sixty years of exponential scaling built on Shannon's bridge.
 
-**Moore's Law** (Gordon Moore, 1965) said the answer doubled every two years. With adjustments, it still does. Sixty years of exponential growth on top of a 1913 logical theorem.
+### Act VI — The Intel 4004 (1971) and What Real Silicon Actually Builds
 
-### Act VI — The Intel 4004 (1971) and the Forest of NANDs
+In November 1971, Intel announced the **4004**, the first commercially available single-chip microprocessor: **2,300 PMOS transistors** on a sliver of silicon the size of a fingernail, combining arithmetic, registers, and control decoding.
 
-In November 1971, Intel announced the **4004**, the first commercially available microprocessor. It contained **2,300 transistors** on a chip the size of a fingernail. Inside it: a forest of NAND gates and their derivatives, wired together to implement arithmetic, memory access, and control logic.
+![[intel-4004-1971.webp|640]]
 
-![[intel-4004-1971.png|640]]
+Here history adds an honest engineering twist that textbooks often blur. **Universality proves what is *possible*, not what a chip factory *must* stamp out.** While NAND (or NOR) alone *can* build any gate, wiring everything out of 2-input NANDs wastes area, time, and power when a direct transistor network is cleaner. Real microprocessors — from the 4004's PMOS random logic to an 80-billion-transistor CMOS GPU like NVIDIA's H100 — are synthesised from rich **standard-cell libraries**: CMOS inverters, NANDs, NORs, compound AND-OR-Invert (AOI/OAI) cells, full-adder and multiplexer cells, clocked flip-flops, and vast arrays of 6-transistor SRAM bitcells ([[Logic Gates]], [[How a Chip Is Made]]). Where Sheffer's operator *does* appear by name in billions of literal series strings is **NAND flash** storage ([[Secondary Storage]]), named because its floating-gate memory cells are wired in the exact series topology of a CMOS pull-down NAND stack.
 
-**Sheffer's 1913 theorem had finally been cashed in commercially.**
-
-From 1971 to 2024, transistor counts went from 2,300 to **80 billion** (NVIDIA's H100 GPU). The implementation details changed — bipolar to MOS to CMOS to FinFET to GAA, micrometres to nanometres, single-core to thousand-core — but the algorithm did not. *NAND is universal.* Every CPU, every GPU, every microcontroller in your phone, your laptop, your refrigerator, your car, the satellites overhead, the data centre running this conversation — all of them are giant assemblages of NAND gates. **Sheffer's discovery is the actual substrate of modern civilisation.**
-
-The pivot was Shannon's 1937 thesis. Without it, Sheffer's theorem stays abstract. With it, the algebra becomes a manufacturing target.
+What never changed across seven orders of magnitude — from relays to bipolar, PMOS, CMOS, FinFET, and gate-all-around nanosheets — is **Shannon's contract**: physical switches implementing Boolean algebra, backed by Sheffer's guarantee that inverting switching primitives are functionally complete.
 
 ### Act VII — From Shannon to Anthropic (1948 → 2021)
 
@@ -140,8 +135,8 @@ Shannon wasn't done with one world-changing paper. In 1948 he published **"A Mat
 
 Two threads then run forward together:
 
-- **The hardware thread:** 1947 transistor → 1958 IC → 1971 microprocessor → 2024 H100. The Sheffer-NAND story scaled up by a factor of $10^7$ in raw component count.
-- **The information thread:** 1948 information theory → 1950s neural-network proposals (McCulloch-Pitts) → 1970s symbolic AI → 1980s statistical learning → 2010s deep learning → 2020s large language models. Every step uses Shannon's framework — every loss function, every coding scheme, every entropy estimate.
+- **The hardware thread:** 1947 transistor → 1958–59 IC → 1971 Intel 4004 (2,300 transistors) → 2024 H100 (~80 billion transistors) — Boolean switching logic scaled up by more than $10^7$ in transistor count.
+- **The information thread:** 1948 information theory → 1950s neural-network proposals (McCulloch-Pitts) → 1970s symbolic AI → 1980s statistical learning → 2010s deep learning → 2020s large language models. Every step uses Shannon's framework — cross-entropy loss, source coding, channel coding.
 
 **In 2021, when Dario and Daniela Amodei founded their AI safety lab, they named it Anthropic and called its model line *Claude*** — after Claude Shannon. The lineage is explicit. The dedication is from the field to its founder.
 
@@ -153,19 +148,20 @@ Three threads this story changes:
 
 1. **"Computer science" doesn't exist as a field before Shannon 1937.** Boole's logic, Sheffer's stroke, Babbage's mechanical engines, Turing's machines, and the telephone industry's switching circuits all pre-existed — but they were *separate* subjects. Shannon's MIT thesis is the document that made them one field by showing the algebra applies to the circuit. Every CS department in the world traces its institutional ancestry to that paper.
 
-2. **Mathematical anticipation gets a 24-year head start.** Sheffer's 1913 result was useless in 1913; in 1937 it became a manufacturing target; in 1971 it became commercial reality. *The math was right and waiting.* This is the same pattern as Riemann (1854) → general relativity (1915), Cauchy and Schwarz inner-product theory → quantum mechanics (1925), Maxwell's equations (1865) → radio (1895). The Vault's [[Stories/The Argument for i]] has the same shape: Cardano (1545) → quantum (1925). **Theorems wait for engineering, not the other way round.**
+2. **Mathematical anticipation gets a 24-year head start.** Sheffer's 1913 result was pure logic in 1913; in 1937 it became a switching-circuit completeness theorem; by the 1960s–70s integrated circuits turned Boolean gates into mass-produced silicon. *The math was right and waiting.* This is the same pattern as Riemann (1854) → general relativity (1915), Cauchy and Schwarz inner-product theory → quantum mechanics (1925), Maxwell's equations (1865) → radio (1895), and [[Stories/The Argument for i]] (Cardano 1545 → quantum 1925). **Theorems wait for engineering, not the other way round.**
 
 3. **Names propagate. Bits and ideas inherit.** Shannon's *"bit"* (binary digit, coined by Tukey, popularised by Shannon) is the universal unit of information. Sheffer's stroke is in every digital-logic textbook. Turing's machine is in every CS curriculum. Anthropic is in every newsfeed. **The names are how the lineage stays visible.** When a teenager today asks "who is Claude?", the right answer is "Claude Shannon, who saw that telephone relays and propositional logic were the same algebra."
 
-## Where this surfaces in the vault
+## Connections
 
-- **[[Logic Gates]]** — the pedagogical card on NAND, AND, OR, NOT, XOR, and the NAND-universality theorem. *This Stories card is its history-side companion.* The mathematical statement of Sheffer's theorem lives there; the story of how it became silicon lives here. Cross-references in both directions.
+- **[[Logic Gates]]** — NAND, AND, OR, NOT, XOR, functional completeness (Sheffer's theorem), and why real CMOS standard-cell libraries use multiple gate families rather than NANDs alone.
+- **[[The Transistor as a Switch — How Analog Becomes Digital|The Transistor]]** and **[[How a Chip Is Made]]** — how MOSFET switches build inverting CMOS gates and get patterned onto silicon wafers.
 - **[[Logic]]** — Sheffer's stroke as a propositional-logic operator; the abstract birthplace before the Act-IV pivot.
-- **[[Recursion]]** — the Church-Turing thesis (Turing 1936 + lambda calculus + general recursive functions) is mentioned in Recursion's beyond-syllabus. Turing's universality result fits here too as the *machine* counterpart to Sheffer's *operator* universality.
-- **[[Stories/Turing at Bletchley]]** — what Turing did *next*: the war, the Bombe, the codebreaking, and the tragedy. Act III here gives the 1936 machine; that card gives the man and the 1939–54 arc.
-- **[[Stories/The Calculus Priority Dispute]]** — different mechanism, same trope: mathematical machinery gets built before its physical applications exist; the priority fights happen at the margin.
-- **[[Stories/Stigler's Law of Eponymy]]** — Sheffer is a *non*-Stigler case: he really did discover his stroke. The Shannon's-name-on-Anthropic dedication is the opposite of Stigler — naming as honest tribute, not misattribution.
-- **[[Information Theory]]** — Shannon's 1948 paper, and the third arm of the Shannon canon: [[Logic Gates]] gives the switching algebra, this story gives the man, and that card gives the theory that measures what the switches carry.
+- **[[Recursion]]** — the Church-Turing thesis (Turing 1936 + lambda calculus + general recursive functions) as the *machine* counterpart to Sheffer's *operator* universality.
+- **[[Stories/Turing at Bletchley]]** — what Turing did *next*: the war, the Bombe, the codebreaking, and the tragedy.
+- **[[Stories/The Calculus Priority Dispute]]** — different mechanism, same trope: mathematical machinery built before or alongside its physical applications.
+- **[[Stories/Stigler's Law of Eponymy]]** — Sheffer is a *non*-Stigler case: he really did discover his stroke (though Peirce had written unpublished notes on NAND/NOR in 1880!). The Shannon-to-Claude dedication is naming as tribute.
+- **[[Information Theory]]** — Shannon's 1948 paper, measuring what the switches carry.
 
 ## Receipts
 

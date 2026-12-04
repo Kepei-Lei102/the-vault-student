@@ -1,5 +1,7 @@
 ---
 chinese: 笛卡尔坐标 (díkǎ'ěr zuòbiāo)
+aliases:
+  - 笛卡尔坐标
 prerequisites:
   - "[[Four Operations (Vocab)]]"
 leads_to:

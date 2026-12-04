@@ -1,5 +1,7 @@
 ---
 chinese: 行波 (xíngbō)
+aliases:
+  - 行波
 prerequisites:
   - "[[Simple Harmonic Motion]]"
   - "[[Hooke's Law for Springs]]"
@@ -305,7 +307,7 @@ Crest to trough is half a wavelength. Wavelength is the distance between adjacen
 - **Built on:** [[Simple Harmonic Motion]] — what every particle in a wave is doing, and the source of $\tfrac12 m\omega^2A^2$; [[Hooke's Law for Springs]] — the neighbours as springs, the coupled chain; [[Stress, Strain and Young Modulus]] — where $\sqrt{E/\rho}$ comes from as the speed of sound in a solid; [[Trigonometric Graphs]] — the sinusoid read two ways.
 - **Same idea elsewhere:** [[Alternating Current]] — a displacement–time graph with volts on the vertical axis, read off the same CRO; [[Circular Motion]] — phase as an angle round a circle, and the radian measure $\Delta\phi$ is quoted in.
 - **Extends into:** [[Diffraction]] — the spreading past a gap that Part VI's ripple tank showed, made quantitative from Huygens' wavelets; [[Stationary Waves]] — two progressive waves meeting head-on; [[Superposition and Interference]] — phase difference doing work, path difference and the two-source pattern; [[Doppler Effect]] — what happens to $f$ when the source moves; [[Electromagnetic Spectrum]] — the transverse waves that need no medium; [[Polarisation]] — the property only transverse waves have; [[Sound Encoding]] — the microphone diaphragm's oscillation sampled into bits.
-- **Physics of the medium:** [[Kinetic Theory of Gases]] — why the speed of sound in air rises with temperature.
+- **Physics of the medium:** [[Kinetic Theory and the Ideal Gas|Kinetic Theory of Gases]] — why the speed of sound in air rises with temperature.
 
 ## Beyond Syllabus
 

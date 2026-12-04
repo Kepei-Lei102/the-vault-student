@@ -1,5 +1,7 @@
 ---
 chinese: 复数 (fùshù)
+aliases:
+  - 复数
 prerequisites:
   - "[[Quadratic Equations]]"
   - "[[Discriminant]]"
@@ -29,7 +31,6 @@ tags:
   - level/A-Level
   - level/pre-IB
   - level/pre-AP
-  - curriculum/A-Level
   - curriculum/IB-AA
   - syllabus/9709-3-9
   - syllabus/9231-2-5
@@ -41,6 +42,9 @@ tags:
   - misconception/sqrt-of-negative-confusion
   - misconception/argument-quadrant-error
   - misconception/missing-conjugate-root
+  - curriculum/Cambridge-9709
+  - curriculum/Cambridge-9231
+  - type/deep
 ---
 
 # Complex Numbers 复数

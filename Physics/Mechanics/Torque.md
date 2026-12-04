@@ -1,5 +1,7 @@
 ---
 chinese: 力矩 (lìjǔ)
+aliases:
+  - 力矩
 prerequisites:
   - "[[Cross Product]]"
   - "[[Forces and Equilibrium]]"
@@ -10,6 +12,9 @@ leads_to:
   - "[[Moment of Inertia]]"
   - "[[Angular Momentum]]"
   - "[[Laws and Theorems]]"
+  - "[[The Kinetic Chain]]"
+  - "[[The Man Who Weighed a Muscle]]"
+  - "[[The Spine Under Load]]"
 tags:
   - subject/physics
   - subject/mathematics
@@ -17,7 +22,6 @@ tags:
   - level/A-Level
   - level/pre-AP
   - curriculum/Cambridge-9702
-  - curriculum/A-Level-Further
   - curriculum/IB-Physics
   - curriculum/AP-Physics-1
   - curriculum/AP-Physics-C-Mechanics
@@ -36,6 +40,9 @@ tags:
   - misconception/use-full-force-not-perpendicular
   - misconception/torque-newton-metres-are-joules
   - misconception/torque-needs-the-real-pivot
+  - curriculum/Cambridge-9231
+  - curriculum/Edexcel-IAL
+  - curriculum/Cambridge-0625
 ---
 
 # Torque 力矩
@@ -153,6 +160,8 @@ The torques on a body add as vectors. A body is in **rotational equilibrium** wh
 $$\sum \boldsymbol{\tau} = \mathbf{0},$$
 
 the rotational form of Newton's first law. In 2D this is the principle of moments — anticlockwise moments balance clockwise moments — developed with worked beam/ladder examples in [[Forces and Equilibrium]]. The powerful trick proved there carries over: **you may take torques about *any* axis**, so choose the axis that kills the most unknowns (a force through your chosen axis has zero moment arm and drops out).
+
+**离线试玩 · Play offline**　[让鲸鱼游起来 · Let the Whale Swim](../../Explorables%20离线互动馆/力矩与平衡/让鲸鱼游起来.html)。沿杆挪动铜环，让鲸尾离开展牌。挂上月亮后，哪一个铜环能改变上杆两边的力矩？
 
 ### 5. A couple — torque with no net force
 

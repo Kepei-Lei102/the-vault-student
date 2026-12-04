@@ -1,5 +1,7 @@
 ---
 chinese: 数据保护与隐私 (shùjù bǎohù yǔ yǐnsī)
+aliases:
+  - 数据保护与隐私
 prerequisites:
   - "[[Data Security]]"
   - "[[Ethics and Ownership]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 富兰克林掷硬币 (Fùlánkèlín zhì yìngbì)
+aliases:
+  - 富兰克林掷硬币
 prerequisites:
   - "[[Lorentz Force]]"
 leads_to:
@@ -21,7 +23,7 @@ tags:
 
 > *Every circuit diagram on Earth carries a small, deliberate lie: the current arrow points one way, and the electrons march the other. Ask why, and the trail leads back to a retired printer in Philadelphia who, in 1747, faced a fifty-fifty question that could not be checked for another hundred and fifty years — guessed — and guessed wrong. By the time nature revealed the answer, his bookkeeping was carved into every equation, instrument, and textbook in the world. So physics kept the sign, and every student since has been taught the flip. This is the story of the most durable wrong guess in science — and of why, on the science underneath it, Franklin was magnificently right.*
 
-![[franklin-coin-flip-comic.png|697]]
+![[franklin-coin-flip-comic.webp|697]]
 
 ## Cast of Characters
 
@@ -33,6 +35,12 @@ tags:
 
 ## 中文锚点
 
+今天地球上每一张电路图都藏着一个将错就错的秘密：图上的电流箭头一律从正极指向负极，铜线里真正在流动的自由电子却全往反方向跑。这笔账要算到 1747 年费城一位四十一岁的印刷商——本杰明·富兰克林头上。别人把玻璃棒摩擦起电当成客厅里的把戏，当了三十年账房和印刷老板的富兰克林却一眼看出：这跟复式记账是一回事——摩擦根本没有凭空造出电，只是把同一种看不见的「电火」从一方挪给了另一方，多出来的记作**正**（$+$），亏空的记作**负**（$-$），两边加起来永远守恒（**电荷守恒定律**）。可丝绸擦玻璃时到底谁多谁少，当时的实验完全对称、根本测不出来；富兰克林只好在心里抛了枚硬币，猜「玻璃带正电」。等一百五十年后汤姆孙在实验室里真正揪出电子、发现当年硬币猜反了的时候，富兰克林的正负号早已刻进全世界的课本、电表和电网里，再也改不动了。
+
+---
+
+## Key Vocabulary · 术语对照
+
 | English | 中文 | one-line meaning |
 |---|---|---|
 | one-fluid theory | 单流体学说 | Franklin's model: one "electrical fire", in surplus or deficit |
@@ -43,6 +51,8 @@ tags:
 | lightning rod | 避雷针 | the first applied electricity — and the first physics culture-war |
 | conventional current | 规定电流方向 | the arrow that follows Franklin's guess: positive flow |
 | electron flow | 电子流向 | what actually drifts in a wire — the other way |
+
+---
 
 ## Act I — The century of the parlour spark (1730s–1746)
 
@@ -56,7 +66,7 @@ In 1746 Peter Collinson, a Quaker merchant in London, shipped a glass tube and s
 
 Franklin's whole life had been an apprenticeship in *systems*. The Boston boy who built himself swim paddles at eleven; the fifteen-year-old secretly writing his brother's newspaper under the name of a fictional widow; the seventeen-year-old runaway who walked into Philadelphia with three bread rolls and built a printing empire; the civic engineer of fire brigades, libraries, and a university. He was not a mathematician — he read no calculus — but he had spent thirty years keeping **ledgers**, and a ledger teaches you one deep thing: *nothing appears from nowhere; every credit is somebody's debit.*
 
-![[franklin-apprenticeship-comic.png|640]]
+![[franklin-apprenticeship-comic.webp|640]]
 
 He took Collinson's tube and, with three friends, essentially vanished into experiment. "I never was before engaged in any study that so totally engrossed my attention and my time," he wrote — electricity had eaten the most organised man in America.
 
@@ -80,7 +90,7 @@ Here the honest record complicates the legend. The experiment was first performe
 
 Out of the science came the first electrical *technology*: the **lightning rod**. And with it, the first physics culture-war. Churches resisted — lightning was Providence, and the traditional defence was ringing consecrated bells, a practice that killed ringers by the dozen (the tower is tall, the rope is wet). Gunpowder stored in church vaults made it worse: when lightning found the magazine of San Nazaro in Brescia in 1769, the blast levelled a district and killed thousands. The rods went up. Even comedy joined in: during the American Revolution, George III's court championed *blunt-tipped* rods against Franklin's pointed ones — the tip's shape had become a question of loyalty to the Crown, to the despair of the Royal Society, whose president, Sir John Pringle, reputedly told his king that *the laws of nature are not changeable at royal pleasure* — and soon found himself a former president. Franklin, characteristically, patented none of it: having profited from the inventions of others, he wrote, we should be glad to serve others by our own, "freely and generously."
 
-![[franklin-points-knobs-comic.png|640]]
+![[franklin-points-knobs-comic.webp|640]]
 
 ## Act V — The coin lands, 150 years late (1874–1897)
 

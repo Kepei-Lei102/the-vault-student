@@ -1,5 +1,7 @@
 ---
 chinese: 度量单位 (dùliàng dānwèi)
+aliases:
+  - 度量单位
 prerequisites:
   - "[[Rates (Vocab)]]"
 leads_to:
@@ -28,18 +30,22 @@ The big mathematical fact: when you change units, you *multiply by a conversion 
 
 ### 中文锚点
 
-**度量单位 (dùliàng dānwèi)** = unit of measure. **国际单位制 (guójì dānwèizhì)** = SI (the global metric system).
-
-| 量 | 常用单位 | 中文 |
-|---|---|---|
-| 长度 (chángdù) | 米 (m) | length, metre |
-| 质量 (zhìliàng) | 千克 (kg) | mass, kilogram |
-| 时间 (shíjiān) | 秒 (s) | time, second |
-| 面积 (miànjī) | 平方米 (m²) | area |
-| 体积 (tǐjī) | 立方米 (m³) | volume |
-| 容积 (róngjī) | 升 (L) = 1000 cm³ | capacity (liquids) |
+拿边长 1 厘米的小方砖去铺一块边长 1 米的正方形地面，沿着一条边要排 100 块，一共得排 100 行，整块地面就得铺上一万块，绝不是 100 块；要是换成边长 1 厘米的小木块去填满一个容积 1 立方米的大箱子，长、宽、高三个方向各排 100 个，总共能装下一百万个，而其中一千个这样的小木块，正好装满一盒 1 升的牛奶。换单位从不改变物体本身的大小，只是换了一把刻度更细或更粗的尺子：长度的进率到了面积上要平方，到了体积上要立方。
 
 ---
+
+### Key Vocabulary · 术语对照
+
+| 量 / Quantity | 常用公制单位 | 中文与换算锚点 |
+|---|---|---|
+| Length | $\text{mm, cm, m, km}$ | 长度 (chángdù)：$1\,\text{km}=1000\,\text{m},\; 1\,\text{m}=100\,\text{cm}=1000\,\text{mm}$ |
+| Mass | $\text{mg, g, kg, t}$ | 质量 (zhìliàng)：$1\,\text{t}=1000\,\text{kg},\; 1\,\text{kg}=1000\,\text{g}$ |
+| Time | $\text{s, min, h}$ | 时间 (shíjiān)：$1\,\text{h}=60\,\text{min}=3600\,\text{s}$ |
+| Area | $\text{mm}^2, \text{cm}^2, \text{m}^2, \text{km}^2$ | 面积 (miànjī)：长度进率**平方**（$1\,\text{m}^2 = 10^4\,\text{cm}^2$） |
+| Volume & Capacity | $\text{cm}^3, \text{m}^3, \text{mL}, \text{L}$ | 体积与容积：$1\,\text{mL}=1\,\text{cm}^3,\; 1\,\text{L}=1000\,\text{cm}^3,\; 1\,\text{m}^3=1000\,\text{L}=10^6\,\text{cm}^3$ |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE Core & Extended (`0580` C5.1/E5.1, `9260` G14):** know metric length, mass, area ($k^2$), volume ($k^3$), capacity ($1~\text{L} = 1000~\text{cm}^3$), and **compound units** ($\text{km/h} \leftrightarrow \text{m/s}$, $\text{g/cm}^3 \leftrightarrow \text{kg/m}^3$) cold.
 
 ## Length — the metric ladder
 
@@ -101,7 +107,7 @@ Volume in metric scales like length-cubed, but the *unit names* don't always mat
 The useful bridge is **$1$ litre = $1000$ cm³**.
 
 > [!warning] Volume conversion factors are *cubed* length factors
-> $1$ m = $100$ cm, so $1$ m³ = $100^3 = 10^6$ cm³ — *not* $100$ cm³. This is one of the most common 0580 mistakes. Whenever you convert volumes, *cube* the length conversion.
+> $1$ m = $100$ cm, so $1$ m³ = $100^3 = 10^6$ cm³ — *not* $100$ cm³. This is one of the most common unit-conversion mistakes in mensuration. Whenever you convert volumes, *cube* the length conversion.
 >
 > Same applies to area: $1$ m² = $100^2 = 10{,}000$ cm² — *not* $100$ cm².
 
@@ -165,6 +171,18 @@ The factor $10^3$ comes from "kg conversion gives $10^{-3}$, m³ conversion give
 2. **Mixing mL and cm³.** They're equal — but that's because $1$ mL is *defined* as $1$ cm³. Don't think they need a conversion factor.
 3. **Forgetting that compound-unit conversions need both parts.** km/h to m/s requires *both* the km→m conversion and the h→s conversion.
 4. **Tonne vs ton confusion.** A tonne is $1000$ kg. A US short ton is about $907$ kg. If “ton” is ambiguous, establish which definition is intended.
+
+## Check your understanding
+
+> [!question]- Checkpoint 1 — Cubic millimetres in one litre
+> Convert $2.4~\text{L}$ into $\text{mm}^3$.
+>
+> **Answer:** Bridge through $\text{cm}^3$ first: $2.4~\text{L} = 2.4 \times 1000~\text{cm}^3 = 2400~\text{cm}^3$. Since $1~\text{cm} = 10~\text{mm}$, cubing gives $1~\text{cm}^3 = 10^3~\text{mm}^3 = 1000~\text{mm}^3$, so $2400~\text{cm}^3 = \mathbf{2.4 \times 10^6~\text{mm}^3}$.
+
+> [!question]- Checkpoint 2 — Pressure unit conversion ($\text{N/cm}^2 \to \text{Pa}$)
+> A stiletto heel exerts $45~\text{N/cm}^2$ on a wooden floor. Express this pressure in pascals ($\text{Pa} = \text{N/m}^2$).
+>
+> **Answer:** Because $\text{cm}^2$ sits in the **denominator** ($1~\text{cm}^2 = 10^{-4}~\text{m}^2$), dividing by $10^{-4}$ multiplies by $10^4$: $45~\text{N/cm}^2 = 45 / 10^{-4}~\text{N/m}^2 = \mathbf{4.5 \times 10^5~\text{Pa}}$ ($450~\text{kPa}$ — more than twice a car tyre's gauge pressure!).
 
 ---
 

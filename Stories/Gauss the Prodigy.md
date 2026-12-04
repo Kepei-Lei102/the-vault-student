@@ -1,10 +1,12 @@
 ---
 chinese: 高斯神童 (Gāosī shéntóng)
+aliases:
+  - 高斯神童
 prerequisites:
   - "[[Heptadecagon]]"
 leads_to:
   - "[[Arithmetic and Geometric Progressions]]"
-  - "[[Stories/Inventing Variance]]"
+  - "[[Inventing Variance]]"
 tags:
   - type/story
   - subject/mathematics
@@ -43,7 +45,7 @@ Braunschweig, the 1780s. Gebhard Gauss laid brick, butchered in winter, kept gar
 
 It was Dorothea who insisted the boy be schooled. In Büttner's one-room Volksschule — a hundred boys, one master, discipline by switch — the arithmetic class was one day set a long summation to keep it busy. Every version of the legend agrees on what happened next; almost nothing else about it is stable. The boy thought for a moment, wrote a single number on his slate, walked up, and dropped it on the master's desk in his Braunschweig Low German: **"Ligget se."** — *there it lies.* Then he sat down and waited an hour while everyone else added, erased, and added again. When Büttner finally turned the slates over, the youngest slate in the pile carried one number, and it was the right one.
 
-![[gauss-prodigy-slate-comic.png|660]]
+![[gauss-prodigy-slate-comic.webp|660]]
 
 What did he see? The tidy version of the problem — add $1 + 2 + 3 + \cdots + 100$ — has a tidy answer: don't march through the sum, *look at it whole*. Fold the list in half. $1 + 100 = 101$. $2 + 99 = 101$. $3 + 98 = 101$. Every pair says the same thing — the pair-sum is the **invariant** — and there are fifty pairs:
 

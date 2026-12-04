@@ -1,5 +1,7 @@
 ---
 chinese: 平面图与立面图 · 三视图 (píngmiàntú yǔ lìmiàntú · sānshìtú)
+aliases:
+  - 平面图与立面图 · 三视图
 prerequisites:
   - "[[Solids (Vocab)]]"
   - "[[Nets (Vocab)]]"

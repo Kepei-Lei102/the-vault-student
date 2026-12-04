@@ -1,5 +1,7 @@
 ---
 chinese: 傅里叶变换 (Fùlǐyè biànhuàn)
+aliases:
+  - 傅里叶变换
 prerequisites:
   - "[[Fourier Series]]"
   - "[[Euler's Formula and De Moivre's Theorem]]"
@@ -16,6 +18,8 @@ tags:
   - notation/complex-exponential
   - misconception/fft-is-a-different-transform
   - misconception/zero-padding-adds-resolution
+  - level/enrichment
+  - type/deep
 ---
 
 # Fourier Transform 傅里叶变换

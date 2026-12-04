@@ -1,5 +1,7 @@
 ---
 chinese: 分压器 (fēnyāqì) — 电位器、传感器电路与家用电安全
+aliases:
+  - 分压器 (fēnyāqì) — 电位器、传感器电路与家用电安全
 prerequisites:
   - "[[Resistance]]"
   - "[[Kirchhoff's Laws]]"
@@ -45,20 +47,26 @@ Two resistors in series are two lengths of the same pipe in a row. The pressure 
 
 ### 中文锚点
 
-游戏手柄的摇杆里有两个**电位器**——左右一个、上下一个：推摇杆就是在转一根碳膜电阻条上的滑片，滑片取到的电压从 0 变到满，芯片读这个电压就知道你推了多远；摇杆用久了"漂移"，正是那条碳膜被磨出了一道沟槽。这就是**分压器**：两个电阻串联接在电源上，中间引出一根线，电流一样，所以电压按电阻之比分——$V_{\text{out}} = E\,R_2/(R_1+R_2)$，或者说 $V_1 : V_2 = R_1 : R_2$。把其中一个电阻换成**热敏电阻**（温度升高电阻变小）或**光敏电阻**（变亮电阻变小），中间那根线上的电压就跟着温度、光线变——手机电池边上测温的小探头、天黑自动亮的路灯、恒温器，全是这个电路加一个开关或一个模数转换器。这张卡讲四件事：**公式从哪来**（同一电流，$V=IR$，两式相除）；**它最常见的坑**——一接上负载（比如一个电阻不大的电压表），输出电压就掉，因为负载和 $R_2$ 并联把下臂的电阻拉低了；**电位差计当天平用**（9702 §10.3 要考的"零示法"：调到检流计指零，这时不从待测电池取电流，内阻上没有电压损失，读到的就是它真正的电动势）；最后是 0625 要考的**家用电安全**——火线、零线、地线各干什么，保险丝为什么装在火线上、怎么选额定电流，金属外壳为什么要接地或者做成双重绝缘。
+游戏手柄的摇杆推一半，角色慢步走；推到底，角色拔腿狂奔——摇杆底下其实是一个小滑块，在一条接上电源的碳膜电阻轨上滑动。同一股电流顺着整条电阻轨流过，电势沿着整条轨道均匀下降；滑块搭在哪个位置，取出的就是相应比例的那份电压。如果把串联支路的一段换成热敏电阻或光敏电阻，不用手指去拨，冷热或明暗的变化就会自动改变中间触点引出的电压。
 
-| English | 中文 | 一句话 |
+### Key Vocabulary · 术语对照
+
+| English | 中文 | Core meaning |
 |---|---|---|
-| Potential divider | 分压器 | 串联的两个电阻按电阻之比分电压 |
-| Potentiometer | 电位器 / 电位差计 | 一根电阻丝加一个滑片：连续可调的分压器；同一个词也指用它比较电动势的仪器 |
+| Potential divider | 分压器 | 串联的两个电阻按阻值之比分配电源电压 |
+| Potentiometer | 电位器 / 电位差计 | 带滑片的均匀电阻轨（连续可调分压器；亦指零示法测电动势装置） |
 | Thermistor (NTC) | 热敏电阻（负温度系数） | 温度升高，电阻下降 |
-| Light-dependent resistor (LDR) | 光敏电阻 | 光变亮，电阻下降 |
-| Loading | 负载效应 | 接上负载后输出电压下降 |
-| Null method | 零示法 / 补偿法 | 检流计读零时不取电流，测得真实电动势 |
-| Galvanometer | 检流计 | 灵敏的电流计，零点在中央 |
-| Live / neutral / earth | 火线 / 零线 / 地线 | 230 V / 回路 / 接大地的安全线 |
-| Fuse · trip switch | 保险丝 · 断路器 | 电流过大就熔断 / 跳闸 |
-| Double insulation | 双重绝缘 | 塑料外壳，不需要地线 |
+| Light-dependent resistor (LDR) | 光敏电阻 | 光照变强，电阻下降 |
+| Loading | 负载效应 | 输出端并联负载后等效下臂阻值减小、输出电压下降 |
+| Null method | 零示法 / 补偿法 | 检流计指零时不从被测电源取电流，直接比出真实电动势 |
+| Galvanometer | 检流计 | 零点在中央的高灵敏度电流计 |
+| Live / neutral / earth | 火线 / 零线 / 地线 | $230\text{ V}$ 供电线 / 回路线 / 接大地的安全保护线 |
+| Fuse · trip switch | 保险丝 · 断路器 | 装在火线上，过流熔断或跳闸以保护导线 |
+| Double insulation | 双重绝缘 | 全绝缘外壳设计，无需接地线 |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE Physics (`0625` §4.3.3 & §4.4):** Focus on **Part I** ($R_1/R_2 = V_1/V_2$ and variable dividers), **Part II** (NTC thermistor & LDR dividers), **Part III** (parallel switch loading), and **Part V (Mains safety: live/neutral/earth, fuse rating, earthing vs double insulation)**; skip Part IV (null-method potentiometer).
+> - **AS / A-Level & IB Physics (`9702` §10.3, `IB` B.5.4):** Master **Parts I–IV** in full, especially **Part IV (potentiometer & galvanometer null method)**; Part V mains wiring is IGCSE-specific. (`AP Physics 2 / C` treats two-resistor dividers under general Kirchhoff loops without sensor/potentiometer LOs.)
 
 ---
 
@@ -159,11 +167,11 @@ The IGCSE puts electrical safety beside the divider, and the link is real: the h
 
 A 9.6 V battery of negligible internal resistance drives a $5800\ \Omega$ resistor, a $3400\ \Omega$ resistor and a thermistor in series; a voltmeter across the $3400\ \Omega$ resistor and the thermistor together reads 6.0 V.
 
-*(a) Current in the 5800 Ω resistor.* *Tool: the loop rule* — the $5800\ \Omega$ resistor has the rest of the e.m.f.: $9.6 - 6.0 = 3.6$ V, so $I = 3.6/5800 = 6.2 \times 10^{-4}$ A. *(b) Resistance of the thermistor.* *Tool: $V = IR$ on the 6.0 V pair* — $6.0 = 6.2 \times 10^{-4}(3400 + R)$, $R = 6.3\ \text{k}\Omega$ (or on the whole loop: $9.6 = I(3400 + 5800 + R)$, same answer). *(c) Energy left after 330 C has passed.* $\Delta E = \mathcal{E}Q = 9.6 \times 330 = 3170$ J, so $2.6 \times 10^4 - 3170 = 2.3 \times 10^4$ J. *(d) The thermistor's resistance increases; state the change to its temperature, its current, its p.d.* Temperature **decreases** (NTC); the total resistance rose, so the current **decreases**; and the thermistor is now a larger share of the loop, so its p.d. **increases** — "the larger resistance takes the larger share", even though the current fell.
+*(a) Current in the 5800 Ω resistor.* *Trigger:* Supply e.m.f. $9.6\text{ V}$ split between one $5800\ \Omega$ resistor and a pair whose combined p.d. is measured as $6.0\text{ V}$. *Tool:* Loop rule ($V_{5800} = 9.6 - 6.0 = 3.6\text{ V}$) followed by $I = V/R$: $I = 3.6/5800 = 6.2 \times 10^{-4}$ A. *(b) Resistance of the thermistor.* *Trigger:* Shared series current now known across the $6.0\text{ V}$ pair. *Tool:* $V = IR_{\text{pair}}$ — $6.0 = 6.2 \times 10^{-4}(3400 + R)$, giving $R = 6.3\ \text{k}\Omega$ (or on the whole loop: $9.6 = I(3400 + 5800 + R)$, same answer). *(c) Energy left after 330 C has passed.* $\Delta E = \mathcal{E}Q = 9.6 \times 330 = 3170$ J, so $2.6 \times 10^4 - 3170 = 2.3 \times 10^4$ J. *(d) The thermistor's resistance increases; state the change to its temperature, its current, its p.d.* Temperature **decreases** (NTC); the total resistance rose, so the current **decreases**; and the thermistor is now a larger share of the loop, so its p.d. **increases** — "the larger resistance takes the larger share", even though the current fell.
 
 ### Cambridge 9702 June 2022 Paper 21 Q6(c) — the LDR divider [1 + 2 + 2]
 
-A 9.0 V battery, an LDR and a fixed $1800\ \Omega$ resistor in series; the voltmeter across the fixed resistor reads 5.4 V. *(i)* $I = 5.4/1800 = 3.0 \times 10^{-3}$ A. *(ii)* *Tool: the divider ratio* — $5.4/9.0 = 1800/(1800 + R_L)$, so $R_L = 1200\ \Omega$ (or $(9.0 - 5.4)/3.0 \times 10^{-3}$). *(iii) The light intensity increases; explain the change in the voltmeter reading by reference to the current.* The LDR's resistance **decreases** (B1); the total resistance falls so the current **increases**, and the fixed resistor's p.d. $IR$ **increases** (B1). Both marks are for the chain, not the conclusion.
+A 9.0 V battery, an LDR and a fixed $1800\ \Omega$ resistor in series; the voltmeter across the fixed resistor reads 5.4 V. *(i)* $I = 5.4/1800 = 3.0 \times 10^{-3}$ A. *(ii)* *Trigger:* Two series components sharing $9.0\text{ V}$ with $5.4\text{ V}$ on the $1800\ \Omega$ arm. *Tool:* Divider ratio $V_1/E = R_1/(R_1 + R_L)$ — $5.4/9.0 = 1800/(1800 + R_L)$, so $R_L = 1200\ \Omega$ (or $(9.0 - 5.4)/3.0 \times 10^{-3}$). *(iii) The light intensity increases; explain the change in the voltmeter reading by reference to the current.* The LDR's resistance **decreases** (B1); the total resistance falls so the current **increases**, and the fixed resistor's p.d. $IR$ **increases** (B1). Both marks are for the chain, not the conclusion.
 
 ### Cambridge 9702 June 2025 Paper 23 Q7 — the potentiometer, and a null method [3 + 1 + 2 + 2]
 
@@ -206,7 +214,7 @@ A non-ohmic component $X$ on a 4.0 V cell, first in series with a variable resis
 - **Battery temperature.** The thermistor pressed against a phone's battery, read through a divider by the charge controller, is what stops fast charging when the cell is hot and what refuses to charge below 0 °C — the same physics as [[Internal Resistance]]'s cold-battery shutdown, measured rather than suffered.
 - **The oscilloscope's 10× probe** is a $9\ \text{M}\Omega$ resistor in the probe tip against the scope's $1\ \text{M}\Omega$ input: a divider that shows the scope a tenth of the signal so that a 300 V waveform can be looked at, and loads the circuit under test ten times less than a bare lead.
 - **Reference voltages.** A regulator chip sets its output by comparing a divider tap on that output with an internal 1.25 V reference and adjusting until they match — the null method with an amplifier for a galvanometer, running continuously inside every phone charger.
-- **The house.** Live, neutral, earth, the fuse in the live, the earth to the case: Part V is the one section of this card that a student will meet with a screwdriver.
+- **The house.** Live, neutral, earth, the fuse in the live, the earth to the case: Part V is the section you will meet directly with a screwdriver.
 
 ---
 
@@ -227,6 +235,21 @@ A non-ohmic component $X$ on a 4.0 V cell, first in series with a variable resis
 2. **Make a thermometer.** A $10\ \text{k}\Omega$ thermistor and a $10\ \text{k}\Omega$ resistor on 5 V (an Arduino or a phone charger through a USB breakout will do). Read the tap with the meter; hold the thermistor between finger and thumb; put it in iced water. Then swap the fixed resistor for $1\ \text{k}\Omega$ and see the sensitivity move to a different temperature range, as in the left plot.
 3. **Open a controller.** A worn game controller's thumbstick module has two potentiometers with three pins each; with the stick centred, the middle pin against either outer pin reads about half the supply — or, if it drifts, doesn't.
 4. **Read a plug.** Take the back off a fused plug: brown to the fuse and the live pin, blue to neutral, green-and-yellow to the longer earth pin. Find the fuse rating and check it against the appliance's power on the label, as in the June 2025 question.
+
+## Check your understanding
+
+1. You want an automatic fan trigger whose output voltage $V_{\text{out}}$ **rises** when a server cabinet gets **hot**, using a $5.0\text{ V}$ supply, an NTC thermistor, and a fixed $10\ \text{k}\Omega$ resistor. Should $V_{\text{out}}$ be tapped across the thermistor or across the fixed resistor?
+   > [!success]- Check your reasoning
+   > **Across the fixed resistor** (with the NTC thermistor in the other series arm). As temperature rises, the NTC thermistor's resistance **falls**, so it takes a smaller share of the $5.0\text{ V}$ supply and leaves a **larger** share across the fixed resistor.
+
+2. Two $10\ \text{k}\Omega$ resistors in series across a $12\text{ V}$ ideal supply give an unloaded tap voltage of $6.0\text{ V}$. What does the tap voltage drop to if you connect a $10\ \text{k}\Omega$ load resistor across the lower arm?
+   > [!success]- Check your reasoning
+   > The $10\ \text{k}\Omega$ load is in **parallel** with the lower $10\ \text{k}\Omega$ arm, halving the lower arm's equivalent resistance to $10 \parallel 10 = 5.0\ \text{k}\Omega$. By the divider rule, $V_{\text{out}} = 12 \times \dfrac{5.0}{10 + 5.0} = \mathbf{4.0\text{ V}}$.
+
+3. (`0625` §4.4) A metal-cased $1.15\text{ kW}$ kettle runs on $230\text{ V}$ mains. (a) Choose an appropriate fuse from $3\text{ A}$, $5\text{ A}$, $7\text{ A}$, $13\text{ A}$. (b) Why is a working fuse **not** enough to protect a user from shock if the earth wire is disconnected and a live wire touches the metal case?
+   > [!success]- Check your reasoning
+   > - **(a)** Normal current $I = P/V = 1150 / 230 = 5.0\text{ A}$; pick the next rating strictly above normal current so surges on switch-on don't blow it prematurely — **$7\text{ A}$** (or $13\text{ A}$ if only UK BS 1362 ratings $3\text{ A}/13\text{ A}$ are offered; among the four listed, **$7\text{ A}$** is the closest rating above $5.0\text{ A}$).
+   > - **(b)** Without an earth wire offering a low-resistance fault path to blow the fuse immediately, the metal case sits at $230\text{ V}$; a person touching it draws ~30–100 mA through their body — lethal to the heart, yet far too small to melt a $7\text{ A}$ fuse.
 
 ---
 

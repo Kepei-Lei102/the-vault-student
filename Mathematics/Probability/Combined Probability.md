@@ -1,5 +1,7 @@
 ---
 chinese: 组合概率 (zǔhé gàilǜ)
+aliases:
+  - 组合概率
 prerequisites:
   - "[[Probability Basics]]"
   - "[[Set Operations]]"
@@ -12,7 +14,6 @@ leads_to:
 tags:
   - subject/mathematics
   - domain/probability
-  - level/GCSE
   - level/IGCSE
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
@@ -27,6 +28,8 @@ tags:
   - notation/set-notation
   - misconception/addition-vs-multiplication
   - misconception/independent-vs-mutually-exclusive
+  - curriculum/Cambridge-9709
+  - type/deep
 ---
 
 # Combined Probability
@@ -52,7 +55,13 @@ Combined probability answers two types of question:
 - **"OR" questions** — "What is the probability of $A$ **or** $B$ (or both)?" → **add**, but subtract the overlap.
 - **"AND" questions** — "What is the probability of $A$ **and** $B$ both happening?" → **multiply**. For independent events, multiply the original probabilities. For dependent events (e.g., without replacement), multiply along branches of a tree diagram — the second probability adjusts. See [[Conditional Probability]] for the formal version.
 
-### 中文 Anchor
+### 中文锚点
+
+早起摸黑从抽屉里拿袜子：如果只抓一只，「拿到黑袜子**或者**灰袜子都行」是在放宽中奖范围，互不重叠的可能要**相加**；如果要连抓两只，「第一只是黑的**而且**第二只还是黑的」是在连闯两关，第二关只能在第一关通过的那部分情形里继续筛，两次的概率要**相乘**——而且第一只穿在脚上不放回抽屉时，抽屉里剩下的总数和黑袜子数都少了一只，第二关的分数（分子分母）也得跟着改。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|

@@ -1,9 +1,9 @@
 ---
 chinese: 电流 (diànliú)
+aliases:
+  - 电流
 prerequisites:
   - "[[Physical Quantities and Units]]"
-  - "[[Stories/Franklin's Coin Flip]]"
-  - "[[Franklin's Coin Flip]]"
 leads_to:
   - "[[Electric Field]]"
   - "[[Resistance]]"
@@ -28,6 +28,8 @@ tags:
   - misconception/conventional-current-is-wrong
   - misconception/power-station-sends-electrons
   - misconception/ion-streams-cancel
+  - curriculum/Cambridge-9702
+  - curriculum/Cambridge-0625
 ---
 
 # Electric Current 电流
@@ -35,6 +37,12 @@ tags:
 > *Flip the switch and the lamp answers instantly. Now the shock: inside that cord, the electrons are crawling at about a tenth of a millimetre per second — slower than the tip of your wall clock's minute hand. An electron setting out from the switch would need over four hours to reach the bulb. Something in that wire does move at nearly the speed of light, but it is not the electrons — and by the end of this card, "the current is 2 amperes" will unpack into a full picture: how many carriers, carrying how much charge each, marching how fast, through what gate. The picture is one formula, $I = nAvq$, and it is the microscopic engine underneath everything electrical that follows.*
 
 ## 中文锚点
+
+按下墙上的开关，天花板上的灯瞬间就亮了，这就像拧开一根原本灌满水的长水管的龙头：龙头附近的水并没有在一毫秒内冲十米、直达喷头，而是压力波几乎瞬间传遍整根水管，把整根水管里的水柱同时往前推，喷头立刻就出水了。铜导线里的自由电子也是这样——单个电子顺着导线往前挪的**漂移速度**比蜗牛爬还慢，但因为每立方毫米的金属里就挤着海量自由电子，大家同时慢悠悠往前迈步，每秒钟穿过导线横截面的电荷量（也就是**电流**）依然能稳定在安培量级。
+
+---
+
+## Key Vocabulary · 术语对照
 
 | English | 中文 | one-line meaning |
 |---|---|---|
@@ -51,6 +59,8 @@ tags:
 | electron flow | 电子流 | the electrons' actual direction — opposite the arrow |
 | direct / alternating current | 直流 / 交流 | one fixed direction vs direction reversing periodically |
 
+---
+
 ## The bottom of the tower — charge
 
 Everything electrical is defined in terms of something else. Magnetic flux density is force per unit current ([[Lorentz Force]]); potential difference is energy per unit charge; resistance is voltage over current. Chase the definitions down and it can feel circular — until you hit the floor. The floor is **charge**: the one electrical quantity that is not defined through the others but simply *possessed* by matter, the way mass is. Every other quantity in the tower is built from it. Three properties do all the work:
@@ -58,9 +68,9 @@ Everything electrical is defined in terms of something else. Magnetic flux densi
 - **Charge comes in two signs.** Like signs repel, unlike attract. The names *positive* and *negative* are inherited labels — [[Stories/Franklin's Coin Flip]] tells how they were assigned, by a fair guess, 150 years before anyone could check it.
 
 > [!question] The hunter's two follow-ups — ask them now, they're excellent
-> That one sentence should bother you twice. **If unlike signs attract, why don't the electrons crash into the nucleus?** By 19th-century physics they *must* — an orbiting (accelerating) charge radiates energy away, and the calculated death spiral takes about 16 picoseconds; every atom in the universe should have collapsed at once. It doesn't, because the electron is not a tiny planet but a wave, and a wave wrapped around a nucleus has a **lowest rung it cannot fall below** — [[Wave–Particle Duality]] is that story, and this paradox is precisely what forced quantum mechanics into existence. **And if like signs repel, how does a nucleus hold dozens of protons a femtometre apart?** It can't — not with these two forces. There is a third one: the **strong force**, which ignores charge, outmuscles the electric repulsion at nuclear range, and vanishes beyond it — [[Particle Physics]] carries it. Both questions are the right instinct: a rule this simple should be interrogated until it cracks, and each crack opens a new floor of physics.
+> That one sentence should bother you twice. **If unlike signs attract, why don't the electrons crash into the nucleus?** By 19th-century physics they *must* — an orbiting (accelerating) charge radiates energy away, and the calculated death spiral takes about 16 picoseconds; every atom in the universe should have collapsed at once. It doesn't, because the electron is not a tiny planet but a wave, and a wave wrapped around a nucleus has a **lowest rung it cannot fall below** — [[Wave-Particle Duality|Wave–Particle Duality]] is that story, and this paradox is precisely what forced quantum mechanics into existence. **And if like signs repel, how does a nucleus hold dozens of protons a femtometre apart?** It can't — not with these two forces. There is a third one: the **strong force**, which ignores charge, outmuscles the electric repulsion at nuclear range, and vanishes beyond it — [[Particle Physics]] carries it. Both questions are the right instinct: a rule this simple should be interrogated until it cracks, and each crack opens a new floor of physics.
 - **Charge is conserved.** The total charge of an isolated system never changes — not in chemistry, not in nuclear decay, not anywhere yet observed. When charge seems to appear (rubbing a balloon), it has only *moved*: friction transfers electrons from one surface to the other; nothing is created. This is the deepest conservation law in the card, and it is the reason current entering a junction must equal current leaving ([[Kirchhoff's Laws]]).
-- **Charge is quantised.** It comes in whole-number multiples of the **elementary charge** $e = 1.60 \times 10^{-19}\ \text{C}$ — the charge of a proton, and (with a minus sign) of an electron. Millikan's oil-drop experiment measured it in 1909 by balancing charged droplets against gravity and finding their charges always stepped by the same amount. No free particle with a fraction of $e$ has ever been caught. (Quarks carry $\pm\tfrac{1}{3}e$ and $\pm\tfrac{2}{3}e$, but they are permanently confined inside protons and neutrons — the fractions never walk alone.) And yes — *quantised* is the same word as in **quantum physics**: Latin *quantus*, "how much", turned into a noun for the smallest indivisible lump. The name of the whole field honours Planck's 1900 discovery that **energy**, too, is exchanged in lumps ([[Photoelectric Effect]] is where that lump becomes undeniable) — charge got there first, but energy got the naming rights.
+- **Charge is quantised.** It comes in whole-number multiples of the **elementary charge** $e = 1.60 \times 10^{-19}\ \text{C}$ — the charge of a proton, and (with a minus sign) of an electron. Millikan's oil-drop experiment measured it in 1909 by balancing charged droplets against gravity and finding their charges always stepped by the same amount. No free particle with a fraction of $e$ has ever been caught. (Quarks carry $\pm\tfrac{1}{3}e$ and $\pm\tfrac{2}{3}e$, but they are permanently confined inside protons and neutrons — the fractions never walk alone.) And yes — *quantised* is the same word as in **quantum physics**: Latin *quantus*, "how much", turned into a noun for the smallest indivisible lump. The name of the whole field honours Planck's 1900 discovery that **energy**, too, is exchanged in lumps ([[Wave-Particle Duality|Photoelectric Effect]] is where that lump becomes undeniable) — charge got there first, but energy got the naming rights.
 
 > [!info] A coulomb is literally a count
 > Since the 2019 redefinition of the SI, the elementary charge is *fixed by definition*: $e = 1.602\,176\,634 \times 10^{-19}$ C **exactly**. Run that backwards and one coulomb is exactly $6.241\,509\ldots \times 10^{18}$ elementary charges — about six and a quarter billion billion electrons. The unit of charge is no longer measured against a standard; it *is* a tally of particles. ([[Physical Quantities and Units]] carries the full 2019 story: the ampere is the SI base unit, and the coulomb is one ampere-second.)
@@ -94,7 +104,7 @@ A current is not a substance; it is a *headcount*. Anything charged and mobile c
 
 That third row deserves its picture, because the classic example has quietly gone extinct. A **neon sign** is not an LED strip bent into letters: it is a glass tube of thin neon gas with a high voltage across its ends — high enough to tear electrons off the atoms — and the current through the tube is carried by the torn-apart gas itself, electrons one way, positive ions the other. The glow *is* the traffic: ions recapturing electrons and paying the reunion out as light. Today's "neon" shopfronts are almost all LED imitations — the gas parade retired, but lightning and every spark you've ever been zapped by still run on it.
 
-![[electric-current-neon-comic.png|700]]
+![[electric-current-neon-comic.webp|700]]
 
 The electrolyte row hides a classic trap: the two ion streams move in *opposite directions* — do they cancel? No — they **add**. A positive ion moving right and a negative ion moving left both shift positive charge rightwards; both count the same way at the gate. Watch the signs, not the traffic.
 

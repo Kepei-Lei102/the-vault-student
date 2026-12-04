@@ -1,11 +1,13 @@
 ---
 chinese: 张力 (zhānglì)
+aliases:
+  - 张力
 prerequisites:
   - "[[Force (Vocab)]]"
   - "[[Newton's Laws of Motion]]"
 leads_to:
   - "[[Forces and Equilibrium]]"
-  - "[[Connected Particles]]"
+  - "[[Newton's Laws of Motion]]"
 tags:
   - subject/physics
   - subject/mathematics
@@ -14,7 +16,6 @@ tags:
   - level/A-Level
   - curriculum/Cambridge-9709
   - curriculum/Cambridge-9702
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-Physics
   - curriculum/AP-Physics-1
@@ -40,9 +41,7 @@ A rope can never *push* — only pull. If two bodies are connected by a rope and
 
 ### 中文锚点
 
-**张力 (zhānglì)** = 沿绳方向**拉**着物体的力。
-
-中文物理里"张力"和英文 tension 完全对应。这张卡片要交代的，是 Cambridge 题目里两个**简化假设**的英文措辞，以及一个常见的英文理解陷阱。
+拔河时攥紧麻绳，或者拎着行李带拉带轮行李箱：要是改用一根软绳去「推」箱子前进，绳子立刻就会软塌下去——因为绳子里的**张力**永远只能顺着绳身方向**往里拉**两端拴住的物体，绝不会往外顶。当连接两个物体的绳子比它所拉的重物轻得多、又几乎不伸长时，绕过光滑滑轮后，整根绳子里的张力处处相等，两头的物体就被锁进了同一个步调：你进一寸我退一寸，加速度大小始终相同。
 
 ---
 
@@ -54,7 +53,7 @@ This phrase shows up on virtually every connected-particles question. Each adjec
 |---|---|---|---|
 | **light** | 轻 (无质量) | The string has zero mass | $T$ is the **same** at every point along the rope. Otherwise N2 on the rope itself would demand different tensions at different points. |
 | **inextensible** | 不可伸长 | The string's length cannot change | Two bodies connected to it have the **same speed and the same magnitude of acceleration** at every instant. |
-| **string** | 绳 (柔性) | Cannot transmit thrust | Tension is positive only — never negative. (For "rigid rod" replace with [[Rod (Vocab)]]; rods can transmit both tension *and* thrust.) |
+| **string** | 绳 (柔性) | Cannot transmit thrust | Tension is positive only — never negative. (For "rigid rod" replace with Rod (Vocab); rods can transmit both tension *and* thrust.) |
 
 > [!tip] The two assumptions you actually use
 > When solving an exam question, the "light inextensible string" phrase reduces to **two equations** in your worked solution:
@@ -95,8 +94,8 @@ In a connected-particles problem the forces on the two masses by the rope are *e
 - **Prerequisite:** [[Force (Vocab)]] — tension is one of the named forces.
 - **Prerequisite:** [[Newton's Laws of Motion]] — N3 explains why both ends of the rope feel equal-and-opposite pulls.
 - **Application:** [[Forces and Equilibrium]] — tension as a force in resolution / equilibrium problems.
-- **Application:** [[Connected Particles]] — pulley problems, masses on inclines connected by a rope, the "add the equations" trick.
-- **Sibling:** [[Thrust (Vocab)]] — the corresponding force in a rigid rod, which can also push.
+- **Application:** [[Newton's Laws of Motion|Connected Particles]] — pulley problems, masses on inclines connected by a rope, the "add the equations" trick.
+- **Sibling:** Thrust (Vocab) — the corresponding force in a rigid rod, which can also push.
 
 ---
 

@@ -1,8 +1,9 @@
 ---
 chinese: 关系型数据库 (guānxì xíng shùjùkù)
+aliases:
+  - 关系型数据库
 prerequisites:
   - "[[File Handling]]"
-  - "[[File Processing and Exception Handling]]"
   - "[[User-Defined Data Types]]"
 leads_to:
   - "[[SQL]]"
@@ -80,7 +81,7 @@ Add the smaller ones — no shared access control, no way to ask a question nobo
 
 ## Codd's model — tables linked by values
 
-Codd's insight is easy to miss because it now looks obvious. Earlier database systems (hierarchical and network models) linked records with **pointers** — physical addresses, like the linked lists of [[Linked Lists]]. Fast, and brittle: the program had to *navigate* the pointers, and a change to storage broke it. Codd replaced pointers with **values**: a row in ORDER holds `CustomerID = C1`, and the link to the customer is nothing more than *the row in CUSTOMER whose primary key is C1*. No addresses, no navigation, no knowledge of how either table is stored. A query says *what* it wants ("orders and the customers who placed them") and the DBMS works out *how* — the knowledge-axis decoupling of [[Decouple and Recouple]], applied to data.
+Codd's insight is easy to miss because it now looks obvious. Earlier database systems (hierarchical and network models) linked records with **pointers** — physical addresses, like the linked lists of [[Linked List|Linked Lists]]. Fast, and brittle: the program had to *navigate* the pointers, and a change to storage broke it. Codd replaced pointers with **values**: a row in ORDER holds `CustomerID = C1`, and the link to the customer is nothing more than *the row in CUSTOMER whose primary key is C1*. No addresses, no navigation, no knowledge of how either table is stored. A query says *what* it wants ("orders and the customers who placed them") and the DBMS works out *how* — the knowledge-axis decoupling of [[Decouple and Recouple]], applied to data.
 
 ### The vocabulary, and what each word buys
 
@@ -312,6 +313,6 @@ The row of a table is the **record** of [[User-Defined Data Types]] — a fixed 
 
 - **Uses:** [[Balanced Trees]] — the B+ tree behind every index and the "secondary key" of the terminology list; [[Hash Tables]] — the other index structure, and the join algorithm's workhorse; [[Decouple and Recouple]] — the transaction as deliberate coupling, and value-linking as the knowledge-axis decoupling of data from programs.
 
-- **Related:** [[Operating Systems]] — the DBMS runs on the OS's file system and, for durability, has to know exactly which of the OS's write buffers have actually reached the disk; [[Linked Lists]] — the pointer-linking that Codd's value-linking replaced.
+- **Related:** [[Operating Systems]] — the DBMS runs on the OS's file system and, for durability, has to know exactly which of the OS's write buffers have actually reached the disk; [[Linked List|Linked Lists]] — the pointer-linking that Codd's value-linking replaced.
 
 - **Misconception traps cleared:** a database is a big spreadsheet; the primary key is the first column; normalisation saves space; foreign keys must be unique; M:M can be stored on one side; 2NF applies to single-field keys.

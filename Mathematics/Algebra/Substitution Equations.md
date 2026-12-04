@@ -1,5 +1,8 @@
 ---
 chinese: 换元方程 (huàn yuán fāngchéng) / 代换法
+aliases:
+  - 换元方程 (huàn yuán fāngchéng)
+  - 代换法
 prerequisites:
   - "[[Quadratic Equations]]"
   - "[[Indices in Algebra (Vocab)]]"
@@ -17,9 +20,7 @@ tags:
   - level/AP
   - curriculum/Cambridge-0606
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
   - syllabus/0606-4-3
   - syllabus/9709-1-1
   - type/deep
@@ -49,24 +50,11 @@ This card is the *final* card on the 0606 syllabus list. It also forms the conce
 
 ### 中文锚点
 
-**换元方程 (huàn yuán fāngchéng)** = 通过**代换** (dàihuàn) $u = g(x)$，把一个看起来不是二次的方程**伪装解开**，变成关于 $u$ 的二次方程。
+化装舞会上，朋友套着一身熊装你照样认得出来：走路的样子、身高都露了馅。方程 $x^4 - 5x^2 + 4 = 0$ 就是一个穿着戏服的二次方程。里面没有一个 $x$ 是单独出现的，每个 $x$ 都以 $x^2$ 的身份露面，那就给这块东西起个名字 $u$，戏服立刻脱落：$u^2 - 5u + 4 = 0$，一下就能分解。只要某个式子既被平方了、又单独出现，这一招就通用：$e^{2x}$ 旁边有 $e^x$，$\sin^2 x$ 旁边有 $\sin x$，$(\ln x)^2$ 旁边有 $\ln x$。先解出 $u$，再把戏服脱掉——从每一个 $u$ 反过来求出背后的 $x$——还要记得戏服能扮成的样子有限制：$e^x$ 永远不会是负数，$\sin x$ 永远出不了 $[-1, 1]$，所以有些 $u$ 的值根本对应不到任何 $x$。
 
-五步法：
-1. **找到代换** $u = g(x)$ — 看哪个表达式被"平方"了
-2. **代入** — 把方程变成 $Au^2 + Bu + C = 0$
-3. **解 $u$** — 因式分解或二次公式
-4. **回代** — 把每个 $u$ 解换回 $x$，解 $g(x) = u_1$ 和 $g(x) = u_2$
-5. **检查定义域** — 有些 $u$ 值不合法（如 $u = e^x$ 必须 $> 0$，$u = \sin x$ 必须 $\in [-1, 1]$）
+### 术语对照
 
-最常见的"伪装"：
-
-| 方程类型 | 代换 |
-|---|---|
-| $x^4$ 含偶次幂 | $u = x^2$ |
-| $x^{2/3}$ 类分数次幂 | $u = x^{1/3}$ |
-| 指数方程 $e^{2x}, 4^x = (2^x)^2$ | $u = e^x$ 或 $u = 2^x$ |
-| 三角方程 $\sin^2 x$ | $u = \sin x$ |
-| 对数方程 $(\ln x)^2$ | $u = \ln x$ |
+换元：substitution；代换 $u = g(x)$：the substitution；回代：back-substitution（把 $u$ 换回 $x$）；定义域检查：domain check。
 
 ---
 

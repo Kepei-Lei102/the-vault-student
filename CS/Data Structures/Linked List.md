@@ -1,5 +1,8 @@
 ---
 chinese: 链表 (liànbiǎo)
+aliases:
+  - Linked Lists
+  - 链表
 prerequisites:
   - "[[Arrays]]"
   - "[[Stacks and Queues]]"

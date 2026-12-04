@@ -1,5 +1,7 @@
 ---
 chinese: 匀加速运动公式 (yún jiā sù yùn dòng gōngshì)
+aliases:
+  - 匀加速运动公式
 prerequisites:
   - "[[Kinematics Calculus]]"
   - "[[Newton's Laws of Motion]]"
@@ -8,7 +10,6 @@ prerequisites:
   - "[[Area Under a Graph (Vocab)]]"
 leads_to:
   - "[[Projectile Motion]]"
-  - "[[Free Fall]]"
   - "[[Choosing Effective Equations]]"
   - "[[Braking Systems]]"
   - "[[Work, Energy and Power]]"
@@ -21,7 +22,6 @@ tags:
   - curriculum/Cambridge-9709
   - curriculum/Cambridge-9702
   - curriculum/Cambridge-0625
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-Physics
   - curriculum/AP-Physics-1
@@ -68,15 +68,7 @@ Five quantities, four equations, one quantity always absent from each. **Every S
 
 ### 中文锚点
 
-**SUVAT** 是英文力学里**匀加速直线运动 (yún jiā sù zhí xiàn yùn dòng)** 的五个公式的简称，对应五个字母：
-
-- **s** = 位移 (signed; 不一定等于路程)
-- **u** = 初速度
-- **v** = 末速度
-- **a** = 加速度 (must be **constant** for SUVAT to apply)
-- **t** = 时间
-
-考试关键：**给定三个量，求另外两个**。挑公式的窍门 — 选**含有那三个已知量、且含有所求量、但不含你不关心的第五个量**的那条公式。
+留意一下电梯刚从一楼起步的那两秒：如果它每秒的速度都稳定增加 $1.5\text{ m/s}$，那么把速度随时间的变化画成图像，就是一条笔直的斜线，这段时间上升的高度也就正好等于“初速度与末速度的平均值”乘上时间。匀加速直线运动的那五个公式，背后其实就这一个机关：只要加速度恒定不变，位移、初速度、末速度、加速度和时间这五个量就被这条直线牢牢锁在一起，知道任意三个，剩下两个就板上钉钉；反过来，一旦加速度中途变了，速度图线一弯，这套捷径立刻失效，就只能交给微积分去算。
 
 ---
 
@@ -161,7 +153,12 @@ For a constant-acceleration phase from $u$ at $t=0$ to $v$ at time $t$:
 - **Gradient** = $\dfrac{v - u}{t} = a$ ← this is formula 1.
 - **Area under the graph** = trapezoid area = $\tfrac{1}{2}(u + v) \cdot t$ ← this is formula 5.
 
-Multi-segment problems (constant accel → constant velocity → constant decel — exactly the J22 Q1 question on the recent paper) are stitched together by reading three trapezoid areas off the v-t graph and summing them. Cambridge questions often ask for the v-t graph *and* a numerical answer; sketching the graph first usually makes the algebra obvious.
+Multi-segment problems (constant accel → constant velocity → constant decel — exactly the J22 Q1 question below) are stitched together by reading three trapezoid/triangle areas off the v-t graph and summing them. Sketching the v-t graph first usually makes the algebra obvious.
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE (`0625` §1.2):** solve constant-acceleration motion using **$a = \Delta v / \Delta t$** plus **speed–time graph gradients and areas** (the geometric version of formulas 1 and 5); 0625 does not require memorising all five SUVAT equations or 2D projectiles.
+> - **AS (`9709` P4 §4.2):** master all five 1D SUVAT equations and multi-phase $v$–$t$ graphs (skip the **Projectile Motion** section below, which is off-syllabus for 9709 P4).
+> - **A-Level / IB / AP (`9702` §2.1 · `9231` §3.1 · `IB A.1` · `AP-1 / AP-C` Unit 1):** include both the five 1D equations (and their derivation) and **2D Projectile Motion** ([[Projectile Motion]]).
 
 ---
 
@@ -215,47 +212,54 @@ A car starts from rest and moves in a straight line with constant acceleration f
 (b) Sketch the v-t graph.
 (c) Find the average speed.
 
-**(a) Phase 1: accelerating.** Given $u = 0$, $v = 25$, $s = 200$. We want $t$. Missing variable is $a$ — formula 5: $s = \tfrac{1}{2}(u + v) t$.
+**(a) Phase 1: accelerating.**
+*Trigger:* constant acceleration in Phase 1 with $\{u = 0,\ v = 25,\ s = 200\}$ known, asking for $t$ with $a$ neither given nor asked. *Tool:* SUVAT 5, $s = \tfrac{1}{2}(u + v)t$ (missing $a$).
 $$200 = \tfrac{1}{2}(0 + 25) t \;\Rightarrow\; t = \boxed{16 \text{ s}}.$$
 
-**(b) v-t graph:** straight line from $(0, 0)$ to $(16, 25)$, then horizontal at $25$ until $t = 16 + 16 = 32$ s (since at 25 m/s for 400 m takes 16 s), then straight line down to $(37, 0)$.
+**(b) v-t graph:**
+*Trigger:* piecewise constant acceleration across three stages. *Tool:* straight-line segments on $(t, v)$ — Phase 1 from $(0, 0)$ to $(16, 25)$; Phase 2 horizontal at $v = 25$ for $\Delta t = 400 / 25 = 16\text{ s}$ up to $t = 32\text{ s}$; Phase 3 straight down to $(37, 0)$.
 
-**(c) Average speed = total distance / total time** = $\dfrac{200 + 400 + 62.5}{37} = \dfrac{662.5}{37} \approx \boxed{17.9 \text{ m/s}}$.
-(Final-phase distance = $\tfrac{1}{2}(25 + 0) \times 5 = 62.5$ m using formula 5 again.)
-
-> Notice the strategy: read off which 3 of {s, u, v, a, t} are given for each phase, pick the formula whose missing variable you don't care about, no algebra wasted.
+**(c) Average speed:**
+*Trigger:* *"average speed"* over a multi-stage unidirectional trip. *Tool:* $\text{total distance} \div \text{total time}$, getting Phase 3's distance from triangle area $\tfrac{1}{2}(25)(5) = 62.5\text{ m}$.
+$$\text{Average speed} = \dfrac{200 + 400 + 62.5}{37} = \dfrac{662.5}{37} \approx \boxed{17.9 \text{ m/s}}.$$
 
 ### Example 2 — Vertical projection (M24 P42 Q2, 4 marks)
 
 A particle is projected vertically upwards from horizontal ground. The speed of the particle 2 seconds after projection is 5 m/s and it is travelling downwards. (a) Find the speed of projection. (b) Find the distance travelled between the two times at which the speed is 10 m/s.
 
-Sign convention: **up = positive**. So 2 s in, the velocity is $v = -5$ m/s (downward). $g$ acts downward, so $a = -10$ m/s².
+Sign convention: **up = positive** throughout ($a = -10\text{ m/s}^2$, and "5 m/s downwards" means $v = -5\text{ m/s}$).
 
-**(a) Find $u$.** Given $v = -5$, $a = -10$, $t = 2$. Want $u$. Missing $s$ — formula 1: $v = u + at$.
+**(a) Find $u$.**
+*Trigger:* free fall with $\{v = -5,\ a = -10,\ t = 2\}$ known, wanting $u$ without $s$. *Tool:* SUVAT 1, $v = u + at$.
 $$-5 = u + (-10)(2) \;\Rightarrow\; u = \boxed{15 \text{ m/s upward}}.$$
 
-**(b) Distance between speed = 10 m/s twice.** The speed is 10 m/s once on the way up (with $v = +10$) and once on the way down (with $v = -10$). The displacement *between these two events* tells us the distance travelled (the body is above the lower-speed-up height the whole time, so distance = displacement here).
-
-Using formula 4 between $v = +10$ (initial) and $v = -10$ (final), with $a = -10$:
-$$(-10)^2 = (10)^2 + 2(-10) s \;\Rightarrow\; 0 = -20 s \;\Rightarrow\; s = 0.$$
-
-So the *displacement* between the two events is zero (it returns to the same height). The *distance travelled* is twice the rise from the moment $v = +10$ to the apex:
-$$0^2 = 10^2 + 2(-10) h_{\text{rise}} \;\Rightarrow\; h_{\text{rise}} = 5 \text{ m}.$$
-Total distance = $\boxed{10 \text{ m}}$.
-
-This question is a classic test of the **distance vs displacement** distinction (covered in [[Kinematics Calculus]] §"The Three Graphs"). The displacement is 0, but the body actually travelled 10 m in total.
+**(b) Distance between the two instants where speed $= 10\text{ m/s}$.**
+*Trigger:* *"distance travelled"* (not displacement!) across a turnaround through the apex ($v = 0$), between $v_1 = +10$ (going up) and $v_2 = -10$ (coming down). *Tool:* split at the apex $v = 0$ and apply SUVAT 4 ($v^2 = u^2 + 2as$, missing $t$) to find the rise $h_{\text{rise}}$, then double by symmetry.
+$$0^2 = 10^2 + 2(-10) h_{\text{rise}} \;\Rightarrow\; h_{\text{rise}} = 5 \text{ m} \;\Longrightarrow\; \text{total distance} = 2 \times 5 = \boxed{10 \text{ m}}.$$
+*(Notice that direct SUVAT from $v = +10$ to $v = -10$ gives net **displacement** $s = 0$, because the particle returns to the same height while covering $10\text{ m}$ of path.)*
 
 ### Example 3 — Connected SUVAT and Newton's 2nd (M24 P42 Q7, abbreviated)
 
-Particle P released from rest at A on a smooth slope of length 0.75 m at angle $\theta$ where $\sin\theta = 0.6$. Verify P reaches B with speed 3 m/s after 0.5 s.
+Particle P is released from rest at A on a smooth slope of length 0.75 m at angle $\theta$ where $\sin\theta = 0.6$. Verify that P reaches B with speed 3 m/s after 0.5 s.
 
-**Step 1 — find acceleration (N2 on the slope):** $a = g\sin\theta = 10 \times 0.6 = 6$ m/s² down the slope. (See [[Newton's Laws of Motion]] Example 2 for this derivation.)
+*Trigger:* forces/geometry given on a smooth slope, kinematics asked at the end of the slope. *Tool:* two-framework chain — N2 along the slope ($a = g\sin\theta$) to establish constant $a$, then SUVAT 4 ($v^2 = u^2 + 2as$) and SUVAT 1 ($v = u + at$).
 
-**Step 2 — apply SUVAT:** $u = 0$, $a = 6$, $s = 0.75$. Find $v$ and $t$.
-$$v^2 = 0 + 2(6)(0.75) = 9 \;\Rightarrow\; v = 3 \text{ m/s} \;\;\checkmark$$
-$$v = u + at \;\Rightarrow\; 3 = 0 + 6t \;\Rightarrow\; t = 0.5 \text{ s} \;\;\checkmark$$
+- **Step 1 (N2):** $a = g\sin\theta = 10 \times 0.6 = 6\text{ m/s}^2$ down the slope.
+- **Step 2 (SUVAT):** with $u = 0,\ a = 6,\ s = 0.75$:
+  $$v^2 = 0 + 2(6)(0.75) = 9 \;\Rightarrow\; v = 3 \text{ m/s} \;\;\checkmark, \qquad 3 = 0 + 6t \;\Rightarrow\; t = 0.5 \text{ s} \;\;\checkmark$$
 
-This is the canonical **two-framework chain**: N2 gives the constant acceleration, SUVAT then gives the kinematics. Cambridge questions do this all the time — see [[Choosing Effective Equations]] for the general pattern.
+---
+
+## Check your understanding
+
+1. A stone is thrown vertically upwards at $15\text{ m/s}$ from the edge of a cliff $20\text{ m}$ above the sea (take $g = 10\text{ m/s}^2$). Using a **single** sign convention across the whole flight (no splitting at the apex), find its velocity just before hitting the water and the total time of flight.
+2. A braking car decelerates uniformly and travels $21\text{ m}$ during a $3\text{ s}$ window, ending that window at $4\text{ m/s}$. Find its speed at the start of the $3\text{ s}$ window *without* first finding the deceleration $a$.
+3. On Cambridge `9709` / `9231`'s printed MF19 formula sheet, four constant-acceleration equations are printed and **one** of the five on this page is omitted. Which formula is missing from MF19, and when would you reach for it?
+
+> [!success]- Check your reasoning
+> 1. **Hits at $25\text{ m/s}$ downward ($v = -25\text{ m/s}$) after $t = 4.0\text{ s}$.** Take up positive from the cliff top: $u = +15$, $a = -10$, net displacement to the sea $s = -20$. Missing $t \implies$ SUVAT 4: $v^2 = 15^2 + 2(-10)(-20) = 225 + 400 = 625$; since the stone hits moving downward, $v = \mathbf{-25\text{ m/s}}$. Then SUVAT 1 gives $-25 = 15 + (-10)t \implies t = \mathbf{4.0\text{ s}}$ across rise and fall in one shot.
+> 2. **$u = 10\text{ m/s}$.** Given $\{s = 21,\ v = 4,\ t = 3\}$, missing $a \implies$ SUVAT 5: $21 = \tfrac{1}{2}(u + 4)(3) \implies u + 4 = 14 \implies u = \mathbf{10\text{ m/s}}$.
+> 3. **Formula 3, $s = vt - \tfrac{1}{2}at^2$ (missing $u$), is omitted on MF19** (see [[MF19 Reference (9709)]]). Use it whenever final velocity $v$, acceleration $a$, and time $t$ are known (for instance, working backwards from a known stopping state $v = 0$).
 
 ---
 
@@ -285,32 +289,32 @@ Only one component is constant-acceleration (vertical, with $a = -g$). The other
 
 ## Exam Notes
 
-### Cambridge 9709 Paper 4 (Mechanics, AS) — §4.2
+### Cambridge 9709 (AS Level), Paper 4 §4.2
 
-The five formulae are *listed but not given* on the formula sheet for Paper 4 — students must memorise them or derive them from the calculus.
+"Understand the concepts of distance and speed as scalar quantities, and of displacement, velocity and acceleration as vector quantities", "Restricted to motion in one dimension only"; "sketch and interpret displacement–time graphs and velocity–time graphs", appreciating that the area under a velocity–time graph is displacement and the gradients give velocity and acceleration; "use differentiation and integration with respect to time" for non-constant acceleration ([[Kinematics Calculus]]); and the constant-acceleration formulae. "The term 'deceleration' may sometimes be used in the context of decreasing speed." No projectiles, no 2D. Paper 4 has no formula sheet: the five equations are written from memory.
 
-**In scope:** 1D motion only; SUVAT for constant $a$; v-t and s-t graph reading; calculus kinematics for non-constant $a$.
+### Cambridge 9702 (A Level Physics), §2.1 Equations of motion
 
-**Not in scope:** projectile motion, 2D motion, vector forms.
+Define and use distance, displacement, speed, velocity and acceleration; represent them graphically; "determine displacement from the area under a velocity–time graph", velocity and acceleration from gradients; "derive, from the definitions of velocity and acceleration, equations that represent uniformly accelerated motion in a straight line" (the derivation in this card is examinable); solve problems with them "including the motion of bodies falling in a uniform gravitational field without air resistance"; "describe an experiment to determine the acceleration of free fall using a falling object"; and "describe and explain motion due to a uniform velocity in one direction and a uniform acceleration in a perpendicular direction" ([[Projectile Motion]]).
 
-> [!info] On the data sheet
-> Paper 4 has no data sheet of its own. SUVAT formulae must be written from memory.
+> [!info] On the 9702 formulae page
+> The syllabus's formulae page lists the uniformly accelerated motion equations; the derivation is still examinable.
 
-### Cambridge 9702 (A-Level Physics) — §2.1
+### Cambridge 0625 (IGCSE Physics), §1.2 Motion
 
-Includes: SUVAT for 1D, projectile motion in 2D (as superposition), free-fall experiment to determine $g$, and the v-t graph relations explicitly tested.
+Core: speed as distance per unit time, $v = s/t$; velocity as speed in a given direction; average speed; sketch, plot and interpret distance–time and speed–time graphs; identify rest, constant speed, acceleration and deceleration from a graph's shape; speed from the gradient of a distance–time graph; "Calculate the area under a speed–time graph to determine the distance travelled for motion with constant speed or constant acceleration"; the acceleration of free fall $g$. Supplement: "Define acceleration as change in velocity per unit time; recall and use the equation $a = \dfrac{\Delta v}{\Delta t}$"; acceleration from the gradient of a speed–time graph; "Know that a deceleration is a negative acceleration"; and the motion of objects falling with and without air resistance. **0625 never lists the SUVAT equations**; the earlier note that Extended candidates use $v = u + at$ and $s = ut + \tfrac12 at^2$ is corrected to $a = \Delta v/\Delta t$ plus graph methods.
 
-> [!info] On the 9702 data sheet
-> The data sheet **gives** $s = ut + \tfrac{1}{2}at^2$ and $v^2 = u^2 + 2as$. The other three SUVAT formulae are not given — but they're easily derived from these two plus formula 1.
+### IB Physics, A.1 Kinematics (SL and HL)
 
-### Cambridge 0625 (IGCSE Physics) — §1.2
+"The equations of motion for solving problems with uniformly accelerated motion", with the graphs and projectile motion in the same 9-hour standard-level list; "There is no additional higher level content in A.1".
 
-**Core:** speed, distance, time; v-t graph reading; deceleration as a word.
-**Extended:** SUVAT formulae (often only $v = u + at$ and $s = ut + \tfrac{1}{2} a t^2$); free-fall acceleration; very simple problems.
+### AP Physics 1 and AP Physics C: Mechanics, Unit 1
 
-### A-Level Mathematics Mechanics, IB AA, AP Physics 1/C: Mechanics
+Topics 1.1 Scalars and Vectors, 1.2 Displacement, Velocity and Acceleration, 1.3 Representing Motion, 1.4 Reference Frames and Relative Motion, and 1.5 Vectors and Motion in Two Dimensions (AP 1) or Motion in Two or Three Dimensions (AP C). AP C adds the calculus form.
 
-A-Level Mechanics 1 covers 1D SUVAT and projectile motion in 2D as standard. IB AA Mechanics same. AP Physics 1 includes projectile motion; AP Physics C: Mechanics adds the calculus form (which is [[Kinematics Calculus]] territory).
+### Where this is *not* examined, and what is unverified
+
+Cambridge 0580, 0606 and 9260 have no kinematics. The IB Mathematics AA guide is not on file; its tag records the customary mechanics placement without verification.
 
 ---
 
@@ -320,7 +324,7 @@ A-Level Mechanics 1 covers 1D SUVAT and projectile motion in 2D as standard. IB 
 - **Sports analytics** — sprinters in the 100m have a constant-acceleration phase (~0–4s) followed by approximately constant velocity. Coaches use SUVAT to model the acceleration phase and identify where time is being lost.
 - **Ballistics and motorsport** — projectile SUVAT models everything from artillery to long jumpers to cricket bowling. Range, max height, and time of flight are SUVAT outputs given launch conditions.
 - **Robotics and motion planning** — robot arms move under "trapezoidal velocity profiles" (constant accel up, constant velocity, constant decel down) — exactly the J22 Q1 setup, but executed by a controller. Path planning algorithms use SUVAT to compute reach and timing.
-- **The bridge to calculus and beyond** — once you let $a(t)$ be a function of time (rocket fuel burning, gravitational fall over astronomical distances, drag forces), SUVAT generalises to the ODE $\ddot s = a(s, \dot s, t)$ — the master equation of classical mechanics. SUVAT is the trivial case of that ODE; everything else is the same idea with calculus.
+- **The bridge to calculus and beyond** — once you let $a(t)$ vary (rocket fuel burning, gravitational fall over astronomical distances, drag forces), SUVAT generalises to the ODE $\dfrac{d^2s}{dt^2} = a\!\left(s, \dfrac{ds}{dt}, t\right)$ — the master equation of classical mechanics. SUVAT is the constant-$a$ case of that ODE; everything else is the same idea with calculus ([[Linear Motion under a Variable Force]]).
 
 ---
 
@@ -330,7 +334,7 @@ A-Level Mechanics 1 covers 1D SUVAT and projectile motion in 2D as standard. IB 
 - **Prerequisite:** [[Newton's Laws of Motion]] — N2 ($F = ma$) provides the constant acceleration that SUVAT then turns into kinematics.
 - **Prerequisite:** [[Travel Graphs (Vocab)]], [[Area Under a Graph (Vocab)]] — IGCSE-level v-t graph reading; SUVAT formalises that algebra.
 - **Application:** [[Projectile Motion]] — 2D motion as the superposition of two independent SUVAT axes.
-- **Application:** [[Free Fall]] — the canonical vertical-SUVAT setup.
+- **Application:** Free Fall — the canonical vertical-SUVAT setup.
 - **Application:** [[Choosing Effective Equations]] — SUVAT is one of the major frameworks the M1 problem-recognition layer has to identify; a student who reads "constant acceleration" and immediately picks the right SUVAT formula gains real time on exam day.
 - **Cross-domain bridge:** the trapezoidal velocity profile (constant accel → constant v → constant decel) is the canonical motion plan in robotics; SUVAT is the algebra that programs robots' joint motors.
 

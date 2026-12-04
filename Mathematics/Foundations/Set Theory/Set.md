@@ -1,5 +1,7 @@
 ---
 chinese: 集合 (jíhé)
+aliases:
+  - 集合
 prerequisites: []
 leads_to:
   - "[[Element]]"
@@ -27,7 +29,6 @@ tags:
   - curriculum/Cambridge-0580
   - curriculum/IB-AA
   - curriculum/IB-AI
-  - curriculum/AP
   - curriculum/OxAQA-9260
   - syllabus/0580-E1-2
   - syllabus/9260-N9
@@ -56,6 +57,10 @@ A **set** is a well-defined, unordered collection of distinct objects, called **
 A set is a bag of things — but a strange bag: it doesn't care what order you put things in, and it refuses to hold duplicates. If you throw in a second copy of something, the bag just ignores it.
 
 ### 中文锚点 (Chinese Anchor)
+
+你手机里的通讯录就是一个集合。每个人只出现一次——同一个朋友存了两遍，手机会提醒你合并。顺序无所谓：按名排还是按姓排，里面的人都一样。而且它是确定的：随便挑一个人，他要么在你的通讯录里，要么不在。再想想"我的好朋友们"：在你说清什么才算"好"之前，它还不是一个集合。集合就是一组确定的、互不相同的对象，唯一要紧的是谁在里面。
+
+#### 术语对照
 
 集合：一组**确定的**、**互不相同的**对象组成的整体。
 
@@ -142,7 +147,7 @@ Chinese math uses $\{ \}$ too, so the symbol transfer is smooth. But watch for:
 - **Number systems:** [[Natural Numbers]], [[Number Sets (Vocab)|Number Sets]] ($\mathbb{N}, \mathbb{Z}, \mathbb{Q}, \mathbb{R}$)
 - **Functions:** [[Function]] — a set is the foundation; functions are mappings between sets
 - **Logic bridge:** [[Boolean Algebra]] (via [[Set Operations]]: $\cap \leftrightarrow$ AND, $\cup \leftrightarrow$ OR, $' \leftrightarrow$ NOT)
-- **CS bridge:** [[Python Sets]], [[Data Structures]]
+- **CS bridge:** [[User-Defined Data Types|Python Sets]], [[Arrays|Data Structures]]
 
 ---
 

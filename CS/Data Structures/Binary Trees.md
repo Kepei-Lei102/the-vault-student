@@ -1,5 +1,7 @@
 ---
 chinese: 二叉树 (èrchāshù)
+aliases:
+  - 二叉树
 prerequisites:
   - "[[Arrays]]"
   - "[[Linked List]]"

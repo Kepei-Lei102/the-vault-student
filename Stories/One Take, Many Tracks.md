@@ -1,5 +1,7 @@
 ---
 chinese: 一遍过与多轨录音 (yī biàn guò yǔ duō guǐ lùyīn)
+aliases:
+  - 一遍过与多轨录音
 prerequisites: []
 leads_to:
   - "[[Sound Encoding]]"
@@ -29,7 +31,7 @@ tags:
 
 > *Recording began as a way to freeze a performance and ended as a way to compose with time itself. In between: two war souvenirs mailed home in pieces, a crooner too impatient to sing everything twice, and a guitarist who told the surgeons to set his shattered arm — permanently — at picking angle.*
 
-![[one-take-many-tracks-sneeze-comic.png|560]]
+![[one-take-many-tracks-sneeze-comic.webp|560]]
 
 ## Cast of Characters
 
@@ -91,7 +93,7 @@ Then, on 26 January 1948, on an icy bridge in Oklahoma, his car went off the roa
 
 With the Ampex from Crosby — modified, naturally, with an extra head — he and Mary recorded anywhere they parked: hotel rooms, apartments, the car. **"How High the Moon"** (1951), with its dozen stacked guitar and vocal layers, sat at #1 for nine weeks. Radio hosts asked who the other girls in the group were. There were no other girls; there was Mary, in unison and harmony with herself — a sound with no possible live source, the first #1 hit that **could not be performed**, because it wasn't a performance. It was an *arrangement of performances*. The take had died; the session was born.
 
-![[one-take-many-tracks-other-girls-comic.png|560]]
+![[one-take-many-tracks-other-girls-comic.webp|560]]
 
 One problem remained: sound-on-sound was still destructive — the tower-of-copies problem wearing a new medium. The cure came from inside Ampex: **Sel-Sync** (Ross Snyder, 1955), the quietly brilliant idea of letting the record head double as a playback head for the tracks already laid down, so that new material lands on parallel tracks of the same tape in perfect sync — **and nothing already recorded is touched.** Les Paul immediately commissioned the first eight-track machine, paid about $10,000, took delivery in 1957, and nicknamed it **the Octopus**. This is the moment multitrack recording exists: time on tape now had *addresses*. Ruin track five and you re-record track five; tracks one through four and six through eight do not care. The vocalist can show up on Tuesday, the strings on Friday.
 
@@ -104,6 +106,8 @@ At Abbey Road, **George Martin** and engineer Geoff Emerick had only four-track 
 In California, **Brian Wilson** — who had quit touring after a mid-flight breakdown in December 1964 and stayed home with the machines — assembled **"Good Vibrations"** over seven months, in four different studios, from about ninety hours of tape: interchangeable modular sections, recorded separately and *composed afterward*, at the editing block. Three minutes thirty-five seconds of music; the most expensive single ever made to that date; a #1 hit its own band had to learn to imitate on stage. Deaf in one ear, Wilson mixed in mono and heard arrangements whole, like architecture.
 
 And here the story owes its honest edge: **random access to time has a shadow, and the shadow is that nothing ever has to be finished.** The same freedom that assembled "Good Vibrations" dismantled its successor — *SMiLE* collapsed in 1967 under infinite revisability and Wilson's failing health, and he only completed it thirty-seven years later, in 2004. When every take can be redone, "done" becomes a decision, and some minds cannot make it. Perfectionism is the occupational disease of the editable.
+
+**离线试玩 · Play offline**　[艾比路的两台录音机 · Two Reels at Abbey Road](../Explorables%20离线互动馆/声音工作坊/艾比路的两台录音机.html)。逐轨推起鼓、贝斯和吉他，再闭眼听一次，按下你听见换带的那一刻。
 
 ## Act VI — Random access, literally (1976–now)
 

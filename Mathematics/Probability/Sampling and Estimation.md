@@ -1,11 +1,11 @@
 ---
 chinese: 抽样与估计 (chōuyàng yǔ gūjì)
+aliases:
+  - 抽样与估计
 prerequisites:
   - "[[Linear Combinations of Random Variables]]"
   - "[[Normal Distribution]]"
   - "[[Continuous Random Variables]]"
-  - "[[Inventing Variance]]"
-  - "[[Laplace and Napoleon]]"
 leads_to:
   - "[[Stats Lies Hall of Fame]]"
   - "[[Hypothesis Tests]]"
@@ -16,7 +16,6 @@ tags:
   - domain/probability
   - level/A-Level
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/AP-Statistics
   - curriculum/IB-AA
   - syllabus/9709-6-4
@@ -34,6 +33,12 @@ tags:
 
 ## 中文锚点
 
+煮了一大锅汤，想知道咸淡，谁也不会把整锅汤喝光（**总体**），只要拿勺子舀一勺尝尝（**样本**）就够了——前提是舀之前必须**把汤搅匀**（**随机抽样**），要是汤没搅匀、盐还沉在锅底，只舀表面那一勺，尝得再仔细也是偏的（**偏倚**）。只取一滴汤，碰巧尝到一粒盐花就咸得离谱，碰不上又淡得没味；舀满一勺，勺里各处的浓淡自然就平均掉了。样本量越大，估计值的波动就按 $1/\sqrt{n}$ 的速度收窄，让我们能用一勺汤给出整锅咸淡的可靠区间。
+
+---
+
+## Key Vocabulary · 术语对照
+
 | English | 中文 | one-line meaning |
 |---|---|---|
 | population | 总体 | the whole pot — every member of the group you care about |
@@ -45,6 +50,8 @@ tags:
 | Central Limit Theorem | 中心极限定理 | means of large samples are approximately normal, whatever the population |
 | unbiased estimator | 无偏估计量 | a recipe that is right **on average** across re-runs |
 | confidence interval | 置信区间 | an interval built so the *method* catches the truth a stated fraction of the time |
+
+---
 
 ## Population, sample, and the stirring
 

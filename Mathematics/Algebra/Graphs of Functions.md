@@ -1,5 +1,8 @@
 ---
 chinese: 函数图像 (hánshù túxiàng)
+aliases:
+  - Graph Transformations
+  - 函数图像
 prerequisites:
   - "[[Cartesian Coordinates (Vocab)]]"
   - "[[Function]]"
@@ -10,6 +13,7 @@ prerequisites:
   - "[[Exponential Graphs (Vocab)]]"
   - "[[Remainder and Factor Theorems]]"
   - "[[Transformations (Vocab)]]"
+  - "[[Trigonometric Functions]]"
 leads_to:
   - "[[Modulus Function]]"
   - "[[Cubic Graphs]]"
@@ -24,7 +28,6 @@ tags:
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - syllabus/9260-A12
   - syllabus/0580-E2-10
   - syllabus/0606-4-4
@@ -36,6 +39,8 @@ tags:
   - misconception/shift-direction
   - misconception/stretch-vs-translate
   - misconception/inside-vs-outside
+  - curriculum/Cambridge-9709
+  - type/deep
 ---
 
 # Graphs of Functions 函数图像
@@ -49,13 +54,17 @@ Two tasks show up again and again on exams:
 1. **Recognise the shape** from the equation (is this a parabola, a hyperbola, an exponential?).
 2. **Transform** a known parent graph — shift, stretch, reflect — to produce a new one.
 
-This card catalogues the **parent graphs** you must recognise on sight, then builds the transformation framework $y = af(b(x - c)) + d$ that turns any one parent into a family of related curves.
+Below is the catalogue of **parent graphs** to recognise on sight, followed by the transformation framework $y = af(b(x - c)) + d$ that turns any one parent into a family of related curves.
 
 ### 中文锚点
 
 给瓶子匀速灌水时，每隔一秒记一下水面有多高。把时间放在横轴、水面高度放在纵轴，那一串记录就变成了一条往上走的曲线。到了较细的瓶颈，同样一小杯水挤在更窄的地方，水面升得更快，曲线也就更陡。函数图像的用处正在这里：不用逐个读数字，也能看出一个量变化时，另一个量怎样跟着变。线条的形状，是这种关系留下的痕迹。
 
 ---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE (`0580` E2.10–E2.11, OxAQA `9260` A12):** Focus on **The Parent Graph Catalogue** and **Key Features to Label** (intercepts, turning points, and horizontal/vertical asymptotes; second-derivative inflection tests belong to A-Level).
+> - **IGCSE Additional & AS / IB / AP (`0606`, `9709` §1.2, `IB AA`, `AP Precalculus`):** Master **The Transformation Framework** $y = af(b(x - c)) + d$, **Composing Transformations**, and **Worked Examples 1–4**; the $y = \lvert f(x) \rvert$ and $y = f(\lvert x \rvert)$ reflections connect directly to [[Modulus Function]].
 
 ## The Parent Graph Catalogue
 
@@ -114,9 +123,13 @@ When the exam says "sketch $y = f(x)$, showing clearly...", it usually wants som
 | $x$-intercept(s) / roots | where curve crosses $x$-axis | $x$轴截距 / 根 | Solve $f(x) = 0$ |
 | Vertex / turning point | local max or min | 顶点 / 转折点 | Complete the square, or solve $f'(x) = 0$ |
 | Axis of symmetry | vertical line through vertex | 对称轴 | For $y = ax^2 + bx + c$, $x = -\dfrac{b}{2a}$ |
-| Vertical asymptote | where $f$ blows up | 铅直渐近线 | Find $x$ where denominator = 0 |
+| Vertical asymptote | where $f$ blows up | 铅直渐近线 | Find $x$ where denominator $= 0$ **and** numerator $\neq 0$ (after cancelling common factors) |
 | Horizontal asymptote | end behaviour as $x \to \pm\infty$ | 水平渐近线 | Take $\lim_{x \to \pm\infty} f(x)$ |
-| Point of inflection | curvature flips sign | 拐点 | Solve $f''(x) = 0$ (A-Level) |
+| Point of inflection | curvature flips sign | 拐点 | Find where $f''(x)$ **changes sign** ($f''(x_0) = 0$ alone is not sufficient; A-Level) |
+
+> [!warning] Two necessary-vs-sufficient traps in the feature table
+> - **Denominator zero $\neq$ automatic vertical asymptote:** Always cancel common factors first. In $f(x) = \dfrac{x^2 - 1}{x - 1} = x + 1$ ($x \neq 1$), both numerator and denominator vanish at $x = 1$, leaving a **removable singularity (hole)** at $(1, 2)$ rather than a vertical asymptote. Only an uncancelled denominator zero where the simplified numerator is non-zero — such as $x = 1$ in $g(x) = \dfrac{2}{x - 1}$ — forces $\lvert g(x) \rvert \to \infty$.
+> - **$f''(x_0) = 0 \neq$ automatic point of inflection:** When $f''$ exists, $f''(x_0) = 0$ is *necessary* but not *sufficient*; concavity ($f''(x)$) must reverse sign across $x_0$. Counterexample: $y = x^4$ has $f''(x) = 12x^2 = 0$ at $x = 0$, yet $f''(x) \ge 0$ on both sides, so $(0, 0)$ is a flat-bottomed minimum, not an inflection point (contrast $y = x^3$, where $f''(x) = 6x$ changes sign from negative to positive across $x = 0$).
 
 Vocabulary cheat-sheet: [[Sketching Curves (Vocab)]] has the full list with Chinese translations.
 
@@ -213,6 +226,8 @@ Never try to plot random points from a transformed equation — it's slow and er
 
 Sketch $y = 2(x - 3)^2 - 5$, showing the vertex and the $y$-intercept.
 
+*Trigger:* Completed-square expression $a(x - h)^2 + k$ wrapping the squaring parent $x^2$. *Tool:* Transformation stack $y = af(x - c) + d$ tracked from the parent vertex $(0, 0)$, plus $x = 0$ substitution for the $y$-intercept.
+
 **Parent:** $y = x^2$, vertex at origin.
 **Inside:** $x \mapsto x - 3$ shifts right by 3.
 **Outside:** multiply by 2 (narrower, taller), then subtract 5 (shift down 5).
@@ -225,6 +240,8 @@ Sketch: parabola opening upward, vertex $(3, -5)$, passing through $(0, 13)$. Ax
 ### Example 2 — Reciprocal with shifted asymptotes
 
 Sketch $y = \dfrac{2}{x - 1} + 3$, showing both asymptotes.
+
+*Trigger:* Variable appears in a linear denominator $(x - 1)$ with a constant numerator $2 \neq 0$ and a constant shift $+3$ outside. *Tool:* Reciprocal parent $y = 1/x$ whose asymptotes $x = 0$ and $y = 0$ move only under horizontal and vertical translations respectively.
 
 **Parent:** $y = 1/x$, asymptotes $x = 0$ and $y = 0$.
 **Inside:** $x \mapsto x - 1$ shifts right by 1. Vertical asymptote moves: $x = 0 \mapsto x = 1$.
@@ -239,6 +256,8 @@ Sketch: two branches, asymptotes $x = 1$ (vertical) and $y = 3$ (horizontal), pa
 
 Sketch $y = 4 \cdot 2^{-x} + 1$, showing the $y$-intercept and horizontal asymptote.
 
+*Trigger:* Variable sits in the exponent with a negative sign ($-x$), scaled by $4$ and lifted by $+1$. *Tool:* Exponential parent $y = 2^x$ reflected in the $y$-axis ($b = -1$), then stretched vertically ($\times 4$) before translating upward ($+1$).
+
 **Parent:** $y = 2^x$, asymptote $y = 0$, $y$-intercept $(0, 1)$.
 **Inside:** $x \mapsto -x$ reflects in the $y$-axis → $y = 2^{-x}$, now decay. Still passes $(0, 1)$, asymptote still $y = 0$.
 **Outside:** multiply by 4 → $y$-intercept becomes $(0, 4)$. Add 1 → shift up 1, so asymptote moves to $y = 1$ and $y$-intercept becomes $(0, 5)$.
@@ -248,6 +267,8 @@ Sketch: decay curve from top-left, passing through $(0, 5)$, asymptote $y = 1$.
 ### Example 4 — Identifying transformations from a graph
 
 A graph looks like $y = \sqrt{x}$ but starts at $(2, -1)$ instead of $(0, 0)$, and at $x = 6$ the value is $y = 3$. Find the equation.
+
+*Trigger:* Known parent shape ($y = \sqrt{x}$) with a relocated endpoint $(2, -1)$ and one calibration point $(6, 3)$. *Tool:* Anchor translations $(c, d)$ from the image of the endpoint $(0, 0)$ (which stretches leave at zero), then solve for the vertical scale factor $a$ using the second point.
 
 **Parent:** $y = \sqrt{x}$.
 **Shifts:** starts at $(2, -1)$ instead of $(0, 0)$, so shift right 2 and down 1: $y = \sqrt{x - 2} - 1$.
@@ -274,6 +295,22 @@ At $x = 2$, $y = 2\sqrt{0} - 1 = -1$. ✓
 
 ---
 
+## Check your understanding
+
+1. Starting from $y = f(x)$, a student describes $y = f(2x - 6)$ as "stretch horizontally by factor $\tfrac{1}{2}$, then translate right by $6$." Where does the point $(4, 5)$ on $y = f(x)$ actually land on $y = f(2x - 6)$, and what is the mistake in the student's description?
+   > [!success]- Check your reasoning
+   > To reproduce $f(4) = 5$, solve $2x - 6 = 4 \Rightarrow 2x = 10 \Rightarrow x = 5$, so $(4, 5)$ lands at **$(5, 5)$** (whereas "compress by $\tfrac{1}{2}$ then shift right $6$" would put it at $4 \times \tfrac{1}{2} + 6 = 8$). Factoring the inside as $f\bigl(2(x - 3)\bigr)$ shows the horizontal stretch by factor $\tfrac{1}{2}$ is followed by a translation right by **$3$**, not $6$ (or equivalently, translate right by $6$ *first*, then stretch horizontally by $\tfrac{1}{2}$).
+
+2. Does $y = \dfrac{x^2 - 4}{x - 2}$ have a vertical asymptote at $x = 2$? Explain how its graph differs from $y = \dfrac{x^2 + 4}{x - 2}$ near $x = 2$.
+   > [!success]- Check your reasoning
+   > **No.** Since $x^2 - 4 = (x - 2)(x + 2)$, cancelling $(x - 2)$ for $x \neq 2$ leaves $y = x + 2$ with a **removable hole** at $(2, 4)$ — outputs stay bounded near $4$. By contrast, in $y = \dfrac{x^2 + 4}{x - 2}$ the numerator at $x = 2$ is $8 \neq 0$, so nothing cancels and $x = 2$ is a genuine **vertical asymptote** where $\lvert y \rvert \to \infty$.
+
+3. (A-Level) A curve satisfies $f''(2) = 0$. Can you conclude that $(2, f(2))$ is a point of inflection?
+   > [!success]- Check your reasoning
+   > **No.** You must also check that $f''(x)$ **changes sign** across $x = 2$. For instance, $f(x) = (x - 2)^4$ has $f''(x) = 12(x - 2)^2$, which equals $0$ at $x = 2$ but stays non-negative on both sides, making $(2, 0)$ a local minimum rather than an inflection point.
+
+---
+
 ## Exam Notes
 
 ### Cambridge 0580 Extended (priority curriculum)
@@ -281,15 +318,15 @@ At $x = 2$, $y = 2\sqrt{0} - 1 = -1$. ✓
 **E2.10 Graphs of Functions** — sketch and interpret $y = ax^n$ for $n = -2, -1, 0, 1, 2, 3$, and simple exponentials $y = a \cdot b^x$. Tables of values may be required.
 **E2.11 Sketching Curves** — shape recognition for linear, quadratic, cubic, reciprocal, exponential. See [[Sketching Curves (Vocab)]].
 
-Typical question: "On the same axes, sketch $y = x^2$ and $y = 2(x-1)^2 + 3$. State the coordinates of the vertex of the second curve." Worth 3–4 marks.
+Typical question: "On the same axes, sketch $y = x^2$ and $y = 2(x-1)^2 + 3$. State the coordinates of the vertex of the second curve."
 
 ### Cambridge 0606 (priority curriculum)
 
-**§4.4 Cubic Graphs** — sketch $y = (x - a)(x - b)(x - c)$ style cubics from factored form, including the modulus $y = \lvert f(x) \rvert$ version. Full treatment in [[Cubic Graphs]] when that card is written.
+**§4.4 Cubic Graphs** — sketch $y = (x - a)(x - b)(x - c)$ style cubics from factored form, including the modulus $y = \lvert f(x) \rvert$ version. Full treatment in [[Cubic Graphs]].
 **§1.4 Modulus** — the graph of $y = \lvert f(x) \rvert$ is a direct transformation of $y = f(x)$: flip negative parts upward. See [[Modulus Function]].
 **§10.2–10.3 Trig Graphs** — transformation framework applied to $\sin$, $\cos$, $\tan$: $y = a\sin(bx) + c$ and $y = a\cos b(x - c)$. See [[Trigonometric Graphs]].
 
-The $y = af(b(x-c)) + d$ framework is the engine behind all three of the above — master it here and those cards become mechanical.
+The $y = af(b(x-c)) + d$ framework is the engine behind all three of the above — master it here and those topics become mechanical.
 
 ### OxAQA 9260
 

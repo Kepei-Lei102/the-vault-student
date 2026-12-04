@@ -1,5 +1,7 @@
 ---
 chinese: 矩阵 (jǔzhèn)
+aliases:
+  - 矩阵
 prerequisites:
   - "[[Four Operations (Vocab)]]"
   - "[[Vectors]]"
@@ -23,6 +25,8 @@ tags:
   - notation/matrix
   - misconception/matrix-multiplication-order
   - misconception/matrix-commutativity
+  - curriculum/Cambridge-9231
+  - curriculum/Edexcel-IAL
 ---
 
 # Matrix 矩阵
@@ -41,13 +45,11 @@ At OxAQA 9260, only $2 \times 2$ and $2 \times 1$ matrices are required.
 
 Think of a matrix as a grid of numbers — like a mini spreadsheet. A $2 \times 2$ matrix is a 2-by-2 grid, and a $2 \times 1$ matrix is just a column of two numbers (which represents a point or vector in 2D).
 
-### 中文锚点 (Chinese Anchor)
+### 中文锚点
 
-矩阵：按行和列排列的数的矩形阵列。中文"矩"意为矩形——名字本身就在告诉你它长什么样。
+早餐店里记了两张小表：第一张表一行记一桌，比如第一桌点了 $2$ 杯咖啡、$3$ 个牛角包；第二张表一行一种点心，单价、热量各占一列。算第一桌的总账时，手指自然会顺着第一桌那**一行**的数量往右走，同时顺着单价那**一列**往下走，把对应的数量与单价相乘再加总。**矩阵**就是把成批的数据按行按列排成的矩形数表，「行乘列、加起来」不是谁硬定的规矩——它就是「数量表」碰上「单价表」时最顺手的算法，一步就能把整张数量表算成一列总账。
 
-矩阵乘法的核心口诀：**行乘列，加起来**。左边矩阵取一行，右边矩阵取一列，对应相乘再相加，得到一个数。
-
-$$\begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} ax + by \\ cx + dy \end{pmatrix}$$
+---
 
 ## Notation
 

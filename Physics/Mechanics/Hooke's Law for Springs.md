@@ -1,21 +1,21 @@
 ---
 chinese: 胡克定律 (Húkè dìnglǜ)
+aliases:
+  - 胡克定律
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[Work, Energy and Power]]"
   - "[[Differentiation]]"
-  - "[[Maclaurin Series]]"
   - "[[Vectors]]"
-  - "[[Stories/Newton vs Hooke]]"
 leads_to:
   - "[[Simple Harmonic Motion]]"
   - "[[Stress, Strain and Young Modulus]]"
   - "[[Progressive Waves]]"
-  - "[[The Quantum Harmonic Oscillator]]"
-  - "[[Stories/The Pendulum Story]]"
   - "[[The Pendulum Story]]"
   - "[[Circular Motion]]"
   - "[[Elastic Strings and Springs]]"
+  - "[[The Kinetic Chain]]"
+  - "[[Tendons as Springs]]"
 tags:
   - subject/physics
   - subject/mathematics
@@ -52,6 +52,7 @@ tags:
   - misconception/k-depends-only-on-material
   - misconception/sign-of-restoring-force
   - misconception/elastic-limit-equals-breaking-point
+  - curriculum/Cambridge-9231
 ---
 
 # Hooke's Law for Springs 胡克定律
@@ -76,7 +77,11 @@ The quantities:
 
 ### 中文锚点
 
-**胡克定律 (Húkè dìnglǜ)** = 弹簧 (或任何线性弹性系统) 被拉伸或压缩时，**恢复力与位移成正比、方向相反**。
+把吉他弦往旁边轻轻拨一点，或者用手往下按床垫里的弹簧：不管你把它往哪边拨偏、按偏，它都会朝**相反方向**使劲把你往平衡位置拽回来；拽得越远，回拉得越狠（$F = -kx$）。式子里那个负号才是灵魂——永远跟偏离对着干、永远指向老家。**胡克定律**之所以在物理里地位极高，是因为它绝不只是钢丝弹簧的脾气：小到两个成键原子稍微一错位，大到风里轻晃的步行桥，宇宙中几乎所有稳定系统只要在平衡点附近轻轻偏离一点，拉它回家的力就都长得跟弹簧一模一样。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | 数学 |
 |---|---|---|
@@ -86,8 +91,6 @@ The quantities:
 | Elastic potential energy | 弹性势能 (tánxìng shìnéng) | $\tfrac{1}{2} k x^2$ |
 | Elastic limit | 弹性极限 (tánxìng jíxiàn) | 弹簧超过此点后不再服从 $F = -kx$ |
 | Equilibrium (natural length) | 自然长度 / 平衡位置 (zìrán chángdù / pínghéng wèizhi) | $x = 0$ |
-
-中文物理早就介绍过 $F = kx$，但**英语物理体系把这条定律的地位看得比中国课本高得多** —— 它不只是"弹簧的性质"，而是**所有"靠近平衡位置的小振动"的统一形式**。本卡的核心任务，就是把"为什么宇宙中所有的振动看起来都像弹簧"讲清楚。
 
 ---
 
@@ -464,7 +467,7 @@ Two takeaways for exam strategy:
    - [[Simple Harmonic Motion]] — solves $\ddot{x} = -(k/m)x$ explicitly, builds the full sin/cos solution, derives period and frequency rigorously.
    - [[Stress, Strain and Young Modulus]] — explains *why* a spring has the spring constant it does, in terms of the material's microscopic structure.
    - [[Progressive Waves]] — the spatial generalisation of mass-spring → coupled mass-springs → wave equation.
-   - [[The Quantum Harmonic Oscillator]] — the deepest payoff of the Taylor-expansion argument.
+   - The Quantum Harmonic Oscillator — the deepest payoff of the Taylor-expansion argument.
 
 - **Cross-domain math bridges:**
    - [[Differential Equations]] — $m\ddot{x} = -kx$ is the prototypical second-order linear ODE; everything you ever learn about linear ODEs is calibrated against this equation.

@@ -1,10 +1,12 @@
 ---
 chinese: 方差的发明 (fāngchā de fāmíng)
+aliases:
+  - 方差的发明
 prerequisites:
   - "[[Why Probability and Statistics]]"
   - "[[Normal Distribution]]"
   - "[[Linear Combinations of Random Variables]]"
-  - "[[Stories/Gauss the Prodigy]]"
+  - "[[Gauss the Prodigy]]"
   - "[[Laplace and Napoleon]]"
 leads_to:
   - "[[Sampling and Estimation]]"
@@ -42,7 +44,9 @@ tags:
 
 ## 中文锚点
 
-方差（variance）是"测量不确定性"的货币，但它的诞生用了一百多年。故事从 1801 年说起：皮亚齐在巴勒莫发现了谷神星（第一颗小行星），追踪四十一夜后病倒，星体没入太阳光辉——天文学界"丢了一颗行星"。二十四岁的高斯用手算三个月，从仅约三度的弧段推算轨道，指出它将在哪里重现；十二月，望远镜转向他指的位置，谷神星就在那里。为拟合轨道而生的**最小二乘法**（勒让德 1805 年命名并首发，高斯 1809 年声称"自 1795 年起使用"——优先权之争由此而起）把"平方误差"变成了科学的日常。这个无名的量在天文学里默默工作了一个世纪，直到高尔顿把测量从星星转向人类（他为优生学而建立这套工具——历史的阴影必须直说），皮尔逊 1893 年命名了**标准差**，费希尔 1918 年在一篇调和孟德尔与达尔文的论文里第一次写下 **variance** 这个词。你考卷上的 $\sigma^2$，就是这段历史的化石。
+1801 年元旦之夜，意大利天文学家皮亚齐发现了谷神星，只跟踪观测了四十一个夜晚、在天上走过不到三度便病倒停测，这颗新天体随即隐没在太阳的强光里，全欧洲的天文学家都束手无策。二十四岁的高斯伏案手算三个月，不再把历次观测中不可避免的误差当成废料扔掉，而是去找一条让**误差平方和最小**的轨道（还因此和 1805 年率先发表并命名**最小二乘法**的勒让德打了一场优先权之争）；同年十二月，天文学家把望远镜对准那片天区，谷神星正稳稳停在高斯算出的位置上。此后整整一百年，「误差平方的平均值」一直在天文台里默默无闻地替星星算着轨道，直到高尔顿、皮尔逊与费希尔把这套尺子从星空挪到人类身上——这段历史有一片必须直说的阴影：标准差与**方差**（variance，费希尔 1918 年造词）正是在优生学研究里定型、得名的；数学工具本身清白无辜，铸造它的历史熔炉却从来不是真空。
+
+---
 
 ## The Story
 
@@ -60,7 +64,7 @@ In Brunswick sat a twenty-four-year-old with no academic post, living on a duke'
 
 Through October and November of 1801 he calculated — by hand, inventing method as he went, including what became his machinery for determining an orbit from minimal observations. Where other astronomers' predictions scattered, Gauss's prediction pointed somewhere else entirely — and in early December, Baron von Zach swung his telescope to Gauss's coordinates and found Ceres, confirming it definitively on **31 December 1801: one year to the night after Piazzi first saw it**. Olbers found it independently the next evening. Gauss woke up famous across scientific Europe.
 
-![[inventing-variance-ceres-comic.png|660]]
+![[inventing-variance-ceres-comic.webp|660]]
 
 The moral hiding in the melodrama: Gauss did not beat the other computers of Europe by *observing* better — he had no telescope worth the name. He won by taking the **errors** seriously: treating the scatter in Piazzi's forty-one imperfect positions not as noise to be argued away but as a thing with structure, to be balanced against itself. The instinct that measurements *disagree by law, not by accident* is the founding instinct of statistics.
 

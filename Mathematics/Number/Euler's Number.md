@@ -1,5 +1,7 @@
 ---
 chinese: 自然常数 e (zìrán chángshù e)
+aliases:
+  - 自然常数 e
 prerequisites:
   - "[[Binomial Theorem]]"
   - "[[Exponential Growth and Decay]]"
@@ -15,7 +17,7 @@ leads_to:
   - "[[Differential Equations]]"
   - "[[Normal Distribution]]"
   - "[[Poisson Distribution]]"
-  - "[[Proof by Contradiction]]"
+  - "[[Logic]]"
   - "[[Euler's Formula and De Moivre's Theorem]]"
   - "[[The Hidden Number]]"
 tags:
@@ -26,18 +28,22 @@ tags:
   - level/pre-IB
   - level/pre-AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-AI
-  - curriculum/AP
   - type/deep
-  - type/constant
+  - type/definition
   - type/proof
   - notation/e
   - notation/ln
   - misconception/e-is-arbitrary
   - misconception/e-stands-for-Euler
   - misconception/e-equivalent-to-other-bases
+  - curriculum/AP-Calculus-AB
+  - curriculum/AP-Calculus-BC
+  - curriculum/Cambridge-9709
+  - curriculum/Cambridge-9231
+  - curriculum/Edexcel-IAL
+  - curriculum/OxAQA-9660
 ---
 
 # Euler's Number 自然常数 e
@@ -48,12 +54,7 @@ The companion card [[Exponential Growth and Decay]] uses $e$ as a tool; this car
 
 ### 中文锚点
 
-自然常数 **$e \approx 2.71828$** —— 数学中继 $\pi$ 之后最重要的常数。它是**自然对数的底数**，即 $\ln x = \log_e x$。三种等价定义：
-1. 复利极限 $e = \lim_{n\to\infty}(1+1/n)^n$
-2. 无穷级数 $e = \sum_{k=0}^\infty 1/k!$
-3. 微积分特征 $\dfrac{d}{dx}e^x = e^x$，且 $e^0 = 1$
-
-$e$ 是**无理数**（1737 年欧拉证明）且**超越数**（1873 年 Hermite 证明）。这张卡片讲的是 $e$ 这个数本身的故事 —— 从 250 年的"盲人摸象"史，到它在微积分、概率、数论中无处不在的身影。
+假设有一家银行，年利率高达 $100\%$，你把 $1$ 块钱存进去：年底结一次息会变成 $2$ 块；改成按月利滚利 $(1 + \tfrac{1}{12})^{12}$ 会涨到 $2.61$ 块；要是再改成按天、按秒、乃至每一瞬间都在利滚利（连续复利），本息和并不会冲向无穷大——因为结算切得越碎，每一步分到的利率也按同样的比例缩小，两边的拉扯刚好抵消，结果稳稳收敛到一个上限，就是**自然常数** $e \approx 2.71828$。
 
 ---
 
@@ -88,7 +89,7 @@ $e$ lives in the outermost layer. It is **transcendental** — a stronger statem
 
 ### Proof that $e$ is irrational — Euler's argument
 
-This is one of the cleanest proofs in all of mathematics. It uses only the series definition of $e$ and a factorial trick. If you've never seen a [[Proof by Contradiction]] end so neatly, strap in.
+This is one of the cleanest proofs in all of mathematics. It uses only the series definition of $e$ and a factorial trick. If you've never seen a [[Logic|Proof by Contradiction]] end so neatly, strap in.
 
 **Setup.** Suppose, for contradiction, that $e$ **is** rational. Then we can write
 $$e = \frac{p}{q}$$
@@ -390,7 +391,7 @@ Rigorous real analysis (first-year undergraduate) introduces $e$ as $\lim(1+1/n)
 - **Motivation:** [[Exponential Growth and Decay]] — compound interest is where $e$ first makes itself known. That card handles $e$-as-a-growth-shape; this card handles $e$-as-a-number.
 - **Prerequisite for the convergence proof:** [[Binomial Theorem]] — expanding $(1+1/n)^n$ term-by-term is how Definition 1 ↔ Definition 2 gets proved.
 - **Prerequisite for the irrationality proof:** [[Surds]] — the habit of proof by contradiction, learned there for $\sqrt{2}$, reappears here for $e$.
-- **Proof technique:** [[Proof by Contradiction]] — Euler's $q!$ argument is the template: assume $e = p/q$, derive "an integer equals a non-integer," conclude no such $p, q$ exist.
+- **Proof technique:** [[Logic|Proof by Contradiction]] — Euler's $q!$ argument is the template: assume $e = p/q$, derive "an integer equals a non-integer," conclude no such $p, q$ exist.
 - **Leads to:** [[Logarithms]] — the inverse $\ln x$; formal treatment of change-of-base and log laws.
 - **Leads to:** [[Differentiation]] — $\dfrac{d}{dx} e^x = e^x$ is the calculus characterization.
 - **Leads to:** [[Integration]] — $\int e^x\, dx = e^x + C$ and $\int \tfrac{dx}{x} = \ln|x| + C$ are the matching antiderivatives.

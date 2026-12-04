@@ -1,8 +1,11 @@
 ---
 chinese: 进制 (jìnzhì)
+aliases:
+  - 进制
 prerequisites:
-  - "[[Logic Gates]]"
+  - "[[Laws of Indices]]"
 leads_to:
+  - "[[Logic Gates]]"
   - "[[Two's Complement]]"
   - "[[Half-Adder and Full-Adder]]"
   - "[[CPU Architecture and the Fetch-Execute Cycle]]"
@@ -118,6 +121,10 @@ $$\underbrace{1101}_{\text{D}}\ \underbrace{0110}_{6} \;=\; \text{0xD6}.$$
 
 A note on **notation**: the same digits mean different values in different bases, so the base must be made clear. Conventions you'll meet: a subscript (`1101_2`, `D6_{16}`), a `0x` prefix for hex (`0xD6`), `0b` for binary (`0b11010110`), or a trailing letter. Dropping the marker is how `10` ends up ambiguous — it's *two* in binary, *ten* in denary, *sixteen* in hex.
 
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE (`0478` §1.1) & IB CS (`A1.2.1`):** master everything up to **Exam Notes** — unsigned conversions among denary, binary (up to 16 bits) and hexadecimal, plus *why* hardware uses binary and humans read hex.
+> - **AS (`9618` §1.1):** keep going into **Beyond Syllabus** for Binary-Coded Decimal (BCD), then step directly to [[Two's Complement]] (signed integers) and [[Storage Units (Vocab)]] (kibi vs kilo prefixes).
+
 ## Why these bases?
 
 - **Why binary for the hardware?** Two states is the *fewest* a system can have and still carry information, and "fewest" buys reliability: a wire that only has to be clearly-low or clearly-high tolerates noise and voltage drift that would scramble a ten-level signal. The transistor is a switch; the [[Logic Gates|gate]] is built from switches; the whole machine is therefore native to base 2. (The bit as the unit of information is the subject of [[Information Theory]].)
@@ -126,17 +133,47 @@ A note on **notation**: the same digits mean different values in different bases
 
 ## Worked examples
 
-**1 — Read a byte three ways.** `1101 0110₂`: place values present are 128, 64, 16, 4, 2 → $128+64+16+4+2 = 214$ in denary; nibbles `1101`=D, `0110`=6 → `0xD6`. One byte, three spellings of 214.
+### Example 1 — Read a byte three ways
 
-**2 — Pack a colour.** The CSS colour `#2563EB` is three bytes (red, green, blue). The first byte — **red** — is `0x25` = $2\times16+5 = 37$; as binary `0010 0101`. So "37/255 red" and `0x25` and `00100101` are the same channel value. (Pulling a chosen channel out of the packed number is a job for [[Bitwise Operations]].)
+Convert `1101 0110₂` to both denary and hexadecimal.
 
-**3 — Convert 200 to binary and hex.** Subtract powers: $128$ (rem 72), $64$ (rem 8), $8$ (rem 0) → columns 128, 64, 8 → `1100 1000`. Nibbles `1100`=C, `1000`=8 → `0xC8`. Check: $12\times16+8 = 200$. ✓
+*Trigger:* 8-bit unsigned binary string asked in both human-quantity (denary) and byte-shorthand (hex) forms. *Tool:* powers-of-two place-value sum for denary; right-aligned 4-bit nibble grouping ($16 = 2^4$) for hex.
 
-## Common Misconceptions (Teaching Notes)
+- **Denary:** place values with bit `1` are $128, 64, 16, 4, 2 \implies 128 + 64 + 16 + 4 + 2 = \mathbf{214}$.
+- **Hexadecimal:** split into nibbles `1101` ($= 13 = \text{D}$) and `0110` ($= 6$) $\implies \mathbf{\text{0xD6}}$. One byte, three spellings of 214.
+
+### Example 2 — Unpack a CSS colour channel
+
+The CSS colour `#2563EB` packs three 1-byte channels `(red, green, blue)`. Express the red channel in denary and 8-bit binary.
+
+*Trigger:* 6-digit hex colour code (`#RRGGBB`), two hex digits per byte. *Tool:* slice the leading byte (`25`), weight by $16^1, 16^0$ for denary, and expand each hex digit to 4 bits for binary.
+
+- **Red byte:** `0x25` $= 2 \times 16 + 5 = \mathbf{37}$ (out of 255).
+- **8-bit binary:** `2` $\to$ `0010`, `5` $\to$ `0101` $\implies$ **`0010 0101`**. (Isolating a channel arithmetically from the 24-bit integer uses masks and shifts in [[Bitwise Operations]].)
+
+### Example 3 — Convert 200 to 8-bit binary and hexadecimal
+
+*Trigger:* positive denary integer $\le 255$ to convert both ways. *Tool:* greedy subtraction of powers of two ($128, 64, 32, 16, 8, 4, 2, 1$), then 4-bit nibble grouping to cross-check in hex.
+
+- Subtract powers: $200 - 128 = 72$; $72 - 64 = 8$; $8 - 8 = 0$ $\implies$ columns $128, 64, 8$ are `1` $\implies$ **`1100 1000`**.
+- Nibbles: `1100` $= 12 = \text{C}$, `1000` $= 8$ $\implies$ **`0xC8`**. Check: $12 \times 16 + 8 = 200$. ✓
+
+## Check your understanding
+
+1. Without converting through denary, write `101110₂` in hexadecimal. What mistake happens if you group bits from the left instead of the right?
+2. Which represents the larger quantity: `0x3F` or `0011 1111₂`? Answer in one sentence without converting either to denary.
+3. A status indicator uses colour `#0A80FF`. Give the denary value (`0–255`) of all three RGB channels, and write the green channel as an 8-bit binary byte.
+
+> [!success]- Check your reasoning
+> 1. **`0x2E`.** Group into fours **from the right** (pad the left with zeros): `0010 1110₂` $\to$ `2` and `E` ($14$). Grouping from the left (`1011 10` $\to$ `B` and `2`?) misassigns every column's power of two.
+> 2. **They are equal.** Expand `0x3F` nibble by nibble: `3` $= \text{0011}_2$ and `F` $= \text{1111}_2$, which is literally `0011 1111₂`.
+> 3. **Red** `0x0A` $= 10$; **Green** `0x80` $= 8 \times 16 + 0 = 128$, which in 8-bit binary is **`1000 0000`**; **Blue** `0xFF` $= 15 \times 16 + 15 = 255$.
+
+## Common Misconceptions
 
 ### 1. "Binary numbers are different from 'real' numbers"
 
-`1011` and `11` are the *same quantity* in two notations, like "eleven" and "XI." Conversion doesn't transform the number; it re-spells it. Students who internalise "it's the same value, different columns" stop fearing binary.
+`1011` and `11` are the *same quantity* in two notations, like "eleven" and "XI." Conversion doesn't transform the number; it re-spells it. Once you internalise "same value, different column weights", binary stops feeling foreign.
 
 **Fix.** Always convert back and check you land on the original value.
 
@@ -160,23 +197,26 @@ Only in denary. `10` is two in binary, sixteen in hex. Whenever a base isn't obv
 
 ## Exam Notes
 
-### Cambridge 0478 (IGCSE CS)
+### Cambridge 0478 (IGCSE), §1.1 Number systems
 
-**§1.1.1–1.1.3** — binary as the universal representation; convert between **denary, binary, and hex** in any direction (up to 16-bit); and explain the **use of hex** in CS (readability, colour codes, addresses, error codes). Those rows close here. Binary **addition, overflow, logical shifts** (§1.1.4–5) and **two's complement** for signed integers (§1.1.6) live in [[Two's Complement]] and [[Overflow and Underflow]].
+1 "Understand how and why computers use binary to represent all forms of data" ("Any form of data needs to be converted to binary to be processed by a computer"; "Data is processed using logic gates and stored in registers"). 2(a) "Understand the denary, binary and hexadecimal number systems" (bases 10, 2 and 16); 2(b) "Convert between (i) positive denary and positive binary (ii) positive denary and positive hexadecimal (iii) positive hexadecimal and positive binary", with "Values used will be integers only", "Conversions in both directions" and "Maximum binary number length of 16-bit". 3 "Understand how and why hexadecimal is used as a beneficial method of data representation": the areas where it is used should be identified, and "Hexadecimal is easier for humans to understand than binary, as it is a shorter representation of binary". Points 4–6 (8-bit addition and overflow, logical shifts, two's complement) are [[Overflow and Underflow]] and [[Two's Complement]].
 
-### Cambridge 9618 (A-Level CS)
+### Cambridge 9618 (AS Level), §1.1 Data Representation
 
-**§1.1 Data Representation** bundles binary/denary/hex + conversions (closed here) with binary addition + overflow ([[Overflow and Underflow]]), signed binary ([[Two's Complement]]), and **BCD** ([[Floating-Point Representation]]). The advanced §13.3 (floating-point) builds on all of it.
+"Show understanding of different number systems": "Use the binary, denary, hexadecimal number bases and Binary Coded Decimal (BCD) and one's and two's complement representation for binary numbers" and "Convert an integer value from one number base/representation to another"; "Describe practical applications where Binary Coded Decimal (BCD) and Hexadecimal are used". The same row asks for "binary magnitudes and the difference between binary prefixes and decimal prefixes" (kibi/kilo, mebi/mega, gibi/giga, tebi/tera), which [[Storage Units (Vocab)]] carries; BCD is in [[Floating-Point Representation]]'s neighbourhood and the signed forms in [[Two's Complement]].
 
-### IB Computer Science — A1.2
+### IB Computer Science (2027 guide), A1.2.1
 
-**Binary/hexadecimal and conversion is a named A1.2 statement** — the same skill set as 0478: convert denary ↔ binary ↔ hex in every direction, and say *why* each base exists (two reliable physical states → binary; one hex digit = one nibble → hex as compression for eyeballs). IB pairs it in A1.2 with logic gates "processing encoded data," so expect conversions embedded in a small scenario rather than asked bare.
+"Describe the principal methods of representing data": "The representation of integers in binary and hexadecimal"; "Conversion of binary and hexadecimal integers to decimal, and vice versa"; "Conversion of integers from binary to hexadecimal, and vice versa". The same skill set as 0478, plus the *why* of each base.
 
-*(AP CSA is a programming course and doesn't test number-base conversion directly — but bitwise/`int` behaviour rests on exactly this, so it's worth knowing.)*
+### Where this is *not* examined
+
+AP Computer Science A does not test number-base conversion; Java's `int` behaviour rests on it, which is why the Java companions refer here. No mathematics board on file examines bases.
 
 ## Connections
 
-- **Prerequisite:** [[Logic Gates]] — the two physical states (off/on) that make base 2 the natural language of hardware; number bases are "what those 0s and 1s spell."
+- **Prerequisite:** [[Laws of Indices]] — place value is powers of the base: $b^2, b^1, b^0$ to the left of the point and $b^{-1}, b^{-2}$ to the right, so every conversion here is an exercise in indices.
+- **Next, into hardware:** [[Logic Gates]] — the 0 and 1 this card names are the two voltage states a gate switches between; number bases are "what those 0s and 1s spell", and [[The Transistor as a Switch — How Analog Becomes Digital]] is why hardware settled on two states.
 - **Sibling unit:** [[Information Theory]] — the **bit** as the *unit of information* (Shannon), the quantitative companion to the bit as a *digit* here.
 - **Next:** [[Two's Complement]] — how those bits represent **negative** integers, plus binary addition, overflow, and shifts; then text/sound/image encoding and compression fill out the Data Representation bay.
 - **History:** [[Stories/The Boolean-to-Silicon Bridge]] — how two-state logic became the substrate of every computer.

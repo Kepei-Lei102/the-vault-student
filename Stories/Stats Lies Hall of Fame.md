@@ -1,5 +1,7 @@
 ---
 chinese: 统计谎言名人堂 (tǒngjì huǎngyán míngrén táng)
+aliases:
+  - 统计谎言名人堂
 prerequisites:
   - "[[Why Probability and Statistics]]"
   - "[[Sampling and Estimation]]"
@@ -10,10 +12,8 @@ leads_to:
   - "[[Ethics and Ownership]]"
   - "[[Interpreting Data]]"
   - "[[Hypothesis Tests]]"
-  - "[[Forward Reading and Problem Discovery]]"
 tags:
   - type/story
-  - type/meta
   - type/methodology
   - subject/mathematics
   - era/19c
@@ -29,7 +29,7 @@ tags:
   - cast/anscombe
   - cast/bickel
   - region/europe
-  - region/america
+  - region/usa
 ---
 
 # Stats Lies Hall of Fame 统计谎言名人堂
@@ -64,7 +64,7 @@ It was true. It is still true of that epidemic. And it was the best evidence any
 
 John Snow thought the cause was in the water and had said so since 1849, to no effect. In September 1854 the Broad Street outbreak in Soho killed over five hundred people in ten days within a few hundred yards of one pump. Snow took the death registers, walked the streets, plotted each death as a black bar against its house, and found the bars clustering around the Broad Street pump — with the tell-tale exceptions a hunter loves: the workhouse with its own well, almost untouched; the brewery whose men drank beer, untouched; the widow in Hampstead who had the Broad Street water fetched to her because she liked its taste, dead. On 7 September he put this to the parish Board of Guardians, and on the 8th the pump handle was removed.
 
-![[stats-lies-snow-pump-comic.png|640]]
+![[stats-lies-snow-pump-comic.webp|640]]
 
 Snow himself was honest about what that proved: the outbreak was already declining, because everyone who could had fled. The handle is the scene a student retells; the *evidence* was his other study, the one the textbooks call the Grand Experiment. Two companies supplied South London, their pipes running down the same streets, into neighbouring houses, sometimes into opposite sides of one court — the Southwark and Vauxhall Company drawing from the Thames at Battersea, among the sewer outfalls, and the Lambeth Company, which in 1852 had moved its intake upriver to Thames Ditton, above the tide. Same air, same elevation, same poverty, same streets; only the water differed, and *the customers had not chosen it*. Snow went door to door asking which company each dead household paid, and where the householder did not know he tested the water for salt. In the first seven weeks of the 1854 epidemic, Southwark and Vauxhall customers died at **315 per 10,000 houses**; Lambeth customers at **37**. An eight-and-a-half-fold difference, with the confounders held fixed by the accident of the pipes.
 
@@ -92,7 +92,7 @@ The hall keeps the sequel too. In 1948 Gallup's quota method had its own catastr
 
 ### Act IV — The holes that were not there (1943)
 
-![[stats-lies-wald-bomber-comic.png|640]]
+![[stats-lies-wald-bomber-comic.webp|640]]
 
 The Statistical Research Group met in a Columbia University building on West 118th Street and worked, under wartime contract, on any problem the armed services brought. Its roster reads like a later century's Nobel list, and its most unlikely member was Abraham Wald — a mathematician from Cluj who had been barred from a university post in Vienna for being Jewish, had fled after the Anschluss in 1938, and was now, as an enemy alien, formally forbidden to read the classified reports his own work went into.
 
@@ -106,7 +106,7 @@ Wald did not live to see his memoranda declassified. In December 1950, on a lect
 
 In 1954 a magazine journalist named Darrell Huff published a small, funny book called *How to Lie with Statistics*, illustrated with cartoons of gullible readers and sharp-eyed salesmen. It has sold more copies than any statistics book ever written. Its chapters are the hall's floor plan: the well-chosen average (mean where the median would embarrass), the sample with the built-in bias, the gee-whiz graph (a truncated axis that turns a 3% rise into a cliff), the one-dimensional picture (a moneybag drawn twice as tall — and twice as wide, so four times the area), the semi-attached figure (a true number about the wrong thing), and the *post hoc* chapter on correlation and cause, with its example of storks and babies. Read it at fifteen and you are inoculated for life.
 
-![[stats-lies-huff-hearing-comic.png|640]]
+![[stats-lies-huff-hearing-comic.webp|640]]
 
 Which is what makes the sequel the hall's most uncomfortable exhibit. In 1965, as the United States Congress debated the first health warnings on cigarette packets, the expert witness who appeared to argue that the statistical case against smoking was unproven was Darrell Huff. He used his own book — the storks, the semi-attached figure, the "mere correlation" — to make the evidence of Doll and Hill sound like a magician's trick. The tobacco industry's own files, opened by litigation decades later, show it had paid him, and had commissioned from him a companion volume, *How to Lie with Smoking Statistics*, that was never published. The man who taught the world to spot the lie had hired himself out to tell one, with the same tools.
 

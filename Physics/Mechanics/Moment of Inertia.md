@@ -1,21 +1,22 @@
 ---
 chinese: 转动惯量 (zhuàndòng guànliàng)
+aliases:
+  - 转动惯量
 prerequisites:
   - "[[Torque]]"
   - "[[Centre of Mass]]"
   - "[[Newton's Laws of Motion]]"
   - "[[Integration]]"
-  - "[[Areas and Volumes by Integration]]"
   - "[[Work, Energy and Power]]"
 leads_to:
   - "[[Angular Momentum]]"
+  - "[[The Kinetic Chain]]"
 tags:
   - subject/physics
   - subject/mathematics
   - domain/mechanics
   - level/A-Level
   - level/pre-AP
-  - curriculum/A-Level-Further
   - curriculum/IB-Physics
   - curriculum/AP-Physics-1
   - curriculum/AP-Physics-C-Mechanics
@@ -59,16 +60,9 @@ But $I$ has a twist that mass doesn't. Mass is an intrinsic property of a body �
 
 ### 中文锚点
 
-**转动惯量**（zhuàndòng guànliàng）：转动里"质量"的对应物——抵抗**角加速度**的本领，遵从转动版牛顿第二定律 $\tau = I\alpha$。
+拿一根长扫帚，先握住杆子正中间，手腕左右来回拧，轻松得很；再改成只手握住最末端，去挥动整把扫帚，明明还是那根扫帚、质量连一克都没加，抡起来却沉了好几倍！说到转动，衡量一个物体「有多难被转起来、又有多难被刹住」的，不是质量 $m$，而是**转动惯量** $I = \sum m_i r_i^2$——每一小块质量的「拖累」，都要按它到转轴距离的**平方**来加权。距离变成两倍，难转的程度就变成四倍，所以在同样重量、同样半径的前提下，圆环永远比实心圆盘更难转起来，也更难停下。
 
-$$I = \sum m_i r_i^2 \quad\text{(离散)},\qquad I = \int r^2\,dm \quad\text{(连续)}$$
-
-$r$ 是**到转轴的垂直距离**。两个关键点：
-
-1. **它不是物体的固有属性**——和质量不同，转动惯量取决于**转轴位置**和**质量分布**。同一根棒，绕不同轴，$I$ 不同。
-2. **$r^2$ 是全部的秘密**：离轴越远，贡献越大，而且是**平方**地大。所以质量集中在边缘（铁环）比集中在中心（实心球）更"难转"。
-
-平动 $m$ ↔ 转动 $I$；$F=ma$ ↔ $\tau=I\alpha$；$\tfrac12 mv^2$ ↔ $\tfrac12 I\omega^2$。
+---
 
 ## The mass ↔ inertia analogy — and the one big difference
 
@@ -119,7 +113,7 @@ $$\sum_i m_i r_i^2 \;\longrightarrow\; I = \int r^2 \, dm.$$
 Once $dm$ is written in terms of a coordinate, the integral is an ordinary one.
 
 > [!info] Calculus prerequisite — building area and volume by integration
-> The disc and sphere results below lean on a skill from calculus: assembling a shape's **area or volume by integrating thin rings, shells, or discs**. The disc's mass uses the *ring* picture — a circle's area is $\int_0^R 2\pi r\,dr = \pi R^2$, the sum of thin rings of circumference $2\pi r$ — and the sphere stacks discs the same way its volume is built by integration. If "the area of a circle is $\int 2\pi r\,dr$" isn't yet second nature, read [[Integration]] (which sets up area-under-a-curve and the disc method for volumes of revolution) and [[Areas and Volumes by Integration]] (the ring-and-shell method, with the circle-area and sphere-volume derivations worked in full) first.
+> The disc and sphere results below lean on a skill from calculus: assembling a shape's **area or volume by integrating thin rings, shells, or discs**. The disc's mass uses the *ring* picture — a circle's area is $\int_0^R 2\pi r\,dr = \pi R^2$, the sum of thin rings of circumference $2\pi r$ — and the sphere stacks discs the same way its volume is built by integration. If "the area of a circle is $\int 2\pi r\,dr$" isn't yet second nature, read [[Integration]] (which sets up area-under-a-curve and the disc method for volumes of revolution) and [[Centres of Mass by Integration]] first.
 
 **Worked derivation — thin rod about its centre.** Uniform rod, mass $M$, length $L$, so $\lambda = M/L$. Axis through the centre, perpendicular to the rod. A slice at position $x$ has width $dx$, mass $dm = \lambda\,dx$, and sits a distance $r = \lvert x\rvert$ from the axis. Substitute $r^2 = x^2$ and $dm = \lambda\,dx$:
 
@@ -297,19 +291,19 @@ Applying $I_z = I_x + I_y$ to a sphere or cylinder.
 
 ## Exam Notes
 
-> Like [[Torque]], moment of inertia is **not** on Cambridge 9709 (particle mechanics only) or 9702 (which stops at the statics moment), and not on plain IB AA. It is Further / IB-Physics-HL / AP material.
+> Moment of inertia is **not** on Cambridge 9709 (particle mechanics only), 9702 (which stops at the moment of a force in statics) or 9231, and the Edexcel IAL specification on file does not contain the phrase. It is IB HL and AP material.
 
-### A-Level Further Mathematics (UK boards — Edexcel / AQA)
+### IB Physics, A.4 Rigid body mechanics (HL only)
 
-**Rotation of a rigid body about a fixed axis** — moment of inertia by integration, the parallel- and perpendicular-axis theorems, rotational KE $\tfrac12 I\omega^2$, and $\tau = I\alpha$ — is examined in **Edexcel** and **AQA** A-Level Further Mechanics (e.g. Edexcel Further Mechanics 2). It is **not** on **Cambridge 9231** (whose Further Mechanics stops at rigid-body *statics* — projectiles, equilibrium, circular motion, Hooke's law, variable force, momentum) and **not** on **Cambridge 9702** physics either (verified against the 9702 syllabus — it carries the torque of a couple as statics and "angular speed" for circular motion, but no rotational dynamics). A Cambridge student therefore meets $I$ only via the IB-Physics-HL or AP routes below.
+"There is no standard level content in A.4." The Additional higher level list includes "that the moment of inertia $I$ depends on the distribution of mass of an extended body about an axis of rotation", "the moment of inertia for a system of point masses as given by $I = \sum mr^2$", and "Newton's second law for rotation as given by $\tau = I\alpha$ where $\tau$ is the average torque"; rotational kinetic energy and angular momentum follow in the same list. The data booklet supplies the standard-shape formulas; deriving $I$ by integration is not required at IB.
 
-### IB Physics (A.4.3 — *HL only*)
+### AP Physics 1, Unit 5, and AP Physics C: Mechanics, Unit 5
 
-**A.4.3:** moment of inertia $I$ (qualitative dependence on mass distribution + given formulas), Newton's second law for rotation $\tau = I\alpha$, and rotational kinetic energy $\tfrac12 I\omega^2$. The IB data booklet supplies the standard-shape formulas.
+Both course descriptions carry Topic 5.4 "Rotational Inertia" and Topic 5.6 "Newton's Second Law in Rotational Form" (with 5.1 rotational kinematics, 5.2 connecting linear and rotational motion, 5.3 torque and 5.5 rotational equilibrium around them). AP 1 treats rotational inertia qualitatively and with given formulas; AP C derives $I = \int r^2\,dm$ for standard shapes and uses the parallel-axis theorem, then applies $\tau = I\alpha$ to pulleys, rods and rolling bodies. Rotational kinetic energy is Unit 6 on both.
 
-### AP Physics 1 (Unit 5.4) & AP Physics C: Mechanics (Units 5.4, 5.6)
+### Where this is *not* examined, and what is unverified
 
-**AP-1 (5.4)** treats rotational inertia largely qualitatively and with given formulas — no integration required. **AP-C** goes the full distance: **5.4** derives $I = \int r^2\,dm$ and uses the parallel-axis theorem, and **5.6** is Newton's second law in rotational form $\tau = I\alpha$. Both supply standard-shape results on the exam equation sheet.
+Cambridge 9702, 9709 and 9231; Cambridge 0625; Edexcel IAL; IB Physics SL. The earlier claim that Edexcel and AQA domestic A-level Further Mechanics examine rotation of a rigid body about a fixed axis is not verifiable from the specifications on file and is withdrawn as a claim; the mathematics in this card is still the standard university first-year treatment.
 
 ## Connections
 

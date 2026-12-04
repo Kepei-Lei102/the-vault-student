@@ -1,12 +1,14 @@
 ---
 chinese: 从亚里士多德到阿波罗 (Cóng Yàlǐshìduōdé dào Ābōluó)
+aliases:
+  - 从亚里士多德到阿波罗
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[Vectors in Physics]]"
+  - "[[The Pendulum Story]]"
 leads_to:
-  - "[[Stories/Stigler's Law of Eponymy]]"
-  - "[[Stories/The 1919 Eclipse]]"
-  - "[[Stories/The Pendulum Story]]"
+  - "[[Stigler's Law of Eponymy]]"
+  - "[[The 1919 Eclipse]]"
 tags:
   - type/story
   - subject/physics
@@ -35,7 +37,7 @@ tags:
 > *"How about that! Mr Galileo was correct in his findings."*
 > — Scott, three seconds later, after watching the hammer and the feather hit the regolith together.
 
-![[aristotle-to-apollo-fact-check-comic.png|620]]
+![[aristotle-to-apollo-fact-check-comic.webp|620]]
 
 ## Cast of Characters
 
@@ -48,24 +50,9 @@ tags:
 
 ## 中文锚点
 
-**从亚里士多德到阿波罗**: 这是一个跨越 2300 年的故事。从公元前 350 年亚里士多德写下「重的物体下落得更快」这句话开始，到 1971 年 8 月 2 日美国宇航员 David Scott 在月球表面同时丢下一把锤子和一根羽毛 (它们以完全相同的速度落到月壤上)，整整两千三百年。
+推一下超市购物车松开手，车走几步就停；从同一高度松开一块鹅卵石和一根羽毛，石头啪地先落地——亚里士多德写下「运动需要持续推力」和「越重的物体落得越快」，这两句话统治了物理学两千多年，绝不是因为古人笨，而是因为在充满空气与摩擦的地球表面，日常经验每一天都在替这两句错话作证。1638 年伽利略真正惊人的一跃，不是造出了真空泵——那年头谁也没有——而是敢在脑海里把无处不在的摩擦与空气阻力当作干扰项**理想化地剥离掉**：用无限光滑斜面的思想实验逼出惯性，再用纯逻辑追问「一重一轻两块石头绑在一起，到底该落得更快还是更慢」，就这样把亚里士多德逼到自相矛盾的地步。整整两千三百年后，1971 年阿波罗 15 号宇航员大卫·斯科特站在真正没有一丝空气的月球上，同时松开一把地质锤和一根猎鹰羽毛——两样东西并排落下，同时砸进月尘，替那场思想实验盖上了肉眼可见的终审印章。
 
-故事的核心其实非常简单：亚里士多德认为「物体运动需要持续的推力」和「重的下落快」。他错了，但他错得非常自然 — 在地球上、有空气、有摩擦的世界里，他的两个错误结论看起来都完美符合日常经验：
-
-1. 推一辆车，松手就停 — 这是「需要持续推力」
-2. 一片羽毛和一块石头从同一高度释放 — 石头先到地面 — 这是「重的下落快」
-
-**两个错误来自同一个盲点**: 亚里士多德把空气阻力 (air resistance) 和摩擦 (friction) 当成可以忽略的背景噪音。**伽利略 1638 年的飞跃就是想象「如果完全没有摩擦呢？」** — 那个理想化的思维实验。
-
-历史上的关键节点：
-- 公元前 350 年: 亚里士多德的物理学诞生
-- 公元 6 世纪: 亚历山大里亚的 Philoponus 第一次正式怀疑
-- 公元 14 世纪: 巴黎大学的 Buridan 发展「冲力 (impetus)」理论 — 几乎就是动量了
-- 1638 年: 伽利略《关于两门新科学的对话》在荷兰出版 — 用斜面实验和纯逻辑彻底击垮亚里士多德
-- 1687 年: 牛顿《自然哲学的数学原理》把这一切公式化为三大定律
-- **1971 年 8 月 2 日**: David Scott 在月球上 (一个真正没有空气的地方) 做了那个完美的演示，**给两千多年的争论盖上了视觉化的印章**
-
-这故事的迷人之处在于: 亚里士多德的错误直觉 *至今依然存在于每个新生的物理学生脑海里*。问任何一个还没学过物理的人「真空中羽毛和锤子谁先落地」，相当多的人会说锤子。两千多年的错误直觉因为太符合日常经验而牢牢扎根 — 唯一能让它*视觉化地*彻底失效的地方，是月球。
+---
 
 ## Act I — Aristotle's System Was Beautiful, Coherent, and Wrong (~350 BC)
 
@@ -120,7 +107,7 @@ The book contains three of physics's most important moves:
 
 This is one of the cleanest *reductio ad absurdum* arguments in the history of science. Galileo destroyed two thousand years of orthodoxy without performing any experiment at all — only by pushing the rule to its consequences.
 
-![[aristotle-to-apollo-two-stones-comic.png|560]]
+![[aristotle-to-apollo-two-stones-comic.webp|560]]
 
 **(3) The idealisation.** The deep methodological move. Galileo asked: *what would happen with no air resistance, no friction, no obstacles?* The question itself was new. Aristotle and the medievals had treated the world as *given* — friction and resistance were part of the data. Galileo treated friction and resistance as *something to be removed in thought*, so that the underlying law could become visible. **Idealisation as a method** is what mathematical physics is built on; Galileo invented it for falling bodies. Newton then applied it to the rest of mechanics.
 

@@ -1,5 +1,7 @@
 ---
 chinese: 美国金融常识 (měiguó jīnróng chángshí)
+aliases:
+  - 美国金融常识
 prerequisites:
   - "[[Financial Literacy (Life)]]"
   - "[[Simple and Compound Interest (Vocab)]]"
@@ -7,13 +9,13 @@ leads_to: []
 tags:
   - subject/mathematics
   - domain/number
-  - type/life-card
-  - topic/finance
-  - topic/financial-literacy
-  - region/united-states
+  - type/life
+  - domain/finance
+  - region/usa
   - misconception/no-credit-is-bad-credit
   - misconception/deductible-vs-oop-max
   - misconception/401k-match-is-free-money
+  - level/life
 ---
 
 # Additional Financial Literacy — United States 美国金融常识
@@ -26,10 +28,14 @@ The US financial vocabulary is larger than China's or the UK's for three structu
 
 ### 中文锚点
 
-美国与国内差异最大的两点：**信用分数 (FICO)** 决定你能不能租房、办卡、有时决定能不能入职；**医疗保险术语** (deductible / copay / out-of-pocket max) 决定一次急诊账单是 $100 还是 $5000。所有条款都写在合同里，几乎没有人仔细读。
+初到美国租房或去诊所看一次急诊，立刻会撞上两套看不见的数字规则：一套是三位数信用分（**FICO**），房东肯不肯把房子租给你、手机运营商肯不肯给你开号、银行批不批信用卡、给多少额度，全看这串由借还记录攒出来的分数；另一套藏在医疗保险合同的三个门槛词里——免赔额（**deductible**）、定额共付（**copay**）与年度自付上限（**out-of-pocket max**），同样一趟十五分钟的急诊看下来，最后要你自己掏一百美元还是五千美元，全看当时已经跨过了哪几道门槛。
 
-> [!info] Numbers in this card are 2024–2025
+---
+
+> [!info] Figures here are 2024–2025
 > Contribution limits, tax brackets, and deposit-insurance thresholds are inflation-adjusted annually. Values here are current through 2025. Check IRS.gov, FDIC.gov, and your plan documents for current-year figures before acting.
+
+---
 
 ## 1. Banking
 

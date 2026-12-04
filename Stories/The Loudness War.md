@@ -1,5 +1,7 @@
 ---
 chinese: 响度战争 (xiǎngdù zhànzhēng)
+aliases:
+  - 响度战争
 prerequisites: []
 leads_to:
   - "[[Sound Encoding]]"
@@ -22,7 +24,7 @@ tags:
 
 > *For twenty-five years the record industry fought a war nobody wanted, nobody could stop, and nobody could win — each release a little louder than the last, until the music had no quiet left in it. It ended in the only way such wars ever end: not because anyone's taste improved, but because somebody agreed on how to measure the thing they were fighting over. And it is quietly still running, wherever nobody does.*
 
-![[loudness-war-guitar-hero-comic.png|560]]
+![[loudness-war-guitar-hero-comic.webp|560]]
 
 ## Cast of Characters
 
@@ -34,6 +36,12 @@ tags:
 - **The unnamed party that actually won:** a committee at the International Telecommunication Union, and the algorithm it published in 2006.
 
 ## 中文锚点
+
+整整二十五年里，唱片工业打了一场谁也不喜欢、却谁也不敢先停手的军备竞赛——**响度战争**。黑胶时代原本有位铁面无私的物理裁判：刻纹摆幅太大，唱针就会直接跳针（滑出音槽），母带工程师有底气对唱片公司说「不能再响了」；1982 年 CD 诞生后，数字格式只锁死了峰值天花板 **0 dBFS**，却不管平均响度——把安静段落抬上来、鼓点和高潮削平压扁，再把整首歌硬推到顶格，波形就从起伏的山峦变成了密不透风的「砖头」。大家明知毁掉了音乐的呼吸感却停不下来，根源在于人耳天生的等响曲线：两首歌只要没对齐音量、随手切着对比，响一点的那首听起来总是更饱满抓耳，谁先收手谁就在电台和播放列表里吃亏，成了一出教科书级的**公地悲剧**。最后终结这场混战的不是谁的审美突然高尚了，而是流媒体平台换了一把尺子——按整曲综合响度（**LUFS**）统一自动把太吵的歌拧小，让「压得越扁越占便宜」的作弊彻底失效。
+
+---
+
+## Key Vocabulary · 术语对照
 
 | English | 中文 | one-line meaning |
 |---|---|---|
@@ -50,6 +58,8 @@ tags:
 | mastering | 母带处理 | preparing the finished mix for release — the song against everything else |
 | object-based audio | 基于对象的音频 | placing sounds in a 3-D space and letting a renderer map them to your speakers |
 | tragedy of the commons | 公地悲剧 | everyone acting rationally, and everyone ending up worse off |
+
+---
 
 ## Act I — The referee was a needle (1948–1982)
 

@@ -1,5 +1,7 @@
 ---
 chinese: 整数 (zhěngshù)
+aliases:
+  - 整数
 prerequisites:
   - "[[Natural Numbers]]"
   - "[[Number Sets (Vocab)]]"
@@ -21,6 +23,7 @@ tags:
   - notation/integers
   - misconception/negative-times-negative
   - misconception/subtraction-is-always-decrease
+  - type/deep
 ---
 
 # Integers 整数

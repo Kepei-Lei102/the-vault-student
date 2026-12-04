@@ -1,5 +1,7 @@
 ---
 chinese: 数学归纳法 (shùxué guīnàfǎ)
+aliases:
+  - 数学归纳法
 prerequisites:
   - "[[Logic]]"
   - "[[Sequences]]"
@@ -17,7 +19,6 @@ tags:
   - level/A-Level
   - curriculum/Cambridge-9231
   - syllabus/9231-1-7
-  - curriculum/A-Level
   - curriculum/IB-AA
   - type/proof
   - type/methodology
@@ -34,6 +35,10 @@ tags:
 > *A claim "for all $n$" is infinitely many claims wearing one sentence. You can verify a thousand of them and the thousand-and-first can still betray you — checking is sampling, and no sample covers infinity. The hunter's move is different: stop checking cases and start tracing the **causality between them**. Prove, once, that each case forces the next. Then push the first. Infinity falls like dominoes — not because you visited every one, but because you built the law that carries the fall from each to its neighbour.*
 
 ## 中文锚点
+
+摆一长排多米诺骨牌。第一千张一定会倒，这一点不用盯着它看，两件事就能断定：第一张倒下，而且每一张倒下都会把下一张推倒。有了这两条，第一张推倒第二张，第二张推倒第三张，没有哪一张是这条链够不着的。数学归纳法证明一个命题从某个起点开始的每一个整数都成立，用的就是同一个道理：先证明它在第一种情况成立，再证明只要它对某个数 k 成立，就一定对 k + 1 也成立。两半缺一不可：就算每一张倒下都能推倒下一张，只要没人推第一张，整排牌还是站着的。而且它和日常科学里的“归纳”不一样，那种归纳是从例子里猜规律，可能猜错；数学归纳法是完整的证明，两次检验就管住了无穷多种情况。
+
+### 术语对照
 
 | English | 中文 | one-line meaning |
 |---|---|---|
@@ -94,7 +99,7 @@ The domino picture is exact, not decorative: pillar 1 pushes the first domino; p
 
 Why is this *valid*? Because of what the integers **are**. Every integer $n \geq n_0$ is reachable from $n_0$ by finitely many $+1$ steps — that is not a theorem about the integers so much as the *definition* of them ([[Natural Numbers]]: Peano made "induction works" one of the axioms that pin down what "natural number" means). The inductive step is a relay theorem proved once, then invoked along the exact route by which every integer is built: $P(5)$ holds because $P(4) \Rightarrow P(5)$, because $P(3) \Rightarrow P(4)$, … down a *finite* chain to the base. Induction is infinitely many modus ponens for the price of one implication.
 
-There is a second lens, and it is a [[Proof by Contradiction]] worth doing slowly. Rephrase the claim as "if both pillars hold, then no counterexample exists," and name the negation explicitly: *a counterexample exists.*
+There is a second lens, and it is a [[Logic|Proof by Contradiction]] worth doing slowly. Rephrase the claim as "if both pillars hold, then no counterexample exists," and name the negation explicitly: *a counterexample exists.*
 
 1. Suppose some values $\geq n_0$ falsify $P$. Every non-empty set of integers bounded below has a **least** element — so there is a *smallest* failure, $m$. (The minimal criminal.)
 2. $m \neq n_0$, because the base case checked $P(n_0)$ directly.
@@ -297,7 +302,7 @@ Starting from the target equality at $k+1$ and manipulating both sides until som
 - **Leads to:** [[Summation of Series]] — the standard results $\sum r, \sum r^2, \sum r^3$ this method certifies; [[Recursion]] — induction made executable: same base, same step, computing instead of proving; [[Natural Numbers]] — induction promoted from method to axiom (teach together).
 - **Proof in the wild:** [[Power Rule]] — the rule every calculus student uses daily, in three lines (Example 6); [[Euler's Formula and De Moivre's Theorem]] — de Moivre for integer $n$, proved by induction; [[Binomial Theorem]] — the classic inductive proof via Pascal's rule, and the other road to the power rule.
 - **Proof ingredient:** [[Product Rule]] — proved from first principles, so the inductive step of Example 6 borrows nothing it is trying to prove.
-- **Kindred:** [[Matrix]] — the multiplication engine under Example 3; [[Eigenvalues and Eigenvectors]] — why Example 3's answer is built from $1^n$ and $2^n$; [[Proof by Contradiction]] — the minimal-criminal lens; [[Chain of Thought]] — where induction sits among the proof structures; [[Gödel's Incompleteness Theorems]] — the method's outer edge.
+- **Kindred:** [[Matrix]] — the multiplication engine under Example 3; [[Eigenvalues and Eigenvectors]] — why Example 3's answer is built from $1^n$ and $2^n$; [[Logic|Proof by Contradiction]] — the minimal-criminal lens; [[Chain of Thought]] — where induction sits among the proof structures; [[Gödel's Incompleteness Theorems]] — the method's outer edge.
 - **For 9231 students:** the standard sums $\sum r$, $\sum r^2$, $\sum r^3$ are *printed* in MF19's Further Pure list — the exam hands you the destination because the marks are in the journey. (Booklet-wide audit: [[MF19 Reference (9231)]].)
 
 ## LaTeX Reference

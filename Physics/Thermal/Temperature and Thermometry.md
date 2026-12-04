@@ -4,6 +4,7 @@ aliases:
   - Thermometry
   - Thermometers
   - Thermal Equilibrium
+  - 温度与测温
 prerequisites:
   - "[[Physical Quantities and Units]]"
   - "[[Kinetic Theory and the Ideal Gas]]"

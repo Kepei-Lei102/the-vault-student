@@ -3,6 +3,7 @@ chinese: 海蒂·拉玛与会跳频的钢琴 (Hǎidì Lāmǎ yǔ huì tiàopín 
 aliases:
   - Hedy Lamarr
   - George Antheil
+  - 海蒂·拉玛与会跳频的钢琴
 prerequisites: []
 leads_to: []
 teach_together:
@@ -91,7 +92,7 @@ The patent proposed synchronised perforated records, borrowing a familiar player
 
 The roll is a schedule. It is not a source of musical sound travelling through the sea.
 
-![[lamarr-piano-comic.png|950]]
+![[lamarr-piano-comic.webp|950]]
 
 *An imagined 1940s-style editorial joke. The dialogue and George's piano-sized misunderstanding are invented, not quotations or a documented meeting. The real proposal borrows a paper-roll control mechanism.*
 

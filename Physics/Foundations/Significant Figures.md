@@ -1,5 +1,7 @@
 ---
 chinese: 有效数字 (yǒuxiào shùzì)
+aliases:
+  - 有效数字
 prerequisites:
   - "[[Rounding (Vocab)]]"
   - "[[Accuracy vs Precision]]"
@@ -7,11 +9,9 @@ prerequisites:
   - "[[Physical Quantities and Units]]"
   - "[[Calibration of Instruments]]"
 leads_to:
-  - "[[Linearisation for Lab Analysis]]"
-  - "[[Stories/The 1919 Eclipse]]"
+  - "[[Recording and Analysing Experimental Data]]"
   - "[[The 1919 Eclipse]]"
   - "[[Planning an Experiment]]"
-  - "[[Recording and Analysing Experimental Data]]"
 teach_together:
   - "[[Repeated Measurements]]"
 tags:

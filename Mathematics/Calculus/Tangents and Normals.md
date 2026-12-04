@@ -1,5 +1,7 @@
 ---
 chinese: 切线与法线 (qiēxiàn yǔ fǎxiàn)
+aliases:
+  - 切线与法线
 prerequisites:
   - "[[Differentiation]]"
   - "[[Power Rule]]"
@@ -14,7 +16,7 @@ leads_to:
   - "[[Optimisation]]"
   - "[[Integration]]"
   - "[[Vectors]]"
-  - "[[3D Vectors]]"
+  - "[[3D Vectors and the Scalar Product]]"
   - "[[Numerical Methods]]"
 tags:
   - subject/mathematics
@@ -31,6 +33,9 @@ tags:
   - type/vocabulary
   - notation/derivative
   - misconception/normal-is-not-the-tangent
+  - curriculum/Cambridge-9709
+  - curriculum/Edexcel-IAL
+  - curriculum/OxAQA-9660
 ---
 
 # Tangents and Normals 切线与法线
@@ -64,7 +69,9 @@ The tangent tells you **where you're going**. The normal tells you **where the c
 
 ### 中文锚点 (Chinese Anchor)
 
-切线与法线：**切 = 刚好碰到，法 = 垂直**。
+用绳子甩一块石头，然后松手。石头不会沿着绳子的方向往外飞，而是沿着松手那一瞬间它正在运动的方向飞出去——这个方向就是切线。而绳子一直在垂直于运动方向拉它——那就是法线。所以曲线上任何一点都有两条天然的直线：你正朝哪儿去的方向，和你正被往哪儿拉的方向，两者互相垂直。切线的斜率就是这一点的导数，因为导数本来就是"此刻的方向"。法线的斜率是它的负倒数：把一条直线转过直角，纵向变化和横向变化互换位置，其中一个再变号——斜率 $2$ 变成 $-\tfrac12$。这张卡的全部内容就是过同一个点（切点）的这两条线，而导数提供了唯一需要的那个数。
+
+### 术语对照
 
 | 中文 | English | Key idea |
 |------|---------|----------|
@@ -148,7 +155,7 @@ Near $x = a$, the tangent gives a good approximation to the curve:
 
 $$f(x) \approx f(a) + f'(a)(x - a) \qquad \text{for } x \text{ close to } a$$
 
-This is the **linear approximation** (or **linearisation**) — the foundation of [[Connected Rates of Change]] and [[Error Analysis|error propagation]]. It's why the tangent matters beyond just exam questions: it's the simplest useful model of a curve near a point.
+This is the **linear approximation** (or **linearisation**) — the foundation of [[Connected Rates of Change]] and [[Error Propagation|error propagation]]. It's why the tangent matters beyond just exam questions: it's the simplest useful model of a curve near a point.
 
 ## Common Misconceptions (Teaching Notes)
 
@@ -326,12 +333,12 @@ Not named as an outcome; the tangent line appears as **linearisation** (Unit 4) 
 - [[Optimisation]] — at stationary points, the tangent is horizontal → used to find max/min
 - [[Integration]] — the reverse: given the gradient function, recover the curve
 - [[Vectors]] — the tangent direction at a point on a curve IS a direction vector; the normal is perpendicular to it
-- [[3D Vectors]] — in 3D, tangent and normal vectors define the **osculating plane** of a space curve; two lines in 3D that are not parallel might still never meet (skew lines), and the shortest distance between them involves normals
+- [[3D Vectors and the Scalar Product|3D Vectors]] — in 3D, tangent and normal vectors define the **osculating plane** of a space curve; two lines in 3D that are not parallel might still never meet (skew lines), and the shortest distance between them involves normals
 
 **Related cards:**
 - [[Stationary Points]] — where the tangent is horizontal ($f'(x) = 0$), the normal is vertical
-- [[Error Analysis]] — the tangent gives the linear approximation, which is the basis of error propagation ($\Delta f \approx f'(x) \cdot \Delta x$)
-- [[Circle Tangent Problems]] — tangent to a circle (no calculus needed — uses the radius-tangent perpendicularity theorem, 0606 8.3)
+- [[Error Propagation|Error Analysis]] — the tangent gives the linear approximation, which is the basis of error propagation ($\Delta f \approx f'(x) \cdot \Delta x$)
+- [[Coordinate Geometry of the Circle|Circle Tangent Problems]] — tangent to a circle (no calculus needed — uses the radius-tangent perpendicularity theorem, 0606 8.3)
 
 ## Beyond Syllabus
 
@@ -364,7 +371,7 @@ In 3D, curves have a **tangent vector**, a **normal vector**, and a **binormal v
 > [!info] Forward link — When 3D vectors cross
 > In 2D, two lines either meet, are parallel, or are the same line. In 3D, there's a fourth possibility: **skew lines** — lines that aren't parallel but never meet (they pass each other at different "heights").
 >
-> The shortest distance between two skew lines involves the cross product of their direction vectors — which gives a vector perpendicular to both lines. This is essentially the 3D generalisation of the normal concept. See [[3D Vectors]] and [[Vector Geometry]] when those cards are built.
+> The shortest distance between two skew lines involves the cross product of their direction vectors — which gives a vector perpendicular to both lines. This is essentially the 3D generalisation of the normal concept. See [[Vector Equations of Lines]], [[3D Vectors and the Scalar Product]], and [[Vector Geometry]].
 
 ### Historical note — Why "normal" means "perpendicular"
 

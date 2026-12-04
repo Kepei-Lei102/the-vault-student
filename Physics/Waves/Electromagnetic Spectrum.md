@@ -1,5 +1,7 @@
 ---
 chinese: 电磁波谱 (diàncí bōpǔ)
+aliases:
+  - 电磁波谱
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Maxwell's Equations]]"

@@ -2,6 +2,7 @@
 chinese: 平均数与离散程度 (píngjūnshù yǔ lísàn chéngdù)
 aliases:
   - 平均数与离散程度
+  - Standard Deviation
 prerequisites:
   - "[[Classifying Data]]"
   - "[[Greek Letters (Vocab)]]"
@@ -18,14 +19,12 @@ leads_to:
 tags:
   - subject/mathematics
   - domain/statistics
-  - level/GCSE
   - level/IGCSE
   - level/pre-IB
   - level/pre-AP
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/Edexcel-IAL
   - curriculum/OxAQA-9660
   - curriculum/AP-Statistics
@@ -63,7 +62,13 @@ Averages answer: **"What's a typical value?"** Spread answers: **"How much do th
 
 Two data sets can have the same mean but look completely different. Test scores of {50, 50, 50} and {0, 50, 100} both average 50, but the first set has no variation and the second has huge variation. You need **both** an average and a measure of spread to describe data properly — one tells you *where* the data sits, the other tells you *how tightly* it clusters.
 
-### 中文 Anchor
+### 中文锚点
+
+三十位老同学聚餐聊起收入，本来大家都差不多，门外忽然走进一位身家百亿的科技企业家坐下：全桌的**算术平均数**瞬间被拉上天，因为它把所有人的钱混在一起平分；而按高低排好队站在正中间那位同学的收入（**中位数**）几乎纹丝不动，只看中间一半人跨度、不受两头极端值左右的**四分位距**，同样稳得住。该选哪个代表值、哪个离散程度指标，先看数据里有没有一两个把天平拽歪的**离群值**。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|

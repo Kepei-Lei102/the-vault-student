@@ -1,5 +1,7 @@
 ---
 chinese: 一次方程 (yīcì fāngchéng)
+aliases:
+  - 一次方程
 prerequisites:
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Inverse Operations (Vocab)]]"

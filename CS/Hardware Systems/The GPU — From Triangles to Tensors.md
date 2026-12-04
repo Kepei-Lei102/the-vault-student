@@ -1,5 +1,7 @@
 ---
 chinese: 图形处理器：从三角形到张量 (túxíng chǔlǐqì)
+aliases:
+  - 图形处理器：从三角形到张量
 prerequisites:
   - "[[Pipelining and Simultaneous Multithreading]]"
   - "[[RAM and the Memory Hierarchy]]"

@@ -1,11 +1,12 @@
 ---
 chinese: 泊松分布 (bósōng fēnbù)
+aliases:
+  - 泊松分布
 prerequisites:
   - "[[Discrete Random Variables]]"
   - "[[Exponential Function]]"
   - "[[Normal Distribution]]"
   - "[[Euler's Number]]"
-  - "[[Why Probability and Statistics]]"
 leads_to:
   - "[[Continuous Random Variables]]"
   - "[[Hypothesis Tests]]"
@@ -16,6 +17,7 @@ tags:
   - domain/probability
   - level/A-Level
   - curriculum/Cambridge-9709
+  - curriculum/Cambridge-9231
   - syllabus/9709-6-1
   - type/deep
   - misconception/lambda-not-rescaled
@@ -30,6 +32,12 @@ tags:
 
 ## 中文锚点
 
+听一分钟里有多少颗雨点敲在铁皮屋顶上，或者数深夜便利店十分钟内进门几位顾客：这和抛十次硬币不一样，根本没有一个固定的「尝试次数」可数，只知道顾客在任意一秒都可能一个接一个、彼此独立地推门进来，平均每十分钟来 $\lambda$ 个人。只要事件是逐个、独立、按稳定平均速率随机到来的，一段固定时间或空间窗口里「一共发生了几次」就服从**泊松分布**——整条分布的胖瘦高低，全由平均次数 $\lambda$ 这一个数拍板。
+
+---
+
+## Key Vocabulary · 术语对照
+
 | English | 中文 | one-line meaning |
 |---|---|---|
 | Poisson distribution | 泊松分布 | the count-of-events-in-a-window distribution, $X \sim \text{Po}(\lambda)$ |
@@ -40,6 +48,8 @@ tags:
 | approximation | 近似 | swapping one distribution for a close, easier one |
 | continuity correction | 连续性修正 | the $\pm 0.5$ adjustment when a discrete count borrows a continuous curve |
 | law of rare events | 稀有事件定律 | many tiny chances, added up, always produce this same shape |
+
+---
 
 ## Meet it in the wild first
 

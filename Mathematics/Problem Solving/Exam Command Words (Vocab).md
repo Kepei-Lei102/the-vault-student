@@ -1,7 +1,8 @@
 ---
 chinese: 考试指令词 (kǎoshì zhǐlìng cí)
-prerequisites:
-  - "[[Chain of Thought]]"
+aliases:
+  - 考试指令词
+prerequisites: []
 leads_to: []
 tags:
   - subject/mathematics
@@ -12,7 +13,6 @@ tags:
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - type/vocabulary
   - type/exam-technique
   - misconception/over-explaining
@@ -27,14 +27,11 @@ A **command word** is the verb at the start of an exam question that tells you *
 
 Matching the command word is as important as getting the right answer. A correct answer to "Prove" with no chain earns zero. A brief numerical check to "Verify" is worth full marks.
 
-### 中文锚点 (Chinese Anchor)
+### 中文锚点
 
-中国学生常见的两种错配：
+在厨房里别人问你「盐放哪儿了」，答一句「左上角第二层」就刚刚好；要是别人问「这团面为什么没发起来」，只蹦出「酵母」两个字却不提水温太低让酵母没醒，对方一定一头雾水。精确的提问动词（**指令词**）其实是在跟你约定这个问题要答到哪一层：**写出**（state）只要把现成的结论直接报出来，**计算**（calculate）要求把关键算式一步步摆出来，而**解释**（explain）或**论证**（justify）则必须把「因为什么、所以怎样」的因果链一环一环讲全。
 
-- **过度解释 (guòdù jiěshì)** — over-explaining. The question says "State the value of $k$." The student writes a paragraph. Wasted time; no extra marks.
-- **过度省略 (guòdù shěnglüè)** — under-justifying. The question says "Explain why the function has no real roots." The student writes "discriminant $< 0$" with no sentence. Marks lost.
-
-指令词 = 字面命令 + 隐含要求。(Command word = literal verb + implicit expectation.)
+---
 
 ## Master Command Word Table
 

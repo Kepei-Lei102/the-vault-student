@@ -1,5 +1,7 @@
 ---
 chinese: 拉马努金与哈代 (Lāmǎnǔjīn yǔ Hādài)
+aliases:
+  - 拉马努金与哈代
 prerequisites:
   - "[[Summation of Series]]"
   - "[[Permutations and Combinations]]"
@@ -46,7 +48,7 @@ That book is the key to everything that follows, both the genius and the trouble
 
 He married at twenty-two — Janaki was nine — and needed a wage. In 1912, on the strength of the notebooks and a few well-placed admirers, he became a clerk in the Accounts Department of the Madras Port Trust at twenty pounds a year, a job with enough idle hours to do mathematics under the desk. His superiors, an Englishman named Sir Francis Spring among them, thought the notebooks might mean something and could not tell what. Someone suggested writing to England.
 
-![[ramanujan-and-hardy-clerk.png|720]]
+![[ramanujan-and-hardy-clerk.webp|720]]
 
 That is the picture to keep: the most important mathematics in India being done inside a shipping ledger — the notebook lying on the open accounts page the way a schoolboy hides a comic in a textbook — on twenty pounds a year, by a man two colleges had failed. The sum on the board — Euler's, the reciprocals of the squares adding to $\pi^2/6$ — is the kind of result Carr's book stated without proof and Ramanujan re-derived for himself, and it is the kind of thing that was in the notebooks when the letter went out.
 
@@ -82,7 +84,7 @@ The war did the rest. Ramanujan was a strict vegetarian in a country whose warti
 
 Honours came at the lowest point. On **2 May 1918** he was elected a Fellow of the Royal Society, at thirty, the second Indian ever; in October, the first Indian Fellow of Trinity. And in a nursing home in Putney, in that year, the scene every mathematician can recite took place. Hardy visited by taxi and, casting about for something to say, remarked that its number, 1729, "seemed to me rather a dull one, and that I hoped it was not an unfavourable omen." "No," Ramanujan replied, "it is a very interesting number; it is the smallest number expressible as the sum of two cubes in two different ways."
 
-![[ramanujan-and-hardy-taxicab.png|720]]
+![[ramanujan-and-hardy-taxicab.webp|720]]
 
 $$1729 = 1^3 + 12^3 = 9^3 + 10^3.$$
 

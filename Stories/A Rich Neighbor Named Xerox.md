@@ -1,5 +1,7 @@
 ---
 chinese: 一位叫施乐的有钱邻居 (yī wèi jiào Shīlè de yǒuqián línjū) — 图形界面的两个小偷、一个睡着的巨人，和科技史上最好的一句回嘴
+aliases:
+  - 一位叫施乐的有钱邻居 (yī wèi jiào Shīlè de yǒuqián línjū) — 图形界面的两个小偷、一个睡着的巨人，和科技史上最好的一句回嘴
 prerequisites:
   - "[[Ethics and Ownership]]"
   - "[[Space Travel]]"
@@ -67,7 +69,7 @@ Gates, Hertzfeld says, just looked back at him and answered:
 
 > **"Well, Steve, I think there's more than one way of looking at it. I think it's more like we both had this rich neighbor named Xerox and I broke into his house to steal the TV set and found out that you had already stolen it."**
 
-![[rich-neighbor-two-thieves.png|640]]
+![[rich-neighbor-two-thieves.webp|640]]
 
 It is the best comeback in the history of the trade because it is not a defence. It is a confession — *I broke in* — that turns, in the same sentence, into an indictment of the man shouting. Two thieves, one house, one television, and the second burglar arriving to find the dust outline where it stood. (Hertzfeld, an honest narrator, adds that he "might have confused two different meetings," and Boich remembers the details slightly differently; the line itself, everyone agrees on.)
 

@@ -1,7 +1,8 @@
 ---
 chinese: 图像编码 (túxiàng biānmǎ)
+aliases:
+  - 图像编码
 prerequisites:
-  - "[[Layers]]"
   - "[[Number Bases]]"
   - "[[Text Encoding]]"
   - "[[Storage Units (Vocab)]]"
@@ -211,7 +212,7 @@ The Fall 2025 CED does not prescribe bitmap/vector representation or image colou
 - **Prerequisite:** [[Storage Units (Vocab)]] — the file-size formula and the unit ladder this topic's calculations run on.
 - **Sibling:** [[Sound Encoding]] — the same sampling story in time instead of space: sampling rate ↔ resolution, bit depth ↔ colour depth, aliasing ↔ moiré. Two cards, one idea.
 - **Sequel:** [[Compression]] — a bitmap is gloriously redundant (a blue sky is millions of near-identical pixels), which is exactly what run-length encoding and friends exploit; vectors are already compressed, in a sense — the recipe *is* the compact form.
-- **Physics:** [[Optics]] — everything here stands on the eye and on light: the three-cone retina is *why* RGB works, the water droplet magnifies because it is a lens, and a camera's sensor is photons counted per cell before it is numbers per pixel.
+- **Physics:** [[Reflection and Refraction|Optics]] — everything here stands on the eye and on light: the three-cone retina is *why* RGB works, the water droplet magnifies because it is a lens, and a camera's sensor is photons counted per cell before it is numbers per pixel.
 - **Mathematics:** [[Matrix Transformations]] — "zoom a vector graphic" means multiplying every coordinate in the drawing list by a scale matrix; rotation and reflection of the recipe are the same one idea. The reason vectors re-render perfectly is that transformations act on *coordinates*, not samples.
 - **Cross-domain:** the vault's own figures — every schematic in these notes is a vector drawing list you can open and read; the plots are rendered from [[Number Bases|numbers]] the same way a camera's samples are.
 

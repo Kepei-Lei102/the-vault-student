@@ -5,24 +5,24 @@ written for international curricula: Cambridge IGCSE and A-Level, IB, and AP.
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
-> **Edition** `student-2026-09-22` · built 2026-09-22 from commit `898c063` + uncommitted changes  
-> 485 cards · 793 diagrams · 175 explainers · 162 illustrations
+> **Edition** `student-2026-12-04` · built 2026-12-04 from commit `3b9494f` + uncommitted changes  
+> 494 cards · 802 diagrams · 179 explainers · 165 illustrations
 
 ---
 
 ## What's inside
 
-**485 Markdown cards** across five collections, plus the figures that go with them —
-**793 SVG diagrams** (many animated), **175 MP4 explainers**, and
-**162 illustrations and comics**.
+**494 Markdown cards** across five collections, plus the figures that go with them —
+**802 SVG diagrams** (many animated), **179 MP4 explainers**, and
+**165 illustrations and comics**.
 
 | Folder | Cards | What it is |
 |---|---|---|
 | `Mathematics/` | 231 | Number, Algebra, Geometry, Trigonometry, Calculus, Statistics, Probability, Functions, Combinatorics, Linear Algebra, Coordinate Geometry, Measurement, Foundations, Problem Solving — plus formula-sheet references. |
-| `Physics/` | 86 | Mechanics, Foundations (measurement), Thermal, Fields, Electricity, Oscillations, Waves, Modern, Astronomy, Medical. |
-| `CS/` | 86 | Foundations, Logic Circuits, Algorithms, Data Representation, Hardware Systems, Systems Software, Data Structures. |
-| `Stories/` | 61 | Fun-first historical narratives — the human drama of mathematics and science as its own subject. |
-| `Meta/` | 21 | Methodology cards: how to *think* across domains. |
+| `Physics/` | 89 | Foundations (measurement), Mechanics, Circular Motion & Gravitation, Oscillations, Fluids, Waves, Thermal, Electricity, Electronics, Fields, Quantum-Nuclear, Modern, Astronomy, Medical. |
+| `CS/` | 87 | Foundations, Logic Circuits, Algorithms, Data Representation, Hardware Systems, Systems Software, Data Structures, Databases, Security, Artificial Intelligence, Data Transmission, Java Companions, Software Engineering. |
+| `Stories/` | 64 | Fun-first historical narratives — the human drama of mathematics and science as its own subject. |
+| `Meta/` | 23 | Methodology cards: how to *think* across domains. |
 
 Every concept appears in **both English and Chinese**, with key terminology anchored in each
 card's **中文锚点** section.
@@ -32,6 +32,12 @@ The philosophy is **rigour, intuition and delight together** — not exam-pass m
 explains *why* a rule works, with proof and intuition, not just what to write down.
 
 ---
+
+## 离线试玩 · Play offline
+
+拿到老师分发的 `Explorables 离线互动馆.zip` 后，完整解压，把 `Explorables 离线互动馆` 文件夹放在本地学生版的根目录，与 `Physics` 并排。在 Obsidian 的「设置 → 文件与链接」开启「检测所有文件扩展名」，即可从知识卡的「离线试玩」进入。也可直接双击互动馆里的 `从这里开始.html`。
+
+Unzip the companion pack beside the `Physics` folder in your local vault. Enable **Settings → Files and links → Detect all file extensions** in Obsidian, then follow **Play offline** on a card. You can also open the catalogue in your browser by double-clicking `从这里开始.html`.
 
 ## Get it
 
@@ -54,9 +60,10 @@ workspace. You don't have to choose — most people end up using both.
 
 1. Install [Obsidian](https://obsidian.md) — free, on macOS / Windows / Linux / iPad / Android.
 2. **Open another vault → Open folder as vault**, and select this folder.
-3. Open a **Directory** file — `Mathematics/Directory.md`, `Physics/Directory.md`,
-   `CS/Directory.md`, `Stories/Directory.md`, or `Meta/Directory.md`. Each indexes every card
-   in its subject with a one-line hook. Click any `[[link]]` to follow it.
+3. Open **`Study Tracks.md`** (`[[Study Tracks]]`) for guided IGCSE → A-Level / IB / AP
+   self-study ladders, or jump straight into a **Directory** file — `Mathematics/Directory.md`,
+   `Physics/Directory.md`, `CS/Directory.md`, `Stories/Directory.md`, or `Meta/Directory.md`.
+   Each indexes every card in its subject with a one-line hook. Click any `[[link]]` to follow it.
 
 ### Studying with an AI tutor
 
@@ -148,7 +155,7 @@ Each card follows a consistent structure:
 
 1. **Frontmatter** (YAML) — Chinese title, prerequisites, leads-to, tags
 2. **Definition** — formal statement plus plain-English explanation
-3. **中文锚点** — Chinese-language anchor: key terms and summary
+3. **中文锚点** — Chinese-language intuition anchor grounded in everyday experience
 4. **Key Vocabulary** — bilingual table
 5. **Derivation / Proof / Worked Examples**
 6. **Common Mistakes** — the traps the exams test routinely

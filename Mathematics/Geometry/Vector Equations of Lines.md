@@ -1,5 +1,7 @@
 ---
 chinese: 直线的向量方程 (zhíxiàn de xiàngliàng fāngchéng)
+aliases:
+  - 直线的向量方程
 prerequisites:
   - "[[3D Vectors and the Scalar Product]]"
   - "[[Vectors]]"
@@ -13,7 +15,6 @@ tags:
   - domain/linear-algebra
   - level/A-Level
   - level/pre-IB
-  - curriculum/A-Level
   - curriculum/IB-AA
   - syllabus/9709-3-7
   - syllabus/9231-1-6
@@ -25,6 +26,9 @@ tags:
   - misconception/forgetting-third-equation
   - misconception/wrong-angle-convention
   - misconception/foot-of-perpendicular-setup
+  - curriculum/Cambridge-9709
+  - curriculum/Cambridge-9231
+  - type/deep
 ---
 
 # Vector Equations of Lines 直线的向量方程
@@ -52,29 +56,17 @@ This is, geometrically, the way a particle traces out its trajectory under const
 Two natural questions immediately follow:
 
 1. **Given two points $A$ and $B$, what's the vector equation of the line through them?** Take $\mathbf{a} = \vec{OA}$ as the "start" and $\mathbf{d} = \vec{AB} = \mathbf{b} - \mathbf{a}$ as the direction. (See [[Vector Geometry]] for the master identity $\vec{AB} = \mathbf{b} - \mathbf{a}$.) Equation: $\mathbf{r} = \mathbf{a} + t(\mathbf{b} - \mathbf{a})$.
-2. **How do two lines relate in 3D?** Three categories: **parallel**, **intersecting**, or **skew**. The third is a 3D-only phenomenon — two lines that neither meet nor run alongside each other, just pass by in space. Distinguishing among the three is the §3 of this card and the central exam-question shape.
+2. **How do two lines relate in 3D?** Three categories: **parallel**, **intersecting**, or **skew**. The third is a 3D-only phenomenon — two lines that neither meet nor run alongside each other, just pass by in space. Distinguishing among the three is §2 below and the central exam-question shape.
 
 ### 中文锚点
 
-**直线的向量方程**（zhíxiàn de xiàngliàng fāngchéng）：
-
-$$\mathbf{r} = \mathbf{a} + t\,\mathbf{d}, \quad t \in \mathbb{R}$$
-
-其中 $\mathbf{a}$ 是直线上一个已知点的位置向量，$\mathbf{d}$ 是直线的**方向向量**（direction vector），$t$ 是参数。
-
-**几何理解**：从 $\mathbf{a}$ 出发，沿方向 $\mathbf{d}$ 走 $t$ 步。$t$ 取遍所有实数时，$\mathbf{r}$ 描出整条直线。
-
-**两条直线在 3D 里的关系**（9709 P3 §3.7 核心）：
-- **平行** (parallel)：$\mathbf{d}_2 = k\mathbf{d}_1$，方向向量成比例。
-- **相交** (intersecting)：方向不同 + 联立方程有唯一解。
-- **异面** (skew，"歪斜")：方向不同 + 联立方程**无解**。这是 3D 独有的情形——两条直线既不平行也不相交，就这样擦肩而过。
-- **重合** (coincident)：方向相同 + 共享至少一个点 → 实际上是同一条线。
-
-**两条直线的夹角**：用方向向量的点积，但取绝对值（因为直线没有"方向"，两个夹角 $\theta$ 和 $\pi - \theta$ 都对，约定取较小的那个）：
-
-$$\cos\theta = \dfrac{|\mathbf{d}_1 \cdot \mathbf{d}_2|}{|\mathbf{d}_1||\mathbf{d}_2|}, \quad 0 \leq \theta \leq 90°.$$
+在平整的教室地面上画两条不平行的粉笔线，它们迟早会相交于一点；可抬头看看天空里两条飞机拉出的航迹：就算航向不同，它们绝大多数时候也只是一上一下、隔着几千米各飞各的。因为在三维空间里多了一个高度坐标，一个三元一次方程切出来的是一整张平面，而不是一条细线；要想干净利落地描出一条空间直线，最自然的办法是模仿匀速飞行：先指定起点 $\mathbf{a}$，再指定方向向量 $\mathbf{d}$，走 $t$ 步就落在 $\mathbf{r} = \mathbf{a} + t\mathbf{d}$。判断两条不平行的空间直线是否真的相交，光把地面投影的 $x$、$y$ 对上远远不够——还得让一条线上的某个 $t$ 和另一条线上的某个 $s$，在高度 $z$ 上也严丝合缝地吻合，它们才算相交；只要有一个坐标没对上，两条线就成了三维世界独有的**异面直线**（skew lines）。
 
 ---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge 9709 Paper 3 (§3.7):** read **§1–§5** in full (parametric/vector form $\mathbf{r} = \mathbf{a} + t\mathbf{d}$, parallel/intersecting/skew classification with the 3rd-component check, acute angle via $\lvert\mathbf{d}_1\cdot\mathbf{d}_2\rvert$, and foot of perpendicular); skip symmetric form and **Beyond Syllabus** planes/cross-products.
+> - **Cambridge 9231 FP1 (§1.6) & IB AA HL (Topic 3):** read the entire page including symmetric form and **Beyond Syllabus**, then continue directly to [[Planes in 3D]].
 
 ## §1 Vector Equation of a Line
 
@@ -120,6 +112,9 @@ For 9709 P3 the parametric form is standard. Symmetric form appears in IB AA HL 
 
 Find the vector equation of the line through $A(1, -2, 3)$ and $B(4, 0, -1)$.
 
+*Trigger:* two points $A, B$ are given, with no direction vector stated explicitly.
+*Tool:* take $\mathbf{a} = \vec{OA}$ as the start position and $\mathbf{d} = \vec{AB} = \mathbf{b} - \mathbf{a}$ as the direction vector, then assemble $\mathbf{r} = \mathbf{a} + t\mathbf{d}$.
+
 Direction $\mathbf{d} = \vec{AB} = (4-1,\; 0-(-2),\; -1-3) = (3, 2, -4)$.
 
 Vector equation: $\mathbf{r} = \begin{pmatrix} 1 \\ -2 \\ 3 \end{pmatrix} + t\begin{pmatrix} 3 \\ 2 \\ -4 \end{pmatrix}$.
@@ -164,6 +159,9 @@ Given $L_1: \mathbf{r} = \mathbf{a}_1 + t\mathbf{d}_1$ and $L_2: \mathbf{r} = \m
 $L_1: \mathbf{r} = (1, 0, -1)^T + t(2, 1, 1)^T$
 $L_2: \mathbf{r} = (4, 1, 0)^T + s(1, 1, -2)^T$
 
+*Trigger:* asked to classify the positional relationship of two 3D lines with distinct parameters $t$ and $s$.
+*Tool:* Step 1 ratio check on $\mathbf{d}_1, \mathbf{d}_2$; Step 2 solve two component equations for $(t, s)$ and audit the third component.
+
 **Parallel?** $\mathbf{d}_1 = (2, 1, 1)$, $\mathbf{d}_2 = (1, 1, -2)$. Ratios $2/1, 1/1, 1/(-2)$ — not equal. Not parallel.
 
 **Intersection test.** Equate parametric forms component by component:
@@ -195,6 +193,9 @@ $$\boxed{\;\cos\theta = \dfrac{\lvert\mathbf{d}_1 \cdot \mathbf{d}_2\rvert}{\lve
 ### Worked example — angle between two lines
 
 Continuing with the lines above, find the angle between $L_1$ and $L_2$.
+
+*Trigger:* angle between two **lines** (unoriented sets, not directed arrows), even though they are skew.
+*Tool:* acute-angle dot-product formula $\cos\theta = \dfrac{\lvert\mathbf{d}_1 \cdot \mathbf{d}_2\rvert}{\lvert\mathbf{d}_1\rvert\lvert\mathbf{d}_2\rvert}$ on the direction vectors alone.
 
 $\mathbf{d}_1 \cdot \mathbf{d}_2 = 2\cdot 1 + 1\cdot 1 + 1\cdot(-2) = 2 + 1 - 2 = 1.$
 
@@ -229,6 +230,9 @@ Plug this $t$ back into $\mathbf{r}(t)$ to get the foot $F$. The distance is the
 ### Worked example
 
 Find the foot of perpendicular from $P = (5, 1, 4)$ to the line $L: \mathbf{r} = (1, 0, -1)^T + t(2, 1, 1)^T$.
+
+*Trigger:* closest point $F$ on a parametric line $L$ to an external point $P$.
+*Tool:* write the general point $F(t) = \mathbf{a} + t\mathbf{d}$, form $\vec{PF} = \mathbf{r}(t) - \mathbf{p}$, and enforce orthogonality $\vec{PF} \cdot \mathbf{d} = 0$.
 
 $\mathbf{p} - \mathbf{a} = (5-1, 1-0, 4-(-1)) = (4, 1, 5)$.
 
@@ -302,7 +306,7 @@ The vector equation $\mathbf{r} = \mathbf{a} + t(\mathbf{b} - \mathbf{a})$ descr
 
 ### Cambridge 9231 Further Pure 1 (§1.6)
 
-FP1 assumes everything on this card and extends it one dimension up: line–plane intersections and angles, the foot of a perpendicular dropped onto a *plane*, and the skew-line questions upgraded from *classify* (this page's job) to *measure* — the shortest distance between skew lines and an equation of their common perpendicular. The plane machinery lives at [[Planes in 3D]]; the classification procedure here — especially the third-equation consistency check — is still where every FP1 skew question starts.
+FP1 assumes the entire 3D line toolkit above and extends it one dimension up: line–plane intersections and angles, the foot of a perpendicular dropped onto a *plane*, and the skew-line questions upgraded from *classify* to *measure* — the shortest distance between skew lines and an equation of their common perpendicular. The plane machinery lives at [[Planes in 3D]]; the classification procedure here — especially the third-equation consistency check — is still where every FP1 skew question starts.
 
 ### A-Level (Edexcel / AQA / OCR / MEI)
 
@@ -310,7 +314,7 @@ All A-Level boards include vector equations of lines in A2 Pure. Same content as
 
 ### IB AA HL
 
-**Topic 3 (Geometry and Trigonometry).** Includes everything in this card *plus* the equation of a plane in three forms (vector, parametric, Cartesian $ax + by + cz = d$), line-plane intersection, plane-plane intersection (the line of intersection of two planes), and angles between line-plane and plane-plane. Heavier than 9709 P3 §3.7.
+**Topic 3 (Geometry and Trigonometry).** Includes the entire 3D line toolkit *plus* the equation of a plane in three forms (vector, parametric, Cartesian $ax + by + cz = d$), line-plane intersection, plane-plane intersection (the line of intersection of two planes), and angles between line-plane and plane-plane. Heavier than 9709 P3 §3.7.
 
 AA SL does not cover 3D vector geometry.
 
@@ -329,15 +333,28 @@ AA SL does not cover 3D vector geometry.
 
 ---
 
+## Check your understanding
+
+> [!success]- 1. Do $L_1: \mathbf{r} = (2, 1, 0)^T + t(1, -1, 2)^T$ and $L_2: \mathbf{r} = (1, 3, 1)^T + s(2, -1, 1)^T$ intersect, run parallel, or pass skew?
+> Not parallel since $(1, -1, 2)$ is not a scalar multiple of $(2, -1, 1)$. Equating $x$ and $y$: $2 + t = 1 + 2s$ and $1 - t = 3 - s$; adding gives $3 = 4 + s \Rightarrow s = -1$, so $t = -3$. Now check $z$: on $L_1$, $0 + 2(-3) = -6$; on $L_2$, $1 + 1(-1) = 0$. Since $-6 \neq 0$, the third coordinate fails — the lines are **skew**.
+
+> [!success]- 2. Find the acute angle between two lines with direction vectors $\mathbf{d}_1 = (1, 2, -2)^T$ and $\mathbf{d}_2 = (2, -2, 1)^T$. Why would dropping the modulus bars give the wrong answer here?
+> $\mathbf{d}_1 \cdot \mathbf{d}_2 = 2 - 4 - 2 = -4$, while $\lvert\mathbf{d}_1\rvert = 3$ and $\lvert\mathbf{d}_2\rvert = 3$. Without modulus bars $\arccos(-4/9) \approx 116.4°$ gives the obtuse angle between the chosen arrows; taking $\cos\theta = \dfrac{\lvert -4 \rvert}{3 \times 3} = \dfrac49$ gives the acute angle between the **lines**: $\theta = \arccos(4/9) \approx 63.6°$.
+
+> [!success]- 3. A student writes the line through $A(1, 0, 2)$ and $B(3, 4, 1)$ as $\mathbf{r} = (2, 4, -1)^T + t(1, 0, 2)^T$. What went wrong, and does $A$ even lie on their line?
+> They swapped the **position vector** and the **direction vector**: $(2, 4, -1)^T = \vec{AB}$ is the direction, while $(1, 0, 2)^T = \vec{OA}$ is a point on the line. Setting $(2 + t, 4, -1 + 2t) = (1, 0, 2)$ immediately fails in $y$ ($4 \neq 0$), so neither $A$ nor $B$ lies on their equation. Correct form: $\mathbf{r} = (1, 0, 2)^T + t(2, 4, -1)^T$.
+
+---
+
 ## Connections
 
-- **Direct prerequisite:** [[3D Vectors and the Scalar Product]] — Card A of the §3.7 pair. The dot product appears throughout this card (angle formula, perpendicularity for foot-of-perpendicular). Read first.
+- **Direct prerequisite:** [[3D Vectors and the Scalar Product]] — supplies 3D components, magnitudes, and the scalar product used in the angle and foot-of-perpendicular formulas.
 - **Direct prerequisite:** [[Vectors]] — the 2D foundation.
 - **Direct prerequisite:** [[Vector Geometry]] — for the master identity $\vec{AB} = \mathbf{b} - \mathbf{a}$ used in the "line from two points" construction.
 - **Direct prerequisite:** [[Simultaneous Equations (Vocab)]] — the intersection test is a small linear system in $(t, s)$.
-- **Sibling:** [[Coordinate Geometry of the Circle]] — the 2D analogue: circles in the plane have implicit Cartesian equations $(x - a)^2 + (y - b)^2 = r^2$; lines in 3D have explicit parametric equations $\mathbf{r} = \mathbf{a} + t\mathbf{d}$. Different geometric objects, different representation strategies, same coordinate-geometry mindset.
-- **Closes:** Half of 9709 P3 §3.7 (the other half is in Card A). Together they take §3.7 from 🟡 → 🟢. **P3 now at 9/9 = 100% green.**
-- **For 9709 students:** [[MF19 Reference (9709)]] — the line equation $\mathbf{r} = \mathbf{a} + t\mathbf{d}$ is on the MF19 sheet. The angle formula and the foot-of-perpendicular formula are *not* — you must derive them from the dot product.
+- **Sibling:** [[Coordinate Geometry of the Circle]] — circles in 2D use implicit Cartesian equations $(x - a)^2 + (y - b)^2 = r^2$, whereas lines in 3D use explicit parametric equations $\mathbf{r} = \mathbf{a} + t\mathbf{d}$.
+- **Child:** [[Planes in 3D]] — lifts 3D coordinate geometry from lines to planes, line–plane intersections, and shortest distances between skew lines.
+- **For 9709 students:** [[MF19 Reference (9709)]] — the line equation $\mathbf{r} = \mathbf{a} + t\mathbf{d}$ is printed on MF19; the acute-angle formula and the foot-of-perpendicular method must be set up from the scalar product.
 
 ---
 

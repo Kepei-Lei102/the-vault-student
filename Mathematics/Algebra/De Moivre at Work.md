@@ -1,5 +1,7 @@
 ---
 chinese: 棣莫弗定理实战 (Dìmòfú dìnglǐ shízhàn)
+aliases:
+  - 棣莫弗定理实战
 prerequisites:
   - "[[Euler's Formula and De Moivre's Theorem]]"
   - "[[Complex Numbers]]"
@@ -23,6 +25,7 @@ tags:
   - misconception/taking-the-real-part-too-early
   - misconception/forgetting-convergence
   - misconception/half-angle-sign
+  - type/deep
 ---
 
 # De Moivre at Work 棣莫弗定理实战

@@ -1,5 +1,7 @@
 ---
 chinese: 二项式定理 (èr xiàng shì dìnglǐ)
+aliases:
+  - 二项式定理
 prerequisites:
   - "[[Permutations and Combinations]]"
   - "[[Factorial Notation]]"
@@ -11,7 +13,7 @@ leads_to:
   - "[[Symmetric Functions of Roots]]"
   - "[[Power Rule]]"
   - "[[Arithmetic and Geometric Progressions]]"
-  - "[[Taylor Series]]"
+  - "[[Maclaurin Series]]"
   - "[[Euler's Number]]"
   - "[[Binomial Series]]"
   - "[[Euler's Formula and De Moivre's Theorem]]"
@@ -25,16 +27,14 @@ tags:
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0606
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
   - syllabus/9260-A4
   - syllabus/9260-A4-Ext
   - syllabus/0606-12-1
   - syllabus/0606-12-2
   - syllabus/9709-1-6
   - type/theorem
-  - type/formula
+  - type/definition
   - type/vocabulary
   - misconception/sign-errors-in-negative-terms
   - misconception/forgetting-coefficients
@@ -358,8 +358,8 @@ The four-board exam-strategy table for the binomial theorem. Same legend as [[St
 
 ### Leads to
 - **[[Power Rule]]** — the proof that $\dfrac{d}{dx}(x^n) = nx^{n-1}$ uses the binomial expansion of $(x+h)^n$
-- **[[Arithmetic Progressions]]** and **[[Geometric Progressions]]** — the next topics in the 0606 Series chapter
-- **[[Taylor Series]]** — the generalised binomial series is a special case of Taylor series; this connection is explored at university level
+- **[[Arithmetic and Geometric Progressions|Arithmetic Progressions]]** and **[[Arithmetic and Geometric Progressions|Geometric Progressions]]** — the next topics in the 0606 Series chapter
+- **[[Maclaurin Series|Taylor Series]]** — the generalised binomial series is a special case of Taylor series; this connection is explored at university level
 
 ### Related cards
 - **[[Counting Problems]]** — $\binom{n}{r}$ appears as the coefficient because expanding $(a+b)^n$ is a counting problem
@@ -427,7 +427,7 @@ Newton's generalised theorem is used throughout analysis and physics (approximat
 
 **Taylor series — the ultimate generalisation**
 
-The generalised binomial theorem writes $(1+x)^\alpha$ as an infinite power series. But why stop at powers? **[[Taylor Series]]** generalise this to *any* smooth function:
+The generalised binomial theorem writes $(1+x)^\alpha$ as an infinite power series. But why stop at powers? **[[Maclaurin Series|Taylor Series]]** generalise this to *any* smooth function:
 
 $$f(x) = \sum_{n=0}^{\infty} \dfrac{f^{(n)}(a)}{n!}(x - a)^n = f(a) + f'(a)(x-a) + \dfrac{f''(a)}{2!}(x-a)^2 + \cdots$$
 

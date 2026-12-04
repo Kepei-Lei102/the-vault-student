@@ -1,5 +1,7 @@
 ---
 chinese: 从厨房寄出的信 (cóng chúfáng jì chū de xìn)
+aliases:
+  - 从厨房寄出的信
 prerequisites:
   - "[[Density and Pressure]]"
 leads_to: []
@@ -44,7 +46,7 @@ Seventy centimetres long. Five centimetres wide. Two centimetres high. A rectang
 
 The apology has brought laboratory instructions.
 
-![[pockels-letter-comic.png|760]]
+![[pockels-letter-comic.webp|760]]
 
 *An imagined exchange, not a transcript. The comic contrasts the letter’s deferential tone with the years of experimental work behind it; the apparatus is illustrative rather than a construction drawing.*
 

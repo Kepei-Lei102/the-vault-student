@@ -1,5 +1,7 @@
 ---
 chinese: 傅里叶级数 (Fùlǐyè jíshù)
+aliases:
+  - 傅里叶级数
 prerequisites:
   - "[[Integration]]"
   - "[[Trigonometric Identities]]"
@@ -17,6 +19,7 @@ tags:
   - misconception/fourier-is-taylor
   - misconception/gibbs-disappears
   - misconception/spectrum-without-phase
+  - level/enrichment
 ---
 
 # Fourier Series 傅里叶级数
@@ -53,6 +56,8 @@ The numbers $a_n,b_n$ are the **Fourier coefficients**. They tell us how much of
 We use the $a_0/2$ convention. Some authors call the mean itself $a_0$; their constant-term formula therefore differs by a factor of two. Also, a chosen period need not be the *smallest* period: $\sin(2\omega_0t)$ repeats twice within $T$.
 
 ## 1. Start with the sound — one pitch, different recipes
+
+**离线试玩 · Play offline**　[凌晨两点的呼叫铃 · The Night Desk](../../Explorables%20离线互动馆/声音工作坊/凌晨两点的呼叫铃.html)。保持基频，调一调高次谐波，听呼叫铃的音色怎样变化。
 
 ### First example — build an A4 piano-style note
 

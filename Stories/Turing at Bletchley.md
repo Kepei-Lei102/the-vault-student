@@ -1,7 +1,9 @@
 ---
 chinese: 图灵在布莱切利 (Túlíng zài Bùláiqièlì)
+aliases:
+  - 图灵在布莱切利
 prerequisites:
-  - "[[Stories/The Boolean-to-Silicon Bridge]]"
+  - "[[The Boolean-to-Silicon Bridge]]"
   - "[[Information Theory]]"
 leads_to:
   - "[[Turing Machine]]"
@@ -39,14 +41,14 @@ tags:
 
 ## 中文锚点
 
-**图灵在布莱切利**：二战期间，纳粹德国用 **Enigma（恩尼格玛）** 密码机加密军事通讯，每天换一次密钥，可能的设置多达 $1.59\times10^{20}$ 种。图灵在英国 **Bletchley Park（布莱切利园）** 领导破译，设计了机电机器 **Bombe（炸弹机）**，靠「**字母永远不会被加密成自己**」这个弱点和「猜词」(crib) 大规模排除错误设置。破译情报（代号 Ultra）很可能让二战提前结束了好几年——但这一切被保密到 1970 年代。
+二战期间，纳粹德军的 **Enigma**（恩尼格玛）密码机每天午夜更换一次接线与转子设置，可能的设置组合多达 $1.59 \times 10^{20}$ 种，德军统帅部深信世上无人能破。在英国布莱切利园 8 号木屋里，艾伦·图灵（Alan Turing）没有去硬啃那个天文数字般的搜索空间，而是死死咬住这台密码机的一个看似不起眼的设计怪癖——**没有任何一个字母会被加密成它自己**——再结合德军气象电报里那些每天重复的固定套话，设计出机电式 **Bombe**（炸弹机），沿着逻辑矛盾的链条，在几十分钟内批量排除错误的转子位置。这项代号 Ultra 的绝密破译工作缩短了战争，保住了无数盟军船队，也挽救了大量平民的生命；战后相关档案又按保密法被封存了近三十年。而现实给这位功臣的回报令人窒息：1952 年，英国法庭以同性恋罪名判处图灵接受雌激素注射（即「化学阉割」），并吊销了他的安全许可；两年后，他在四十一岁时死于家中，离四十二岁生日只剩两周，床头留着半只苹果——直到半个多世纪后的 2009 年和 2013 年，他曾默默守护的国家才终于给出迟来的正式道歉与赦免。
 
-故事的另一半是悲剧：1952 年，图灵因同性恋（当时英国属违法）被定罪，被迫接受「化学阉割」(雌激素注射)，失去安全许可。1954 年去世，身旁有一个咬了一口的苹果，验尸结论为自杀（但至今有争议）。直到 **2009 年**英国首相正式道歉、**2013 年**女王赦免、**2021 年**他的头像登上 50 英镑纸币——迟到了半个多世纪。
-
-一个救了无数人的人，被他拯救的国家摧毁。这张卡片，讲方程式不会告诉你的部分。
+---
 
 ![[turing-bletchley-timeline.svg|697]]
 *The whole arc at a glance: world-changing work done entirely in secret, a life destroyed by the laws of the country he served, and recognition that arrived only decades after his death.*
+
+---
 
 ## The Story
 
@@ -60,7 +62,7 @@ Before Bletchley, before Turing touched a cipher, **the Poles had already broken
 
 By 1938 Rejewski and his colleagues had built the *bomba kryptologiczna* — six Enigmas ganged together to grind out the daily key in about two hours. Then the Germans added rotors, the problem grew, and Poland was about to be invaded. At a secret meeting south of Warsaw in **late July 1939**, the Polish Cipher Bureau gave Britain and France everything: the broken wiring, the methods, a reconstructed Enigma. Weeks later the war began.
 
-![[turing-at-bletchley-warsaw-gift-comic.png|560]]
+![[turing-at-bletchley-warsaw-gift-comic.webp|560]]
 
 Bletchley built on Polish foundations. Any honest telling starts here.
 
@@ -70,7 +72,7 @@ Enigma's power was its daily-changing key: choose 3 rotors from a set, set their
 
 The wedge was a flaw the Germans never fixed: **Enigma can never encipher a letter as itself.** An `A` is never sent as `A`. Combine that with a **crib** — a stretch of plaintext you can guess, like a daily weather report beginning *WETTERVORHERSAGE* — and you can line the guess against the ciphertext and instantly throw out any alignment where a letter sits above itself. From the surviving alignments you build a *chain of logical implications* among the plugboard and rotor settings; the moment a chain contradicts itself, a whole batch of settings dies at once.
 
-![[turing-at-bletchley-never-itself-comic.png|560]]
+![[turing-at-bletchley-never-itself-comic.webp|560]]
 
 Turing's **Bombe** (an electromechanical machine, descended in name from the Polish *bomba*) automated exactly this: it spun through rotor positions, propagating each crib's deductions and rejecting the contradictory ones en masse. **Gordon Welchman's diagonal board** then multiplied its power by feeding the plugboard's own symmetry back into the logic. A Bombe could collapse $10^{20}$ possibilities to a handful in hours.
 

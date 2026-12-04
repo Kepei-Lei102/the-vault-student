@@ -1,5 +1,7 @@
 ---
 chinese: 衍射 (yǎnshè)
+aliases:
+  - 衍射
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Stationary Waves]]"
@@ -7,7 +9,6 @@ prerequisites:
 leads_to:
   - "[[Electromagnetic Spectrum]]"
   - "[[Wave-Particle Duality]]"
-  - "[[Sound Waves]]"
 tags:
   - subject/physics
   - domain/waves
@@ -243,7 +244,7 @@ C.3.2 (SL and HL): diffraction around bodies and through apertures, qualitativel
 ## Connections
 
 - **Builds on:** [[Progressive Waves]] — wavefronts, the ripple tank, and the qualitative diffraction it introduced; [[Stationary Waves]] — the superposition principle and its reason; [[Superposition and Interference]] — the superposition that every Huygens sum performs, and the double slit whose envelope Part III supplies.
-- **Extends into:** [[Electromagnetic Spectrum]] — gratings as the way wavelengths are measured across it; [[Wave-Particle Duality]] — electron diffraction as the evidence that matter waves, and X-ray diffraction as the ruler for atoms; [[Sound Waves]] — why bass diffracts and treble does not.
+- **Extends into:** [[Electromagnetic Spectrum]] — gratings as the way wavelengths are measured across it; [[Wave-Particle Duality]] — electron diffraction as the evidence that matter waves, and X-ray diffraction as the ruler for atoms; [[Sound|Sound Waves]] — why bass diffracts and treble does not.
 - **Bridges:** [[Trigonometric Equations]] — every order is a $\sin^{-1}$ with a domain check.
 
 ---

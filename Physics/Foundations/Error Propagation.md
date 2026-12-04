@@ -1,5 +1,8 @@
 ---
 chinese: 误差传播 (wùchā chuánbō)
+aliases:
+  - Error Analysis
+  - 误差传播
 prerequisites:
   - "[[Chain Rule]]"
   - "[[Product Rule]]"
@@ -8,14 +11,11 @@ prerequisites:
   - "[[Differentiation]]"
   - "[[Upper and Lower Bounds]]"
   - "[[Physical Quantities and Units]]"
-  - "[[Calibration of Instruments]]"
 leads_to:
   - "[[Significant Figures]]"
-  - "[[Linearisation for Lab Analysis]]"
-  - "[[Combination of Uncertainties]]"
-  - "[[Stories/The 1919 Eclipse]]"
-  - "[[Repeated Measurements]]"
+  - "[[Recording and Analysing Experimental Data]]"
   - "[[The 1919 Eclipse]]"
+  - "[[Repeated Measurements]]"
   - "[[Density and Pressure]]"
 teach_together:
   - "[[Accuracy vs Precision]]"
@@ -51,51 +51,58 @@ tags:
 
 # Error Propagation 误差传播
 
-## Hunter trace — why does a 5% radius give a 15% volume?
+## Hunter trace — why does a 5% radius give ~15% in volume?
 
-You measure a steel ball-bearing with vernier calipers. The radius reads $r = 6.00~\text{mm}$, with an uncertainty of $\pm 0.30~\text{mm}$ — about **5%**. You compute the volume,
+You measure a steel ball-bearing with vernier calipers. The radius reads $r = 6.00~\text{mm}$, with an uncertainty of $\pm 0.30~\text{mm}$ — **5%**. You compute the volume,
 
-$$V = \tfrac{4}{3}\pi r^3 \approx 904~\text{mm}^3.$$
+$$V = \tfrac{4}{3}\pi r^3 \approx 905~\text{mm}^3.$$
 
-How accurately do you know the volume? A first instinct says "also 5%, the cube is just arithmetic." A better instinct says "more, because cubing amplifies." A textbook tells you the answer is **15%**, exactly three times the uncertainty in $r$. Why three? Why exactly?
+How uncertain is that volume? A naive guess says "still $5\%$, cubing is just arithmetic." Checking the exact upper and lower bounds ($6.30^3 / 6.00^3 = 1.05^3 = 1.157625$, or $+15.76\%$; and $5.70^3 / 6.00^3 = 0.95^3 = 0.857375$, or $-14.26\%$) shows the spread has jumped to right around **15%** — *three* times the percentage uncertainty in $r$ to first order! Why does the exponent $3$ step down in front as a multiplier?
 
-That "three" is no coincidence — it is the exponent in $r^3$ wearing a lab coat. Every rule on a Physics error-propagation sheet — *absolute errors add for sums, percentage errors add for products, exponent multiplies percentage for powers* — is one application of the **chain rule on the logarithm**. One trick. One sentence. The whole sheet falls out.
-
-This card builds that one trick, then watches the sheet fall out.
+That "three" is the exponent in $r^3$ differentiated in disguise. Every standard school propagation rule — *absolute uncertainties add for sums and differences, fractional uncertainties add for products and quotients, exponents multiply fractional uncertainties for powers* — falls out of **first-order Taylor linearisation** (and, for products and powers of positive quantities, one clean application of the **chain rule to $\ln\lvert z\rvert$**).
 
 ## Definition
 
-When a quantity $z$ is computed from measured quantities $x_1, x_2, \dots$ — each carrying its own uncertainty $\Delta x_i$ — the uncertainty $\Delta z$ that propagates into $z$ is set by the function $z = f(x_1, x_2, \dots)$ and the input uncertainties. **Error propagation** is the procedure for getting $\Delta z$ from the $\Delta x_i$.
+When a derived quantity $z = f(x_1, x_2, \dots, x_n)$ is calculated from input quantities $x_1, x_2, \dots, x_n$ carrying non-negative uncertainties $\Delta x_1, \Delta x_2, \dots, \Delta x_n$, **uncertainty propagation** (traditionally called **error propagation**) determines the resulting uncertainty $\Delta z$ in $z$.
 
-In all of this, "uncertainty" and "error" are used interchangeably for the *spread* of a measurement — not for "mistake." Random measurement spread, instrumental limit, half the smallest division on a ruler. The propagation rules are agnostic about the source.
+> [!important] Error versus uncertainty — two distinct concepts
+> In metrology (VIM / GUM), **measurement error** ($x_{\text{measured}} - x_{\text{true}}$) is the *signed discrepancy* of a particular reading from the true value — ordinarily unknowable, and capable of being positive or negative. **Measurement uncertainty** ($\Delta x \ge 0$ or standard uncertainty $u(x) \ge 0$) is an *unsigned parameter* characterising the dispersion or interval of values reasonably attributed to the measurand after any known systematic corrections have been applied.
+> - A **known signed offset** $\delta x_i$ (prior to correction) shifts $z$ with sign: $\delta z \approx \sum_i \frac{\partial f}{\partial x_i}\delta x_i$.
+> - **Uncertainties** have unknown sign and **never subtract** under worst-case or independent propagation, regardless of whether they arose from random repeatability, finite instrument resolution, or residual calibration/reference uncertainty.
 
 ### 中文锚点
 
-
 买地板前，你量了房间的长和宽，再相乘算面积。可卷尺没拉得完全笔直，读数也只能估到某一格，两个长度都不是钉死的数。如果长和宽都比实际多量了一点，算出来的面积就会被两边一起推大。计算器能报出一长串小数，却不能替你把房间量得更准。误差传播关心的就是：起初那一点拿不准，经过计算后，会让答案有多拿不准。
+
+---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge `9702` & `IB Physics` core toolkit:** master **Rules 1–3** (worst-case addition of absolute uncertainties for $x \pm y$, fractional/percentage uncertainties for $xy$ and $x/y$, and $\lvert n\rvert\,\Delta x/\lvert x\rvert$ for $x^n$) plus **Worked examples 1 & 2**.
+> - **Calculus connection (`Chain Rule` / `Logarithms`):** read **The master rule** and **Logarithmic differentiation** to derive all three rules in two lines instead of memorising a list.
+> - **University & research lab horizon:** compare the **worst-case bound** against **quadrature + covariance** for standard uncertainties $u_c(z)$.
 
 ## The master rule — first-order Taylor
 
-If $z$ depends on a single measured quantity $x$ via $z = f(x)$, then a small change $\Delta x$ in $x$ produces a small change in $z$ given by the linear approximation:
+If $z = f(x)$ is differentiable at $x$ with $f'(x) \neq 0$, then a small perturbation $\delta x$ with $\lvert \delta x\rvert \le \Delta x$ produces a first-order change bounded by the linear approximation:
 
 $$\boxed{\; \Delta z \approx \lvert f'(x) \rvert \, \Delta x \;}$$
 
-This is just $\dfrac{dz}{dx}$ pretending to be $\dfrac{\Delta z}{\Delta x}$ — the [[Chain Rule]] running through the chain $\Delta x \to \Delta z$. It is exact in the limit $\Delta x \to 0$ and an excellent approximation whenever $\Delta x$ is small compared with $x$ — which is the regime experimental physics lives in (we typically want 1–10% uncertainties, not 100%).
+This applies the [[Chain Rule]] ($\delta z \approx f'(x)\,\delta x$) and takes magnitudes so both upward and downward excursions are bounded. Linearisation is accurate whenever higher-order curvature terms are negligible compared with the linear term — specifically $\tfrac{1}{2}\lvert f''(x)\rvert (\Delta x)^2 \ll \lvert f'(x)\rvert \Delta x$ (for power laws away from zero, this reduces to small fractional uncertainty $\Delta x / \lvert x\rvert \ll 1$, typically $1\text{–}10\%$; near $x = 0$ or near a stationary point $f'(x) = 0$ such as $\cos\theta$ at $\theta = 0$, the quadratic term $\tfrac{1}{2}\lvert f''(x)\rvert (\Delta x)^2$ takes over!).
 
-For a multivariable $z = f(x_1, x_2, \dots, x_n)$, the same idea gives
+For a multivariable function $z = f(x_1, x_2, \dots, x_n)$, taking every input to its worst-case sign simultaneously gives the **first-order maximum bound**:
 
-$$\Delta z \approx \sum_{i=1}^{n} \left\lvert \dfrac{\partial f}{\partial x_i} \right\rvert \Delta x_i,$$
+$$\Delta z \approx \sum_{i=1}^{n} \left\lvert \dfrac{\partial f}{\partial x_i} \right\rvert \Delta x_i.$$
 
-with partial derivatives in place of the ordinary derivative. The absolute-value bars are doing serious work: each input could push $z$ up or down, and the worst-case bound takes them all in the *same* direction. **This is why errors add and never cancel.**
+The modulus bars do crucial work: even when $\partial f/\partial x_i < 0$, an uncertain input $x_i \pm \Delta x_i$ can deviate downward to push $z$ upward, so worst-case contributions **always add**.
 
-> [!tip] Two conventions for combining errors
-> The "worst-case bound" above is the version Cambridge 9702 and IB Physics assume by default at school level — uncertainties combine by **addition** of absolute values.
->
-> In real lab work and in university, when errors are random and *independent*, they combine **in quadrature** ($\Delta z = \sqrt{\sum (\partial f / \partial x_i)^2 (\Delta x_i)^2}$). Independent random errors partly cancel, so the quadrature sum is smaller than the worst-case sum.
->
-> The rules below use a first-order worst-case model. Independent standard uncertainties instead combine in quadrature; correlated inputs require covariance. These are different assumptions about what an uncertainty represents, not interchangeable ways of reporting the same bound.
+> [!tip] Bound convention versus standard-uncertainty (quadrature) convention
+> - **First-order worst-case bound (school default in Cambridge `9702` and `IB Physics` algebraic rules):** treats $\Delta x_i$ as maximum half-interval bounds and adds $\lvert \partial f/\partial x_i\rvert \Delta x_i$ linearly:
+>   $$\Delta z_{\text{bound}} \approx \sum_{i=1}^n \left\lvert \frac{\partial f}{\partial x_i}\right\rvert \Delta x_i.$$
+> - **Combined standard uncertainty (GUM / university & research labs):** treats $u(x_i)$ as one-standard-deviation ($1\sigma$) uncertainties. Because independent random fluctuations rarely peak in the same direction simultaneously, **uncorrelated** standard uncertainties combine **in quadrature**:
+>   $$u_c(z) \approx \sqrt{\sum_{i=1}^n \left(\frac{\partial f}{\partial x_i}\right)^2 u(x_i)^2}.$$
+> - **Correlated inputs:** if two inputs share a common source (e.g. two voltages measured against the *same* uncalibrated reference, or $z = x - x = 0$), covariance terms $+2\sum_{i<j}\frac{\partial f}{\partial x_i}\frac{\partial f}{\partial x_j}\operatorname{cov}(x_i, x_j)$ enter under the square root. Never mix half-range bounds and $1\sigma$ standard uncertainties in the same formula without converting to one convention.
 
-That single line $\Delta z \approx \lvert f'(x) \rvert \, \Delta x$ is **the master rule**. The three propagation rules are special cases. Let's derive them.
+That single relation $\Delta z \approx \sum \lvert \partial f/\partial x_i\rvert \Delta x_i$ is the **master rule** for school worst-case propagation. All three syllabus rules follow immediately.
 
 ---
 
@@ -108,7 +115,7 @@ $$\boxed{\; \Delta z = \Delta x + \Delta y \;} \qquad \text{(for } z = x \pm y\t
 **Absolute errors add — in both cases.** The minus sign in $z = x - y$ does not propagate to the error: $y$ could have been measured too high *or* too low, and so could $x$, so in the worst case the difference $x - y$ is wrong by the sum of both spreads.
 
 > [!warning] Sums and differences are democratic
-> $z = 100.0 \pm 0.2$ minus $y = 99.5 \pm 0.3$ gives $z - y = 0.5 \pm 0.5$. The absolute uncertainty is tiny, but as a **percentage** it is 100% — the difference of two nearly-equal numbers loses precision catastrophically. This is the lab origin of "**catastrophic cancellation**" in [[Numerical Precision]] — and the reason Physics avoids designing measurements that need a small difference of two large numbers (subtract column heights of a manometer ✗, measure the height difference directly ✓).
+> $z = 100.0 \pm 0.2$ minus $y = 99.5 \pm 0.3$ gives $z - y = 0.5 \pm 0.5$. The absolute uncertainty is tiny, but as a **percentage** it is 100% — the difference of two nearly-equal numbers loses precision catastrophically. This is the lab origin of "**catastrophic cancellation**" in [[Floating-Point Representation|Numerical Precision]] — and the reason Physics avoids designing measurements that need a small difference of two large numbers (subtract column heights of a manometer ✗, measure the height difference directly ✓).
 
 ### When this is the only rule you need
 
@@ -118,128 +125,128 @@ Anything purely additive: total length = sum of segment lengths; total mass = co
 
 ## Rule 2 — Product / quotient: percentage errors add
 
-For $z = xy$, the master rule with partial derivatives gives
+For $z = xy$ with non-zero $x$ and $y$, the multivariable master rule gives
 
-$$\Delta z \approx y\,\Delta x + x\,\Delta y.$$
+$$\Delta z \approx \lvert y\rvert\,\Delta x + \lvert x\rvert\,\Delta y.$$
 
-Divide both sides by $z = xy$:
+Divide both sides by $\lvert z\rvert = \lvert x\rvert\lvert y\rvert$:
 
-$$\dfrac{\Delta z}{z} \approx \dfrac{y\,\Delta x}{xy} + \dfrac{x\,\Delta y}{xy} = \dfrac{\Delta x}{x} + \dfrac{\Delta y}{y}.$$
+$$\dfrac{\Delta z}{\lvert z\rvert} \approx \dfrac{\lvert y\rvert\,\Delta x}{\lvert x\rvert\lvert y\rvert} + \dfrac{\lvert x\rvert\,\Delta y}{\lvert x\rvert\lvert y\rvert} = \dfrac{\Delta x}{\lvert x\rvert} + \dfrac{\Delta y}{\lvert y\rvert}.$$
 
-So:
+When $x, y > 0$ (as for positive physical magnitudes such as length, mass, or Kelvin temperature), the modulus bars drop cleanly:
 
-$$\boxed{\; \dfrac{\Delta z}{z} = \dfrac{\Delta x}{x} + \dfrac{\Delta y}{y} \;} \qquad \text{(for } z = xy \text{ or } z = x/y\text{)}$$
+$$\boxed{\; \dfrac{\Delta z}{\lvert z\rvert} \approx \dfrac{\Delta x}{\lvert x\rvert} + \dfrac{\Delta y}{\lvert y\rvert} \;} \qquad \text{(for } z = xy \text{ or } z = x/y,\; x,y \neq 0\text{)}$$
 
-**Percentage errors add.** The same result holds for quotients $z = x/y$: identical algebra, with the worst-case sign convention again forcing the signs to align. The geometric picture is the [[Product Rule]] rectangle — the right strip is the "$y$ contribution," the top strip is the "$x$ contribution," and the corner $\Delta x \, \Delta y$ vanishes to second order (which is exactly the "$\Delta z$ is small" hypothesis underneath the whole framework).
+**Fractional (and percentage) uncertainties add to first order.** Quotients $z = x/y$ give the identical result because $\lvert \partial(x/y)/\partial y\rvert \Delta y = (\lvert x\rvert/y^2)\Delta y$, which divides by $\lvert x/y\rvert$ to leave $\Delta y/\lvert y\rvert$. Geometrically, for $x, y > 0$, this is the [[Product Rule]] rectangle: two thin edge strips $y\,\Delta x$ and $x\,\Delta y$ keep first-order width while the tiny corner $\Delta x\,\Delta y$ is second order.
 
 ### The shortcut: logarithmic differentiation
 
-There is a slicker route to the same answer, and it is the route that *generalises* to powers and to any function at all. Take logs of both sides of $z = xy$:
+For positive quantities $x > 0, y > 0$ (or for any non-zero $x, y \neq 0$ by taking $\ln\lvert z\rvert = \ln\lvert x\rvert + \ln\lvert y\rvert$), logarithms generalise instantaneously to products, quotients, and arbitrary powers. Take natural logs of $z = xy$ ($x, y > 0$):
 
 $$\ln z = \ln x + \ln y.$$
 
-Differentiate. Using $\dfrac{d}{du}(\ln u) = \dfrac{1}{u}$ on each term (the chain rule on $\ln$ — see [[Logarithms]] §"Why $(\ln x)' = 1/x$"):
+Differentiate using $\dfrac{d}{du}(\ln u) = \dfrac{1}{u}$ on $u > 0$ (see [[Logarithms]] §"Natural log $\ln$ and calculus"):
 
 $$\dfrac{dz}{z} = \dfrac{dx}{x} + \dfrac{dy}{y}.$$
 
-Replace $d$ with $\Delta$ (the small-change interpretation) and take absolute values:
+Linearise small excursions and take worst-case magnitudes:
 
-$$\dfrac{\Delta z}{z} = \dfrac{\Delta x}{x} + \dfrac{\Delta y}{y}.$$
+$$\dfrac{\Delta z}{z} \approx \dfrac{\Delta x}{x} + \dfrac{\Delta y}{y}.$$
 
-For a quotient $z = x/y$, the only change is one minus sign in $\ln z = \ln x - \ln y$, which the absolute-value convention promptly erases. **The rule is the same.**
+For $z = x/y$ ($x, y > 0$), $\ln z = \ln x - \ln y$ produces a minus sign in $dz/z = dx/x - dy/y$, which the worst-case magnitude convention turns into $+$: **percentage uncertainties still add** (assuming $x$ and $y$ are independent quantities — never rewrite $x^2/x$ as a two-variable quotient before simplifying to $x$!).
 
-The deeper reason logarithms are perfect for this job: **logs turn products into sums.** Multiplication of two uncertain quantities is hard; addition of two uncertain quantities is easy (Rule 1). The log moves us from the hard world to the easy world, we apply the easy rule, and the answer comes back as a *percentage* error because $d(\ln z) = dz/z$ is by definition the fractional change in $z$.
+The deeper reason logarithms fit multiplication so cleanly: **logs turn products of positive numbers into sums**, and $d(\ln\lvert z\rvert) = dz/z$ *is* the signed fractional change in $z$.
 
 ---
 
 ## Rule 3 — Power: exponent multiplies percentage error
 
-For $z = x^n$, the same logarithmic trick:
+For $z = x^n$ with $x > 0$ (or $x \neq 0$ where $x^n$ is defined, taking $\ln\lvert z\rvert = n\ln\lvert x\rvert$):
 
-$$\ln z = n \ln x \quad\Longrightarrow\quad \dfrac{dz}{z} = n \, \dfrac{dx}{x}.$$
+$$\ln\lvert z\rvert = n \ln\lvert x\rvert \quad\Longrightarrow\quad \dfrac{dz}{z} = n \, \dfrac{dx}{x}.$$
 
-Taking absolute values:
+Taking magnitudes gives the first-order power rule:
 
-$$\boxed{\; \dfrac{\Delta z}{z} = \lvert n \rvert \, \dfrac{\Delta x}{x} \;} \qquad \text{(for } z = x^n \text{)}$$
+$$\boxed{\; \dfrac{\Delta z}{\lvert z\rvert} \approx \lvert n \rvert \, \dfrac{\Delta x}{\lvert x\rvert} \;} \qquad \text{(for } z = x^n,\; x \neq 0\text{)}$$
 
-**The exponent multiplies the percentage error.** This is the resolution of the hunter trace: $V = \tfrac{4}{3}\pi r^3$, so $\Delta V / V = 3 \, \Delta r / r$. Five percent in $r$ gives **fifteen percent** in $V$. The "three" is the exponent. Always.
+**The magnitude of the exponent multiplies the percentage uncertainty.** That resolves the ball-bearing puzzle: $V = \tfrac{4}{3}\pi r^3$ has $n = 3$ and exact prefactor $\tfrac{4}{3}\pi$, so to first order $\Delta V / V \approx 3\,\Delta r / r = 3 \times 5\% = 15\%$.
 
 ![[error-propagation-amplification.svg]]
 
-The rule works for any exponent — integer, fractional, negative:
+The rule holds for any real exponent $n \neq 0$ on $x > 0$ — integer, fractional, or negative:
 
-- $V \propto r^3$: 5% in $r$ → 15% in $V$ (cube)
-- $A \propto r^2$: 5% in $r$ → 10% in $A$ (square)
-- $T \propto L^{1/2}$ for a pendulum: 4% in $L$ → 2% in $T$ (square root **halves** the percentage)
-- $E \propto v^2$: 5% in $v$ → 10% in $E$ (kinetic energy)
-- $R \propto L^{-1}$: 5% in $L$ → 5% in $R$ (reciprocals do not change percentage, the sign flips but absolute value bars erase it)
-
-The *fractional* exponents earn special attention: $\lvert n \rvert < 1$ means the percentage error **shrinks**. Measuring period to get gravitational acceleration ($g = 4\pi^2 L / T^2$, with $T$ appearing squared in the denominator, so $\Delta g / g = \Delta L / L + 2\,\Delta T / T$) is one of the few experiments where time, the easy thing to measure precisely, also enjoys the shrinking advantage when re-arranged for $L$.
+- $V \propto r^3$: $5\%$ in $r \to 15\%$ in $V$ (cube, $\lvert n\rvert = 3$)
+- $A \propto r^2$: $5\%$ in $r \to 10\%$ in $A$ (square, $\lvert n\rvert = 2$)
+- $T \propto L^{1/2}$ for a simple pendulum: $4\%$ in $L \to 2\%$ in $T$ (square root **halves** percentage uncertainty, $\lvert n\rvert = \tfrac{1}{2}$)
+- $E_{\mathrm{k}} = \tfrac{1}{2}mv^2$ at fixed $m$: $5\%$ in $v \to 10\%$ in $E_{\mathrm{k}}$
+- $R \propto L^{-1}$: $5\%$ in $L \to 5\%$ in $R$ (reciprocal flips sign of $dz/z$, but $\lvert -1\rvert = 1$)
 
 ---
 
-## The unifier — logarithmic differentiation
+## The unifier — monomial power laws
 
-All three rules — sum/diff, product/quotient, power — come from one move. Even general functions like $z = \sin x$, $z = e^x$, or $z = \sqrt{1+x^2}$ propagate uncertainty via the same master rule $\Delta z \approx \lvert f'(x) \rvert \Delta x$. The "Physics error rules" are just the three special cases that the syllabus pre-computed for you.
+General differentiable functions such as $z = \sin x$, $z = e^x$, or $z = \sqrt{1+x^2}$ always obey the master rule $\Delta z \approx \lvert f'(x)\rvert\Delta x$ (with $\Delta x$ in **radians** whenever differentiating trigonometric functions!). Syllabus formula sheets highlight Rules 1–3 because most school lab equations are **monomials** (power laws):
 
 > [!info] Why does the syllabus single these out?
-> Real lab formulas overwhelmingly take the shape
+> For any formula of the form
 >
-> $$z = k\, x_1^{a_1}\, x_2^{a_2}\, \cdots \, x_n^{a_n}$$
+> $$z = k\, x_1^{a_1}\, x_2^{a_2}\, \cdots \, x_n^{a_n} \qquad (k \neq 0,\; x_i > 0,\text{ distinct independent inputs } x_i),$$
 >
-> — a *constant times a product of powers* (sometimes called a **monomial** or a **power law**). Pendulum period $T = 2\pi (L/g)^{1/2}$, Coulomb force $F = k q_1 q_2 / r^2$, resistance $R = \rho L / A$, refractive index $n = \sin i / \sin r$ (well, almost — once you've measured the sines). For *any* such form, logarithmic differentiation gives one clean line:
+> taking $\ln\lvert z\rvert = \ln\lvert k\rvert + \sum_i a_i \ln x_i$ and differentiating gives one unified first-order worst-case line:
 >
-> $$\dfrac{\Delta z}{z} = \lvert a_1 \rvert \dfrac{\Delta x_1}{x_1} + \lvert a_2 \rvert \dfrac{\Delta x_2}{x_2} + \cdots + \lvert a_n \rvert \dfrac{\Delta x_n}{x_n}.$$
+> $$\dfrac{\Delta z}{\lvert z\rvert} \approx \lvert a_1 \rvert \dfrac{\Delta x_1}{x_1} + \lvert a_2 \rvert \dfrac{\Delta x_2}{x_2} + \cdots + \lvert a_n \rvert \dfrac{\Delta x_n}{x_n}.$$
 >
-> The constant $k$ disappears (its log is a constant, derivative zero — measurement-uncertainty-free quantities don't contribute). This *one formula* is the entire syllabus' worth of error-propagation rules. Memorise this one and you can throw the three-rule list away.
+> Exact mathematical constants ($k = 2\pi$, $\tfrac{4}{3}\pi$, $\tfrac{1}{2}$) have $\Delta k = 0$ and drop out completely. Simplify repeated variables *first* (e.g. write $x^3/x = x^2$, never $3\,\Delta x/x + \Delta x/x = 4\,\Delta x/x$!).
 
 ---
 
 ## Worked example 1 — Sphere volume (the hunter trace, resolved)
 
-> A steel ball-bearing has radius $r = 6.00 \pm 0.30~\text{mm}$ measured with vernier calipers. Find the percentage uncertainty in its volume $V = \tfrac{4}{3}\pi r^3$.
+> A steel ball-bearing has radius $r = 6.00 \pm 0.30~\text{mm}$ measured with vernier calipers. Find the first-order percentage uncertainty and absolute uncertainty in its volume $V = \tfrac{4}{3}\pi r^3$.
 
-**Step 1.** Take logs:
+- *Trigger:* Single positive variable raised to a power ($r^3$) multiplied by an exact constant ($\tfrac{4}{3}\pi$).
+- *Tool:* Rule 3 (monomial logarithmic differentiation), $\Delta V / V \approx 3\,\Delta r / r$.
 
-$$\ln V = \ln\left(\tfrac{4}{3}\pi\right) + 3 \ln r.$$
+**Step 1 — Fractional uncertainty in $r$:**
+$$\dfrac{\Delta r}{r} = \dfrac{0.30}{6.00} = 0.050 = 5.0\%.$$
 
-**Step 2.** Differentiate (the constant term drops out):
+**Step 2 — Propagate through $r^3$:**
+$$\dfrac{\Delta V}{V} \approx 3\,\dfrac{\Delta r}{r} = 3 \times 5.0\% = 15\%.$$
 
-$$\dfrac{\Delta V}{V} = 3 \, \dfrac{\Delta r}{r}.$$
+**Step 3 — Convert to absolute uncertainty and round consistently:**
+$$V = \tfrac{4}{3}\pi (6.00)^3 \approx 904.8~\text{mm}^3, \qquad \Delta V \approx 0.15 \times 904.8 \approx 136~\text{mm}^3.$$
+Rounding $\Delta V$ to one (or at most two) significant figures and matching decimal places gives $V = (9.0 \pm 1.4) \times 10^2~\text{mm}^3$ (or $(9 \pm 1)\times 10^2~\text{mm}^3$).
 
-**Step 3.** Plug in:
-
-$$\dfrac{\Delta r}{r} = \dfrac{0.30}{6.00} = 0.050 = 5\% \;\Longrightarrow\; \dfrac{\Delta V}{V} = 3 \times 5\% = 15\%.$$
-
-The volume is $V \approx 904~\text{mm}^3 \pm 15\%$, i.e. $V = 904 \pm 136~\text{mm}^3$, which one would round and report as $V = (9.0 \pm 1.4) \times 10^2~\text{mm}^3$ — the uncertainty governs the precision of the digits we are allowed to print.
-
-> [!warning] Why "three times" and not "thirty-three percent"?
-> A common slip: "5% in $r$ means $r$ could be off by 5%, so $r^3$ could be off by $1.05^3 \approx 1.157$, which is 15.7%." Close, but **not** the first-order rule. The first-order rule says $\Delta V / V = 3 \times 5\% = 15.0\%$. The 0.7% discrepancy is the second-order Taylor term $\binom{3}{2}(\Delta r / r)^2 = 3 \times 0.0025 = 0.75\%$ — exactly the "$\Delta x \, \Delta y$ corner" of the product-rule rectangle that the linear approximation throws away.
+> [!warning] Exact bounds versus first-order 15%: both quadratic *and* cubic terms
+> Expand $(1 \pm \delta)^3$ exactly for $\delta = \Delta r / r = 0.05$:
+> $$(1 \pm \delta)^3 = 1 \pm 3\delta + 3\delta^2 \pm \delta^3.$$
+> - Linear (first-order) term: $\pm 3\delta = \pm 0.150000$ ($\pm 15.00\%$)
+> - Quadratic term: $+3\delta^2 = +0.007500$ ($+0.75\%$, asymmetric — pushes both bounds upward!)
+> - Cubic remainder: $\pm \delta^3 = \pm 0.000125$ ($\pm 0.0125\%$)
 >
-> At 5% input error, the second-order term is ~1% — small. At 30% input error, it would be ~30% of the first-order answer — large. The linear rule degrades when uncertainties get big. Most Physics problems sit in the 1–10% regime where linearisation is fine.
+> Summing all three gives the exact upper bound $1.05^3 = 1.157625$ (**$+15.7625\%$**) and exact lower bound $0.95^3 = 0.857375$ (**$-14.2625\%$**). At $\delta = 5\%$, first-order linearisation ($\pm 15\%$) agrees within $0.8\text{ percentage points}$; at $\delta = 30\%$, $1.30^3 - 1 = +119.7\%$ versus $3 \times 30\% = 90\%$, so when fractional uncertainties are large you must evaluate exact upper/lower bounds via [[Upper and Lower Bounds]] rather than linearising.
 
 ---
 
-## Worked example 2 — Pendulum period
+## Worked example 2 — Pendulum period and measuring $g$
 
-> A simple pendulum's period is $T = 2\pi \sqrt{L/g}$. Suppose $L = 1.000 \pm 0.005~\text{m}$ (a 0.5% uncertainty from a metre rule with $\pm 5~\text{mm}$) and we treat $g$ as known. Find the percentage uncertainty in $T$.
+> A simple pendulum's small-angle period is $T = 2\pi \sqrt{L/g}$. Suppose $L = 1.000 \pm 0.005~\text{m}$ (a $0.50\%$ setup uncertainty when locating the pivot and bob centre of mass with a $1~\text{mm}$-division metre rule) and $g$ is treated as known. Find the percentage uncertainty in $T$.
 
-**Take logs:**
+- *Trigger:* Monomial square root $T \propto L^{1/2}$ with exact constant $2\pi/\sqrt{g}$.
+- *Tool:* Rule 3 with fractional exponent $n = \tfrac{1}{2}$.
 
-$$\ln T = \ln(2\pi) + \tfrac{1}{2}\ln L - \tfrac{1}{2}\ln g.$$
+$$\ln T = \ln(2\pi) + \tfrac{1}{2}\ln L - \tfrac{1}{2}\ln g \quad\Longrightarrow\quad \dfrac{\Delta T}{T} \approx \tfrac{1}{2}\,\dfrac{\Delta L}{L} = \tfrac{1}{2} \times 0.50\% = 0.25\%.$$
 
-**Differentiate:**
+A fractional exponent $\lvert n\rvert < 1$ **compresses** percentage uncertainty. Rearranging the same pendulum to measure $g$ flips that exponent into a $T^2$ penalty:
 
-$$\dfrac{\Delta T}{T} = \tfrac{1}{2}\,\dfrac{\Delta L}{L} = \tfrac{1}{2} \times 0.5\% = 0.25\%.$$
-
-A square root *halves* the percentage uncertainty. This is the same square-root advantage that makes the pendulum a precise timekeeper despite an unavoidable length uncertainty — and it works in both directions:
-
-> [!info] Inverted — measuring $g$ from a pendulum
-> Solve for $g$: $g = 4\pi^2 L / T^2$. Take logs and differentiate:
+> [!info] Inverted — timing resolution versus human reaction time when measuring $g$
+> Solving $g = 4\pi^2 L / T^2$ gives the first-order worst-case bound
 >
-> $$\dfrac{\Delta g}{g} = \dfrac{\Delta L}{L} + 2\,\dfrac{\Delta T}{T}.$$
+> $$\dfrac{\Delta g}{g} \approx \dfrac{\Delta L}{L} + 2\,\dfrac{\Delta T}{T}.$$
 >
-> The 2 is the punishment for $T$ being squared. $T$ is the *easier* quantity to measure precisely — a stopwatch reads to $\pm 0.01~\text{s}$, while a metre rule reads to $\pm 1~\text{mm}$ — so even with the factor of 2, the $T$ contribution can be kept tiny. A typical schoolroom result: $\Delta L / L \approx 0.5\%$ and $\Delta T / T \approx 0.1\%$ over 20 swings (recall that **timing $N$ swings then dividing by $N$ divides the random timing error by $N$** — see [[Repeated Measurements]]), so $\Delta g / g \approx 0.7\%$, easily good enough to confirm $g = 9.81~\text{m s}^{-2}$ to two significant figures.
+> **Watch the classic stopwatch trap:** a handheld digital stopwatch *displays* to $0.01~\text{s}$, but human start/stop **reaction-time uncertainty is typically $\pm 0.1\text{–}0.3~\text{s}$** ($10\text{–}30\times$ larger than display resolution!). Timing a *single* $2.0~\text{s}$ swing with $\pm 0.2~\text{s}$ hand-timing jitter gives $\Delta T/T \approx 10\%$ and $2\,\Delta T/T \approx 20\%$, ruining the experiment.
+>
+> Timing **$N = 20$ complete oscillations in one continuous run** ($20T \approx 40.1 \pm 0.2~\text{s}$) spreads that single start/stop reaction uncertainty across $20$ periods, shrinking $\Delta T / T = \Delta(20T)/(20T)$ to $\approx 0.5\%$ (see [[Repeated Measurements]] §"Two techniques students confuse") — so $\Delta g / g \approx 0.5\% + 2(0.5\%) = 1.5\%$ by hand, or $\approx 0.7\%$ when a light gate reduces $\Delta T/T$ to $\sim 0.1\%$.
 
 ---
 
@@ -263,19 +270,36 @@ A square root *halves* the percentage uncertainty. This is the same square-root 
 
 ### 3. "Significant figures *are* the uncertainty"
 
-**The mistake:** "$L = 1.23~\text{m}$ means the uncertainty is in the third decimal place, so $\Delta L = 0.005~\text{m}$."
+**The mistake:** "$L = 1.23~\text{m}$ has two decimal places, so its uncertainty must be $\Delta L = 0.005~\text{m}$."
 
-**Why it's wrong:** Significant-figure convention *encodes* a guess at uncertainty (~ $\pm$ half the last digit), but it is not a substitute for actually quoting $\Delta L$. The convention is too coarse — it cannot distinguish $\Delta L = 0.001~\text{m}$ from $\Delta L = 0.009~\text{m}$, both of which would be written "1.23 m." Worse, it lets a student avoid thinking about *where* the uncertainty comes from (instrument, technique, repeated reading spread).
+**Why it's wrong:** Significant figures are chosen *downstream* of evaluating uncertainty; you cannot invert significant figures to deduce actual experimental uncertainty. Both $1.23 \pm 0.01~\text{m}$ and $1.23 \pm 0.04~\text{m}$ (where wobble or fiducial alignment dominates a $1~\text{mm}$ scale) are *properly* rounded to two decimal places matching $\Delta L$'s place value, yet their uncertainties differ by a factor of four — and both are far larger than $\pm 0.005~\text{m}$! Inferring $\pm$ half the last digit only bounds *rounding* of a table entry when no experimental information is given.
 
-**Fix:** Always quote a measurement as $\text{value} \pm \text{uncertainty}$ in the working — at least until reporting the final answer. Then, when rounding the final answer, *match the precision of the value to the precision of the uncertainty* (one or two significant figures of $\Delta$, value rounded to the same decimal place). See [[Significant Figures]] for the rounding convention.
+**Fix:** Evaluate $\Delta x$ explicitly from the apparatus, procedure, and repeat scatter, carry unrounded intermediate values through propagation, and at the very end round $\Delta z$ to $1$ (occasionally $2$) significant figures and round $z$ to the **same decimal place** (see [[Significant Figures]]).
 
 ### 4. "Cubing the error gives the error in the cube"
 
-**The mistake:** "Volume = $r^3$, so $\Delta V = (\Delta r)^3$."
+**The mistake:** "Volume $= r^3$, so $\Delta V = (\Delta r)^3$."
 
-**Why it's wrong:** This conflates the *quantity* being cubed with the *error bar* being cubed. The error bar is small; cubing a small number makes it tiny. The actual relationship is linear: $\Delta V / V = 3 \, \Delta r / r$, which makes $\Delta V$ about three times the size of what naive proportionality would suggest, not a millionth.
+**Why it's wrong:** That cubes the small excursion $\Delta r$ (leaving only the tiny $\delta^3$ corner of the cube!) and throws away the three large face slabs $3r^2\Delta r$. Dividing $\Delta V \approx 3r^2\Delta r$ by $V = r^3$ gives $\Delta V / V \approx 3\,\Delta r / r$: **the exponent multiplies the fractional uncertainty, not the absolute uncertainty.**
 
-**Fix:** Drive home the logarithmic-differentiation derivation. Once a student has *seen* the chain $\ln V = 3 \ln r \Rightarrow \Delta V / V = 3 \, \Delta r / r$, they cannot un-see the structure: **the exponent multiplies the percentage error, not the absolute error.**
+---
+
+## Check your understanding
+
+> [!question]- Checkpoint 1 — Mixed operations (difference inside a quotient)
+> A wire's extension is $e = L_2 - L_1$, where $L_1 = 50.0 \pm 0.1~\text{cm}$ and $L_2 = 50.8 \pm 0.1~\text{cm}$, under tension $F = 12.0 \pm 0.3~\text{N}$. Using worst-case bounds, find the percentage uncertainty in $k = F/e$.
+>
+> **Answer:** Do the subtraction **first** in absolute units (Rule 1): $e = 50.8 - 50.0 = 0.8~\text{cm}$ with $\Delta e = 0.1 + 0.1 = 0.2~\text{cm}$, which is a huge **$25\%$** percentage uncertainty ($\Delta e / e = 0.2/0.8 = 0.25$)! Now apply Rule 2 to the quotient $k = F/e$: $\Delta k / k \approx \Delta F / F + \Delta e / e = (0.3/12.0) + 0.25 = 2.5\% + 25\% = 27.5\%$ ($\approx 28\%$). Notice how subtracting two nearly equal lengths dominates the entire budget.
+
+> [!question]- Checkpoint 2 — Diameter vs radius in $A = \pi d^2 / 4$
+> You measure a wire's diameter with a micrometer as $d = 0.40 \pm 0.01~\text{mm}$ ($2.5\%$). If you halve $d$ to get $r = 0.200 \pm 0.005~\text{mm}$, does using $A = \pi r^2$ give a smaller percentage uncertainty in $A$ than $A = \pi d^2 / 4$?
+>
+> **Answer:** **No — both give $5.0\%$.** Halving $d$ halves *both* $d$ and $\Delta d$, leaving the fractional uncertainty unchanged ($\Delta r / r = 0.005 / 0.200 = 2.5\% = \Delta d / d$), and the exact factor $\tfrac{1}{4}$ has zero uncertainty. Hence $\Delta A / A \approx 2(2.5\%) = 5.0\%$ either way.
+
+> [!question]- Checkpoint 3 — Repeated variable trap
+> Suppose $z = x^2 / (x + y)$ with $x = 3.0 \pm 0.3$ and $y = 1.0 \pm 0.1$ (independent). Why does applying Rule 2 + Rule 1 naively as $2(\Delta x/x) + (\Delta x + \Delta y)/(x + y) = 20\% + 10\% = 30\%$ overestimate the worst-case first-order bound?
+>
+> **Answer:** Because the **same** $x$ appears in both numerator and denominator, $x$ cannot simultaneously deviate upward in $x^2$ and downward in $(x + y)$! Using the master rule directly gives $\partial z/\partial x = x(x + 2y)/(x + y)^2 = 3(5)/16 = 15/16$ and $\partial z/\partial y = -x^2/(x + y)^2 = -9/16$ around $z = 9/4 = 2.25$, so $\Delta z \approx \tfrac{15}{16}(0.3) + \tfrac{9}{16}(0.1) = 0.3375$, or $\Delta z / z = 0.3375 / 2.25 = \mathbf{15\%}$ — half the naive $30\%$! Always differentiate with respect to each *independent* input once.
 
 ---
 
@@ -285,7 +309,7 @@ A square root *halves* the percentage uncertainty. This is the same square-root 
 
 The 2028–30 syllabus explicitly requires assessment of uncertainty in a derived quantity by simple addition of absolute or percentage uncertainties. For sums/differences, combine absolute uncertainties; for products/quotients, combine percentage contributions; a power multiplies the first-order percentage contribution by the magnitude of its exponent. Convert back to absolute uncertainty when requested, and report compatible precision.
 
-Practical analysis also includes uncertainties in measurements and graphical results; gradient uncertainty connects to [[Linearisation for Lab Analysis]]. The syllabus does not guarantee a particular question or mark allocation in every paper. Quadrature and covariance are extensions beyond the specified simple-addition treatment.
+Practical analysis also includes uncertainties in measurements and graphical results; gradient uncertainty connects to [[Recording and Analysing Experimental Data|Linearisation for Lab Analysis]]. The syllabus does not guarantee a particular question or mark allocation in every paper. Quadrature and covariance are extensions beyond the specified simple-addition treatment.
 
 ### IB Physics — first assessment 2025
 
@@ -314,13 +338,11 @@ The 2026–28 syllabus requires appropriate measurement precision and comparison
 - **Engine for products:** [[Product Rule]] — the geometric origin of $\Delta(xy) \approx y\,\Delta x + x\,\Delta y$ is the product-rule rectangle.
 - **Engine for powers:** [[Power Rule]] — the rule $\Delta z / z = n \, \Delta x / x$ for $z = x^n$ is a power-rule derivative divided through by $z$, equivalently the logarithmic-differentiation move.
 - **Algebraic tool:** [[Logarithms]] — the reason the percentage-error rules look so clean is that $\dfrac{d(\ln z)}{dz} = \dfrac{1}{z}$, so $d(\ln z) = dz/z$ literally *is* the fractional change in $z$. Logs turn products into sums; that's why percentage errors add.
-- **Sibling:** [[Accuracy vs Precision]] — error propagation handles *random* uncertainty; accuracy/precision frames where the uncertainty came from.
-- **Extension:** [[Combination of Uncertainties]] — the quadrature convention and how it differs from worst-case addition; how the central-limit theorem rescues random errors.
-- **Extension:** [[Linearisation for Lab Analysis]] — when the formula $z = f(x)$ is non-monomial, the standard lab move is to plot a linearised form and read uncertainty from the gradient's confidence band.
-- **Reverse:** [[Repeated Measurements]] — averaging $N$ readings divides the random uncertainty by $\sqrt{N}$ (for independent errors). This is *reducing* uncertainty rather than propagating it, but the framework is the same.
-- **Cross-domain (Calculus):** [[Tangents and Normals]] — the linear approximation $f(x + \Delta x) \approx f(x) + f'(x)\Delta x$ is the formal name for "first-order Taylor"; error propagation is its lab application.
-
-- **For 9702 students:** [[MF19 Reference (9709)]] handles maths formulas; **9702 has no separate data booklet entry for error propagation rules** — the three rules must be memorised (or, better, derived on the fly from $\ln z$).
+- **Sibling:** [[Accuracy vs Precision]] — diagnoses where errors and uncertainties originate (systematic bias vs random scatter), whereas propagation maps *any* evaluated input uncertainties (repeatability, finite resolution, or residual calibration/reference uncertainty) through $z = f(x_1,\dots,x_n)$.
+- **Extension:** [[Recording and Analysing Experimental Data|Linearisation for Lab Analysis]] — when a relationship is tested across many data points, plotting a linearised graph lets gradient and intercept uncertainties be evaluated from worst-fit lines or regression.
+- **Companion on the random axis:** [[Repeated Measurements]] — derives variance additivity ($\operatorname{Var}(X+Y)=\operatorname{Var}(X)+\operatorname{Var}(Y)$ for independent variables), explaining both why independent standard uncertainties combine in quadrature and why averaging $N$ independent readings shrinks random uncertainty of the mean by $\sqrt{N}$.
+- **Cross-domain (Calculus):** [[Tangents and Normals]] — the tangent-line approximation $f(x + \delta x) \approx f(x) + f'(x)\delta x$ is the geometric face of first-order Taylor propagation.
+- **For `9702` students:** [[MF19 Reference (9709)]] covers mathematics formulas; **`9702` prints no error-propagation formulas on its data sheet**, so derive Rules 1–3 on the fly from $\Delta z \approx \sum\lvert\partial f/\partial x_i\rvert\Delta x_i$ and $\ln\lvert z\rvert$.
 
 ---
 

@@ -1,5 +1,7 @@
 ---
 chinese: 判别式 (pànbiéshì)
+aliases:
+  - 判别式
 prerequisites:
   - "[[Quadratic Equations]]"
   - "[[Completing the Square]]"
@@ -16,16 +18,16 @@ tags:
   - level/IB
   - level/AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
   - syllabus/0606-2-3
   - type/deep
-  - type/criterion
+  - type/definition
   - type/proof
   - notation/discriminant-delta
   - misconception/discriminant-vs-roots
   - misconception/equal-roots-counted-twice
+  - curriculum/Cambridge-9709
+  - curriculum/Cambridge-9231
 ---
 
 # Discriminant 判别式

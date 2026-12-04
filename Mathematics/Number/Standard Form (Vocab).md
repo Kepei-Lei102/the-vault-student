@@ -1,5 +1,8 @@
 ---
 chinese: 标准式 (biāozhǔn shì) / 科学记数法 (kēxué jìshù fǎ)
+aliases:
+  - 标准式 (biāozhǔn shì)
+  - 科学记数法
 prerequisites:
   - "[[Laws of Indices]]"
   - "[[Powers and Roots (Vocab)]]"

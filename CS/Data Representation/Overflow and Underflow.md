@@ -1,5 +1,7 @@
 ---
 chinese: 溢出与下溢 (yìchū yǔ xiàyì)
+aliases:
+  - 溢出与下溢
 prerequisites:
   - "[[Two's Complement]]"
 leads_to:

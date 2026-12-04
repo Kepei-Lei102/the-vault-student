@@ -1,5 +1,10 @@
 ---
 chinese: 力与平衡 / 力的平衡 (lì yǔ pínghéng / lì de pínghéng)
+aliases:
+  - Equilibrium
+  - Statics
+  - 力与平衡
+  - 力的平衡
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[Vectors]]"
@@ -11,14 +16,14 @@ prerequisites:
 leads_to:
   - "[[Centre of Mass]]"
   - "[[The Friction Limit]]"
-  - "[[Statics]]"
-  - "[[Lami's Theorem]]"
   - "[[Choosing Effective Equations]]"
   - "[[Torque]]"
   - "[[Braking Systems]]"
   - "[[Stress, Strain and Young Modulus]]"
   - "[[Circular Motion]]"
   - "[[Density and Pressure]]"
+  - "[[The Man Who Weighed a Muscle]]"
+  - "[[The Spine Under Load]]"
 tags:
   - subject/physics
   - subject/mathematics
@@ -28,7 +33,6 @@ tags:
   - curriculum/Cambridge-9709
   - curriculum/Cambridge-9702
   - curriculum/Cambridge-0625
-  - curriculum/A-Level
   - curriculum/IB-Physics
   - curriculum/AP-Physics-1
   - curriculum/AP-Physics-C-Mechanics
@@ -55,6 +59,7 @@ tags:
   - misconception/equilibrium-is-just-no-net-force
   - misconception/centre-of-gravity-equals-centre-of-mass
   - misconception/pivot-must-be-the-real-pivot
+  - curriculum/Cambridge-9231
 ---
 
 # Forces and Equilibrium 力与平衡
@@ -79,25 +84,24 @@ A body satisfying both has **zero linear acceleration AND zero angular accelerat
 
 ### 中文锚点
 
-**平衡 (pínghéng)** = 物体既**不平动**也**不转动**。
+双手握住汽车方向盘，左手使劲往上推，右手用同样大小的力往下拉：一上一下两个力合起来明明等于零，方向盘确实也不会飞出车外，可它照样会在你手里转起来。要让一个真实的物体彻底保持平衡，必须同时守住两道关口：各个方向上的力加起来为零，保证它不往任何方向平动；绕任意支点的力矩之和也为零，保证它不翻倒也不打转。只看一半条件，桥面、梯子就算算出合力为零，照样可能翻掉。
 
-| English | 中文 | 数学条件 |
+## Key Vocabulary
+
+| English | 中文 | Condition / meaning |
 |---|---|---|
-| Translational equilibrium | 平动平衡 | $\sum \mathbf{F} = \mathbf{0}$ |
-| Rotational equilibrium | 转动平衡 | $\sum \boldsymbol{\tau} = \mathbf{0}$ |
-| Both at once | 力的平衡 / equilibrium proper | 两者**同时**成立 |
-| Couple | 力偶 (lì'ǒu) | $\sum \mathbf{F} = \mathbf{0}$ 但 $\sum \boldsymbol{\tau} \neq \mathbf{0}$ |
-
-考试关键：
-- 9702 / 0625 / IB / AP **都要求**两个条件同时成立
-- 9709 P4 §4.1 **不考力矩**（moment），只考 $\sum \mathbf{F} = \mathbf{0}$ — 但理解力矩对其他考纲都是必要的
-- "Take moments about a point" 是英文力学的核心解题技巧 — 选对支点能消去未知力
+| translational equilibrium | 平动平衡 | $\sum \mathbf{F} = \mathbf{0}$ (zero linear acceleration) |
+| rotational equilibrium | 转动平衡 | $\sum \boldsymbol{\tau} = \mathbf{0}$ about any chosen pivot (zero angular acceleration) |
+| complete static equilibrium | 静力平衡 | both $\sum \mathbf{F} = \mathbf{0}$ **and** $\sum \boldsymbol{\tau} = \mathbf{0}$ simultaneously, at rest |
+| moment / torque | 力矩 | $\tau = Fd = Fr\sin\theta$, where $d$ is the **perpendicular** distance from pivot to line of action |
+| couple | 力偶 (lì'ǒu) | two equal-and-opposite parallel forces not on the same line: $\sum \mathbf{F} = \mathbf{0}$, $\tau = Fs \neq 0$ |
+| limiting equilibrium | 临界平衡 | on the verge of slipping ($F = \mu_s N$) or toppling (normal reaction moves to base edge) |
 
 ---
 
 ## The Rock Climber — equilibrium as a lived experience
 
-![[forces-three-point-balance-climber.png]]
+![[forces-three-point-balance-climber.webp]]
 
 If you want to understand equilibrium *in your bones*, find a climbing wall.
 
@@ -110,7 +114,7 @@ What experienced climbers internalise:
 - **The force triangle** — when only three contacts dominate (typical of a tricky move), the three contact forces must form a closed triangle (force diagram). Climbers learn to feel which contact is "doing more work" by where their weight is hanging.
 - **Limiting friction** — every grip is one slip away from kinetic friction (the slip = the fall). Climbers operate near $F = \mu N$ at every hold, all the time. That's why the [[The Friction Limit]] card gets to claim climbing as the static-side anchor — the dynamic-side anchor is F1.
 
-A climber doesn't compute these consciously. They feel them. The vault's job is to give a Cambridge student the equations that describe what a climber *already knows*.
+A climber doesn't compute these consciously — they feel them. The equations below put numbers on what a climber's body already knows.
 
 ![[forces-rock-climber-equilibrium.svg|525]]
 
@@ -128,7 +132,7 @@ Choose axes that *minimise* the algebra — usually horizontal/vertical for a fl
 
 ### Triangle of forces — three coplanar forces in equilibrium
 
-A body acted on by exactly **three coplanar forces** in equilibrium has a special property: drawn nose-to-tail (head-to-tail in old notation; *start-to-end* per the vault convention from [[Vectors]]), the three force vectors form a **closed triangle**.
+A body acted on by exactly **three coplanar forces** in equilibrium has a special property: drawn **start-to-end** (placing the start of each next arrow at the end of the previous one, as in [[Vectors]]), the three force vectors form a **closed triangle**.
 
 This is just $\mathbf{F}_1 + \mathbf{F}_2 + \mathbf{F}_3 = \mathbf{0}$ drawn pictorially. Closing the triangle is the geometric statement of force balance.
 
@@ -139,6 +143,10 @@ Two practical consequences:
 ---
 
 ## Moments / Torques — the rotational half
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge `9709` Paper 4 (§4.1):** examines **particle equilibrium ($\sum \mathbf{F} = \mathbf{0}$ and limiting friction) only** — moments and rigid bodies are off-syllabus for 9709 P4, so you may jump straight to **Worked Examples 1 & 2** if revising solely for 9709 P4.
+> - **IGCSE (`0625` §1.5), A-Level Physics (`9702` §4.1–4.2), Further Mechanics (`9231` §3.2), IB & AP:** examine **both** $\sum \mathbf{F} = \mathbf{0}$ and $\sum \boldsymbol{\tau} = \mathbf{0}$ — read straight through **Examples 1–4**.
 
 A **moment** (also called **torque** in physics; same thing, different convention by region) measures a force's tendency to rotate a body about a chosen pivot point. Definition for a force in 2D:
 
@@ -203,94 +211,66 @@ A real-life calibration: when you stand and lean forward, you can feel your stab
 ### Example 1 — Block in equilibrium on a rough horizontal surface (9709 P4 §4.1)
 
 A 5 kg block rests on a rough horizontal table ($\mu = 0.4$). A horizontal force $P$ is applied. Find:
-(a) the largest $P$ for which the block remains stationary; (b) the friction force when $P = 10$ N.
+(a) the largest $P$ for which the block remains stationary; (b) the friction force when $P = 10$ N. (Use $g = 10$ m/s².)
 
-Use $g = 10$ m/s². Weight $mg = 50$ N; vertical equilibrium gives $N = 50$ N. Maximum static friction $F_{\max} = \mu N = 0.4 \times 50 = 20$ N.
+*Trigger:* stationary block on a rough surface under two regimes — *"largest $P$"* (at the slip boundary) versus a sub-threshold push $P = 10\text{ N}$. *Tool:* $\sum F_y = 0$ gives $N$; static friction satisfies $F \le \mu N$, taking $F = \mu N$ **only** at limiting equilibrium and $F = P$ below the limit.
 
-(a) **Largest $P$ for which the block stays put** — this is **limiting equilibrium**: $P = F_{\max} = \boxed{20 \text{ N}}$.
-
-(b) **At $P = 10$ N**, the block is well below the limit, so static friction *adjusts* to balance the applied force: $F = P = \boxed{10 \text{ N}}$. Notice friction is *not* $\mu N = 20$ N here — that's only at the limit. (See [[Friction (Vocab)]] for the static-friction-as-inequality reminder.)
+- Vertical balance: $N = mg = 50\text{ N} \implies F_{\max} = \mu N = 0.4 \times 50 = 20\text{ N}$.
+- **(a) Limiting equilibrium:** $P = F_{\max} = \boxed{20 \text{ N}}$.
+- **(b) Below the limit ($P = 10\text{ N} < 20\text{ N}$):** static friction self-adjusts to match the push: $F = P = \boxed{10 \text{ N}}$ *(not $\mu N = 20\text{ N}$!)*.
 
 ### Example 2 — Block in limiting equilibrium on a rough slope
 
 A block is placed on a rough plane inclined at angle $\theta$. The angle is increased until the block is just on the point of sliding. Show that $\mu = \tan\theta$ at this critical angle.
 
-**FBD on the block.** Three forces: weight $mg$ down (vertical), normal $N$ perpendicular to slope (outward), friction $F$ along slope (uphill, opposing the tendency to slide).
+*Trigger:* *"just on the point of sliding"* on a rough inclined plane of angle $\theta$. *Tool:* tilt axes parallel and perpendicular to the slope, write $\sum F_\perp = 0$ and $\sum F_\parallel = 0$, and substitute the limiting condition $F = \mu N$.
 
-Resolve $mg$ along and perpendicular to the slope:
-- Down-slope component: $mg \sin\theta$.
-- Into-slope component: $mg \cos\theta$.
+- Perpendicular balance: $N = mg \cos\theta$.
+- Parallel balance (friction uphill opposing impending slip): $F = mg \sin\theta$.
+- At limiting equilibrium ($F = \mu N$):
+  $$mg \sin\theta = \mu \, mg \cos\theta \;\Longrightarrow\; \mu = \dfrac{\sin\theta}{\cos\theta} = \boxed{\tan\theta}.$$
 
-Equilibrium perpendicular to slope: $N = mg \cos\theta$.
-Equilibrium along slope: $F = mg \sin\theta$.
-
-At the *limit*, $F = \mu N$:
-
-$$mg \sin\theta = \mu \cdot mg \cos\theta \;\Longrightarrow\; \mu \;=\; \dfrac{\sin\theta}{\cos\theta} \;=\; \boxed{\tan\theta}.$$
-
-This is **the angle of friction** (also angle of repose, 摩擦角): the steepest angle at which a body of any mass can rest on the slope without sliding. The mass cancels — only the surface-pair coefficient matters. Mountains of dry sand always rest at the same maximum slope angle (about 34° for sand), regardless of how much sand is piled up. The angle of repose is a *material property*.
+Therefore the critical **angle of repose** (摩擦角) depends only on $\mu$, independent of mass — dry sand piles at ~34° regardless of heap size.
 
 ### Example 3 — A beam with two supports and a walker (moments)
 
-A uniform plank of mass 20 kg and length 4 m rests horizontally on two supports, $A$ at the left end and $B$ at 3 m from $A$ (so 1 m from the right end). A 60 kg person stands on the plank at distance $x$ from $A$. Find the reaction force at each support as a function of $x$. For what range of $x$ does the plank remain in contact with both supports?
+A uniform plank of mass 20 kg and length 4 m rests horizontally on two supports, $A$ at the left end and $B$ at 3 m from $A$ (1 m from the right end). A 60 kg person stands at distance $x$ from $A$. Find the reaction force at each support as a function of $x$, and the range of $x$ for which the plank stays in contact with both supports. (Use $g = 10$ m/s².)
 
-Use $g = 10$ m/s² for clean arithmetic.
+*Trigger:* rigid horizontal beam with **two** unknown support reactions $R_A, R_B$, plus a tipping boundary (*"remain in contact"*). *Tool:* strategic pivot — take moments about $A$ ($\sum \tau_A = 0$) to eliminate $R_A$ in one line, use $\sum F_y = 0$ for $R_A$, and enforce $R_A \ge 0,\ R_B \ge 0$ for contact.
 
-**Forces on the plank:**
-- Weight of plank $= 200$ N, acting at the centre (2 m from $A$ — uniform plank).
-- Weight of person $= 600$ N, acting at $x$ from $A$.
-- Normal reactions $R_A$ at $A$ and $R_B$ at $B$ (3 m from $A$), both upward.
+- **Forces:** plank weight $200\text{ N}$ at midpoint ($2\text{ m}$ from $A$); person $600\text{ N}$ at $x$; upward reactions $R_A, R_B$.
+- **Moments about $A$** ($R_A$ has zero lever arm):
+  $$R_B \times 3 = 200 \times 2 + 600 x \;\Longrightarrow\; R_B = \dfrac{400 + 600x}{3}\text{ N}.$$
+- **Vertical balance ($R_A + R_B = 800\text{ N}$):**
+  $$R_A = 800 - \dfrac{400 + 600x}{3} = \dfrac{2000 - 600x}{3}\text{ N}.$$
+- **Contact condition ($R_A \ge 0,\ R_B \ge 0$ for $x \ge 0$):** $2000 - 600x \ge 0 \implies x \le \tfrac{10}{3} \approx 3.33\text{ m}$, giving $\boxed{0 \le x \le \tfrac{10}{3}\text{ m}}$ (beyond $3.33\text{ m}$, $R_A$ hits $0$ and the plank tips clockwise about $B$).
 
-**Translational equilibrium (vertical):**
-$$R_A + R_B = 200 + 600 = 800 \text{ N.}$$
+### Example 4 — Ladder against a wall (combined forces + moments + friction)
 
-**Take moments about $A$** (eliminates $R_A$):
-$$R_B \times 3 = 200 \times 2 + 600 \times x$$
-$$R_B = \dfrac{400 + 600x}{3} \text{ N.}$$
+A uniform ladder of mass 30 kg and length 5 m leans against a smooth vertical wall, with its foot on rough ground ($\mu = 0.4$), making angle $\alpha$ with the vertical. Find the largest angle $\alpha$ with the vertical for which the ladder does not slip. (Use $g = 10$ m/s².)
 
-Substituting back:
-$$R_A = 800 - R_B = 800 - \dfrac{400 + 600x}{3} = \dfrac{2000 - 600x}{3} \text{ N.}$$
+*Trigger:* rigid rod with **four** forces ($W = 300\text{ N}$, $N_{\text{wall}}$, $N_{\text{ground}}$, $F_{\text{ground}}$), two of them acting at the foot on the ground, at the slip limit. *Tool:* $\sum F_y = 0$ and $\sum F_x = 0$, then take moments about the **foot of the ladder** so both unknown ground forces ($N_{\text{ground}}, F_{\text{ground}}$) have zero moment arm, and close with $F_{\text{ground}} \le \mu N_{\text{ground}}$.
 
-**Contact at both supports** requires $R_A \geq 0$ and $R_B \geq 0$.
+- **Vertical & horizontal balance:** $N_{\text{ground}} = W = 300\text{ N}$; $F_{\text{ground}} = N_{\text{wall}}$.
+- **Moments about the foot** (perpendicular lever arms: $2.5\sin\alpha$ for vertical $W$, and $5\cos\alpha$ for horizontal $N_{\text{wall}}$):
+  $$300 \times 2.5 \sin\alpha = N_{\text{wall}} \times 5 \cos\alpha \;\Longrightarrow\; N_{\text{wall}} = 150 \tan\alpha.$$
+- **No-slip condition ($F_{\text{ground}} \le \mu N_{\text{ground}}$):**
+  $$150 \tan\alpha \le 0.4 \times 300 = 120 \;\Longrightarrow\; \tan\alpha \le 0.8 \;\Longrightarrow\; \alpha \le \tan^{-1}(0.8) \approx \boxed{38.7°\text{ from the vertical}}.$$
 
-$R_A \geq 0$: $2000 - 600 x \geq 0 \;\Rightarrow\; x \leq 10/3 \approx 3.33$ m. (Beyond this, the plank tips off support $A$.)
-$R_B \geq 0$: $400 + 600 x \geq 0$ — always true for $x \geq 0$.
+*(Sanity-check the inequality direction! At $\alpha \to 0°$ nearly vertical, $\tan\alpha \to 0$, so almost zero friction is needed at the foot; leaning the ladder flatter increases $\alpha$ and $\tan\alpha$ until the foot slips out at $\alpha = 38.7°$ from the vertical, i.e. at least $90° - 38.7° = 51.3°$ above the horizontal!)*
 
-So the plank remains in contact with both supports for $\boxed{0 \leq x \leq 3.33 \text{ m}}$. At $x = 3.33$ m, $R_A = 0$ (on the verge of lifting off); beyond, the plank pivots about $B$.
+---
 
-> [!tip] Why moments about $A$?
-> $R_A$ acts *at* $A$, so its moment about $A$ is zero (moment arm = 0). Taking moments about $A$ removes $R_A$ from the equation — leaving $R_B$ as the only unknown. We then get $R_A$ from the translational-equilibrium equation. This pivot-choice trick saves one equation's worth of algebra on every beam problem.
+## Check your understanding
 
-### Example 4 — Ladder against a wall (the classic combined problem)
+1. Two parallel forces of $15\text{ N}$ each act in opposite directions on the rim of a wheel of diameter $0.40\text{ m}$. Find the resultant force and the resultant torque on the wheel, and state whether it is in equilibrium.
+2. A $10\text{ kg}$ crate rests on a rough $30°$ ramp with $\mu_s = 0.70$ ($g = 10\text{ m/s}^2$). Does it slide, and what is the magnitude of the friction force acting on the crate?
+3. Why would a ladder fail to stand in static equilibrium if **both** the vertical wall and the horizontal floor were completely frictionless (smooth), for any lean angle $0° < \alpha < 90°$?
 
-A uniform ladder of mass 30 kg and length 5 m leans against a smooth vertical wall, with its foot on rough ground (coefficient $\mu = 0.4$). It makes angle $\alpha$ with the vertical. Find the smallest $\alpha$ for which the ladder doesn't slip.
-
-(Use $g = 10$ m/s²; weight $= 300$ N at centre = 2.5 m up the ladder.)
-
-**Forces on the ladder:**
-- Weight $W = 300$ N, downward, at the centre.
-- $N_{\text{wall}}$ from the wall, horizontal (smooth wall — no friction), pushing the ladder away.
-- $N_{\text{ground}}$ from the ground, vertical, pushing up.
-- $F_{\text{ground}}$ from the ground, horizontal, friction (preventing the foot from sliding outward).
-
-The ladder slips when the ground friction reaches its limit: $F_{\text{ground}} = \mu N_{\text{ground}}$.
-
-**Equilibrium equations:**
-
-Vertical: $N_{\text{ground}} = W = 300$ N.
-Horizontal: $F_{\text{ground}} = N_{\text{wall}}$.
-
-**Take moments about the foot of the ladder** (eliminates $N_{\text{ground}}$ and $F_{\text{ground}}$ — both act at the foot):
-
-$$W \times (2.5 \sin\alpha) \;=\; N_{\text{wall}} \times (5 \cos\alpha)$$
-$$300 \times 2.5 \sin\alpha = N_{\text{wall}} \times 5 \cos\alpha$$
-$$N_{\text{wall}} = 150 \tan\alpha.$$
-
-So $F_{\text{ground}} = N_{\text{wall}} = 150 \tan\alpha$. At the slip-point:
-
-$$150 \tan\alpha = \mu \times 300 \;\Longrightarrow\; \tan\alpha = 2\mu = 0.8 \;\Longrightarrow\; \alpha = \tan^{-1}(0.8) \approx \boxed{38.7°}.$$
-
-The ladder must be *at least* this angle from vertical (or equivalently, no more steep than $90° - 38.7° = 51.3°$ from horizontal, i.e. fairly upright is bad — it slides). Real ladders have safer angles around 60–70° from horizontal, with margin.
+> [!success]- Check your reasoning
+> 1. **Resultant force $= \mathbf{0}$; resultant torque $= 15 \times 0.40 = \mathbf{6.0\text{ N}\cdot\text{m}}$ (a couple). Not in equilibrium** — rotational equilibrium $\sum\boldsymbol{\tau} = \mathbf{0}$ fails, so the wheel undergoes angular acceleration.
+> 2. **Stays at rest; friction $= \mathbf{50\text{ N}}$ uphill.** Down-slope gravity component $= mg\sin 30° = 50\text{ N}$, while $N = mg\cos 30° \approx 86.6\text{ N}$ gives $F_{\max} = 0.70 \times 86.6 \approx 60.6\text{ N} > 50\text{ N}$ (equivalently $\tan 30° \approx 0.577 < 0.70$). Since it does not slip, static friction equals the required $50\text{ N}$, **not** $60.6\text{ N}$!
+> 3. **Horizontal equilibrium becomes impossible.** With a smooth floor ($F_{\text{ground}} = 0$), the wall's horizontal normal push $N_{\text{wall}}$ is the *only* horizontal force, so $\sum F_x = 0 \implies N_{\text{wall}} = 0$; taking moments about the foot then gives $W(L/2)\sin\alpha = 0$, impossible for $0° < \alpha < 90°$. Ground friction is indispensable; wall friction is optional.
 
 ---
 
@@ -350,7 +330,7 @@ So 9709 students should master the translational half of this card and skip the 
 
 ### Cambridge 9231 (Further Mechanics, Paper 3 — §3.2)
 
-Equilibrium of a rigid body: moment of a force about a point, coplanar forces in equilibrium, and **toppling vs sliding** — the concept and the toppling test are here; the syllabus also wants **centres of mass of uniform laminae and composite bodies** (triangular lamina, standard shapes by symmetry, MF19's list), which this card states but does not compute. $g = 10$.
+Equilibrium of a rigid body: moment of a force about a point, coplanar forces in equilibrium, and **toppling vs sliding** — the concept and the toppling test are here; **centres of mass of uniform laminae and composite bodies** (triangular lamina, standard shapes by symmetry, MF19's list) are computed in [[Centre of Mass]] and derived in [[Centres of Mass by Integration]]. $g = 10$.
 
 ### IB Physics (A.2.1)
 
@@ -362,7 +342,7 @@ Free-body diagrams for one- and two-dimensional situations, the resultant force,
 
 ### Edexcel IAL (M1 statics of a particle; M2 rigid bodies) · OxAQA 9660 (M1.3, M2.3)
 
-The particle half — resolving, $\sum F = 0$, limiting friction — is M1 on both boards; the rigid-body half (moments, centres of mass of laminae, suspension and toppling) is IAL M2 / 9660 M2.3, where again the computations of centres of mass are the piece still owed.
+The particle half — resolving, $\sum F = 0$, limiting friction — is M1 on both boards; the rigid-body half (moments, centres of mass of laminae, suspension and toppling) is IAL M2 / 9660 M2.3, paired with [[Centre of Mass]].
 
 ### Where it is *not* examined
 
@@ -401,9 +381,9 @@ Not on Cambridge 0580 / 0606 or OxAQA 9260 (no mechanics), not in IB AA / AI (no
 - **Prerequisite:** [[Vectors]] — every force is a vector; resolution into components is vector decomposition.
 - **Prerequisite:** [[Force (Vocab)]], [[Normal Force (Vocab)]], [[Friction (Vocab)]], [[Tension (Vocab)]] — the named contact forces appearing in every FBD.
 - **Component:** [[Centre of Mass]] — the point where the gravitational force can be considered to act; foundation of stability.
-- **Component:** [[Lami's Theorem]] — the sine-rule statement of three-coplanar-force equilibrium.
+- **Component:** Lami's Theorem — the sine-rule statement of three-coplanar-force equilibrium.
 - **Application:** [[The Friction Limit]] — climbing as the static-side limit-finding example; pulls forward the rock-climbing thread of this card into an F1 + climbing + motorcycles cross-cutting card.
-- **Application:** [[Statics]] (planned, university-level) — extends this card to 3D rigid-body equilibrium, distributed loads, and engineering structures.
+- **Application:** **3D statics** (university-level) — extends this card to 3D rigid-body equilibrium, distributed loads, and engineering structures.
 - **Cross-domain bridge:** equilibrium as energy minimisation → variational mechanics → Lagrangian/Hamiltonian formulations → quantum mechanics. Mechanics's deepest re-framing starts here.
 
 ---

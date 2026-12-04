@@ -1,5 +1,7 @@
 ---
 chinese: 图像下的面积 (túxiàng xià de miànjī)
+aliases:
+  - 图像下的面积
 prerequisites:
   - "[[Travel Graphs (Vocab)]]"
   - "[[Quadrilaterals (Vocab)]]"
@@ -24,6 +26,8 @@ tags:
   - type/technique
   - notation/trapezium-rule
   - misconception/over-vs-under-estimate
+  - curriculum/OxAQA-9260
+  - curriculum/Edexcel-IAL
 ---
 
 # Area Under a Graph 图像下的面积

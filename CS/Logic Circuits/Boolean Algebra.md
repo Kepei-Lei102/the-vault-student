@@ -1,5 +1,7 @@
 ---
 chinese: 布尔代数
+aliases:
+  - 布尔代数
 prerequisites:
   - "[[Logic Gates]]"
   - "[[Logic]]"
@@ -19,7 +21,6 @@ tags:
   - domain/digital-circuits
   - level/A-Level
   - curriculum/Cambridge-9618
-  - curriculum/A-Level
   - syllabus/9618-15-2
   - type/deep
   - type/theorem
@@ -240,20 +241,25 @@ A **canonical** form lists every variable in every term (each term is a *minterm
 
 ## Exam Notes
 
-### Cambridge 9618 (A Level, §15.2)
-The examinable core. You must (1) know the Boolean identities — De Morgan, distributive, absorption, the constant/complement laws; (2) **simplify a given Boolean expression** using them, showing steps; (3) decide whether **two logic circuits are equivalent** (simplify both, compare); (4) move between a logic circuit, its Boolean expression, and its truth table. De Morgan and absorption carry most marks. The systematic minimiser examined alongside the identities is the [[Karnaugh Maps|Karnaugh map]]; the stateful elements ([[Flip-Flops|flip-flops]]) are the *other* half of §15.2 and a separate axis.
+### Cambridge 9618 (A Level), §15.2 Boolean Algebra and Logic Circuits
 
-### Cambridge 0478 (IGCSE)
-Logic **gates** are examined (§10), but Boolean **algebra** — the identities and simplification — is **not**. IGCSE stops at drawing circuits and truth tables; the algebra is an A-Level escalation. (See [[Logic Gates]].)
+"Show understanding of Boolean algebra": "Understand De Morgan's laws"; "Perform Boolean algebra using De Morgan's laws"; "Simplify a logic circuit/expression using Boolean algebra". The same row asks for truth tables of circuits "including half adders and full adders" ([[Half-Adder and Full-Adder]]), SR and JK flip-flops ([[Flip-Flops]]) and Karnaugh maps ([[Karnaugh Maps]]). An exam question gives an expression or a circuit and asks for a step-by-step simplification, or asks whether two circuits are equivalent; the identities must be applied by name.
 
-### Other A-Level boards (AQA / OCR / Edexcel)
-All examine Boolean simplification and De Morgan, very similarly to 9618. A standard 5–6 mark question: "simplify this expression" or "show these two circuits are equivalent."
+### Cambridge 0478 (IGCSE), §10 Boolean logic
 
-### AP
-AP CSA is Java/OOP, not circuit design, so it does **not** examine Boolean algebra as such — but topic 2.6 ("comparing Boolean expressions") uses **De Morgan informally** to rewrite compound `if` conditions: `!(a && b)` becomes `!a || !b`. Worth knowing in that code form.
+Examines gates, not algebra: "Identify and use the standard symbols for logic gates"; "Define and understand the functions of logic gates" (NOT, AND, OR, NAND, NOR, XOR, "the binary output produced from all the possible binary inputs"); "Use logic gates to create given logic circuits from a problem statement, logic expression, truth table", where "Circuits must be drawn for the statement given, without simplification" and are "limited to a maximum of three inputs and one output". The identities and simplification are an A-level escalation ([[Logic Gates]]).
 
-### IB Computer Science
-Examined. In the guide for first assessment 2027, **A1.2.4** lists "Karnaugh maps and algebraic simplification to simplify output expressions", and **A1.2.5** lists "Boolean algebra rules to simplify complex logic diagrams and expressions". Both are common to standard and higher level, so the laws and the simplification method here are IB material as well as Cambridge 9618 §15.2. The guide names no particular list of laws. As with AP, De Morgan also earns its keep whenever IB code rewrites a compound condition.
+### IB Computer Science (2027 guide), A1.2.4 and A1.2.5
+
+A1.2.4 "Construct and analyse truth tables" lists "Truth tables derived from logic diagrams to aid the simplification of logical expressions" and "Karnaugh maps and algebraic simplification to simplify output expressions"; A1.2.5 "Construct logic diagrams" lists "Boolean algebra rules to simplify complex logic diagrams and expressions". Examined, by name.
+
+### AP Computer Science A, Unit 2
+
+Topic 2.5 "Compound Boolean Expressions" and Topic 2.6 "Comparing Boolean Expressions": the course description says that "De Morgan's law can be applied to Boolean expressions" to show two expressions equivalent, so `!(a && b)` and `!a || !b` are examined as Java, never as circuits.
+
+### Where this is *not* examined, and what is unverified
+
+AP Computer Science A examines no circuits; the AP Computer Science Principles description is not on file. The domestic UK A-level boards (AQA, OCR, Edexcel) named in an earlier version are not on file; their treatment is standard but unverified here.
 
 ---
 

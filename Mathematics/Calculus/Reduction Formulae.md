@@ -1,5 +1,7 @@
 ---
 chinese: 积分递推公式 (jīfēn dìtuī gōngshì)
+aliases:
+  - 积分递推公式
 prerequisites:
   - "[[Integration by Parts]]"
   - "[[Integration]]"
@@ -16,6 +18,7 @@ tags:
   - notation/integral
   - misconception/forgetting-the-boundary-term
   - misconception/ladder-base-wrong
+  - type/deep
 ---
 
 # Reduction Formulae 积分递推公式
@@ -38,7 +41,7 @@ The power $n$ is the difficulty. Integration by parts is the only standard tool 
 
 ### 中文锚点 (Chinese Anchor)
 
-$\sin^{50}x$ 的积分没人硬算。**递推公式**的思路是：不直接求 $I_n$，而是用**分部积分**把 $I_n$ 和更低次的 $I_{n-2}$（或 $I_{n-1}$）挂上钩，得到一个递推关系，比如 $I_n = \frac{n-1}{n} I_{n-2}$。然后从 $n$ 一路降到 $I_0$ 或 $I_1$（这两个一眼就能积出来），再把数值一层层代回去。和数列的递推公式是同一个思想——**大问题化成小一号的同款问题**——只不过这里的"数列"每一项都是一个定积分。考试的两种问法都要会：**"推导"**（derive）——分部积分做一遍，把递推关系变出来，这是方法分所在；**"使用"**（use）——沿着梯子往下走，注意 $I_n \to I_{n-2}$ 是两级一跳，$n$ 的奇偶决定落在 $I_1$ 还是 $I_0$ 上。较难的题目可能会给提示（"考虑 $\frac{d}{dx}\big[x(1+x^5)^n\big]$"）：拿到提示就照做——求导、把高次幂拆开、两边积分，递推关系自己出现。
+你在五十楼，电梯坏了。你不需要一条从五十楼直通地面的特殊路线，只需要一件事：怎么从任意一层往下走两层——然后重复。递推公式就是积分的这"一段楼梯"。$\sin^{50}x$ 硬算没有希望，但只做一次分部积分，就能看出 $n$ 次幂的积分是 $n-2$ 次幂积分的一个固定倍数：剥下一个因子，把剩下的求导，碎片重新拼起来，正好是同一个积分的缩小版。于是 $I_{50}$ 变成 $I_{48}$，再变成 $I_{46}$……一路降到 $I_0$ 或 $I_1$，这两个一行就能积出来，数值再一层层爬回去。这和数列的递推是同一个想法：把大问题变成小一号的同款问题，真正动手算的永远只有最小的那个。
 
 ## The engine — how one integration by parts builds the machine
 

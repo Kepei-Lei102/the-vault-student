@@ -1,5 +1,7 @@
 ---
 chinese: 反函数 (fǎn hánshù)
+aliases:
+  - 反函数
 prerequisites:
   - "[[Function]]"
   - "[[Composite Function]]"
@@ -11,7 +13,6 @@ leads_to:
 tags:
   - subject/mathematics
   - domain/functions
-  - level/GCSE
   - level/IGCSE
   - level/pre-IB
   - level/pre-AP
@@ -29,9 +30,9 @@ tags:
   - syllabus/9709-1-2
   - type/definition
   - type/vocabulary
-  - type/notation
   - misconception/inverse-vs-reciprocal
   - misconception/every-function-has-inverse
+  - curriculum/Cambridge-9709
 ---
 
 # Inverse Function 反函数
@@ -60,7 +61,11 @@ If a function is a machine that turns inputs into outputs, the inverse function 
 
 If $f$ turns 5 into 13 (say, by doubling and adding 3), then $f^{-1}$ turns 13 back into 5 (by subtracting 3 and halving). The inverse literally runs the machine backwards.
 
-### 中文 Anchor
+### 中文锚点
+
+把摄氏度换成华氏度：先乘 1.8，再加 32。要换回来，就把步骤倒过来撤销：先减 32，再除以 1.8——就像脱的时候要先脱鞋、再脱袜子。反函数就是这样：它把输出带回到原来的输入。但不是每个函数都能撤销。如果售货机上两个按钮都出可乐，光看这瓶可乐，你没法知道按的是哪个按钮。只有当任何两个不同的输入都不会得到同一个输出时，反函数才存在；所以有时候必须先把定义域缩小，函数才能倒过来。
+
+#### 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|
@@ -324,7 +329,7 @@ Therefore $f(f(x)) = x$, so $f$ is self-inverse: $f^{-1} = f$. ✓
 - **[[Differentiation]]** — the derivative of an inverse function: $\left(f^{-1}\right)'(x) = \dfrac{1}{f'(f^{-1}(x))}$ (IB/AP)
 
 ### Related cards
-- **[[Inverse Matrix]]** — the matrix analogue: $AA^{-1} = I$. The parallel is exact — a matrix inverse "undoes" a transformation, just as a function inverse undoes a function.
+- **[[Determinants and Inverses|Inverse Matrix]]** — the matrix analogue: $AA^{-1} = I$. The parallel is exact — a matrix inverse "undoes" a transformation, just as a function inverse undoes a function.
 - **[[Matrix Transformations]]** — if $f$ is a linear transformation, $f^{-1}$ corresponds to the inverse matrix.
 
 ---

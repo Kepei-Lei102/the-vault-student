@@ -1,5 +1,7 @@
 ---
 chinese: 变换的组合 (biànhuàn de zǔhé)
+aliases:
+  - 变换的组合
 prerequisites:
   - "[[Matrix]]"
   - "[[Identity Matrix]]"
@@ -17,6 +19,8 @@ tags:
   - syllabus/9231-1-4
   - type/definition
   - misconception/matrix-multiplication-order
+  - curriculum/Cambridge-9231
+  - type/deep
 ---
 
 # Combination of Transformations 变换的组合
@@ -35,15 +39,11 @@ Note the **reverse order**: the matrix applied first goes on the **right**.
 
 Imagine a conveyor belt: you put a shape on at the right end. It hits matrix $\mathbf{A}$ first (closest to the shape), then matrix $\mathbf{B}$ (further left). So the order in the product reads right-to-left, like the shape's journey through the machines.
 
-### 中文锚点 (Chinese Anchor)
+### 中文锚点
 
-变换的组合：先做变换$\mathbf{A}$，再做变换$\mathbf{B}$，合起来等于$\mathbf{BA}$（注意顺序相反！）。
+早上出门前先穿袜子、再穿鞋：先发生的动作紧贴着脚，后发生的动作包在外层。对点 $\mathbf{v}$ 先作变换 $\mathbf{A}$、再作变换 $\mathbf{B}$，顺序也一模一样——$\mathbf{A}$ 先贴着点起作用，算出新位置后再交给外层的 $\mathbf{B}$，写成 $\mathbf{B}(\mathbf{A}\mathbf{v})$。所以「先 $\mathbf{A}$ 后 $\mathbf{B}$」写出来是 $\mathbf{BA}$，要从右往左读，最右边那个变换先贴着点起作用；一旦把顺序颠倒成 $\mathbf{AB}$，就像先穿鞋再套袜子，结果就不是原来那个了。
 
-关键是看隐藏的括号：
-
-$$\mathbf{B}\mathbf{A}\begin{pmatrix} x \\ y \end{pmatrix} = \mathbf{B}\left(\mathbf{A}\begin{pmatrix} x \\ y \end{pmatrix}\right)$$
-
-先算括号里面的——$\mathbf{A}$先作用于点，得到新点，再被$\mathbf{B}$作用。所以"先$\mathbf{A}$后$\mathbf{B}$"写成$\mathbf{BA}$，因为$\mathbf{A}$永远紧贴着点（在括号最里层）。
+---
 
 ## Key Facts / Properties
 

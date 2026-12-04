@@ -1,12 +1,13 @@
 ---
 chinese: 四色定理 (sì sè dìnglǐ)
+aliases:
+  - 四色定理
 prerequisites:
   - "[[Topology]]"
   - "[[Graphs]]"
   - "[[Proof by Induction]]"
 leads_to:
   - "[[Learning as Verification]]"
-  - "[[Compilers and Interpreters]]"
   - "[[P vs NP]]"
 tags:
   - subject/mathematics
@@ -49,7 +50,7 @@ Some maps need four colours — the figure below has four countries that all tou
 
 ### 中文锚点
 
-翻开地图册看中国的省份图：相邻两个省颜色不同，整张图只用了四种颜色。这不是画图的人省颜料，而是**任何**画在平面上的地图，四种颜色都够——这就是四色定理。"够"分两层：有些地图**必须**四种（画四块两两相邻的地，三种颜色一定撞色，这很容易），但没有任何地图需要第五种（这很难，难了 124 年）。理解它的钥匙是把地图翻译成一张**图**：每个国家缩成一个点，接壤的两国之间连一条线——注意只在一点相碰不算接壤，就像四个小区只在一个路口相遇。这张图画在纸上不会有线相交，叫**平面图**，欧拉公式 $V - E + F = 2$ 管着它，从它能推出：任何一张平面图里，总有一个点的邻居不超过 5 个。于是**六色**很容易证（把那个点先拿掉，剩下的图先染好，再放回去，六种颜色里总有一种它的邻居没用过），**五色**用一个"换色链"的巧招也能证，而**四色**——1879 年肯普正是用这个思路给出了一个漂亮的证明，全世界信了 11 年，1890 年希伍德发现它错了；真正的证明要等到 1976 年，阿佩尔和哈肯用计算机检验了近两千种"不可避免的局部构型"，算了一千二百小时。这是数学史上第一个人类读不完的证明，也因此引出了一个新问题：**读不完的证明，算不算证明？**
+翻开地图册，看中国的省份图：相邻的两个省颜色从不相同，整张图却只用了四种颜色。这不是印刷厂省油墨。你可以在纸上试一试：画五块地，要求每一块都和其余四块接壤。四块很容易，三块围着一个点，第四块从外面把它们包一圈。可是四块一画好，纸就被它们隔开了：第五块无论放在哪儿，总有一块被其他几块挡在后面，怎么也够不着，除非越过别人的边界。一张平的纸，就是容不下五块两两相邻的地。“四”就是这么来的：逼着你换颜色的只有邻居，而平面又限定了能有多少块地彼此都是邻居。至于“任何一张地图都不需要第五种颜色”，那可是一个难得多的结论，花了 124 年，最后靠计算机才证出来；但让人相信它的理由，就是平面上地方不够。
 
 > [!info] Symbols in this card
 > | Symbol | Meaning | 中文 |
@@ -125,7 +126,7 @@ Kempe's idea was not wasted. The *shape* of his argument — show that every pla
 
 ## Part VI — Four colours suffice (1976), and the argument about what a proof is
 
-![[four-colour-appel-haken-comic.png|640]]
+![[four-colour-appel-haken-comic.webp|640]]
 
 For eighty years after Heawood the strategy was clear and the arithmetic was not. Heinrich Heesch, working from the 1930s, developed the two ideas that made it feasible: **discharging**, a bookkeeping method in which each vertex is given a "charge" $6 - \deg(v)$ (which sums, by Euler, to exactly $12$) and the charges are moved around by rules so that a positive charge must end up on one of a listed set of configurations — proving the set unavoidable — and computer tests for **reducibility**. The list, though, ran to thousands of configurations, and checking each by hand was hopeless.
 

@@ -1,11 +1,14 @@
 ---
 chinese: 偏导数与梯度 (piān dǎoshù yǔ tīdù)
+aliases:
+  - 偏导数与梯度
 prerequisites:
   - "[[Differentiation]]"
   - "[[Chain Rule]]"
   - "[[Vectors]]"
   - "[[3D Vectors and the Scalar Product]]"
   - "[[Stationary Points]]"
+  - "[[Squeeze Theorem]]"
 leads_to:
   - "[[Multiple Integrals]]"
   - "[[Vector Calculus]]"
@@ -24,6 +27,8 @@ tags:
   - misconception/zero-partials-means-extremum
   - misconception/partials-exist-means-differentiable
   - misconception/steepest-descent-is-fastest
+  - level/enrichment
+  - type/deep
 ---
 
 # Partial Derivatives and the Gradient 偏导数与梯度

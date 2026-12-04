@@ -1,12 +1,14 @@
 ---
 chinese: 半加器与全加器
+aliases:
+  - 半加器与全加器
 prerequisites:
   - "[[Logic Gates]]"
   - "[[Number Bases]]"
   - "[[Boolean Algebra]]"
   - "[[Karnaugh Maps]]"
 leads_to:
-  - "[[Arithmetic Logic Unit]]"
+  - "[[CPU Architecture and the Fetch-Execute Cycle]]"
 tags:
   - subject/computer-science
   - subject/mathematics
@@ -14,7 +16,6 @@ tags:
   - domain/digital-circuits
   - level/A-Level
   - curriculum/Cambridge-9618
-  - curriculum/A-Level
   - syllabus/9618-15-2
   - type/deep
   - type/technique
@@ -213,7 +214,7 @@ The logic associated with **half and full adders** is explicitly included. Pract
 - **Parent:** [[Logic Gates]] — the XOR (sum) and AND (carry) the adder wires together; Logic Gates previews the half adder and hands off the full arithmetic story.
 - **The reused function:** [[Karnaugh Maps]] — the carry-out *is* the majority function minimised there; [[Boolean Algebra]] — the two-half-adder build is minimisation in action, and $C_{out}=AB+(A\oplus B)C_{in}$ is the algebra of majority.
 - **The number system:** [[Number Bases]] — binary and place value, the base-2 system the circuit adds in; [[Two's Complement]] — binary addition, and why one adder also subtracts (invert + carry-in $1$); [[Overflow and Underflow]] — final carry-out detects unsigned addition overflow; signed overflow compares the carry into and out of the sign bit.
-- **The application:** [[Arithmetic Logic Unit]] — the adder/subtractor is its arithmetic core; [[CPU Architecture and the Fetch-Execute Cycle]] — where the ALU sits in the datapath; [[Bitwise Operations]] — the logic block beside the adder in an ALU.
+- **The application:** [[CPU Architecture and the Fetch-Execute Cycle|Arithmetic Logic Unit]] — the adder/subtractor is its arithmetic core; [[CPU Architecture and the Fetch-Execute Cycle]] — where the ALU sits in the datapath; [[Bitwise Operations]] — the logic block beside the adder in an ALU.
 - **History:** [[Stories/The Boolean-to-Silicon Bridge]] — Boole → Shannon → the circuits that made arithmetic physical.
 
 ---

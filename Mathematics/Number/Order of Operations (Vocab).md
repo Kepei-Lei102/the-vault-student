@@ -1,5 +1,7 @@
 ---
 chinese: 运算顺序 (yùnsuàn shùnxù)
+aliases:
+  - 运算顺序
 prerequisites:
   - "[[Four Operations (Vocab)]]"
 leads_to:

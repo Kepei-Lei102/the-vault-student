@@ -1,5 +1,8 @@
 ---
 chinese: 声音 (shēngyīn)
+aliases:
+  - Sound Waves
+  - 声音
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Simple Harmonic Motion]]"

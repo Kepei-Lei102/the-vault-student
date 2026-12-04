@@ -1,5 +1,7 @@
 ---
 chinese: 操作系统 (cāozuò xìtǒng)
+aliases:
+  - 操作系统
 prerequisites:
   - "[[Interrupt Handling]]"
   - "[[CPU Architecture and the Fetch-Execute Cycle]]"

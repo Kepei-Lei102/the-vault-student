@@ -1,5 +1,7 @@
 ---
 chinese: 换一种表示 (huàn yī zhǒng biǎoshì)
+aliases:
+  - 换一种表示
 prerequisites:
   - "[[Chain of Thought]]"
 leads_to: []
@@ -11,7 +13,6 @@ tags:
   - domain/representation
   - level/life
   - level/university
-  - type/meta
   - type/methodology
   - type/cross-domain
   - misconception/same-information-means-same-difficulty

@@ -5,6 +5,7 @@ aliases:
   - Seasons
   - Phases of the Moon
   - Accretion Model
+  - 太阳系
 prerequisites:
   - "[[Gravitational Fields]]"
   - "[[Circular Motion]]"

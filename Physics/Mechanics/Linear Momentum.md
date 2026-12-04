@@ -1,5 +1,9 @@
 ---
 chinese: 线动量 / 动量 (xiàn dòngliàng / dòngliàng)
+aliases:
+  - Impulse
+  - 线动量
+  - 动量
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[Vectors]]"
@@ -9,14 +13,13 @@ prerequisites:
 leads_to:
   - "[[Particle Physics]]"
   - "[[Newton's Law of Restitution]]"
-  - "[[Impulse]]"
   - "[[Centre of Mass]]"
-  - "[[Rocket Equation]]"
-  - "[[Two-Body Problem]]"
+  - "[[Linear Motion under a Variable Force]]"
   - "[[Angular Momentum]]"
   - "[[Choosing Effective Equations]]"
   - "[[Kinetic Theory and the Ideal Gas]]"
   - "[[Wave-Particle Duality]]"
+  - "[[The Kinetic Chain]]"
 tags:
   - subject/physics
   - subject/mathematics
@@ -26,7 +29,6 @@ tags:
   - curriculum/Cambridge-9709
   - curriculum/Cambridge-9702
   - curriculum/Cambridge-0625
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-Physics
   - curriculum/AP-Physics-1
@@ -55,6 +57,7 @@ tags:
   - misconception/conservation-needs-equilibrium
   - misconception/equal-and-opposite-velocities-after-collision
   - misconception/heavy-always-has-more-momentum
+  - curriculum/Cambridge-9231
 ---
 
 # Linear Momentum 动量
@@ -69,24 +72,17 @@ $$
 
 It is a **vector** — same direction as the velocity, magnitude $\lvert \mathbf{p} \rvert = m \lvert \mathbf{v} \rvert$. SI units are $\text{kg} \cdot \text{m/s}$ (no special name; sometimes written $\text{N} \cdot \text{s}$, since $\text{kg} \cdot \text{m/s}^2 \cdot \text{s} = \text{kg} \cdot \text{m/s}$).
 
-The word "linear" distinguishes it from **angular momentum** $\mathbf{L} = \mathbf{r} \times \mathbf{p}$ — the rotational analogue. When this card says "momentum" without qualifier, it means *linear* momentum specifically. See [[Angular Momentum]] for the rotational story: rigid-body rotation, conservation under central forces, and why an ice-skater spins faster when she pulls her arms in.
+The word "linear" distinguishes it from **angular momentum** $\mathbf{L} = \mathbf{r} \times \mathbf{p}$ — the rotational analogue. Throughout what follows, unqualified "momentum" means *linear* momentum specifically. See [[Angular Momentum]] for the rotational story: rigid-body rotation, conservation under central forces, and why an ice-skater spins faster when she pulls her arms in.
 
 ### 中文锚点
 
-**线动量 (xiàn dòngliàng)** — 通常简称为 **动量 (dòngliàng)**。
+一辆塞满瓶装水、慢吞吞朝你小腿滑过来的超市购物车，和一颗飞速投来、打得手心火辣辣的棒球，想单手把它们稳稳拦停，往往同样费劲——因为衡量“让运动物体停下来有多费劲”的物理量，就是质量乘速度，而且**往哪个方向运动也得算进去**。让两名原本静止在光滑冰面上的滑冰者面对面互推一把：两人一下子都带着大量动能向后滑开，但一个带着向东的动量，另一个带着大小相同、方向向西的动量，一正一负相互抵消，两人的总动量仍牢牢锁定在零，和互推前一样。
 
-$$
-\mathbf{p} \;=\; m\mathbf{v}\,, \qquad \text{单位：} \text{kg} \cdot \text{m/s}
-$$
+---
 
-- $\mathbf{p}$ 是**矢量**，方向与速度相同
-- 大小 $\lvert \mathbf{p} \rvert = m \lvert \mathbf{v} \rvert$（质量 × 速率）
-- "Linear" 用来与**角动量 (jiǎo dòngliàng)** $\mathbf{L} = \mathbf{r} \times \mathbf{p}$ 区分。本卡片里"momentum"默认指线动量；旋转的情形见 [[Angular Momentum]]
-
-考试关键判断：
-- 动量是**矢量**，方向重要；速率（scalar）只看大小
-- "Conservation of momentum" 守恒条件：**外力的合力为零**（不等于 equilibrium！）
-- 碰撞后两物体**速度未必相等**；只有"完全非弹性碰撞"（粘在一起）才共速
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge `9709` Paper 4 (§4.3):** Focus on $\mathbf{p} = m\mathbf{v}$, **Conservation of Linear Momentum**, **Perfectly inelastic (coalescing) collisions**, and **Worked Examples 1, 3, 4** — `9709` excludes impulse, elastic collisions, and coefficient of restitution.
+> - **IGCSE Extended (`0625` §1.6), A-Level Physics (`9702` §3.1, §3.3), `IB` (A.2) & `AP Physics 1 / C` (Unit 4):** Read the full card including **Impulse** ($\mathbf{J} = \int \mathbf{F}\,dt = \Delta\mathbf{p}$), **Elastic collisions** ($u_1 - u_2 = -(v_1 - v_2)$), and **Worked Example 2**; for `9231` oblique impacts and $0 < e < 1$, continue to [[Newton's Law of Restitution]]. (`0625` Core has no momentum.)
 
 ### Why momentum deserves its own concept (and not just "mass times velocity")
 
@@ -116,7 +112,7 @@ The phrase **isolated system** (or **closed system** when the boundary doesn't m
 
 ### Derivation — N3 + N2 = momentum conservation
 
-This is one of the most beautiful single-page derivations in classical mechanics, and the reason your students should know **Newton's Third Law and Linear Momentum cannot be separated**.
+This is one of the most beautiful single-page derivations in classical mechanics, showing directly why **Newton's Third Law and Linear Momentum cannot be separated**.
 
 **Setup.** Two bodies, $A$ and $B$, alone in the universe (no external forces). $A$ exerts a force $\mathbf{F}_{AB}$ on $B$; $B$ exerts a force $\mathbf{F}_{BA}$ on $A$.
 
@@ -204,7 +200,7 @@ The maths above is symmetric: given any two objects, momentum conservation alone
 
 If a material is *hard* and *highly elastic* (like steel ball bearings, glass marbles, snooker balls, billiard balls), almost all the kinetic energy is briefly stored as elastic compression of the material and released back as kinetic energy. The collision is *almost perfectly elastic* — coefficient of restitution close to 1. If the material is *soft* and *plastic* (clay, putty, lead), most of the kinetic energy goes into permanent deformation. The collision is highly inelastic — $e$ close to 0.
 
-![[snooker-elastic-collision.png]]
+![[snooker-elastic-collision.webp]]
 
 > [!info] Snooker — a sport built on engineered elasticity
 > Snooker (and pool, billiards) is the rare case where humans have learned to control the elasticity of a collision to a degree that looks like wizardry. The balls are precision-machined from phenolic resin (super-hard, $e \approx 0.95$ between balls), and the cushions on the table edges have a similar coefficient. *Almost* perfectly elastic.
@@ -215,7 +211,7 @@ If a material is *hard* and *highly elastic* (like steel ball bearings, glass ma
 >
 > A snooker player has internalised, in their muscle memory, a richer model of collision than any equation we'll write at A-Level. The bridge between "$e = 0.95$" on paper and "I want the cue ball to come back to *here*" on the table is several years of practice.
 
-![[car-crumple-zone.png]]
+![[car-crumple-zone.webp]]
 
 > [!info] Cars — engineered inelasticity, on purpose
 > The opposite engineering goal: a car designer *wants* a collision to be **as inelastic as possible**, because the only way to lower the force on the passengers is to spread the change of momentum over a longer time:
@@ -238,6 +234,8 @@ The two examples — snooker and crumple zones — sit at opposite ends of the e
 
 A 3 kg trolley moves at 4 m/s and collides with a stationary 5 kg trolley. They couple together. Find the common velocity afterwards.
 
+*Trigger:* Brief horizontal collision with no external horizontal force, and the two bodies **couple together** into one combined mass. *Tool:* 1D conservation of linear momentum $m_1 u_1 + m_2 u_2 = (m_1 + m_2)v'$ with an explicit sign convention.
+
 Take rightward as positive. Conservation of momentum:
 
 $$(3)(4) + (5)(0) \;=\; (3 + 5)\, v' \;\Rightarrow\; 12 = 8 v' \;\Rightarrow\; v' = \boxed{1.5 \text{ m/s}}.$$
@@ -250,6 +248,8 @@ Sanity check: $v' = 1.5$ m/s is between 0 and 4 (it has to be — the moving tro
 ### Example 2 — Elastic collision, equal masses (9702 §3.3, AP, IB)
 
 A 2 kg ball moves at 6 m/s and collides elastically with a stationary 2 kg ball. Find the velocities afterwards.
+
+*Trigger:* Head-on **elastic** collision between two **equal** masses ($m_1 = m_2 = 2\text{ kg}$), so both momentum and kinetic energy are conserved. *Tool:* Pair $v_1 + v_2 = u_1 + u_2$ with relative-velocity reversal $u_1 - u_2 = -(v_1 - v_2)$ (giving exact velocity swap when $m_1 = m_2$).
 
 Equal masses + one at rest = velocity exchange (the clean special case from above):
 
@@ -265,6 +265,8 @@ The first ball *stops dead*. This violates everyone's first guess ("the first ba
 
 A 0.02 kg bullet is fired at 400 m/s from a 4 kg rifle, initially at rest. Find the recoil velocity of the rifle.
 
+*Trigger:* Internal explosion separating an initially stationary composite system into two parts with zero external horizontal impulse. *Tool:* Conservation of total momentum with $\mathbf{p}_{\text{initial}} = \mathbf{0}$, so $m_{\text{bullet}} v_{\text{bullet}} + m_{\text{rifle}} v_{\text{rifle}} = 0$.
+
 The system (rifle + bullet) starts with total momentum $0$. No external horizontal force during firing (the explosion is internal). After firing, total momentum is *still* $0$:
 
 $$m_{\text{bullet}} v_{\text{bullet}} + m_{\text{rifle}} v_{\text{rifle}} \;=\; 0.$$
@@ -277,7 +279,9 @@ The rifle moves backward at 2 m/s. Notice the *ratio*: the bullet is 200× light
 
 A 10 g bullet travelling at 500 m/s strikes a 2 kg wooden block at rest, embeds in it, and the block-with-bullet slides off together. Find the common speed.
 
-This is Example 1 in disguise — a coalescing collision. Convert grams to kilograms:
+*Trigger:* Fast projectile **embeds** inside a target block (coalescence), with mixed mass units (`g` vs `kg`). *Tool:* Convert $10\text{ g} = 0.01\text{ kg}$ to SI first, then apply coalescing momentum conservation $m_1 u_1 = (m_1 + m_2)v'$.
+
+Convert grams to kilograms:
 
 $$(0.01)(500) + (2)(0) \;=\; (0.01 + 2)\, v' \;\Rightarrow\; 5 = 2.01 v' \;\Rightarrow\; v' \approx \boxed{2.49 \text{ m/s}}.$$
 
@@ -305,7 +309,7 @@ For a **constant** force, the formula simplifies to $\mathbf{J} = \mathbf{F} \De
 > The right-hand side is the [[Fundamental Theorem of Calculus]] in action — antiderivatives evaluated at endpoints. Impulse-momentum theorem is FTC applied to N2. See [[Area Under a Graph (Vocab)]] for the IGCSE-level visual version of "area = change."
 
 > [!warning] 9709 P4 does NOT examine impulse
-> Cambridge 9709 Paper 4 (Mechanics, AS) explicitly *excludes* impulse and the coefficient of restitution. If your student is sitting only 9709, they don't need this section. It's required for 9702, 0625 Extended, A-Level (any board), IB, and AP.
+> Cambridge 9709 Paper 4 (Mechanics, AS) explicitly *excludes* impulse and the coefficient of restitution. If you are sitting only 9709, you can skip Impulse on a first pass; it is required for 9702, 0625 Extended, 9231, IB, and AP.
 
 ---
 
@@ -336,6 +340,20 @@ Only if they coalesce (perfectly inelastic). In any other collision, the bodies 
 ### 5. "The bullet pushed harder, so it accelerated more"
 
 The bullet and rifle exert *equal-magnitude* forces on each other (N3). What differs is the *acceleration*, because $a = F/m$ and the bullet has tiny $m$. Same force, different mass, vastly different acceleration. The recoil example is built around this.
+
+## Check your understanding
+
+1. A $0.20\text{ kg}$ rubber ball strikes a rigid wall horizontally at $10\text{ m/s}$ and rebounds straight back at $8.0\text{ m/s}$. Taking away from the wall as positive, find the impulse delivered by the wall on the ball (and state the common sign error).
+   > [!success]- Check your reasoning
+   > Incoming velocity is $u = -10\text{ m/s}$ and rebound velocity is $v = +8.0\text{ m/s}$, so $J = \Delta p = m(v - u) = 0.20\bigl(8.0 - (-10)\bigr) = \mathbf{+3.6\text{ N}\cdot\text{s}}$ away from the wall. Subtracting speeds without signs ($10 - 8 = 2 \Rightarrow 0.40\text{ N}\cdot\text{s}$) treats a reversal as if the ball kept moving through the wall.
+
+2. Two gliders of masses $2\text{ kg}$ and $3\text{ kg}$ move **toward each other** on a frictionless air track, each at speed $4\text{ m/s}$, and stick together on impact. Find the speed and direction of the combined glider afterwards.
+   > [!success]- Check your reasoning
+   > Take the $3\text{ kg}$ glider's initial direction as positive: $p_{\text{total}} = (3)(+4) + (2)(-4) = +4\text{ kg}\cdot\text{m/s}$. After coalescing into $5\text{ kg}$, $v' = +4 / 5 = \mathbf{0.8\text{ m/s}}$ in the $3\text{ kg}$ glider's original direction (not $(12+8)/5 = 4\text{ m/s}$!).
+
+3. (9702 / IB / AP) In a 1D collision, ball $A$ ($u_A = +5\text{ m/s}$) overtakes ball $B$ ($u_B = +1\text{ m/s}$). After impact, $v_A = +2\text{ m/s}$ and $v_B = +6\text{ m/s}$. Without knowing their masses, determine whether the collision was elastic.
+   > [!success]- Check your reasoning
+   > **Yes — elastic.** Relative speed of approach $= u_A - u_B = 5 - 1 = 4\text{ m/s}$, and relative speed of separation $= v_B - v_A = 6 - 2 = 4\text{ m/s}$ (equivalently $u_A - u_B = -(v_A - v_B)$), which holds in 1D if and only if kinetic energy is conserved alongside momentum.
 
 ---
 
@@ -407,13 +425,13 @@ Linear momentum, change in momentum and impulse (as the area under a force–tim
 - **Prerequisite:** [[Vectors]] — momentum is a vector; collisions in 2D need vector decomposition.
 - **Prerequisite:** [[Kinematics Calculus]] — momentum conservation over time as the integrated form of N2.
 - **Prerequisite:** [[Area Under a Graph (Vocab)]] — the IGCSE-level reading of "area under F-t = impulse."
-- **Component:** [[Impulse]] — the time integral $\mathbf{J} = \int \mathbf{F}\, dt = \Delta \mathbf{p}$.
-- **Sibling:** [[Kinetic Energy]] — the *other* "how much motion" bookkeeping, scalar, conserved only in elastic collisions; together with momentum it determines collision outcomes uniquely.
+- **Component:** Impulse — the time integral $\mathbf{J} = \int \mathbf{F}\, dt = \Delta \mathbf{p}$.
+- **Sibling:** [[Work, Energy and Power|Kinetic Energy]] — the *other* "how much motion" bookkeeping, scalar, conserved only in elastic collisions; together with momentum it determines collision outcomes uniquely.
 - **Extension:** [[Centre of Mass]] — the system point that moves at $\mathbf{p}_{\text{total}} / m_{\text{total}}$; momentum conservation = "the centre of mass coasts."
-- **Extension:** [[Rocket Equation]] — momentum conservation applied to a vehicle losing mass.
-- **Extension:** [[Coefficient of Restitution]] — the elasticity parameter $e$ that interpolates between elastic ($e = 1$) and perfectly inelastic ($e = 0$).
-- **Application:** [[Two-Body Problem]] — momentum conservation reduces a 6-coordinate problem to a 3-coordinate one.
-- **Cross-domain bridge:** [[Symmetry and Conservation Laws]] — Noether's theorem; how spatial translation gives momentum conservation.
+- **Extension:** [[Linear Motion under a Variable Force|Rocket Equation]] — momentum conservation applied to a vehicle losing mass.
+- **Extension:** [[Newton's Law of Restitution|Coefficient of Restitution]] — the elasticity parameter $e$ that interpolates between elastic ($e = 1$) and perfectly inelastic ($e = 0$).
+- **Application:** Two-Body Problem — momentum conservation reduces a 6-coordinate problem to a 3-coordinate one.
+- **Cross-domain bridge:** [[Emmy Noether|Symmetry and Conservation Laws]] — Noether's theorem; how spatial translation gives momentum conservation.
 - **Leads to:** [[Wave-Particle Duality]] — a photon's momentum p = E/c, the push of light F = P/c, and de Broglie's λ = h/p.
 
 ---

@@ -1,5 +1,8 @@
 ---
 chinese: 辅助存储 / 外存 (fǔzhù cúnchǔ / wàicún)
+aliases:
+  - 辅助存储
+  - 外存
 prerequisites:
   - "[[Magnetism and Magnetic Materials]]"
   - "[[RAM and the Memory Hierarchy]]"
@@ -122,20 +125,24 @@ The floating-gate cycle is a story about **where charge moves**: alter the barri
 
 Two wiring arrangements use charge-controlled thresholds (their programming methods need not be identical), and their names are honest — they describe the gate structure the cells form. **NOR** flash wires every cell its own contact to the bit line (parallel, like a NOR gate's inputs): any byte reachable at any moment — random access, so firmware can *execute in place* — but all those contacts cost silicon. **NAND** flash chains cells into **series strings** (like a NAND gate's stacked transistors) with a single contact per string: far denser and cheaper per byte, but readable only in whole **pages** — the engine of every SSD, SD card, and USB drive.
 
-![[secondary-storage-nor-vs-nand.svg|560]]
+![[secondary-storage-nor-vs-nand.svg|700]]
 
 **Packing more bits per cell.** A single-level cell (SLC) stores one bit using two distinguishable threshold-voltage ranges, with a generous margin between them. Modern drives store **2, 3, or 4 bits per cell** (MLC, TLC, QLC) by distinguishing **4, 8, or 16 threshold-voltage ranges** — same storage region, finer pencil. The catch is the decision boundaries: sixteen levels must fit where two used to live, so the gaps shrink and a slightly-leaked island can drift across a line. Two defences keep QLC honest:
 
 - **The levels are numbered in [[Gray Code]] order.** Adjacent charge levels differ in exactly *one* bit — so a cell that drifts one level over corrupts one bit, not four. The rotary-encoder trick, replayed inside every flash cell you own.
 - **Error-correcting codes** stored alongside the data mop up the stragglers ([[Error Detection and Correction]]).
 
-![[secondary-storage-flash-levels.png|640]]
+![[secondary-storage-flash-levels.png|700]]
 
 **Wear.** Repeated high-field program/erase cycles stress the tunnel dielectric and interfaces. Unwanted defects and trapped charge accumulate until the cell can no longer hold its threshold ranges apart. Endurance runs from ~100 000 cycles for SLC down to around a thousand for QLC. The controller fights back with **wear levelling**: it constantly remaps data so writes spread evenly across all blocks, no block dying young while others sit idle. (This is also why *defragmenting an SSD is worse than useless* — see Misconceptions.)
 
-**Over-provisioning.** Wear levelling needs room to manoeuvre — spare blocks to shuffle data through, and replacements for the blocks that eventually die. So manufacturers build the spare in, using a trick of the two unit ladders from [[Storage Units (Vocab)]]: NAND chips come off the production line in *binary* sizes, but the sticker is *decimal*. A "512 GB" drive physically carries 512 GiB ≈ 550 GB of flash, and the ≈ 7% difference is **over-provisioning** — a reserve the operating system never sees, spent on wear levelling, background garbage collection, and quietly retiring failing blocks. It is why a healthy SSD stays fast and reaches old age *by design*, not by luck. Enterprise drives push the same dial harder: a "400 GB" data-centre drive may carry that same 512 GiB of silicon, trading over a quarter of its sellable capacity for endurance and sustained write speed. The TB-vs-TiB gap, put to work.
+**Over-provisioning.** Wear levelling needs room to manoeuvre — spare blocks to shuffle data through, and replacements for blocks that eventually fail. Controllers therefore keep a hidden reserve of raw flash (**over-provisioning**) outside the logical capacity reported to the operating system. How much reserve exists depends on the drive's die configuration and firmware, not on a single universal rule, though the two unit ladders from [[Storage Units (Vocab)]] often provide a convenient baseline: NAND dies are fabricated in binary powers while consumer drives are advertised in decimal gigabytes (for instance, a drive built from `512 GiB` $\approx 550\text{ GB}$ of raw NAND and sold as `500 GB` or `480 GB` — or even `512 GB` — leaves tens of gigabytes outside user-addressable space, shared between ECC metadata, bad-block replacement, and wear-levelling workspace; other designs add dedicated spare dies). Enterprise SSDs turn the same dial much further — a data-centre model built on `512 GiB` of raw NAND may advertise only `400 GB`, trading over a quarter of raw capacity for sustained write throughput and endurance.
 
-![[secondary-storage-wear-comic.png|560]]
+![[secondary-storage-wear-comic.webp|560]]
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE (`0478` §3.3):** cover primary vs secondary, the three media mechanisms (**Magnetic**, **Solid-state**, **Optical**), **Virtual memory**, and **Cloud storage** — you may skip `The ROM family` and `Buffers` on a strict 0478 pass.
+> - **AS (`9618` §3.1) & IB CS (`A1.1.7`):** include **The ROM family** (`PROM` / `EPROM` / `EEPROM`) and **Buffers**, and practise multi-axis device justification.
 
 ## The ROM family — how read-only learned to change its mind
 
@@ -155,7 +162,7 @@ The SSD in your laptop and the flash chip holding its firmware share the princip
 
 ## Optical — pits, lands, and a finer pen
 
-![[secondary-storage-optical-ladder.svg|600]]
+![[secondary-storage-optical-ladder.svg|700]]
 
 **The bit** lives on a single spiral track, wound from the centre of the disc outward like a vinyl groove in reverse — a track of microscopic **pits** pressed into the plastic, separated by flat **lands**. A laser follows the spiral; a photodiode watches the reflection. Over a land, the light bounces back cleanly; at a pit, the reflection dims (the pit's depth is chosen so light from pit and surrounding land interferes destructively).
 
@@ -220,27 +227,40 @@ The sysadmin's joke — *"there is no cloud, it's just someone else's computer"*
 
 ## Worked examples
 
-**Example 1 — why an SSD feels 100× snappier.** A 7 200 rpm HDD needs an average seek of 9 ms. Estimate its average access time, and compare with an SSD at 60 µs.
+### Example 1 — Why an SSD feels 100× snappier
 
-*Tool: rotational latency. Trigger: random arrival relative to a uniformly rotating platter means a half-revolution average wait.*
+A 7 200 rpm HDD needs an average seek of 9 ms. Estimate its average random-access latency, and compare with an SSD at 60 µs.
 
-One revolution takes $\dfrac{60}{7200} = 8.33$ ms, so the average rotational wait is half that: $4.17$ ms.
+*Trigger:* rotational speed in rpm (`7 200 rpm`) plus random sector arrival. *Tool:* one revolution takes $60 / \text{rpm}$ seconds; average rotational latency is half a revolution.
 
-*Tool: access time = seek + rotational latency. Trigger: the arm must reach the track and then the sector must arrive; for this small random access, transfer time is neglected.*
+$$\text{One revolution} = \dfrac{60}{7200}\text{ s} = 8.33\text{ ms} \;\Longrightarrow\; t_{\text{rot}} = \tfrac{1}{2}(8.33) = 4.17\text{ ms}.$$
 
-$$t_{HDD} \approx 9 + 4.17 \approx 13\ \text{ms} \qquad t_{SSD} \approx 0.06\ \text{ms}$$
+*Trigger:* small random read where mechanical positioning dominates byte transfer. *Tool:* $t_{\text{access}} \approx t_{\text{seek}} + t_{\text{rot}}$, converted to a common unit (`ms`).
 
-The ratio is about **220×** — and the reason is structural, not incremental: the SSD's 60 µs is pure electronics, while the HDD's 13 ms is *mechanical motion* — an arm swinging and a platter turning. No amount of engineering makes a motor compete with a wire. (Note what the comparison hides: for long *sequential* reads the gap narrows a lot, because once the head is in position a disk streams data quickly — the mechanical cost is per-*seek*, not per-byte.)
+$$t_{HDD} \approx 9 + 4.17 \approx 13.2\text{ ms}, \qquad t_{SSD} = 60\ \mu\text{s} = 0.06\text{ ms}.$$
 
-**Example 2 — justify the medium (exam style).** A wildlife photographer needs (a) storage in the camera, (b) a 40 TB archive of past shoots at the studio, (c) delivery of finished photos to clients abroad.
+The ratio is roughly **220×** — pure electronics against a physical arm swinging and a platter turning. *(For long sequential reads the gap narrows sharply, because mechanical positioning is paid per seek rather than per byte.)*
 
-*Tool: score each candidate on the four axes — speed, cost per TB, durability/portability, permanence — and let the use-case pick the axis that matters.*
+### Example 2 — Justify the medium across constraints
 
-- **(a) In the camera → flash (SD card).** No moving parts survives being hauled up a mountain (durability); no power needed to retain (permanence in the field); small and removable (portability). An HDD's flying head would crash at the first knock.
-- **(b) Studio archive → HDD.** 40 TB is a *cost-per-TB* problem, and magnetic storage wins that axis several times over; millisecond access is irrelevant for shoots opened twice a year.
-- **(c) Delivery abroad → cloud storage.** The axis that matters is *reachability* — no physical medium crosses a border faster than an upload; the client needs no hardware, and the provider's replication protects the files in transit better than a posted USB stick.
+A wildlife photographer needs (a) storage inside the camera on a mountain trek, (b) a 40 TB studio archive of past shoots, and (c) delivery of finished selects to clients abroad.
 
-The pattern to name in an exam answer: **no medium wins every axis** — every recommendation is "this axis dominates this use-case, and this medium wins that axis."
+*Trigger:* three scenarios with contrasting physical, economic, and geographic constraints. *Tool:* identify the dominant requirement axis (durability/portability, cost per TB, or remote reachability) and match the medium built for that axis.
+
+- **(a) In the camera → solid-state flash (SD / CFexpress card).** Zero moving parts survive shock and vibration on the mountain, non-volatile cells retain photos without power, and cards swap in your pocket; an HDD's flying head risks a head crash on impact.
+- **(b) Studio archive → magnetic HDD (ideally in [[RAID]] plus off-site backup).** At 40 TB, **cost per terabyte** dominates and rare archival reads do not care about a 13 ms seek penalty.
+- **(c) Delivery abroad → cloud storage.** **Remote reachability** dominates: clients download over the internet without waiting for physical shipping, backed by provider replication.
+
+## Check your understanding
+
+1. A 10 000 rpm enterprise HDD has an average seek time of 5 ms. Estimate its average random-access latency (seek + average rotational latency) in milliseconds.
+2. Both magnetic HDDs and optical discs encode `1` as a *transition* (flux reversal or pit-land edge) rather than a raw high/low signal level. What physical problem does edge-based reading solve on both media?
+3. Your laptop's 1 TB SSD still has 400 GB free, yet opening five more apps makes the whole machine crawl while SSD activity spikes. Why won't deleting old movies help, and what mechanism is actually running?
+
+> [!success]- Check your reasoning
+> 1. **8.0 ms.** One revolution takes $60 / 10\,000 = 0.006\text{ s} = 6.0\text{ ms}$, so the average half-revolution wait is $3.0\text{ ms}$; total random-access latency $\approx 5.0 + 3.0 = \mathbf{8.0\text{ ms}}$.
+> 2. **Amplitude drift.** Flying-height wobble or age alters magnetic signal strength, and dust or tilt alters reflected laser brightness — making any fixed voltage/brightness threshold unreliable. A *change* relative to the immediately preceding patch is self-referencing regardless of overall signal level.
+> 3. **[[RAM and the Memory Hierarchy|RAM]] is full, so the OS is paging to virtual memory.** Deleting movies frees *secondary storage* (warehouse space), not *RAM* (workbench space); the slowdown comes from shuttling 4 KiB memory pages across the ~60 000 ns SSD gap instead of keeping active pages in ~100 ns DRAM.
 
 ## Misconceptions
 

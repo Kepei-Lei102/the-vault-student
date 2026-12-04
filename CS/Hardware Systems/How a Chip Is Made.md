@@ -1,5 +1,7 @@
 ---
 chinese: 芯片是怎么造出来的 (xīnpiàn shì zěnme zào chūlái de)
+aliases:
+  - 芯片是怎么造出来的
 prerequisites:
   - "[[The Transistor as a Switch — How Analog Becomes Digital]]"
   - "[[Logic Gates]]"
@@ -8,7 +10,7 @@ prerequisites:
   - "[[Capacitors]]"
 leads_to: []
 tags:
-  - subject/cs
+  - subject/computer-science
   - subject/physics
   - domain/hardware
   - domain/electronics
@@ -18,7 +20,7 @@ tags:
   - curriculum/Cambridge-9618
   - curriculum/Cambridge-0478
   - curriculum/IB-CS
-  - type/theory
+  - type/concept
   - type/hands-on
   - type/visual-tool
   - notation/process-node
@@ -27,6 +29,7 @@ tags:
   - misconception/smaller-is-cheaper
   - misconception/yield-is-a-quality-problem
   - misconception/moores-law-is-a-law
+  - type/deep
 ---
 
 # How a Chip Is Made 芯片是怎么造出来的

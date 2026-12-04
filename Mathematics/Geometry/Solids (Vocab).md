@@ -1,5 +1,7 @@
 ---
 chinese: 立体 (lìtǐ)
+aliases:
+  - 立体
 prerequisites:
   - "[[Geometrical Terms (Vocab)]]"
   - "[[Polygon Angles (Vocab)]]"
@@ -26,13 +28,16 @@ tags:
 
 ## Definition
 
-A **solid** (立体) is a 3D region bounded by surfaces — the 3D analogue of a polygon. The surfaces can be flat (then we have a **polyhedron**, 多面体) or curved (cylinder, cone, sphere). This card names the standard solids and gives the vocabulary for talking about them; the formulas for surface area and volume are in [[Surface Area and Volume (Vocab)]].
+A **solid** (立体) is a 3D region bounded by surfaces — the 3D analogue of a polygon. The surfaces can be flat (then we have a **polyhedron**, 多面体) or curved (cylinder, cone, sphere). Below are the standard solids and the geometric vocabulary for describing them; the mensuration formulas for surface area and volume follow in [[Surface Area and Volume (Vocab)]].
 
 ### 中文锚点
 
-立体 = 三维空间中由曲面或平面围成的图形。把多边形 (polygon) 推广到三维，就得到立体。**多面体 (polyhedron)** 是所有面都平的特殊情形（如立方体、棱柱、棱锥），其他常见立体 (圆柱、圆锥、球) 有曲面。这张卡只列名称和词汇；具体公式见 Surface Area and Volume 卡。
+切一条方吐司，每一刀都垂直于长度方向切下去，露出的截面都是同一块长方形；可要是横着切一顶尖顶生日帽，越往上切，露出的圆圈就越小，直到缩成最顶端那一个点——前者代表柱体，一路保持同样的截面；后者代表锥体，向着顶点一路收拢，若在半腰平行于底面把尖顶削掉，剩下的水桶状图形就是台体（圆锥截出来叫圆台，棱锥截出来叫棱台）。像拆快递纸箱那样沿着棱剪开、摊平，原本围成立体图形的各个面和顶点就落在同一张平面展开图上。
 
 ---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE (`0580` E4.1 / `9260` G10):** know the exact names of all **polyhedra** and **curved solids** below, distinguish **prism** (uniform cross-section) from **pyramid** and **frustum**, and count **faces, edges, and vertices** accurately ($V - E + F = 2$ for convex polyhedra).
 
 ## The Standard Solids
 
@@ -57,7 +62,7 @@ A **prism** has a *constant cross-section*: any slice parallel to the ends gives
 | cone | 圆锥 (yuánzhuī) | a circular base with a curved surface meeting at an apex; like a "circular pyramid" |
 | sphere | 球 (qiú) | every point on the surface is the same distance from the centre |
 | hemisphere | 半球 (bànqiú) | half a sphere — flat circular face plus the curved hemisphere |
-| frustum | 截头锥 (jiétóu zhuī) | a cone or pyramid with the top cut off parallel to the base — looks like a bucket or a lampshade |
+| frustum | 台体 / 截锥体 (圆台 yuántái / 棱台 léngtái) | a cone or pyramid with the top cut off parallel to the base — looks like a bucket or a lampshade |
 
 ![[solids-tetrahedron-frustum.svg]]
 
@@ -126,6 +131,18 @@ The last column is always $2$ — that's **Euler's polyhedron formula** $V - E +
 2. **Calling every pointy 3D shape a "pyramid."** A cone is *not* a pyramid; it has a curved surface, not flat triangular faces. A pyramid has polygon base + flat triangular sides.
 3. **Counting the curved surface as zero faces.** A sphere has *one* curved face (its surface) and no edges or vertices. A cone has *two* faces (the circular base + the curved lateral surface), one edge (the circle), and one vertex (the apex).
 4. **Frustum vs prism confusion.** A **frustum** is *not* a prism — its two ends are parallel but *different sizes*. A prism has *congruent* (equal-size) ends. A frustum is what's left of a cone or pyramid after the top is cut off.
+
+## Check your understanding
+
+> [!question]- Checkpoint 1 — Hexagonal prism vs hexagonal pyramid
+> Count the faces ($F$), edges ($E$), and vertices ($V$) of (a) a hexagonal prism and (b) a hexagonal pyramid, and verify $V - E + F = 2$ on both.
+>
+> **Answer:** (a) **Hexagonal prism:** $2$ hexagonal ends $+ 6$ rectangular side faces $\Rightarrow F = 8$; $6$ top $+ 6$ bottom $+ 6$ vertical edges $\Rightarrow E = 18$; $6 + 6 \Rightarrow V = 12$. Check: $12 - 18 + 8 = 2$. ✓ (b) **Hexagonal pyramid:** $1$ hexagonal base $+ 6$ triangular faces $\Rightarrow F = 7$; $6$ base $+ 6$ slant edges $\Rightarrow E = 12$; $6$ base $+ 1$ apex $\Rightarrow V = 7$. Check: $7 - 12 + 7 = 2$. ✓
+
+> [!question]- Checkpoint 2 — Prism, pyramid, or frustum?
+> A popcorn tub has a square flat bottom of side $10~\text{cm}$, a parallel square open top of side $16~\text{cm}$, and four congruent trapezium sides. Is the solid enclosed by its base, sides, and lid a prism, a pyramid, or a frustum?
+>
+> **Answer:** A **frustum** of a square pyramid (正四棱台): its two parallel square ends are *unequal* in size (ruling out a prism), and the four slanted faces would meet at an apex if extended (forming the sliced-off pyramid).
 
 ---
 

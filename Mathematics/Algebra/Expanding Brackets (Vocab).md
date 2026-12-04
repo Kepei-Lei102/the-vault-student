@@ -1,5 +1,7 @@
 ---
 chinese: 展开括号 (zhǎnkāi kuòhào)
+aliases:
+  - 展开括号
 prerequisites:
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Collecting Like Terms (Vocab)]]"
@@ -20,6 +22,10 @@ tags:
   - level/IGCSE
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
+  - curriculum/Cambridge-0606
+  - curriculum/Cambridge-9709
+  - curriculum/Edexcel-IAL
+  - curriculum/OxAQA-9660
   - syllabus/9260-A4
   - syllabus/0580-E2-2
   - type/vocabulary

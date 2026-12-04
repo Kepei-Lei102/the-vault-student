@@ -2,6 +2,7 @@
 chinese: 电场 (diànchǎng)
 aliases:
   - Coulomb's Law
+  - 电场
 prerequisites:
   - "[[Electric Current]]"
   - "[[Vectors]]"

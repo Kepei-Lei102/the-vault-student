@@ -1,5 +1,7 @@
 ---
 chinese: 品茶的女士 (pǐn chá de nǚshì) — 八杯茶与百分之五
+aliases:
+  - 品茶的女士 (pǐn chá de nǚshì) — 八杯茶与百分之五
 prerequisites:
   - "[[Hypothesis Tests]]"
   - "[[t-Tests]]"
@@ -53,7 +55,7 @@ Then ask the question that had not been asked that way before: *if she cannot te
 
 Notice what is *not* in the experiment: no measurement, no bell curve, no assumption about the lady's palate. The null hypothesis — *she has no discrimination* — fixes the probability of every outcome by **counting arrangements**, and the verdict is a threshold on how rare the observed arrangement is. It is a permutation test, the grandfather of every test in [[Non-Parametric Tests]]; it is also, with the arrangements written in a $2 \times 2$ table, *Fisher's exact test*, the one the Beyond of [[Chi-Squared Tests]] recommends when the counts are too small for Pearson's curve. And the *randomisation* is not decoration: it is what makes the count honest. If the cups had been served milk-first-four-then-tea-first-four, the lady might have noticed the pots were poured in that order — and the seventy-ways calculation would be about a different experiment from the one she actually faced.
 
-![[lady-tasting-tea-comic.png|697]]
+![[lady-tasting-tea-comic.webp|697]]
 
 Did she pass? Fisher, writing the chapter, does not say. The people who were there did: she got them all. [2]
 

@@ -1,5 +1,8 @@
 ---
 chinese: 波粒二象性 (bō lì èr xiàng xìng)
+aliases:
+  - Photoelectric Effect
+  - 波粒二象性
 prerequisites:
   - "[[Superposition and Interference]]"
   - "[[Diffraction]]"

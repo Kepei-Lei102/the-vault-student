@@ -26,6 +26,8 @@ tags:
   - misconception/attraction-proves-a-magnet
   - misconception/field-lines-are-physical-strings
   - misconception/soft-means-mechanically-soft
+  - curriculum/Cambridge-0625
+  - curriculum/Cambridge-9702
 ---
 
 # Magnetism and Magnetic Materials 磁性与磁性材料

@@ -1,5 +1,7 @@
 ---
 chinese: 传感器与控制系统 (chuángǎnqì yǔ kòngzhì xìtǒng)
+aliases:
+  - 传感器与控制系统
 prerequisites:
   - "[[Input and Output Devices]]"
   - "[[Potential Dividers]]"

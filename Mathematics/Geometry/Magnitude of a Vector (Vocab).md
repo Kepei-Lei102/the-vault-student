@@ -1,5 +1,7 @@
 ---
 chinese: 向量的模 (xiàngliàng de mó)
+aliases:
+  - 向量的模
 prerequisites:
   - "[[Vectors]]"
   - "[[Pythagoras Theorem]]"
@@ -39,6 +41,10 @@ $$\lvert \mathbf{a} \rvert = \sqrt{x^2 + y^2 + z^2}.$$
 The magnitude is *always non-negative*, and equals $0$ only for the zero vector $\mathbf{0}$.
 
 ### 中文锚点
+
+一架送货无人机先往东飞 3 公里，再往北飞 4 公里。它离起点有多远？不是 7 公里：向东和向北这两段路互相垂直，所以直线距离是斜边，$\sqrt{3^2 + 4^2} = 5$ 公里。这段直线距离就是向量 $(3, 4)$ 的模。分量说的是在每个方向上走了多远；模说的是这支箭有多长，勾股定理把前者变成后者。因为分量要平方，它们的正负号不影响结果：改成往西飞 3 公里，得到的还是 5 公里。到了三维，同样的想法只是多加一项平方：$\sqrt{x^2 + y^2 + z^2}$。只有零向量的模是 0。
+
+#### 术语对照
 
 **向量的模 (xiàngliàng de mó)** = **向量的长度** (length of a vector)。
 

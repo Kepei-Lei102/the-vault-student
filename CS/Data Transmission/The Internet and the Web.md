@@ -1,10 +1,11 @@
 ---
 chinese: 互联网与万维网 (hùliánwǎng yǔ wànwéiwǎng) — 网址、域名解析、Cookie、IP 地址与局域网拓扑
+aliases:
+  - 互联网与万维网 (hùliánwǎng yǔ wànwéiwǎng) — 网址、域名解析、Cookie、IP 地址与局域网拓扑
 prerequisites:
   - "[[Networks]]"
   - "[[Encryption]]"
 leads_to:
-  - "[[Data Security]]"
   - "[[Digital Currency and Blockchain]]"
   - "[[Anatomy of a Tech Stack]]"
 tags:
@@ -74,7 +75,7 @@ The confusion is understandable: for most people the browser *is* the internet. 
 | | The internet | The World Wide Web |
 |---|---|---|
 | What it is | infrastructure: networks joined by routers, speaking TCP/IP | a service: pages of HTML linked by hyperlinks |
-| Born | 1969 (ARPANET); TCP/IP adopted 1983 | 1990, Tim Berners-Lee at CERN; public 1991 |
+| Milestones | 1969 ARPANET host link; 1977 three-network demonstration; 1983 ARPANET conversion to TCP/IP | 1990, Tim Berners-Lee at CERN; public 1991 |
 | Addressed by | IP addresses | URLs |
 | Its protocol | IP, TCP, UDP | HTTP, HTTPS (on top of TCP) |
 | You use it through | anything with a network connection | a web browser |
@@ -180,6 +181,8 @@ One of each kind on the first visit. The 0478 scheme's list of uses — *saving 
 
 ---
 
+**离线试玩 · Play offline**　[互动馆目录 · Offline catalogue](../../Explorables%20离线互动馆/从这里开始.html)。在互动馆目录选「TTL 64 计时实验」，让同一个包多排一会儿队，比较到达时间和剩余 TTL。
+
 ## Part V — The shapes of a network
 
 **LAN and WAN.** A **local area network** covers one site — a house, a school, an office — with hardware the owner controls; a **wide area network** joins sites across a city or the world, usually over infrastructure leased from a telecoms company. The internet is the largest WAN.
@@ -259,7 +262,7 @@ A **thin client** does little itself — it needs the server for processing and 
 
 ## Misconceptions
 
-- **"The internet and the web are the same thing."** The internet is the network (1969); the web is one service on it (1990). Email, games and video calls are internet, not web. Both boards ask for this distinction directly.
+- **"The internet and the web are the same thing."** The ARPANET, an early wide area network, linked its first hosts in 1969. The internet links independent networks; the web, developed at CERN in 1990, is one service it carries. Email, games and video calls are internet, not web. Both boards ask for this distinction directly.
 - **"DNS is a server."** It is a hierarchy of servers with caches at every level; the one your machine talks to usually does not know the answer and asks upward. Write "higher-level DNS" and the mark is there.
 - **"The IP address identifies the person, or the computer permanently."** It identifies a device *on a network, for now*. Most devices have private, dynamic addresses; a household shares one public address through NAT; the MAC address is used for delivery on the local link, but can be locally administered or randomised. Routers do not preserve the original Ethernet header across links.
 - **"A cookie is a program, or a virus."** It is a text file, written by the browser at the server's request, that cannot execute anything. Its risk is tracking, not infection.
@@ -282,7 +285,7 @@ A **thin client** does little itself — it needs the server for processing and 
 
 ### Cambridge 0478 — §3.4 and §5.1 (Paper 1)
 
-- **§3.4 Network hardware:** the NIC as the way onto a network; the MAC address — purpose and structure (manufacturer code + serial number, hexadecimal, set at manufacture); IP addresses — purpose, static vs dynamic, IPv4 vs IPv6 characteristics and differences; the router's three roles. Short-answer and tick-box questions; the IPv6 "three characteristics" and the IPv4/IPv6 "two differences" are set almost every year.
+- **§3.4 Network hardware:** the NIC as the way onto a network; the MAC address — purpose and structure (manufacturer code + serial number, hexadecimal, set at manufacture); IP addresses — purpose, static vs dynamic, IPv4 vs IPv6 characteristics and differences; the router forwards to a destination and can connect a local network to the internet. The 0478 syllabus also says it *can* assign IP addresses: home gateways often include a DHCP service for this separate job. Short-answer and tick-box questions; the IPv6 "three characteristics" and the IPv4/IPv6 "two differences" are set almost every year.
 - **§5.1 The internet and the WWW:** the internet-vs-web difference; ISPs; the three parts of a URL; HTTP vs HTTPS; the functions of a web browser; the full **URL → DNS → IP → web server → HTML → browser** sequence (the five-mark describe question, June 2025 Q5, March 2026 Q2); cookies, session vs persistent, and their uses. The §5.3 security items that share these questions (proxy servers, DDoS, two-step verification) live in [[Data Security]].
 
 ### Cambridge 9618 — §2.1 Networks including the internet (AS, Paper 1)
@@ -305,7 +308,7 @@ A **thin client** does little itself — it needs the server for processing and 
 
 | Term | One line |
 |---|---|
-| Internet | network of networks, TCP/IP, 1969; carries every service |
+| Internet | network of networks using the internet protocol suite; the 1969 ARPANET was a predecessor |
 | World Wide Web | HTML pages, URLs, HTTP(S), browsers, 1990; one service on the internet |
 | URL | protocol :// domain name / file path (+ query, fragment) |
 | DNS | hierarchy of servers mapping names to IP addresses; caches with a TTL; asks upward if unknown |
@@ -323,6 +326,8 @@ A **thin client** does little itself — it needs the server for processing and 
 ---
 
 ## Connections
+
+- **History:** [[Three Networks and a Van]] traces the gateway between a radio, a satellite and a long-distance packet network. [[Why Seven Layers]] traces the architecture used to distinguish services at different layers.
 
 - **Prerequisites:** [[Networks]] — the stack, packets and routing this card sits on: DNS rides UDP, HTTP rides TCP, the MAC address is the link layer's and the IP address the internet layer's; [[Encryption]] — what HTTPS actually does: certificates, the handshake, the session key.
 - **Leads to:** [[Data Security]] — cookies and tracking, DDoS and the proxy server, phishing by look-alike domain; [[Digital Currency and Blockchain]] — the peer-to-peer model with money on it.

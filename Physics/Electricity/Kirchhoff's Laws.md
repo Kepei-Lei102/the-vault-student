@@ -1,5 +1,7 @@
 ---
 chinese: 基尔霍夫定律 (Jī'ěrhuòfū dìnglǜ)
+aliases:
+  - 基尔霍夫定律
 prerequisites:
   - "[[Electric Current]]"
   - "[[Resistance]]"
@@ -53,18 +55,24 @@ Think of the circuit as a hill walk with water. The **junction rule** is the riv
 
 ### 中文锚点
 
-看你家的电路。所有的灯是**并联**的：关掉客厅的灯，卧室的灯不会灭——因为每盏灯自己占一条支路，两端直接接在同样的 220 V 上。一个插线板上插了电水壶、吹风机、电暖器，插线板发烫、保险丝熔断：因为**总电流等于各支路电流之和**——这就是**基尔霍夫第一定律**（节点电流定律）：流进一个节点的电流之和等于流出的电流之和。它不是一条新的物理定律，它就是"电荷守恒"：电荷不会凭空多出或消失，一根导线也存不住电荷，所以每秒进来多少就得每秒出去多少。**第二定律**（回路电压定律）讲的是能量：把电路想成爬山——电源像一台水泵，把每一库仑电荷"抬高"一段（电动势 $\mathcal{E}$，每库仑得到的能量）；每经过一个电阻，电荷就"往下掉"一段（电势差 $IR$，每库仑交出去的能量）；绕一圈回到原点，**抬高的总高度必须等于掉下来的总高度**——$\sum \mathcal{E} = \sum IR$。否则电荷绕一圈回来还多了能量，那就是永动机。这两句话就是整个电路理论：**串联**的公式（$R = R_1 + R_2$）是回路定律加"串联电流处处相同"推出来的；**并联**的公式（$1/R = 1/R_1 + 1/R_2$）是节点定律加"并联电压处处相同"推出来的；下一张卡的**电源内阻**是把电池里那个小电阻也放进回路里算一遍；**分压器**是回路定律用在两个串联电阻上。考试里所有"求电流、求电阻、求内阻"的题，做法都是同一套：**标出每条支路的电流，在节点上用第一定律，绕回路用第二定律，方程数够了就解。** 本卡的五道真题全是这样做的。
+把电水壶、吹风机和取暖器插在同一个插线板上一起打开，断路器会瞬间跳闸：每条并联支路各自抽走的电流，都必须汇进插线板那根总进线里，因为电荷在分岔口既不会凭空消失，也不会堆在那里（**第一定律**）。再任取一单位电荷，跟着它从电源出发兜一圈回到原处：电源把它的电势往上“泵”高了多少，沿途各元件上的电压降加起来就得是多少，一伏都不能差（**第二定律**）——不管中途走哪条支路，只要最后回到同一个端点，电势高度就一定对得上。
 
-| English | 中文 | 一句话 |
+### Key Vocabulary · 术语对照
+
+| English | 中文 | Core meaning |
 |---|---|---|
-| Junction (node) | 节点 | 三条或更多导线相接的点——它**存不住**电荷 |
+| Junction (node) | 节点 | 三条或更多导线相接的点——它存不住电荷 |
 | Loop | 回路 | 从一点出发绕回原点的闭合路径 |
-| First law (junction rule) | 第一定律（节点电流定律） | $\sum I_{\text{in}} = \sum I_{\text{out}}$——电荷守恒 |
-| Second law (loop rule) | 第二定律（回路电压定律） | $\sum \mathcal{E} = \sum IR$——能量守恒 |
-| e.m.f. $\mathcal{E}$ | 电动势 | 电源给每库仑电荷的能量（"抬高"） |
-| p.d. $V = IR$ | 电势差 | 每库仑电荷在元件上交出的能量（"落差"） |
-| Series | 串联 | 同一条路，电流相同，电压相加 |
-| Parallel | 并联 | 分几条路，电压相同，电流相加 |
+| First law (junction rule) | 第一定律（节点电流定律） | $\sum I_{\text{in}} = \sum I_{\text{out}}$ —— 电荷守恒 |
+| Second law (loop rule) | 第二定律（回路电压定律） | $\sum \mathcal{E} = \sum IR$ —— 能量守恒 |
+| e.m.f. $\mathcal{E}$ | 电动势 | 电源给每库仑电荷的能量（电势抬高） |
+| p.d. $V = IR$ | 电势差 | 每库仑电荷在元件上交出的能量（电势落差） |
+| Series | 串联 | 同一条路：电流处处相同，电压相加 |
+| Parallel | 并联 | 分几条路：两端电势差相同，支路电流相加 |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE Physics (`0625` §4.3.2):** Focus on **Part I** (junction current sum and loop p.d. sum), **Part II** (using series $R_1 + R_2$ and two-resistor parallel $R_1 R_2 / (R_1 + R_2)$), and the **June 2022 `0625` worked example**; formal derivations and internal-resistance loops belong to A-Level.
+> - **AS / A-Level, IB & AP (`9702` §10.2, `IB` B.5.4, `AP Physics 2 / C: E&M` §11.5–11.7):** Read **Parts I–III** in full, including **deriving** the series/parallel formulas from the two conservation laws and the internal-resistance loop $\mathcal{E} = V + Ir$; `AP` adds simultaneous multi-loop systems (**2019 Set 1 Q2** below).
 
 ---
 
@@ -150,9 +158,9 @@ A cell of e.m.f. 1.50 V and internal resistance $r$ drives $R_1 = 10\ \Omega$ an
 
 *(b)(i) Use Kirchhoff's laws to show $1/R_T = 1/R_1 + 1/R_2$.* The two marks are the two laws by name: **first law at the junction**, $I = I_1 + I_2$; then the shared p.d., $V/R_T = V/R_1 + V/R_2$, and cancel $V$. Write both lines — the scheme wants the junction statement *and* the division.
 
-*(b)(ii) Calculate $r$.* *Tool: combination formula — the trigger is a parallel pair with a known p.d.* $R_T = \dfrac{10 \times 15}{25} = 6.0\ \Omega$. *Tool: $I = V/R$ on the external circuit* — $I = 1.38/6.0 = 0.23\ \text{A}$. *Tool: the loop rule with $r$ inside* — $\mathcal{E} = V + Ir$, so $r = (1.50 - 1.38)/0.23 = \mathbf{0.52\ \Omega}$. The scheme also accepts the potential-divider form $V = \mathcal{E}R_T/(R_T + r)$: the same loop rule, rearranged.
+*(b)(ii) Calculate $r$.* *Trigger:* Parallel pair with known branch resistances ($10\ \Omega, 15\ \Omega$) and a voltmeter reading terminal p.d. $V = 1.38\text{ V} < \mathcal{E}$. *Tool:* Combination formula $R_T = R_1 R_2/(R_1 + R_2)$, then $I = V/R_T$ on the external circuit, then the loop rule $\mathcal{E} = V + Ir$ with $r$ inside. $R_T = \dfrac{10 \times 15}{25} = 6.0\ \Omega$; $I = 1.38/6.0 = 0.23\ \text{A}$; $\mathcal{E} = V + Ir \Rightarrow r = (1.50 - 1.38)/0.23 = \mathbf{0.52\ \Omega}$. The scheme also accepts the potential-divider form $V = \mathcal{E}R_T/(R_T + r)$: the same loop rule, rearranged.
 
-*(c) A third resistor is added in parallel. Effect on the cell current, and on the voltmeter reading?* *Tool: the parallel rule's direction, then the loop.* Total resistance **falls** (a new road), so with $\mathcal{E}$ unchanged the cell current **rises**; a bigger current means a bigger $Ir$ drop inside the cell, so the terminal p.d. the voltmeter reads **falls**. Four marks, two chains of two — each answer needs its *because*.
+*(c) A third resistor is added in parallel. Effect on the cell current, and on the voltmeter reading?* *Trigger:* Qualitative "state and explain" perturbation on a parallel network fed by a non-ideal cell. *Tool:* Parallel equivalent-resistance direction followed by the $\mathcal{E} = V + Ir$ loop chain. Total resistance **falls** (a new road), so with $\mathcal{E}$ unchanged the cell current **rises**; a bigger current means a bigger $Ir$ drop inside the cell, so the terminal p.d. the voltmeter reads **falls**. Four marks, two chains of two — each answer needs its *because*.
 
 ### November 2025 Paper 21 Q5 — state the first law; an NTC thermistor in parallel [1 + 3 + 4]
 
@@ -162,9 +170,9 @@ A cell ($\mathcal{E} = 1.50$ V, $r = 0.12\ \Omega$) drives $R = 6.00\ \Omega$ in
 
 *(a)* "Sum of currents into a junction = sum of currents out." One mark; the algebraic-sum form is also accepted.
 
-*(b)(ii) Explain why the current in R falls as the thermistor warms.* *Tool: the chain of the loop rule, one link per mark.* T's resistance falls (NTC), so the circuit's total resistance falls → the cell current **rises**, so the p.d. across $r$ rises → the terminal p.d. **falls**; $R$ is fixed, so its current falls. Three marks for three links, in that order. A student who writes "more current goes through the thermistor so less goes through R" has the picture backwards: the parallel branches do not compete for a fixed current; the terminal p.d. is what changes.
+*(b)(ii) Explain why the current in R falls as the thermistor warms.* *Trigger:* NTC thermistor warming inside one parallel branch while a cell with internal resistance $r > 0$ feeds both branches. *Tool:* Chain the NTC property into total resistance, then the $\mathcal{E} = V + Ir$ loop, then $I_R = V/R$. T's resistance falls (NTC), so the circuit's total resistance falls → the cell current **rises**, so the p.d. across $r$ rises → the terminal p.d. **falls**; $R$ is fixed, so its current falls. Three marks for three links, in that order. Writing "more current goes through the thermistor so less goes through R" gets the causality backwards: parallel branches do not compete for a fixed current; the terminal p.d. is what changes.
 
-*(c)(i) The current in the cell.* *Tool: shared p.d. in parallel, then the loop rule for $r$.* Terminal p.d. $= 6.00 \times 0.200 = 1.20$ V. So the p.d. across $r$ is $1.50 - 1.20 = 0.30$ V, and $I_{\text{cell}} = 0.30/0.12 = \mathbf{2.5\ \text{A}}$. *(ii) The thermistor's resistance.* *Tool: the first law at the junction.* $I_T = 2.5 - 0.200 = 2.3$ A, and $R_T = 1.20/2.3 = \mathbf{0.52\ \Omega}$. Notice the order: the p.d. came from the branch you *knew*, the cell current from the loop, the unknown branch from the junction.
+*(c)(i) The current in the cell.* *Trigger:* Current and resistance known in one parallel branch ($R = 6.00\ \Omega$, $I_R = 0.200\text{ A}$), unknown resistance in the sibling branch. *Tool:* Shared parallel p.d. $V = I_R R$, then the loop rule $\mathcal{E} - V = I_{\text{cell}} r$. Terminal p.d. $= 6.00 \times 0.200 = 1.20$ V. So the p.d. across $r$ is $1.50 - 1.20 = 0.30$ V, and $I_{\text{cell}} = 0.30/0.12 = \mathbf{2.5\ \text{A}}$. *(ii) The thermistor's resistance.* *Trigger:* Total current and one branch current now both known at the junction. *Tool:* First law $I_T = I_{\text{cell}} - I_R$ followed by $R_T = V/I_T$: $I_T = 2.5 - 0.200 = 2.3$ A, and $R_T = 1.20/2.3 = \mathbf{0.52\ \Omega}$. Notice the order: the p.d. came from the branch you *knew*, the cell current from the loop, the unknown branch from the junction.
 
 ### March 2021 Paper 22 Q6 — a lamp and a resistor, with a graph [1 + 3 + 2 + 2]
 
@@ -237,11 +245,25 @@ The loop rule says potential is a height — a function of position — and that
 
 Write the first law at every node with each branch current expressed as (p.d.)/(resistance), and the unknowns become the node potentials; the equations are linear, and the whole circuit is $\mathbf{G}\mathbf{v} = \mathbf{i}$ for a conductance matrix $\mathbf{G}$. That is what SPICE solves, what [[Linear Systems in 3D]] does by hand for three nodes, and what makes circuit design a branch of linear algebra. Thévenin's theorem — any two-terminal network of sources and resistors is equivalent to one e.m.f. in series with one resistance — is the same linearity read as a promise, and it is why the "internal resistance" of a *whole power supply* is a meaningful number.
 
+## Check your understanding
+
+1. In a circuit node, three wires carry currents $1.4\text{ A}$ in, $0.9\text{ A}$ in, and $I_3$ out; a fourth wire carries $0.6\text{ A}$ out. Find $I_3$ and name the physical conservation law that guarantees your equation is exact.
+   > [!success]- Check your reasoning
+   > By Kirchhoff's first law, $\sum I_{\text{in}} = \sum I_{\text{out}} \Rightarrow 1.4 + 0.9 = I_3 + 0.6 \Rightarrow I_3 = \mathbf{1.7\text{ A}}$ out. It follows from **conservation of electric charge** (and the fact that steady junctions do not accumulate charge).
+
+2. An **ideal** $6.0\text{ V}$ cell ($r = 0$) drives a fixed $12\ \Omega$ resistor in parallel with an NTC thermistor. When the thermistor warms up, does the current through the $12\ \Omega$ resistor decrease, increase, or stay the same? Contrast with the non-ideal cell ($r > 0$) in November 2025 P21 Q5 above.
+   > [!success]- Check your reasoning
+   > With **$r = 0$**, the terminal p.d. stays locked at $\mathcal{E} = 6.0\text{ V}$, so the current in the $12\ \Omega$ branch **stays the same** at $6.0 / 12 = 0.50\text{ A}$ (only the thermistor branch current and total cell current rise). In the November 2025 problem, $I_R$ fell *only* because the larger cell current increased the internal $Ir$ drop and lowered the shared terminal p.d.
+
+3. You solve a two-loop circuit by guessing $I_2$ flows downward, and your simultaneous equations give $I_2 = -0.35\text{ A}$. Do you need to re-write the loop equations and solve again?
+   > [!success]- Check your reasoning
+   > **No.** The magnitude $0.35\text{ A}$ is already exact; the minus sign simply means the physical current in branch $2$ flows **upward** (opposite to your chosen arrow). Keep its negative sign if substituting $I_2$ into another equation from the same setup.
+
 ## Exam Notes
 
 ### Cambridge 9702 — §10.2 (AS Paper 2, with Paper 1 MCQs)
 
-- **All seven LOs of §10.2 are this card:** recall the first law *and* that it follows from conservation of charge; recall the second law *and* that it follows from conservation of energy; **derive** the series formula from the laws; use it; **derive** the parallel formula; use it; use the laws to solve simple circuit problems. "Derive" is examined exactly as June 2024 P23 Q5(b)(i): name the law, write the shared quantity, cancel.
+- **All seven learning outcomes of §10.2 are covered above:** recall the first law *and* that it follows from conservation of charge; recall the second law *and* that it follows from conservation of energy; **derive** the series formula from the laws; use it; **derive** the parallel formula; use it; use the laws to solve simple circuit problems. "Derive" is examined exactly as June 2024 P23 Q5(b)(i): name the law, write the shared quantity, cancel.
 - **Formula sheet:** the series and parallel combination rules are printed on the Paper 1/2 sheet; the laws themselves are not — they are stated in words, one mark each, with a second mark for the conservation law behind each.
 - **§10.1** (e.m.f. and terminal p.d., the *effect* of internal resistance) and **§10.3** (potential dividers, potentiometer, thermistor and LDR dividers) are [[Internal Resistance]] and [[Potential Dividers]]. The four A-Level questions above already use $\mathcal{E} = V + Ir$ as one loop term; the dedicated treatment lives there.
 - Recurring shapes: state-the-law (1); state its conservation law (1); derive series or parallel (2); a cell with $r$ and a parallel pair — find $I$, $r$, or a branch resistance (3–4); "state and explain the effect of adding a resistor in parallel" (2 + 2); an NTC thermistor's chain of consequences (3); an energy-from-e.m.f. arithmetic (2).
@@ -250,7 +272,7 @@ Write the first law at every node with each branch current expressed as (p.d.)/(
 
 - **Core:** the current is the same at every point in a series circuit; construct and use series and parallel circuits; combined e.m.f. of cells in series; combined resistance of resistors **in series**; in a parallel circuit the source current is larger than any branch current, and the combined resistance is *less* than either resistor; the advantages of lamps in parallel (independent switching; each gets the full p.d.; one failing leaves the others lit).
 - **Supplement:** recall and use the junction rule ("sum of currents into a junction = sum out", named as the first law in all but name), the series p.d. rule (total p.d. = sum of the p.d.s), the parallel p.d. rule (same across every branch); **calculate** the combined resistance of **two** resistors in parallel. Three resistors in parallel, and the derivations, are A-Level.
-- §4.3.1 (circuit symbols and component behaviour) and §4.3.3 (the potential divider and its $R_1/R_2 = V_1/V_2$) sit with [[Potential Dividers]]; §4.4 electrical safety is [[Electrical Safety]].
+- §4.3.1 (circuit symbols and component behaviour) and §4.3.3 (the potential divider and its $R_1/R_2 = V_1/V_2$) sit with [[Potential Dividers]]; §4.4 electrical safety is [[Potential Dividers|Electrical Safety]].
 
 ### AP Physics 2 (§11.2, §11.5–11.7) and AP Physics C: E&M (§11.2, §11.5–11.7)
 
@@ -258,7 +280,7 @@ Write the first law at every node with each branch current expressed as (p.d.)/(
 
 ### IB Physics — B.5.4
 
-- Series and parallel rules and Kirchhoff's laws, in the same breath as internal resistance and potential dividers; this card carries the first half of that row, [[Internal Resistance]] and [[Potential Dividers]] the rest.
+- Series and parallel rules and Kirchhoff's laws, in the same breath as internal resistance and potential dividers; the derivations and multi-branch procedure above cover the first half of that row, [[Internal Resistance]] and [[Potential Dividers]] the rest.
 
 ### Not examined on…
 

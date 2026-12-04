@@ -1,11 +1,13 @@
 ---
 chinese: 数列 (shùliè)
+aliases:
+  - 数列
 prerequisites:
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Simultaneous Equations (Vocab)]]"
 leads_to:
   - "[[Arithmetic and Geometric Progressions]]"
-  - "[[Iteration]]"
+  - "[[Programming Fundamentals]]"
   - "[[Recursion]]"
   - "[[Big-O Notation]]"
   - "[[Proof by Induction]]"
@@ -30,11 +32,11 @@ tags:
   - syllabus/IAL-P2-4-1
   - syllabus/IAL-P2-4-3
   - type/definition
-  - type/formula
   - notation/subscript
   - misconception/first-vs-second-difference
   - misconception/pattern-spotting
   - misconception/exponential-indexing
+  - type/deep
 ---
 
 # Sequences 数列
@@ -58,17 +60,11 @@ The 0580/9260 exam gives you a short list — say $3, 8, 15, 24, 35, \ldots$ —
 
 ### 中文锚点 (Chinese Anchor)
 
-数列 = 按顺序排列的一列数。
-项 = term; 第 $n$ 项 = $n$th term; 通项公式 = $n$th-term formula.
+第一周存 5 元，以后每周比上一周多存 3 元：5、8、11、14。想知道第 6 周存多少，掰手指数一数就行；想知道第 100 周呢？没有人会把"加 3"做九十九遍。于是你要找一条能"一步跳到"的规则：第 $n$ 周存的是 $3n + 2$ 元，第 100 周立刻就是 302 元。这就是数列通项公式的全部意义。"下一项等于上一项加 3"是一步一步地描述数列；"$3n + 2$"却能直接落到任何一个位置上。找出规律只是一半，把规律变成一条你信得过的公式，才是另一半。
 
-**两种给数列的方式：**
+### 术语对照
 
-| 方式 | 英文 | 例子 |
-|---|---|---|
-| 递推 | term-to-term | $u_{n+1} = u_n + 3$, $u_1 = 5$ |
-| 通项 | position-to-term | $u_n = 3n + 2$ |
-
-**Key Chinese idea:** 找规律 (zhǎo guīlǜ) = "find the pattern." The exam skill is converting 找规律 into a **formula**, not just continuing the pattern. "$u_6 = 20$" is guessing; "$u_n = 3n + 2$" is mathematics.
+数列：sequence；项：term；第 $n$ 项：$n$th term；通项公式：position-to-term rule / $n$th-term formula（如 $u_n = 3n + 2$）；递推公式：term-to-term rule（如 $u_{n+1} = u_n + 3$，$u_1 = 5$）；找规律：find the pattern。
 
 ---
 
@@ -78,11 +74,11 @@ The two ways of writing a sequence are the two fundamental ways a computer execu
 
 | Mathematical form | How a computer runs it | Example in Python |
 |---|---|---|
-| **Term-to-term** $u_{n+1} = u_n + 3$ | **[[Iteration]]** — a `for` loop carries the running value | `u = 5`<br>`for _ in range(n-1): u += 3` |
+| **Term-to-term** $u_{n+1} = u_n + 3$ | **[[Programming Fundamentals\|Iteration]]** — a `for` loop carries the running value | `u = 5`<br>`for _ in range(n-1): u += 3` |
 | **Term-to-term** $u_{n+1} = u_n + 3$ | **[[Recursion]]** — the function calls itself | `def u(n):`<br>`    if n == 1: return 5`<br>`    return u(n-1) + 3` |
 | **Position-to-term** $u_n = 3n + 2$ | **Closed form** — compute directly, no loop, no stack | `def u(n): return 3*n + 2` |
 
-[[Iteration]] and [[Recursion]] compute exactly the same recurrence — one keeps the running total in a variable, the other keeps it on the call stack. A position-to-term formula, when one exists, is what CS calls a **closed form**: it eliminates the loop entirely and runs in $O(1)$ (see [[Big-O Notation]]) regardless of $n$.
+[[Programming Fundamentals|Iteration]] and [[Recursion]] compute exactly the same recurrence — one keeps the running total in a variable, the other keeps it on the call stack. A position-to-term formula, when one exists, is what CS calls a **closed form**: it eliminates the loop entirely and runs in $O(1)$ (see [[Big-O Notation]]) regardless of $n$.
 
 **The Fibonacci punchline.** Naive recursion on Fibonacci ($F_{n+2} = F_{n+1} + F_n$) is a disaster — every call spawns two more, so computing $F_{40}$ takes over a billion function calls. Iterative Fibonacci runs in $O(n)$. Binet's closed form
 
@@ -390,8 +386,8 @@ IB Mathematics AA and university courses add the machinery this card only gestur
 - **Leads to:** [[Arithmetic and Geometric Progressions]] — the AP / GP instances of linear and exponential sequences, plus their sums and sum to infinity
 - **Leads to:** [[Limit]] — what happens to $u_n$ as $n \to \infty$ (convergent / divergent sequences)
 - **Application:** [[Binomial Theorem]] — the coefficients $\binom{n}{k}$ themselves form sequences with beautiful difference patterns
-- **CS bridge — reserved:** [[Iteration]], [[Recursion]] — the two ways a computer executes a term-to-term rule
-- **CS bridge — reserved:** [[Big-O Notation]] — why closed forms matter: $O(1)$ vs $O(n)$ vs $O(2^n)$
+- **CS bridge:** [[Programming Fundamentals|Iteration]], [[Recursion]] — the two ways a computer executes a term-to-term rule
+- **CS bridge:** [[Big-O Notation]] — why closed forms matter: $O(1)$ vs $O(n)$ vs $O(2^n)$
 
 ---
 

@@ -1,5 +1,7 @@
 ---
 chinese: 触发器
+aliases:
+  - 触发器
 prerequisites:
   - "[[Logic Gates]]"
   - "[[Boolean Algebra]]"
@@ -13,7 +15,6 @@ tags:
   - domain/digital-circuits
   - level/A-Level
   - curriculum/Cambridge-9618
-  - curriculum/A-Level
   - syllabus/9618-15-2
   - type/deep
   - type/technique

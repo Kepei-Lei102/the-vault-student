@@ -1,5 +1,7 @@
 ---
 chinese: 拉普拉斯与拿破仑 (Lāpǔlāsī yǔ Nápòlún)
+aliases:
+  - 拉普拉斯与拿破仑
 prerequisites:
   - "[[Gravitational Fields]]"
   - "[[Conditional Probability]]"
@@ -54,7 +56,7 @@ tags:
 
 ## 中文锚点
 
-拉普拉斯是诺曼底一个苹果酒商人的儿子，本来要当神父，却成了"法国的牛顿"：他证明了让牛顿束手无策的木星—土星异常只是一个周期约九百年的振荡，太阳系不需要上帝定期"上发条"；他写下了那段著名的决定论宣言——拉普拉斯妖，又一手创立了衡量我们无知的现代概率论（贝叶斯推断、日出问题、中心极限定理）。他的一生横跨七个政权——路易十五、路易十六、大革命、督政府、执政府、帝国、复辟——每一个他都效力过。1785 年他作为考官考过 16 岁的炮兵学员拿破仑；1799 年拿破仑让他当内政部长，六周后就撤了他，说他"把无穷小的精神带进了行政工作"。1802 年在马尔迈松，拿破仑问他为什么整本《天体力学》里没有造物主，传说中的回答是"陛下，我不需要那个假设"。在场的人里唯一留下记录的是赫歇尔，而他的日记里并没有这句话——拉普拉斯说的是"一连串自然原因足以解释这个体系的构造与维持"。这张卡讲三件事：那句名言是怎样被越传越锋利的；"那个假设"到底指什么（牛顿那个需要不时出手修正行星轨道的上帝）；以及一个宣称宇宙是钟表的人，为什么会成为研究"我们不知道指针在哪"的第一人。
+诺曼底苹果酒商人的儿子皮埃尔-西蒙·拉普拉斯（Pierre-Simon Laplace），一生顺风转舵，熬过了从路易十五、大革命到拿破仑与波旁复辟的七次政权更迭；1799 年拿破仑提拔这位昔日考过自己的炮兵考官当内政部长，六周后就把他撤了，还打趣说他「把无穷小的精神带进了日常行政」。可在天体力学里，正是这股死磕无穷小的劲头，破解了连牛顿都以为「非靠上帝定期出手拨正不可」的木星—土星轨道异动之谜，证明那不过是周期约九百年的引力自我校正振荡——1802 年拿破仑问他书里为何只字不提造物主，便传出了那句越传越锋利的名言：「陛下，我不需要那个假设。」最耐人寻味的是，同一个把宇宙看作精密钟表、把决定论推到「拉普拉斯妖」这一步的人，转身却一手奠定了现代贝叶斯概率论——因为宇宙就算分毫不差，**人依然看不清指针究竟指在哪儿**，而概率正是诚实丈量人类无知的尺子。
 
 ---
 
@@ -70,7 +72,7 @@ A visitor to the Académie in 1780, the Swedish astronomer Lexell, wrote home th
 
 ## Act II — The examiner and the cadet (1784–1785)
 
-![[laplace-napoleon-examiner-comic.png|560]]
+![[laplace-napoleon-examiner-comic.webp|560]]
 
 In 1784 Laplace took the post of examiner to the Royal Artillery Corps: every cadet who wanted a commission in the artillery had to pass a mathematics examination, and Laplace set and judged it. In September 1785 one of the candidates was a thin, sixteen-year-old Corsican from the École Militaire, Napoleone di Buonaparte, who had crammed the course in one year instead of the usual two because his father had died and the money had run out. Laplace passed him. He graduated forty-second of fifty-eight and was commissioned a second lieutenant of artillery that September, to a regiment at Valence. The examiner would not have remembered the candidate. The candidate, it turned out, remembered the examiner. [MacTutor; napoleon.org]
 
@@ -112,7 +114,7 @@ He was not discarded. He went to the Senate, became its chancellor in 1803, and 
 
 ## Act V — Malmaison, 8 August 1802
 
-![[laplace-napoleon-malmaison-comic.png|620]]
+![[laplace-napoleon-malmaison-comic.webp|620]]
 
 Now the famous scene, and first what actually happened.
 

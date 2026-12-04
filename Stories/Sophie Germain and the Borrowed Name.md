@@ -3,6 +3,7 @@ chinese: 索菲·热尔曼与借来的名字 (Suǒfēi Rè'ěrmàn yǔ jiè lái
 aliases:
   - Sophie Germain
   - 索菲·热尔曼
+  - 索菲·热尔曼与借来的名字
 prerequisites:
   - "[[Prime Numbers]]"
 leads_to: []
@@ -88,7 +89,7 @@ There is an important limit to the familiar “she saved Gauss” version. In hi
 
 Her decision is still substantial. She acted for someone whose work mattered to her, and the action brought her own name into a correspondence where she had been hiding it.
 
-![[sophie-germain-borrowed-name-comic.png|1000]]
+![[sophie-germain-borrowed-name-comic.webp|1000]]
 
 *An imagined comic in the style of a hand-coloured early nineteenth-century print. The rooms, likenesses, expressions and every speech/thought bubble are invented. The pseudonym, revelation and appreciative reply are documented; the comic condenses a correspondence spread over months. Its final line does not mean Gauss endorsed every mathematical claim.*
 

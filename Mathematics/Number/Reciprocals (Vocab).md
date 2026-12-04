@@ -1,5 +1,7 @@
 ---
 chinese: 倒数 (dàoshù)
+aliases:
+  - 倒数
 prerequisites:
   - "[[Fractions (Vocab)]]"
   - "[[Inverse Operations (Vocab)]]"

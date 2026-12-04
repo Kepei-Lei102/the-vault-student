@@ -1,5 +1,7 @@
 ---
 chinese: 卡方检验 (kǎfāng jiǎnyàn) — 拟合优度与独立性
+aliases:
+  - 卡方检验 (kǎfāng jiǎnyàn) — 拟合优度与独立性
 prerequisites:
   - "[[Hypothesis Tests]]"
   - "[[t-Tests]]"
@@ -18,7 +20,6 @@ tags:
   - level/AP
   - level/IB
   - curriculum/Cambridge-9231
-  - curriculum/A-Level
   - curriculum/AP-Statistics
   - curriculum/IB-AI
   - curriculum/Edexcel-IAL
@@ -35,7 +36,7 @@ tags:
 
 # Chi-Squared Tests 卡方检验
 
-> *So far every test has put one number on trial — a mean, a difference of means. This card puts a whole shape on trial: is this die fair? are these accidents Poisson? do these frog masses follow a normal curve? does what a customer buys depend on who sold it? The answer comes from one idea — measure every cell's miss in units of its own expected wobble, square, add — and one curve that Pearson invented in 1900 to catch a rigged roulette wheel.*
+> *So far every test has put one number on trial — a mean, a difference of means. Here a whole shape goes on trial: is this die fair? are these accidents Poisson? do these frog masses follow a normal curve? does what a customer buys depend on who sold it? The answer comes from one idea — measure every cell's miss in units of its own expected wobble, square, add — and one curve that Pearson invented in 1900 to catch a rigged roulette wheel.*
 
 ## Definition
 
@@ -57,9 +58,15 @@ You are a fairness inspector for a die. Roll it $60$ times: a fair die "expects"
 
 The "unit of wobble" is $\sqrt{E}$: a count that is expected to be $E$ has a spread of about $\sqrt{E}$ (a Poisson-like count's variance is its mean). That is why the denominator is $E$ and not $E^2$ or $1$ — each cell's miss is standardised by its own natural spread before it is squared. Cells with tiny $E$ break that approximation, which is why the rule says *combine until every expected frequency is at least $5$*.
 
-### 中文锚点 (Chinese Anchor)
+### 中文锚点
 
-**卡方检验**（$\chi^2$ test）检验的不是一个数，而是一个**形状**：数据是否服从某个给定的分布（**拟合优度检验**，goodness of fit），或者两个分类变量是否**独立**（**独立性检验**，用**列联表** contingency table）。统计量 $\sum\frac{(O-E)^2}{E}$：每格取**观察频数** $O$ 与**期望频数** $E$ 的差，平方后除以 $E$（每格自己的"正常波动"尺度），再求和。中国教材通常把独立性检验（$2\times2$ 表）放在高中，把拟合优度放在大学；剑桥两者同考。**自由度**的规则是本卡最大的考点：格数减一，再减去**从数据估计的参数个数**——估了一个 $p$ 减一，估了 $\mu$ 和 $\sigma$ 减二；列联表则是 $(r-1)(c-1)$。**期望频数不足 5 的格要合并**。
+拿一颗疑似灌了铅的骰子连掷 60 次：哪怕骰子完全均匀，六个面也不可能整整齐齐各出 10 次，那怎么分清「正常的随机起伏」和「骰子真有问题」？**卡方检验**（$\chi^2$ test）审判的不是某一个平均数，而是整组频数的**分布形状**：把每一格实际数出来的**观察频数** $O$ 减去按假设算出的**期望频数** $E$，平方消掉正负后，再除以 $E$——也就是拿这一格自身的正常波动尺度去衡量它偏得有多离谱，最后把所有格子的偏差加总。同一把尺子既能检验一组数据像不像某个理论分布（**拟合优度检验**），也能在列联表（交叉表）里检验两个分类特征有没有关联（**独立性检验**）；总次数固定会拿走 1 个**自由度**，每从这批数据里反推一个未知参数，模型就多迁就数据一步，还要再扣掉 1 个自由度。
+
+---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IB AI SL/HL (4.11) & AP Statistics (Unit 8):** focus on **Engine 1** (goodness of fit with given parameters) and **Engine 2** (contingency-table independence with $\nu = (r-1)(c-1)$ and $E_i \ge 5$), evaluated via calculator $p$-values.
+> - **Cambridge 9231 Paper 4 (§4.3) & Edexcel IAL S3 (§4):** read the entire page — hand-combining sparse cells ($E < 5$), subtracting $1$ degree of freedom per parameter estimated from the data, and reading upper-tail critical values off the $\chi^2_\nu$ table.
 
 ## Notation
 
@@ -229,7 +236,7 @@ Then the two housekeeping questions that carry marks: *which parameters did I ta
 - **Every "does A depend on B" question with categories.** Treatment × outcome in a clinical trial; smoker × disease; version A/B × converted-or-not; region × vote — all $2\times2$ or $r \times c$ contingency tables, all engine 2. It is the most-run test in medicine and the social sciences because most real variables are categories, not measurements.
 - **Machine learning's feature filter.** Before training a spam filter, which words are worth keeping? For each word, cross-tabulate *word present?* against *spam?* and compute $X^2$; the words with the largest values are the ones whose presence is least independent of the label. "Chi-squared feature selection" is a standard function in every ML library — engine 2 run once per word over a vocabulary of a hundred thousand.
 
-## Common Misconceptions (Teaching Notes)
+## Common Misconceptions
 
 ### 1. Running the test on percentages
 
@@ -266,6 +273,17 @@ $3 \times 3$ has nine cells; $\nu$ is $4$, not $8$.
 The verdict is one mark; the *reason* is where the understanding is.
 
 **Fix:** look at the contributions. Case 1A's $7.68$ from the "$2$ or more" cell says the eggs break in clusters; a table's biggest cell says which combination is over-represented. A $\chi^2$ test that ends at a number has thrown away its best sentence.
+
+## Check your understanding
+
+> [!success]- 1. A Poisson distribution with unknown mean $\lambda$ is fitted to $8$ count classes from a sample of $N = 200$. After estimating $\hat\lambda$ from the sample mean, the last three classes have expected frequencies $3.8, 1.1, 0.3$ and are merged into one tail cell ($E = 5.2$). How many degrees of freedom $\nu$ should be used?
+> Count cells **after** combining: $8 - 3 + 1 = 6$ cells remain. Subtract $1$ for the fixed total $N = 200$, and subtract $1$ for estimating $\hat\lambda$ from the data: $\nu = 6 - 1 - 1 = 4$.
+
+> [!success]- 2. In a $4 \times 3$ contingency table testing independence of shift (morning/afternoon/night/weekend) and defect grade (none/minor/major) across $N = 500$ items, all expected counts exceed $5$. Find $\nu$, and compute the expected count in a cell whose row total is $125$ and column total is $80$.
+> Degrees of freedom: $\nu = (r - 1)(c - 1) = (4 - 1)(3 - 1) = 6$ (never $12 - 1 = 11$). Expected count under independence: $E = \dfrac{125 \times 80}{500} = 20$.
+
+> [!success]- 3. Why is running $X^2 = \sum \dfrac{(O - E)^2}{E}$ on **percentages** instead of raw counts invalid?
+> Replacing $O_i$ and $E_i$ by percentages scales every number by $100/N$, which scales $(O_i - E_i)^2 / E_i$ by $100/N$ as well: a sample of $N = 50$ gets inflated twofold and a sample of $N = 1000$ gets shrunk tenfold, destroying the link to sample size and invalidating the $\chi^2_\nu$ critical values.
 
 ## Exam Notes
 
@@ -307,7 +325,7 @@ The two engines are the front door of *categorical data analysis*: Fisher's exac
 ## Connections
 
 - **Parent:** [[Hypothesis Tests]] — the ritual, the tail from the claim, the conclusion discipline; here the tail is always the upper one.
-- **The family, seen before:** [[t-Tests]] — the $\chi^2$ distribution already lived in the $t$-statistic's denominator as $(n-1)S^2/\sigma^2$; this card examines it in its own right, and reuses the seesaw for degrees of freedom.
+- **The family, seen before:** [[t-Tests]] — the $\chi^2$ distribution already lived in the $t$-statistic's denominator as $(n-1)S^2/\sigma^2$; here it stands in its own right, reusing the seesaw for degrees of freedom.
 - **What gets fitted:** [[Discrete Random Variables]] (binomial pmf for Case 1A), [[Poisson Distribution]] (the other classic fit — $\lambda$ from the sample mean, one parameter charged), [[Normal Distribution]] (Case 1C's probabilities), [[Continuous Random Variables]] (Case 1B — expected frequencies by integrating a pdf).
 - **The rule underneath engine 2:** [[Probability Basics]] — $P(A \cap B) = P(A)P(B)$ under independence is the whole of the row × column ÷ total formula.
 - **Continues in:** [[Non-Parametric Tests]] — the third kind of test on this paper, for when even the shape of the population is off the table.

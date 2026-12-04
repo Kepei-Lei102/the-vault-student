@@ -1,6 +1,6 @@
 # The Vault — Stories Directory 故事目录
 
-> **61 stories.** Last landed: [[The Corn Wouldn’t Behave]] (2026-09-22) — McClintock reads the history in spotted maize; a Nobel Prize meets the walnut harvest.
+> **64 stories.** Last landed: [[Three Networks and a Van]] and [[Why Seven Layers]] (2026-11-20) — a California van reaches California via London, and network designers meet to draw the boundaries between seven jobs.
 > Fun-first historical narratives: the folder where the human drama of mathematics, physics, biology and computing gets to be the *point*, not a footnote. One line per story; the card has the acts, the receipts and the comic.
 
 See also: [[Mathematics/Directory|Mathematics]] · [[Physics/Directory|Physics]] · [[CS/Directory|Computer Science]] · [[Meta/Directory|Meta]].
@@ -50,7 +50,7 @@ Born-in-Stories topics (the War of the Currents, Galois's duel…) have no pedag
 22. **[[Sorry the Homework Is Late]]** — Dantzig arrives late, copies down two unsolved problems as homework and apologises for taking so long; eight years on, the geometry of that thesis is why he trusts the simplex method; von Neumann's "Oh, that", nine clerks and a diet of beans, and a Nobel Prize that went to others.
 23. **[[Emmy Noether]]** — one of two women among 986 students; Hilbert's "not a bathhouse" and four years of lecturing under his name; the 1918 theorem that answered Hilbert's broken energy in general relativity; the seminar that moved into her flat in 1933.
 
-## Physics (17)
+## Physics (18)
 
 1. **[[Newton vs Hooke]]** — the first Newton priority fight, 1672–1703: the "Giants" letter as a barbed pun, the inverse-square letter, the missing portrait.
 2. **[[The 1919 Eclipse]]** — Eddington at Príncipe, Crommelin at Sobral: the Sobral plates discarded, and why that was calibration rather than cheating.
@@ -73,8 +73,9 @@ Born-in-Stories topics (the War of the Currents, Galois's duel…) have no pedag
 
 16. **[[A Letter from the Kitchen]]** — Pockels’s tin trough, ten years of measurements and the letter Rayleigh sent to Nature; scientific confidence inside a deferential envelope.
 17. **[[The Universe Has a Left Hand]]** — Wu, cold cobalt, detergent seals and wine in paper cups; an experiment makes nature answer the mirror question.
+18. **[[The Man Who Weighed a Muscle]]** — the soldier's son who hid his father's name: a strong young man, 26 pounds at the fingertips and a muscle pulling 560; exiled, sheltered by a queen and the Piarists, dead on the last night of 1679 with the book at the printer.
 
-## Computing (16)
+## Computing (18)
 
 1. **[[The Boolean-to-Silicon Bridge]]** — 112 years from Sheffer's NAND theorem to a model named after Shannon; the hinge is a 1937 Master's thesis.
 2. **[[Turing at Bletchley]]** — Enigma and the Bombe, the Poles who broke it first, the ten thousand at Bletchley, and the 1952 conviction told with dignity.
@@ -95,6 +96,9 @@ Born-in-Stories topics (the War of the Currents, Galois's duel…) have no pedag
 
 16. **[[Hedy Lamarr and the Frequency-Hopping Piano]]** — actor and composer, synchronized radios and a paper-roll proposal; the patent, the rejection story and the distinction between recognition and mythology.
 
+17. **[[Three Networks and a Van]]** — a local printer, a long-distance login, and the 1977 field test that sent a moving van’s packets from California to California by way of London.
+18. **[[Why Seven Layers]]** — Bachman and Zimmermann try to turn disagreeing manufacturers’ architectures into a common reference model, one boundary at a time.
+
 ## Biology (1)
 
 1. **[[The Corn Wouldn’t Behave]]** — Barbara McClintock: the chromosome map, the changing address, and the coloured descendants that made jumping genes visible through their consequences.
@@ -112,7 +116,7 @@ Born-in-Stories topics (the War of the Currents, Galois's duel…) have no pedag
 Stories cards lean prose-heavy. Standard frontmatter (chinese, prerequisites, leads_to, tags), a bilingual title, and the sections below.
 
 > [!important] The comic rule
-> **Every Story card gets at least one comic moment** — a generated panel of the story's sharpest scene, embedded where the scene happens (`![[kebab-case-comic.png|560]]`). Even an opener (a pendulum, a sneeze, a telegram) is enough. Diagrams and timelines are *maps*; the comic is the *moment* — without one a story reads like another chapter to memorise, and fun is the spirit. Aim for the scene a student would retell at dinner.
+> **Every Story card gets at least one comic moment** — a generated panel of the story's sharpest scene, embedded where the scene happens (`![[kebab-case-comic.webp|560]]`; encode raw PNG output gently at `q=95` with sharp chroma so paper grain, cross-hatching and speech-bubble lettering stay crisp). Even an opener (a pendulum, a sneeze, a telegram) is enough. Diagrams and timelines are *maps*; the comic is the *moment* — without one a story reads like another chapter to memorise, and fun is the spirit. Aim for the scene a student would retell at dinner.
 >
 > **Style is matched to the story's era, not uniform** — red-figure vase for antiquity, Renaissance notebook ink for Galileo, Tenniel engraving for Carroll, *Puck* editorial cartoon for the 1890s, halftone comic for the space race, pixel art for the game era. Ligne claire is the *fallback*, not the house style; a style shift between panels can itself carry a joke. Same-card panels should still feel like one artist unless the shift is the point.
 
@@ -163,7 +167,7 @@ Primary and secondary sources, informal citation style.
 ## Tag scheme
 
 - `type/story` — every Stories card carries this.
-- `subject/mathematics`, `subject/physics`, `subject/cs` — several allowed for cross-domain stories.
+- `subject/mathematics`, `subject/physics`, `subject/computer-science` — several allowed for cross-domain stories.
 - `era/<century>` — `era/3bc`, `era/17c`, `era/20c`… the era of the *events*, not the writing.
 - `cast/<surname>` — one tag per major named figure, so the graph can answer "every story featuring Newton".
 - `region/<place>` — optional, where geography matters.

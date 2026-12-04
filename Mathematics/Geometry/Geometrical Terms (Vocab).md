@@ -1,5 +1,7 @@
 ---
 chinese: 几何术语 (jǐhé shùyǔ)
+aliases:
+  - 几何术语
 prerequisites: []
 leads_to:
   - "[[Triangles (Vocab)]]"
@@ -34,7 +36,11 @@ This card is a **vocabulary anchor**. The deeper geometry cards (triangles, quad
 
 ### 中文锚点
 
-几何术语 = 几何里的基本词汇。点 (point)、线 (line)、面 (plane)、顶点 (vertex)、棱/边 (edge)、面 (face)、平行 (parallel)、垂直 (perpendicular)、多边形 (polygon) 等等。这些是其他几何卡的"地基"。考试题用英文出，中文术语在脑子里，所以这张卡的目的就是建立中英对照，让后面的几何题读起来更快。
+买来的拼装家具，说明书上会写"把 A 板的边接到 B 板的面上，对准那个角"。说明书之所以能用，是因为每个词都只指一样东西。几何术语就是这样一套共用的词汇。一个正方体有 8 个顶点（角）、12 条棱、6 个面。直线向两头无限延伸，线段有两个端点，射线只有一个端点。平行线永不相交；两条互相垂直的线相交成直角。词的意思定下来了，别人即使看不到你的图，也能照着你的描述画出来；正因为如此，几何才成了两个人可以一起核对的东西。
+
+#### 术语对照
+
+几何术语 = 几何里的基本词汇。点 (point)、线 (line)、面 (plane)、顶点 (vertex)、棱/边 (edge)、面 (face)、平行 (parallel)、垂直 (perpendicular)、多边形 (polygon) 等等。这些是其他几何卡的"地基"。
 
 ---
 

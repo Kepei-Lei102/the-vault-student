@@ -1,5 +1,7 @@
 ---
 chinese: 信用即货币 (xìnyòng jí huòbì)
+aliases:
+  - 信用即货币
 prerequisites:
   - "[[Text Encoding]]"
   - "[[Learning as Verification]]"
@@ -15,7 +17,6 @@ tags:
   - level/A-Level
   - level/life
   - type/methodology
-  - type/meta
   - type/cross-domain
   - misconception/strategy-means-concealment
   - misconception/money-has-intrinsic-value
@@ -27,7 +28,7 @@ tags:
 > *"Good strategy lets others know your next move. Better strategy lets them know your next two. The best strategy lets them know your next three."*
 > — 庞统, in 陈某's manhua **《火凤燎原》** (*The Ravages of Time*)
 
-## What this card is for
+## The paradox of the open move
 
 The line above should feel wrong. Everything we absorb about strategy — from playground games to war films — says *conceal*: hide your plans, keep them guessing, strike where they least expect. And here is a strategist ranking plans by how far ahead he *reveals* them, and calling the most transparent one the strongest.
 
@@ -35,17 +36,9 @@ The paradox dissolves into one idea, and the idea turns out to run computers, ec
 
 The etymology is the thesis. **Credit** comes from Latin ***credere*** — *to believe*. And Chinese says it even more precisely: **信用 = 信 (trust) + 用 (use)** — *trust you can spend*. Both languages caught the same secret: belief, accumulated, becomes purchasing power.
 
-## 中文锚点
+### 中文锚点
 
-**信用即货币 (xìnyòng jí huòbì)** — 核心论点：**说出的话每次都兑现，话就变成了货币。**
-
-- **悖论**：庞统说最好的兵法是让敌人知道你的**下三步**。为什么最强的策略反而是最透明的？
-- **解**：宣布并兑现的行动会铸造**信用**——别人开始把你的"下一步"当作**已成的事实**来规划。你的未来变成了他们脚下的地形。这就是**阳谋**：摆在明处也无法破解的计策。
-- **词源即论点**：credit ← 拉丁语 *credere*（相信）；**信用 = 信 + 用** ——可以**花**的信任。
-- **计算机是信用之塔**：时钟（"我每 0.3 纳秒滴答一次"——一颗芯片一生兑现约 $10^{18}$ 次）；ASCII（"65 就是 A"，一诺六十年）；IEEE 754（连**出错的方式**都全球统一）；文件头（每一个阅读器都遵守条约）；向后兼容（GBK 背着 GB2312 的每一个旧文件前行）。计算机里**没有任何东西靠强制运转**——全是被遵守的承诺。
-- **经济学**：货币即制度化的信用（货币即信用）；钞票 = 发行者宣布的下几步 + 它的兑现记录；通胀 = 承诺的磨损；比特币 = 用**协议信用**替换**机构信用**。
-- **博弈论的边界（诚实的边角）**：一次性零和博弈（扑克、点球）奖励**隐藏**；**重复正和博弈**奖励**可预测**（Axelrod 锦标赛：以牙还牙胜出，靠的是清晰）。分清你在玩哪种游戏。
-- **学生版**：写出步骤 = 宣布你的行动，让阅卷人能给你**部分信用**——partial credit 字面意思就是"部分信用"；声誉 = 兑现记录；守住的截止日期是会**复利**的资本。
+在小组项目里说一句“我负责的那一半，最晚周四晚上交”，并且连续三次都干净利落地交付，整个团队的氛围都会随之改变：队友不再在排期时特意给你留缓冲，也敢把还没想成熟的想法摊开讨论，不用防着谁；甚至会把你的话当成已经浇筑好的混凝土，直接在上面搭。面对只打一局、你输我赢的零和牌局，对再也不会见面的陌生人不动声色固然精明；但求学、做工程和合作几乎都是重复博弈，是大家能一起把蛋糕做大的长局——在这种局里，一次次说到做到积累下的信用，能换来信任与推进速度，这是任何小聪明都伪造不出来的。
 
 ## The paradox, resolved — the three-move ladder
 
@@ -55,7 +48,7 @@ Read the quote as a ladder, one rung per announced move.
 
 Chinese strategy has a dedicated name for the summit of this ladder: **阳谋** — the *open* scheme, as opposed to 阴谋, the hidden one. An 阳谋 is a plan that works **even when the opponent sees it completely**, because the incentives are arranged so that every visible countermove costs more than compliance. Announcing it is not a leak; announcing it is the *mechanism*. The three-moves line is a definition of 阳谋 disguised as a boast — and the rest of the argument is about discovering that our most reliable machines, and our most reliable people, are built out of exactly this material.
 
-![[credit-is-the-currency-three-moves-comic.png|697]]
+![[credit-is-the-currency-three-moves-comic.webp|697]]
 
 ## Exhibit A — a computer is a tower of kept promises
 
@@ -84,7 +77,7 @@ A banknote is nothing but an issuer's announced next moves plus its track record
 
 The twentieth century made 庞统's insight rigorous, twice.
 
-**Thomas Schelling** (*The Strategy of Conflict*, 1960) showed that in bargaining and deterrence, power flows from **visibly binding yourself** — from *destroying your own options in public*. The general who burns his ships wins concessions no flexible general can extract, because his threat to stand and fight has stopped being talk and become terrain. And the commitment must be *announced* to work at all: *Dr. Strangelove*'s doomsday machine — wired to fire automatically, the perfect deterrent — fails and ends the world **because the Soviets kept it secret**. As the film's Strangelove wails: the whole point of the device is *lost* if you don't tell anyone. An unannounced move mints no credit. (In this card's language: a commitment is an announced move with the retraction physically removed — credit with collateral.)
+**Thomas Schelling** (*The Strategy of Conflict*, 1960) showed that in bargaining and deterrence, power flows from **visibly binding yourself** — from *destroying your own options in public*. The general who burns his ships wins concessions no flexible general can extract, because his threat to stand and fight has stopped being talk and become terrain. And the commitment must be *announced* to work at all: *Dr. Strangelove*'s doomsday machine — wired to fire automatically, the perfect deterrent — fails and ends the world **because the Soviets kept it secret**. As the film's Strangelove wails: the whole point of the device is *lost* if you don't tell anyone. An unannounced move mints no credit. (In our terms: a commitment is an announced move with the retraction physically removed — credit with collateral.)
 
 **Robert Axelrod** (1980) ran the famous computer tournaments of the iterated prisoner's dilemma, and the winner — **tit-for-tat** — won not by cleverness but by *legibility*: it was **nice** (never defects first), **retaliatory** (answers defection at once), **forgiving** (returns to cooperation immediately), and above all **clear** — an opponent learns its next three moves after one round of play, and precisely *because* its future is transparent, cooperation with it becomes the opponent's best strategy. Predictability, not cunning, compounded into victory.
 
@@ -104,11 +97,22 @@ The thesis lands on schoolwork with almost embarrassing precision.
 
 ## Honest edges
 
-**The quote is fiction — and better for being read as fiction.** The three-moves line belongs to Chan Mou's *drawn* 庞统 in 火凤燎原, not to the historical strategist of the Three Kingdoms, and the manhua's whole universe runs on schemes nested inside schemes — announced moves that are themselves feints around deeper announced moves. Take it as a distilled aphorism from a great work of strategy fiction, in the same spirit the vault takes physics thought experiments: true as a *shape*, not as a biography.
+**The quote is fiction — and better for being read as fiction.** The three-moves line belongs to Chan Mou's *drawn* 庞统 in 火凤燎原, not to the historical strategist of the Three Kingdoms, and the manhua's whole universe runs on schemes nested inside schemes — announced moves that are themselves feints around deeper announced moves. Take it as a distilled aphorism from a great work of strategy fiction, in the same spirit physics takes thought experiments: true as a *shape*, not as a biography.
 
 **Credit can be weaponised, because it is real.** Every confidence trick is a credit operation — the word *con* is short for *confidence*. A Ponzi scheme mints genuine credit by keeping small promises punctually (early investors really are paid) precisely to steal on the strength of the accumulated trust. This does not weaken the thesis; it confirms it — counterfeiting only pays in a currency that has value. The defence is the auditor's habit: track *announced moves versus outcomes* over time, and weight the record above the announcement. Forward-read the causality, not the charisma ([[Forward Reading and Problem Discovery]]).
 
 **Transparency is not an unconditional virtue.** Beyond the zero-sum boundary above: some things — privacy, others' secrets, options genuinely worth preserving — should not be announced, and a *commitment* in Schelling's sense is a weapon you point at your own future self, to be drawn rarely. The claim is not "reveal everything"; it is "in repeated positive-sum games, **let your kept word do the compounding** — and be the kind of player whose announcements are worth building on."
+
+## Check your understanding
+
+1. Decide whether announcing your next move in advance helps or hurts in each setting, and state the structural reason: (a) taking a penalty kick in a cup final; (b) agreeing on API data formats and Friday milestones with two lab partners over a semester-long build.
+   > [!success]- Check your reasoning
+   > - **(a) Hurts:** A penalty kick is a **one-shot, zero-sum** game — any information revealed transfers directly into the goalkeeper's probability of saving the shot, so optimal play mixes unpredictably.
+   > - **(b) Helps:** A semester build is an **iterated, positive-sum** game — announcing and keeping interfaces and milestones lets partners write against your code immediately without defensive hedging, compounding the whole team's speed.
+
+2. IEEE 754 floating-point arithmetic makes $0.1 + 0.2$ slightly unequal to $0.3$, yet engineers call the standard a triumph of reliability. Why does a *standardised* error mint credit while a slightly smaller *inconsistent* error across chips would destroy it?
+   > [!success]- Check your reasoning
+   > Credit comes from **predictable kept behaviour**, not perfection. Because every IEEE 754 chip rounds $0.1 + 0.2$ identically, numerical libraries, simulations, and cross-platform tests can rely on exact reproducibility and compensate systematically; inconsistent rounding turns silent drift into untraceable bugs.
 
 ## Connections
 
@@ -117,6 +121,5 @@ The thesis lands on schoolwork with almost embarrassing precision.
 - **Epistemology sibling:** [[Laws and Theorems]] — a law of nature as the universe's perfect credit record; physics as deduction built on the one word that has never been broken.
 - **Methodology siblings:** [[Forward Reading and Problem Discovery]] — auditing credit *is* forward reading applied to people and institutions (trace announced moves to outcomes); [[The Feynman Technique]] — teaching as the announced move that proves the understanding exists; [[Inertia and Bootstrapping]] — the public announcement as activation-energy hack.
 - **The founder:** [[Stories/von Neumann the Martian]] — game theory itself (1928/1944) is his mathematics; Schelling and Axelrod built the commitment-and-cooperation wing on his foundation.
-- **Philosophy floor:** [[The Love of Wisdom]] — that card asks why we reach; the reaching becomes *shared* the moment we announce it and keep our word about it. Credit is how incomplete beings compose into something larger than any of them.
+- **Philosophy floor:** [[The Love of Wisdom]] — asks why we reach; the reaching becomes *shared* the moment we announce it and keep our word about it. Credit is how incomplete beings compose into something larger than any of them.
 - **Prerequisite:** [[You Are a Reinforcement Learner]] — why accurate credit is a reward term in other people's learning, measured: help that is not credited goes extinct in a few hundred rounds.
-

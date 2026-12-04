@@ -5,11 +5,13 @@ aliases:
   - Best-Fit Line
   - Gradient from a Graph
   - Results Tables
+  - 实验数据的记录与处理
 prerequisites:
   - "[[Planning an Experiment]]"
   - "[[Significant Figures]]"
   - "[[Repeated Measurements]]"
   - "[[Calibration of Instruments]]"
+  - "[[Error Propagation]]"
 leads_to:
   - "[[Linearisation]]"
 tags:

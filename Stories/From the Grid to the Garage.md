@@ -1,11 +1,12 @@
 ---
 chinese: 从赛道到车库 (cóng sàidào dào chēkù)
+aliases:
+  - 从赛道到车库
 prerequisites:
   - "[[Damped Oscillations]]"
   - "[[Braking Systems]]"
   - "[[The Friction Limit]]"
-leads_to:
-  - "[[Suspension]]"
+leads_to: []
 tags:
   - type/story
   - subject/physics
@@ -26,7 +27,7 @@ tags:
 
 > *For seventy years the racetrack taught the road how to drive: brakes, engines behind the driver, wings, carbon, paddles behind the wheel. Then, in a California workshop, engineers glued six thousand laptop batteries into a small English sports-car shell — and the lesson started flowing the other way.*
 
-![[grid-to-garage-reversal-comic.png|640]]
+![[grid-to-garage-reversal-comic.webp|640]]
 
 ## Cast of Characters
 
@@ -124,7 +125,7 @@ The whole century on one map — seven decades of downhill flow, the quiet count
 ## Where this surfaces in the vault
 
 - [[Damped Oscillations]] — the suspension arms race of Act III is its three-regime dial weaponised: passive's single $b$ → CDC's variable $b$ → active's injected energy; the mass damper and inerter live in its orbit.
-- [[Suspension]] — the engineering card this story keeps pointing at: comfort vs grip, damper packing, skyhook, the inerter in full.
+- Suspension — the engineering card this story keeps pointing at: comfort vs grip, damper packing, skyhook, the inerter in full.
 - [[Braking Systems]] — discs vs drums (Act I), ABS's road-first history, and regeneration promoted from footnote to primary brake (Act VI).
 - [[The Friction Limit]] — downforce exists because grip is bought with load (Act II).
 - [[Stories/The War of the Currents]] — the electricity-standards prequel; its AC/DC economics rhyme with the charging-plug war.

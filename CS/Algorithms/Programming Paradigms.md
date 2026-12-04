@@ -1,15 +1,16 @@
 ---
 chinese: 编程范式 (biānchéng fànshì)
+aliases:
+  - Declarative Programming
+  - 编程范式
 prerequisites:
   - "[[Assembly Language]]"
   - "[[Object-Oriented Programming]]"
   - "[[SQL]]"
   - "[[Program Design]]"
-leads_to:
-  - "[[Compilers and Interpreters]]"
-  - "[[Recursion]]"
+leads_to: []
 tags:
-  - subject/cs
+  - subject/computer-science
   - domain/programming
   - domain/languages
   - level/A-Level

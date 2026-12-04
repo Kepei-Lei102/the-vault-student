@@ -1,5 +1,8 @@
 ---
 chinese: 气体动理论与理想气体 (qìtǐ dònglǐlùn yǔ lǐxiǎng qìtǐ)
+aliases:
+  - Kinetic Theory of Gases
+  - 气体动理论与理想气体
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[Linear Momentum]]"
@@ -22,7 +25,6 @@ tags:
   - level/IGCSE
   - curriculum/Cambridge-9702
   - curriculum/Cambridge-0625
-  - curriculum/A-Level
   - curriculum/IB-Physics
   - curriculum/AP-Physics-2
   - syllabus/0625-2-1
@@ -39,6 +41,7 @@ tags:
   - misconception/gas-molecules-same-speed
   - misconception/pressure-is-intermolecular
   - misconception/absolute-zero-reachable
+  - type/deep
 ---
 
 # Kinetic Theory and the Ideal Gas 气体动理论与理想气体
@@ -108,6 +111,8 @@ Long before anyone believed in molecules, experimenters found three regularities
 Stitch the three together and you get the **combined gas law** $\dfrac{pV}{T} = \text{const}$, and fixing the constant per mole gives the **ideal gas equation** $pV = nRT$. This is the *macroscopic* truth: measured with a pressure gauge, a ruler, and a thermometer, knowing nothing about what a gas is made of.
 
 The triumph of kinetic theory is that it **derives this same equation from the picture of molecules as bouncing balls** — and tells you what the thermometer was secretly measuring all along.
+
+**离线试玩 · Play offline**　[末班车的门 · Last Train, Last Take](../../Explorables%20离线互动馆/气体工坊/末班车的门.html)。把活塞推到一半，按住不动。体积保持不变时，观察压力表的指针往哪边走。
 
 ## What "ideal" means — the assumptions
 

@@ -1,5 +1,7 @@
 ---
 chinese: 公式变形 (gōngshì biànxíng)
+aliases:
+  - 公式变形
 prerequisites:
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Inverse Operations (Vocab)]]"
@@ -15,7 +17,6 @@ tags:
   - level/IGCSE
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
-  - curriculum/Cambridge-0606
   - syllabus/9260-A2
   - syllabus/0580-E2-5
   - type/vocabulary

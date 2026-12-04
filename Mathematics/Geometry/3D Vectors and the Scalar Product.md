@@ -1,10 +1,15 @@
 ---
 chinese: 三维向量与数量积 (sānwéi xiàngliàng yǔ shùliàng jī)
+aliases:
+  - 3D Vectors
+  - 三维向量与数量积
 prerequisites:
   - "[[Vectors]]"
   - "[[Trigonometric Ratios]]"
   - "[[Pythagoras Theorem]]"
   - "[[Magnitude of a Vector (Vocab)]]"
+  - "[[Tangents and Normals]]"
+  - "[[Vector Geometry]]"
 leads_to:
   - "[[Lagrange's Identity]]"
   - "[[Fourier Series]]"
@@ -19,7 +24,6 @@ tags:
   - level/A-Level
   - level/pre-IB
   - level/pre-AP
-  - curriculum/A-Level
   - curriculum/IB-AA
   - syllabus/9709-3-7
   - syllabus/9231-1-6
@@ -29,6 +33,9 @@ tags:
   - misconception/dot-product-vs-multiplication
   - misconception/forgetting-cosine-direction
   - misconception/zero-vs-perpendicular
+  - curriculum/Cambridge-9709
+  - curriculum/Cambridge-9231
+  - type/deep
 ---
 
 # 3D Vectors and the Scalar Product 三维向量与数量积

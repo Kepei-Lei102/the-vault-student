@@ -1,5 +1,8 @@
 ---
 chinese: 欧拉公式与棣莫弗定理 (ōulā gōngshì yǔ dìmòfú dìnglǐ)
+aliases:
+  - Roots of Unity
+  - 欧拉公式与棣莫弗定理
 prerequisites:
   - "[[Complex Numbers]]"
   - "[[Trigonometric Identities]]"
@@ -7,6 +10,7 @@ prerequisites:
   - "[[Radians]]"
   - "[[Binomial Theorem]]"
   - "[[Maclaurin Series]]"
+  - "[[Group Theory]]"
 leads_to:
   - "[[Heptadecagon]]"
   - "[[Differential Equations]]"
@@ -18,10 +22,9 @@ tags:
   - domain/algebra
   - domain/complex-analysis
   - level/A-Level
-  - level/IB-AA-HL
+  - level/IB-HL
   - level/pre-IB
   - curriculum/IB-AA
-  - curriculum/A-Level
   - syllabus/9231-2-5
   - type/theorem
   - type/technique
@@ -31,6 +34,9 @@ tags:
   - misconception/de-moivre-fractional-power
   - misconception/missing-roots-of-unity
   - misconception/cis-vs-exp-confusion
+  - curriculum/Cambridge-9231
+  - curriculum/Edexcel-IAL
+  - type/deep
 ---
 
 # Euler's Formula and De Moivre's Theorem 欧拉公式与棣莫弗定理

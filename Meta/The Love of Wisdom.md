@@ -1,5 +1,7 @@
 ---
 chinese: 爱智慧 (ài zhìhuì)
+aliases:
+  - 爱智慧
 prerequisites:
   - "[[Gödel's Incompleteness Theorems]]"
   - "[[The Feynman Technique]]"
@@ -18,8 +20,6 @@ tags:
   - level/university
   - level/life
   - type/methodology
-  - type/meta
-  - type/philosophical
   - type/cross-domain
   - misconception/philosophy-is-having-answers
   - misconception/incompleteness-is-only-loss
@@ -37,13 +37,9 @@ The answer is older than the question feels, and it has a precise shape, drawn f
 
 ## 中文锚点
 
-**爱智慧 (philo-sophia)** —「哲学」的本义不是**拥有**智慧，而是**爱**智慧：朝着你明知自己缺乏的东西伸手。这个词本身就坦白了秘密：人不是握有答案的存在，而是停不下来去够答案的存在。而正是这「够」（reaching）——不是够到——使我们完整。
+在一屋子人都点头装懂的时候，举手说一句「等等，我还没弄明白」，总像是在示弱。可「哲学」这个词的希腊文原意——**爱智慧**（*philo-sophia*）——说的恰恰相反：叫「爱智慧」而不叫「有智慧」，正因为攥着全部答案的神不会伸手，压根没觉出自己缺什么的愚人也不会伸手——会伸手的，恰恰是明知自己有所欠缺、却停不下来去够的那种存在。柏拉图笔下的爱神生于「匮乏」与「丰盈」之间，哥德尔则从数学内部证明了任何足够丰富的系统都无法自己封顶——那道填不满的缺口从来不是要藏着掖着的耻辱伤疤，而正是这台引擎，推着人去追问、去创造，再把够到手的一点火种递给下一个人。
 
-核心论点：**不完备的魅力，恰恰是它让我们完整。**
-
-- **柏拉图《会饮篇》**：爱神 **Eros** 是「丰盈」(Poros) 与「匮乏」(Penia) 之子——爱是匮乏与资源所生。神不爱智慧（已经有了），无知者也不爱（不知自己缺）；只有**自知其缺**的「中间者」才会去爱、去够。**哲学家就是 Eros。匮乏不是伤口，是引擎。**
-- **哥德尔不完备定理**：任何够丰富的系统都无法在内部完成自身——这份「缺」是永久的，也是**生成性的**。智慧的梯子没有可以站定的顶端，所以**攀登本身就是生命**。
-- 出路不是消除匮乏，而是 **在美中孕育 (begetting in beauty)**：创造、传承——把够到的一点点，交给下一双手（[[The Feynman Technique|教，就是一种孕育]]）。这就是 [[Stories/Directory|故事文件夹]] 存在的理由：弯路才是意义。
+---
 
 ## The word confesses it
 

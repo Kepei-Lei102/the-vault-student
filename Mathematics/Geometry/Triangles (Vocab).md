@@ -1,5 +1,7 @@
 ---
 chinese: 三角形 (sānjiǎoxíng)
+aliases:
+  - 三角形
 prerequisites:
   - "[[Angle Properties (Vocab)]]"
   - "[[Geometrical Terms (Vocab)]]"
@@ -35,7 +37,7 @@ A **triangle** (三角形) is a polygon with exactly three sides and three angle
 
 ### 中文锚点
 
-三角形分类有两套体系：按边分（等边、等腰、不等边）和按角分（锐角、直角、钝角）。英文考试常考 "isosceles" 和 "scalene" 的拼写和性质。
+用四根木条钉成一个长方形框，轻轻一推就会歪成平行四边形；可只要把三根木条首尾相接钉成三角形，不用加斜撑也天生稳固——屋顶桁架、自行车车架和塔吊吊臂全都靠它承重。给任意一个三角形归类，可以同时按两个互不干扰的维度给它贴标签：一看**三条边的长短**（三边相等、只有两边相等、三边互不相等），二看**最大那个角张得多开**（比直角小、正好是直角、还是比直角大）——因为三个内角加起来永远是半圈（$180^\circ$），直角或钝角最多只能出现一个。
 
 ---
 
@@ -84,11 +86,45 @@ So you can have a "right isosceles triangle" (the 45-45-90) or a "scalene obtuse
 
 ---
 
+## Worked Examples
+
+### Example 1 — Base angles in an isosceles triangle
+
+In $\triangle ABC$, $AB = AC$ and $\angle BAC = 44°$. Find $\angle ABC$.
+
+*Trigger:* Equal side marks ($AB = AC$) identify an isosceles triangle with apex angle $A$. *Tool:* Angles opposite equal sides are equal ($\angle ABC = \angle ACB$), combined with the $180°$ interior-angle sum.
+
+$$\angle ABC = \dfrac{180° - 44°}{2} = \dfrac{136°}{2} = \mathbf{68°}.$$
+
+### Example 2 — Exterior angle shortcut
+
+Side $BC$ of $\triangle ABC$ is extended to $D$. Given $\angle BAC = 52°$ and exterior angle $\angle ACD = 119°$, find $\angle ABC$ and classify $\triangle ABC$ by its angles.
+
+*Trigger:* One side extended past a vertex forms an exterior angle alongside a known remote interior angle. *Tool:* Exterior angle theorem $\angle ACD = \angle BAC + \angle ABC$.
+
+$$\angle ABC = 119° - 52° = \mathbf{67°}, \qquad \angle ACB = 180° - 119° = 61°.$$
+
+Since all three interior angles ($52°, 67°, 61°$) are strictly less than $90°$ (and all three differ), $\triangle ABC$ is **acute-angled** (and **scalene**).
+
+---
+
 ## Common Mistakes
 
 1. **Confusing "isosceles" and "equilateral."** Equilateral means all three equal; isosceles means (at least) two equal. Every equilateral triangle is isosceles, but a triangle with sides 5, 5, 3 is isosceles and not equilateral.
 2. **Assuming the "base" is always at the bottom.** Any side can be the base — what matters is that the height is perpendicular to whichever side you choose.
 3. **Forgetting that an equilateral triangle has all angles $60°$**, not $90°$.
+
+---
+
+## Check your understanding
+
+1. One angle of an isosceles triangle is $100°$. Explain why there is **only one** possible set of three angles (unlike when one angle is $50°$, which gives two possible sets).
+   > [!success]- Check your reasoning
+   > Because $A + B + C = 180°$, a triangle cannot have *two* $100°$ angles ($100° + 100° = 200° > 180°$). Thus $100°$ must be the unique apex angle, forcing the two equal base angles to be $(180° - 100°)/2 = \mathbf{40°, 40°}$. By contrast, $50°$ could be either the apex ($50°, 65°, 65°$) or a base angle ($50°, 50°, 80°$).
+
+2. Can you draw an **equilateral right-angled** triangle in the Euclidean plane? Why or why not?
+   > [!success]- Check your reasoning
+   > **No.** Every equilateral triangle has three equal interior angles of $180° / 3 = 60°$, so none of its angles can equal $90°$.
 
 ---
 

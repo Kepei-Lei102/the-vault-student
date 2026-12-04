@@ -1,5 +1,7 @@
 ---
 chinese: 代数中的指数 (dàishù zhōng de zhǐshù)
+aliases:
+  - 代数中的指数
 prerequisites:
   - "[[Laws of Indices]]"
   - "[[Algebraic Expressions (Vocab)]]"
@@ -33,15 +35,20 @@ tags:
 
 ---
 
-## The Five Rules — Recap
+## The Five Rules — Recap and Domain Conditions
 
-For any base $x$ and real indices $a, b$:
+Blanket index laws do **not** hold for every real base $x$ once negative or fractional exponents enter; always respect which bases are permitted:
 
-$$\boxed{\;x^a \cdot x^b = x^{a+b} \qquad \dfrac{x^a}{x^b} = x^{a-b} \qquad (x^a)^b = x^{ab}\;}$$
+1. **Positive integer indices ($m, n \in \mathbb{Z}^+$) — valid for *every* real $x$:**
+   $$\boxed{\;x^m \cdot x^n = x^{m+n} \qquad (x^m)^n = x^{mn} \qquad (xy)^n = x^n y^n\;}$$
+2. **Zero, division, and negative integer indices ($m, n \in \mathbb{Z}$) — require *non-zero* base $x \neq 0$:**
+   $$\boxed{\;x^0 = 1 \qquad x^{-n} = \dfrac{1}{x^n} \qquad \dfrac{x^m}{x^n} = x^{m-n} \qquad (x \neq 0)\;}$$
+   ($0^0$ and division by $0$ are undefined.)
+3. **Rational and general real indices ($a, b \in \mathbb{R}$, roots $x^{1/n} = \sqrt[n]{x}$) — require *positive* base $x > 0$:**
+   $$\boxed{\;x^a \cdot x^b = x^{a+b} \qquad \dfrac{x^a}{x^b} = x^{a-b} \qquad (x^a)^b = x^{ab} \qquad (x > 0)\;}$$
+   Why $x > 0$ matters: on negative bases, nested fractional powers can fail — for instance $\bigl((-3)^2\bigr)^{1/2} = \sqrt{9} = +3 \neq (-3)^{2 \cdot \frac{1}{2}} = -3$, and in general $(x^2)^{1/2} = \lvert x \rvert$ rather than $x$ unless $x \ge 0$. (Odd integer roots $\sqrt[3]{x}$ exist for negative $x$, and $0^a = 0$ holds for $a > 0$, but unrestricted real-exponent algebra requires $x > 0$.)
 
-$$\boxed{\;x^0 = 1 \qquad x^{-a} = \dfrac{1}{x^a} \qquad x^{1/n} = \sqrt[n]{x}\;}$$
-
-See [[Laws of Indices]] for full proofs and intuition. This card focuses on applying them to algebraic expressions.
+See [[Laws of Indices]] for full derivations; below are the standard algebraic simplification patterns (assuming non-zero denominators and positive bases wherever fractional powers appear).
 
 ---
 
@@ -90,9 +97,10 @@ $$4x^{-3} = \dfrac{4}{x^3} \qquad \dfrac{5}{y^{-2}} = 5y^2$$
 > [!warning] The negative index only attaches to the variable
 > $4x^{-3}$ is $4 \cdot x^{-3} = \dfrac{4}{x^3}$, not $\dfrac{1}{4x^3}$. The coefficient $4$ stays on top.
 
-### Fractional indices → roots
+### Fractional indices → roots (for $x > 0$)
 
 $$x^{1/2} = \sqrt{x} \qquad 8 x^{2/3} = 8\sqrt[3]{x^2} \qquad (9x^4)^{1/2} = 3x^2$$
+*(Note: $(9x^4)^{1/2} = 3x^2$ holds for all real $x$ because $x^2 \ge 0$, whereas $(9x^2)^{1/2} = 3\lvert x \rvert$, which simplifies to $3x$ only when $x \ge 0$.)*
 
 ---
 
@@ -129,13 +137,23 @@ Adding vs multiplying is where students stumble.
 - "**Express in the form** $a x^n$" — tells you the target shape (one coefficient, one power)
 - "**Write as a single power of $x$**" — combine into $x^{\text{something}}$
 
+## Check your understanding
+
+1. Simplify $\dfrac{(2x^3)^4}{8x^{-2}}$ (for $x \neq 0$), stating what happens to both the numerical coefficients and the exponents.
+   > [!success]- Check your reasoning
+   > Raise both $2$ and $x^3$ to the $4$th power on top: $(2x^3)^4 = 16x^{12}$. Then divide coefficients ($16 \div 8 = 2$) and subtract exponents ($12 - (-2) = 14$): **$\mathbf{2x^{14}}$**.
+
+2. Explain why $(x^2)^{1/2} = x$ is **false** when $x = -5$, and state the true simplification valid for all real $x$.
+   > [!success]- Check your reasoning
+   > At $x = -5$, $\bigl((-5)^2\bigr)^{1/2} = 25^{1/2} = +5 \neq -5$ because $u^{1/2} = \sqrt{u}$ denotes the **principal (non-negative)** square root and the rule $(x^a)^b = x^{ab}$ for general real exponents requires $x > 0$. For arbitrary $x \in \mathbb{R}$, $(x^2)^{1/2} = \mathbf{\lvert x \rvert}$.
+
 ---
 
 ## Exam Notes
 
 ### Cambridge 0580 Extended
 
-**Syllabus ref:** E2.4. Indices on algebraic terms, including negative and fractional. Typical question: "Simplify $\dfrac{6x^4 y^2}{2x y^5}$." Answer: $\dfrac{3x^3}{y^3}$. Always 1–3 marks.
+**Syllabus ref:** E2.4. Indices on algebraic terms, including negative and fractional (with positive bases implied on root simplifications). Typical question: "Simplify $\dfrac{6x^4 y^2}{2x y^5}$." Answer: $\dfrac{3x^3}{y^3}$ (or $3x^3 y^{-3}$).
 
 ### OxAQA 9260
 

@@ -1,19 +1,22 @@
 ---
 chinese: AP 微积分考试公式表对照 (gōngshì biǎo duìzhào)
+aliases:
+  - AP 微积分考试公式表对照
 prerequisites: []
 leads_to: []
 tags:
   - subject/mathematics
   - domain/exam-strategy
   - level/AP
-  - curriculum/AP
   - type/reference
   - type/exam-technique
+  - curriculum/AP-Calculus-AB
+  - curriculum/AP-Calculus-BC
 ---
 
 # AP Calculus Reference (AB + BC) — what's given, what's yours
 
-## What this card is for
+## Scope and Strategy
 
 For students taking **AP Calculus AB** or **AP Calculus BC** — what does the College Board hand you on exam day, and what do you have to bring in your head?
 
@@ -28,7 +31,7 @@ The pedagogical point: AP grades calculus *understanding*, not lookup. The exam 
 
 ### 中文锚点
 
-有的考试进门就发一张公式表，有的考试只让你带一支笔进去。这个区别改变了你一整年该做什么。给公式表的考试，考的是你知道该找哪一行、知道怎么用。不给公式表的考试，tan x 的导数、旋转体的体积，都得装在脑子里，而一个只记得一半的公式比没有还糟，因为你会满怀信心地把它用错。所以，为一场不给公式表的考试准备的参考页，不是考试时拿来查的东西，而是一张考前必须背下来的清单，把该记的都收在一处，免得漏掉。用它的正确办法是：把它盖住，自己默写一遍，再掀开核对，把错的改过来，反复这样做，直到这张纸可以扔掉为止。
+进厨房做菜有两种截然不同的场面：一种是墙上贴着塑封配方表，你只需要清楚该往哪一行看；另一种是只带一把刀进门，这时候公式记得半生不熟，反而比完全不会更危险——漏掉一个负号，或者把 $\sec x$、$\arctan x$ 的导数、常用积分和泰勒展开记混，你照样会满怀信心地一路算到底。在手边没有公式表可查的时候，一页公式汇总表绝不是做题时搁在手边供你偷瞄的拐杖，而是一张用来清点盲区的自测清单：最有效的用法是拿纸盖住右边一列，凭记忆默写一遍，再掀开纸，专门挑出写错的正负号和定义域，反复几轮，直到整张纸可以彻底收起来为止。
 
 ---
 
@@ -201,10 +204,9 @@ The honest scope:
 
 ## Connections
 
-- **Sister card for Cambridge 9709:** [[MF19 Reference (9709)]] — the comparison is structural. MF19 has *most* of the AP must-memorise list printed on it, free; AP gives you nothing. Studying for both means working in MF19-mode while preparing AP-mode in your head.
-- **Per-card cross-references:** Most of the calculus cards in the vault now have or will have an AP callout: [[Standard Integrals]], [[Differentiation Rules]], [[Implicit Differentiation]], [[Parametric Differentiation]], [[L'Hôpital's Rule]], [[Integration]], [[Integration by Parts]], [[Integration by Substitution]], etc.
-- **Topic map:** [[AP-Calculus-BC-Topic-Map|AP Calc BC Topic Map]] — the unit-by-unit coverage tracker. Use this to navigate vault content by AP unit.
-- **Calculator-side companion:** [[TI-84 CE Reference]] — what your graphing calculator can do for you in the exam, when memory falters.
+- **Sister formula-sheet references:** [[MF19 Reference (9709)]], [[MF19 Reference (9231)]], [[Edexcel IAL Reference]], and [[OxAQA 9660 Reference]] — MF19 and 9660 print most of the AP must-memorise list, whereas AP provides none.
+- **Core calculus topics:** [[Standard Integrals]], [[Differentiation Rules]], [[Implicit Differentiation]], [[Parametric Differentiation]], [[L'Hôpital's Rule]], [[Integration]], [[Integration by Parts]], [[Integration by Substitution]].
+- **Calculator companion:** [[TI-84 CE Reference]] — numerical graphing, roots, derivatives, and definite integrals on calculator-permitted sections.
 
 ---
 
@@ -213,4 +215,3 @@ The honest scope:
 - **Source:** *AP Calculus AB and BC Course and Exam Description* (College Board, 2020 onwards). Verified 2026-05-07: no formula-sheet appendix in the CED.
 - **Calculator policy:** [https://apstudents.collegeboard.org/exam-calculator-policy/calculus-policy](https://apstudents.collegeboard.org/exam-calculator-policy/calculus-policy)
 - **Free-response question history:** released annually at AP Central; the cumulative pattern of "what's actually tested" beats "what's on syllabus" for most students' time-allocation decisions.
-

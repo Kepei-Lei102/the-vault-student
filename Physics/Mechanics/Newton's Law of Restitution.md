@@ -1,5 +1,8 @@
 ---
 chinese: 恢复系数 (huīfù xìshù)
+aliases:
+  - Coefficient of Restitution
+  - 恢复系数
 prerequisites:
   - "[[Linear Momentum]]"
   - "[[Projectile Motion]]"
@@ -22,11 +25,13 @@ tags:
 
 # Newton's Law of Restitution 恢复系数
 
-> *Drop a table-tennis ball from 30.5 cm onto a steel block. If it bounces back to between 24 and 26 cm, it is legal for international play; outside that window, it is not a table-tennis ball, whatever it says on the box. The sport's rulebook is quietly regulating one number — the number this card is about — and almost every ball sport does the same. Bounciness is not a vibe. It is a measurable constant with a name, a law, and a place on the exam.*
+> *Drop a table-tennis ball from 30.5 cm onto a steel block. If it bounces back to between 24 and 26 cm, it is legal for international play; outside that window, it is not a table-tennis ball, whatever it says on the box. The sport's rulebook is quietly regulating one number — the ratio of separation speed to approach speed — and almost every ball sport does the same. Bounciness is not a vibe; it is a measurable constant with a name and an experimental law.*
 
 ## 中文锚点
 
-乒乓球有一条国际标准：从 30.5 cm 高处落到钢块上，必须反弹到 24–26 cm 之间——不在这个窗口里的球，不配叫比赛用球。规则管住的其实是一个数：**恢复系数** $e$——**分离速度与接近速度之比**。它是"弹性"的身份证：完全弹性碰撞 $e=1$（分开得和撞上一样快），完全非弹性 $e=0$（撞上就粘在一起，[[Linear Momentum|动量]]那张卡里 9709 的"合并"情形），真实世界全在中间。落地反弹藏着最方便的测量：反弹高度之比是**速度比的平方**，所以 $e = \sqrt{h_1/h_0}$——乒乓球那条规则折算出来就是 $e \approx 0.89$ 到 $0.92$。为什么需要这条定律？因为动量守恒只有**一个方程**，碰撞后却有**两个未知的速度**——除非两球粘在一起，否则算不下去；牛顿碰撞定律——一条量出来的实验定律——补上第二个方程，联立就能解出。这是一条**实验**定律：$e$ 由两个碰撞面的**材质**共同决定（钢碰钢接近 1，橡皮泥碰什么都接近 0），它属于"这一对"，不属于某一个球。斜碰（打台球！）只多一个动作：把速度沿**连心线**和垂直方向分解——光滑球体没有摩擦，**垂直分量原封不动**，连心线方向就按正碰的规矩来。打库边同理：平行库边的分量不变，垂直分量乘以 $e$ 反向——出射角因此比入射角更贴库，$\tan\beta = e\tan\alpha$，台球高手的走位全在这条公式里。考场的两句要紧话：**先定正方向，两个方程用同一个正方向写**（评分标准原话"signs must be consistent"——符号乱一次，整题崩塌）；动量**永远**守恒；真正被吃掉的是**动能**——被声音、发热、形变一口一口吃掉（你*听见*的那声脆响，就是动能离场的声音）——而 $e$ 并不是吃动能的那张嘴，它只是这顿饭的**总账单**：材质决定吃掉多少，$e$ 把结果记成一个数。
+把一颗乒乓球和一团湿黏土从同一高度松手落向厚钢板：它们撞上钢板那一瞬间的速度分毫不差，结局却天差地别——乒乓球清脆一响几乎弹回原处，湿黏土闷声一扁就摊在原地。单靠动量守恒算不出这个差别，因为如果把地球也算进系统，两次碰撞的总动量都严格守恒；真正拉开差距的，是这两种材料在「先压扁储能、再回弹释放」的过程中漏掉了多少能量：你听见的那声脆响、摸到的微热、留下的凹痕，都是动能离场的账单。牛顿通过实验发现，对确定的一对碰撞材质，碰撞方向上**分离速度与接近速度的比值**几乎是个常数，这就是**恢复系数** $e$：它不属于其中任何一方，而属于「这一对表面」之间的合作关系；又因为上升高度跟速度的平方成正比，每次反弹能回到的高度恰好是下落高度的 $e^2$ 倍。
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | one-line meaning |
 |---|---|---|
@@ -40,6 +45,11 @@ tags:
 | line of centres | 连心线 | the axis through both centres at the moment of contact |
 | smooth | 光滑的 | no friction — the tangential velocity component is untouched |
 | rebound | 反弹 | the wall case: tangential kept, normal reversed and scaled by $e$ |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Edexcel IAL Further Mechanics M2 (§4.2–4.3):** read **The law**, **The machinery**, **The wall**, and **Example 1** (direct impacts, energy loss, and successive bounces; oblique impacts with a plane surface are excluded).
+> - **Cambridge 9231 Paper 3 (§3.6):** read the entire page, including **Oblique impact** and **Examples 2–3** (two smooth spheres at an angle and projectile–barrier hybrids).
+> - **Cambridge 9709 P4 / 9702 / AP / IB Physics:** $e$ itself is not examined (`9709` tests coalescence $e = 0$; `9702` tests elastic relative-speed reversal $e = 1$ in [[Linear Momentum]]).
 
 ## The problem, before the tool
 
@@ -75,7 +85,7 @@ $$\underbrace{m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2}_{\text{momentum — always 
 
 Two equations, two unknowns; solve simultaneously. (Solved once in general, for the record: $v_1 = \dfrac{m_1 u_1 + m_2 u_2 - e\,m_2 (u_1 - u_2)}{m_1 + m_2}$ and $v_2 = \dfrac{m_1 u_1 + m_2 u_2 + e\,m_1 (u_1 - u_2)}{m_1 + m_2}$ — not for memorising, but for seeing the anatomy: a shared centre-of-mass term, plus a bounce term scaled by $e$ with opposite signs. At $e=0$ both collapse to the common coalescence velocity, exactly [[Centre of Mass]]'s point that internal drama never moves the average.)
 
-**What $e$ costs in energy.** Momentum survives every collision; kinetic energy pays for the deformation, sound and heat, and the bill has a clean closed form (derived by substituting the solutions above; verified symbolically for this card):
+**What $e$ costs in energy.** Momentum survives every collision; kinetic energy pays for the deformation, sound and heat, and the bill has a clean closed form (derived by substituting $v_1$ and $v_2$ above):
 
 $$\Delta KE = \tfrac12\,\frac{m_1 m_2}{m_1+m_2}\,(1 - e^2)\,(u_1-u_2)^2$$
 
@@ -167,7 +177,7 @@ which simplifies to $u_B = \tfrac{15}{16}u_A$ — the collision itself fixes the
 
 $$e = \frac{\tfrac35\left(\tfrac34 u_A\right) + \tfrac45\left(\tfrac{7}{15}u_B\right)}{\tfrac45 u_A + \tfrac{24}{25} u_B} \;\stackrel{u_B = \frac{15}{16}u_A}{=}\; \frac{8}{17} \approx 0.471$$
 
-Every number here was re-derived symbolically for this card and matches the published scheme — which also names the price of sign carelessness: the inconsistent-signs route yields $e = -\tfrac{88}{263} = -0.335$ and scores B1 M1 M1 **A0**. The negative sign *is* the alarm; treat it as one.
+Every number here follows directly from the two equations and matches the published scheme — which also names the price of sign carelessness: the inconsistent-signs route yields $e = -\tfrac{88}{263} = -0.335$ and scores B1 M1 M1 **A0**. The negative sign *is* the alarm; treat it as one.
 
 ![[restitution-oblique-walkthrough.mp4]]
 
@@ -185,13 +195,13 @@ Every number here was re-derived symbolically for this card and matches the publ
 
 ## Where this is the working tool
 
-**Sports law is written in $e$.** Beyond the ping-pong and basketball drop tests: the USGA caps a golf driver's face at $e = 0.83$ against a golf ball — the "trampoline effect" limit that club designers engineer up against to the third decimal — and American college baseball regulates bats through a standard literally *named* after this card: **BBCOR**, "Batted-Ball Coefficient of Restitution," capped at 0.50 to keep aluminium bats from outhitting wood. When a sport's governing body wants to control equipment, this number is the handle it grabs.
+**Sports law is written in $e$.** Beyond the ping-pong and basketball drop tests: the USGA caps a golf driver's face at $e = 0.83$ against a golf ball — the "trampoline effect" limit that club designers engineer up against to the third decimal — and American college baseball regulates bats through a standard literally *named* after the constant: **BBCOR**, "Batted-Ball Coefficient of Restitution," capped at 0.50 to keep aluminium bats from outhitting wood. When a sport's governing body wants to control equipment, this number is the handle it grabs.
 
-**Crash engineering wants $e \approx 0$ on purpose.** The energy-loss formula says the kinetic energy destroyed is largest at $e = 0$ — and in a car crash, *destroyed in the structure* means *not delivered to the passengers*. A crumple zone is a machine for making the collision as inelastic as possible: the [[Linear Momentum]] card's crumpling car, now with its design goal stated as a coefficient. (The other half of the safety story — stretching the impact time — is [[Braking Systems]]' territory.)
+**Crash engineering wants $e \approx 0$ on purpose.** The energy-loss formula says the kinetic energy destroyed is largest at $e = 0$ — and in a car crash, *destroyed in the structure* means *not delivered to the passengers*. A crumple zone is a machine for making the collision as inelastic as possible: [[Linear Momentum]]'s crumpling car, now with its design goal stated as a coefficient. (The other half of the safety story — stretching the impact time — is [[Braking Systems]]' territory.)
 
 **Snooker, pool, 台球.** Ball-on-ball impacts run the oblique machinery at $e \approx 0.95$; cushions are engineered around $e \approx 0.6$ with $\tan\beta = e\tan\alpha$ deciding every off-the-rail position; and the referee's pre-match ball cleaning exists because chalk dust changes the *pair's* surfaces — and therefore $e$ itself.
 
-## Common Misconceptions (Teaching Notes)
+## Common Misconceptions
 
 ### 1. "This ball has $e = 0.8$"
 
@@ -224,28 +234,42 @@ A negative $e$ means **your signs disagree between the two equations** — nothi
 > [!info] Why $e > 1$ is forbidden — and what a superball is not
 > $e > 1$ would mean separating faster than approaching: kinetic energy *created* by contact, which the energy ledger forbids for passive materials (the $(1-e^2)$ formula would go negative). A superball's party trick is not $e > 1$ but $e \approx 0.92$ — remarkably little loss — plus spin effects that make its *direction* changes look impossible. The genuine exceptions cheat by storing energy in advance: a chemistry-class "popper" or an explosive separation is $e > 1$ only because something *other than the impact* paid.
 
+## Check your understanding
+
+> [!success]- 1. Sphere $A$ ($2\text{ kg}$, moving right at $5\text{ m s}^{-1}$) collides directly with sphere $B$ ($3\text{ kg}$, moving **left** at $5\text{ m s}^{-1}$), with $e = \tfrac12$. Find both velocities after impact.
+> Fix **right** as positive: $u_A = +5$, $u_B = -5$.
+> - Momentum: $2(5) + 3(-5) = 2v_A + 3v_B \Rightarrow 2v_A + 3v_B = -5$.
+> - NEL: $v_B - v_A = \tfrac12\big(5 - (-5)\big) = 5 \Rightarrow v_B = v_A + 5$.
+> Substitute: $2v_A + 3(v_A + 5) = -5 \Rightarrow 5v_A = -20 \Rightarrow v_A = -4\text{ m s}^{-1}$ ($4\text{ m s}^{-1}$ left) and $v_B = +1\text{ m s}^{-1}$ ($1\text{ m s}^{-1}$ right). Check separation speed: $1 - (-4) = 5 = \tfrac12(10)$ ✓.
+
+> [!success]- 2. A ball dropped from $1.60\text{ m}$ onto a concrete floor rebounds to $0.90\text{ m}$. Find $e$ and the height of the **second** rebound.
+> Using $e = \sqrt{h_1/h_0} = \sqrt{0.90/1.60} = \sqrt{9/16} = \tfrac34 = 0.75$. Each bounce scales height by $e^2 = \tfrac{9}{16}$, so the second rebound reaches $h_2 = 0.90 \times \tfrac{9}{16} = 0.50625\text{ m} \approx 0.51\text{ m}$.
+
+> [!success]- 3. A smooth ball strikes a fixed smooth cushion at speed $10\text{ m s}^{-1}$ at $30°$ to the cushion, with $e = 0.6$. Find its rebound speed and angle $\beta$ to the cushion.
+> Along the cushion (smooth $\Rightarrow$ unchanged): $v_\parallel = 10\cos 30° = 5\sqrt3\text{ m s}^{-1}$. Perpendicular to the cushion: $v_\perp = 0.6 \times 10\sin 30° = 3\text{ m s}^{-1}$. Rebound speed: $\sqrt{(5\sqrt3)^2 + 3^2} = \sqrt{75 + 9} = \sqrt{84} \approx 9.17\text{ m s}^{-1}$, at $\tan\beta = 0.6\tan 30° = \dfrac{\sqrt3}{5} \Rightarrow \beta \approx 19.1°$.
+
 ## Exam Notes
 
 ### Cambridge 9231 (Further Mechanics, Paper 3) — §3.6
 
-The syllabus's own two bullets: recall Newton's experimental law, the definition of $e$, the property $0 \le e \le 1$, and the meaning of *perfectly elastic* ($e=1$) and *inelastic* ($e=0$); then use conservation of momentum and/or NEL for problems modelled as **direct or oblique impact of two smooth spheres, or of a smooth sphere with a fixed surface** — this card's three worked shapes, each from a recent real paper. Recurring joints: the momentum equation with masses correct (M1), NEL **with signs consistent with the momentum equation** (M1, the scheme's own phrase), and the perpendicular-component preservation stated, not assumed, in oblique work. Hybrids with [[Projectile Motion]] are a live pattern (Example 3), and $g = 10$ is mandatory on this paper — schemes print "B0 if not using g = 10". Definition-recall is also directly examinable: be able to *state* the law in words.
+The syllabus's own two bullets: recall Newton's experimental law, the definition of $e$, the property $0 \le e \le 1$, and the meaning of *perfectly elastic* ($e=1$) and *inelastic* ($e=0$); then use conservation of momentum and/or NEL for problems modelled as **direct or oblique impact of two smooth spheres, or of a smooth sphere with a fixed surface** — the three worked shapes above, each from a recent real paper. Recurring joints: the momentum equation with masses correct (M1), NEL **with signs consistent with the momentum equation** (M1, the scheme's own phrase), and the perpendicular-component preservation stated, not assumed, in oblique work. Hybrids with [[Projectile Motion]] are a live pattern (Example 3), and $g = 10$ is mandatory on this paper — schemes print "B0 if not using g = 10". Definition-recall is also directly examinable: be able to *state* the law in words.
 
 ### Edexcel IAL — Further Mechanics M2
 
-M2.4.2–4.3: direct impact with $e$ including the inequalities $0 \le e \le 1$, loss of mechanical energy due to impact, and **successive impacts** of up to three particles or two particles and a plane surface — the multi-collision chains this card's machine handles one collision at a time. The spec draws one boundary in its own words: *"collision with a plane surface will not involve oblique impact"* — so the oblique half of this card is 9231-only for an IAL student.
+M2.4.2–4.3: direct impact with $e$ including the inequalities $0 \le e \le 1$, loss of mechanical energy due to impact, and **successive impacts** of up to three particles or two particles and a plane surface — multi-collision chains handled one collision at a time. The spec draws one boundary in its own words: *"collision with a plane surface will not involve oblique impact"* — so the oblique half of the theory is 9231-only for an IAL student.
 
 ### Where it is *not* examined
 
 - **Cambridge 9709 (P4)** — in the syllabus's own words, *"knowledge of impulse and the coefficient of restitution is not required"*: P4 collisions are coalescence only, the $e=0$ world [[Linear Momentum]] covers.
 - **OxfordAQA 9660** — likewise verbatim: *"knowledge of Newton's law of restitution is not required"* (M1.4's fixed-surface impacts are perpendicular and $e$-free).
-- **Cambridge 9702 / 0625 (Physics)** — no coefficient; but 9702 §3.3's "recognise elastic collisions by relative velocity reversal" *is* this card's law at $e = 1$, so the concept crosses the fence even though the symbol doesn't.
+- **Cambridge 9702 / 0625 (Physics)** — no coefficient; but 9702 §3.3's "recognise elastic collisions by relative velocity reversal" *is* Newton's experimental law at $e = 1$, so the concept crosses the fence even though the symbol doesn't.
 - **AP Physics 1 / C, IB Physics** — collisions are classified elastic/inelastic by energy audit; the coefficient itself is not on the specification.
 
 ## Connections
 
-- **Builds on:** [[Linear Momentum]] — the conservation half of the machine, the collision taxonomy this card's $e$ parametrises, and the cliff edge (one equation, two unknowns) this card resolves; [[Projectile Motion]] — the resolve-into-components craft, and the hybrid exam shape where flight and bounce chain together; [[Vectors in Physics]] — components along and perpendicular to a chosen axis.
+- **Builds on:** [[Linear Momentum]] — the conservation half of the machine, the collision taxonomy $e$ parametrises, and the one-equation-two-unknowns gap that restitution closes; [[Projectile Motion]] — the resolve-into-components craft, and the hybrid exam shape where flight and bounce chain together; [[Vectors in Physics]] — components along and perpendicular to a chosen axis.
 - **Kindred:** [[Centre of Mass]] — the $e$-independent part of every collision: the centre of mass sails through unmoved; [[Work, Energy and Power]] — where the $(1-e^2)$ energy goes; [[Braking Systems]] — the crumple zone as engineered $e \approx 0$; [[Resistance]] — the sibling lesson that an "empirical law" is a materials fact with fine print.
-- **For 9231 students:** [[MF19 Reference (9709)]] — nothing from this card is printed on the formula sheet: the definition of $e$, both equations of the machine, and $e = \sqrt{h_1/h_0}$ all live in your head.
+- **For 9231 students:** [[MF19 Reference (9709)]] — none of these restitution formulas are printed on the formula sheet: the definition of $e$, both equations of the machine, and $e = \sqrt{h_1/h_0}$ all live in your head.
 
 ## LaTeX Reference
 

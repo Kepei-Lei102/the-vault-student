@@ -1,5 +1,7 @@
 ---
 chinese: 玻尔兹曼的墓碑 (bō'ěrzīmàn de mùbēi)
+aliases:
+  - 玻尔兹曼的墓碑
 prerequisites: []
 leads_to:
   - "[[Information Theory]]"
@@ -38,13 +40,13 @@ tags:
 
 ## 中文锚点
 
-**玻尔兹曼的墓碑**（bō'ěrzīmàn de mùbēi）：路德维希·玻尔兹曼（Ludwig Boltzmann, 1844–1906）是**统计力学**的奠基人。他坚持两个当时被视为激进的观点：**原子是真实存在的**，以及**熵其实是一个"数微观态"的问题**——热力学第二定律不是绝对的自然律，而是一个关于**概率**的陈述。
+十九世纪末的维也纳物理界盛行「只承认感官直接测到的连续量」，路德维希·玻尔兹曼（Ludwig Boltzmann，1844–1906）却赌上自己的学术生涯捍卫两个当时被讥为「形而上学幻想」的主张：**看不见的原子真实存在**，而且热力学第二定律并非不可违抗的铁律，不过是一笔概率账——混乱之所以会自发出现，只因为与之相容的微观状态数 $W$ 压倒性地多于有序状态的微观状态数。长年累月的学派围攻，加上反复发作的抑郁症，让他在 1906 年夏天绝望自尽；残酷的是，仅仅两年后，佩兰就用布朗运动实验一锤定音，把原子的存在坐实了。如今刻在维也纳中央公墓他墓碑上的那行不朽公式 $S = k \log W$，最终由真正懂他的普朗克整理成今天的样子；普朗克还特意把常数 $k$ 命名为玻尔兹曼常数，算是替迟到的时代向他补上一份敬意。
 
-他的核心公式是 $S = k \log W$：宏观的熵 $S$，等于玻尔兹曼常数 $k$ 乘以与该宏观态相容的**微观态数目** $W$ 的对数。混乱（高熵）之所以"自发"出现，仅仅因为对应的微观态数目压倒性地多。
+---
 
-故事的悲剧与讽刺：玻尔兹曼一生为原子论辩护，却在原子被实验证实（爱因斯坦 1905 理论 + 佩兰 1908 实验）的前夕，于 1906 年自杀离世。而刻在他墓碑上、让他不朽的那个公式，**其实是普朗克写下的形式**——普朗克引入了常数 $k$，并以玻尔兹曼之名命名它。这又是一则[[Stories/Stigler's Law of Eponymy|斯蒂格勒命名律]]的例子。详细的数学（以及它如何在 1948 年变成香农的信息熵）见 [[Information Theory]]。
+> **A note on what follows:** this is a story that ends in a death by suicide, told as history. It is handled plainly and without detail, just like [[Stories/The War of the Currents|the electric chair]] — as part of the record, not as spectacle.
 
-> **A note on what follows:** this is a story that ends in a death by suicide, told as history. It is handled plainly and without detail, the way the vault handles [[Stories/The War of the Currents|the electric chair]] — as part of the record, not as spectacle.
+---
 
 ## The Story
 
@@ -70,7 +72,7 @@ Twenty years later, in **1896**, **Ernst Zermelo** — then Planck's young assis
 
 Boltzmann's reply was the deep one, and it took the rest of his life to articulate cleanly: **both objections are correct, and neither matters.** Yes, a velocity-reversed state would un-mix the gas — but such states are so absurdly rare that you'll never prepare one by accident. Yes, Poincaré recurrence is real — but for a mole of gas the recurrence time is something like $10^{10^{23}}$ years, a number next to which the age of the universe is indistinguishable from zero. The second law isn't violated by these scenarios; it's **statistical**, and the statistics are so lopsided that "overwhelmingly probable" and "certain" are, for any practical purpose, the same word. This is the modern view. Boltzmann was right. But in 1896 it sounded like special pleading.
 
-![[boltzmann-tombstone-reversed-film-comic.png|620]]
+![[boltzmann-tombstone-reversed-film-comic.webp|620]]
 
 ### Act III — The war over whether atoms are real
 
@@ -78,7 +80,7 @@ Underneath the technical fight was a bigger one, and it was philosophical. Boltz
 
 **Ernst Mach**, the towering physicist-philosopher — yes, *that* Mach: supersonic speed is measured in **Mach numbers** (Mach 1, Mach 2…) after his pioneering photographs of the shock waves around fast bullets — was a **positivist**: science should speak only of what can be observed. Atoms had never been seen. To Mach they were at best a convenient calculating fiction and at worst a metaphysical embarrassment. The story goes that he would deflate atomic talk with a flat *"Haben Sie eines gesehen?"* — *"Have you ever seen one?"*
 
-![[boltzmann-tombstone-seen-one-comic.png|560]]
+![[boltzmann-tombstone-seen-one-comic.webp|560]]
 
 **Wilhelm Ostwald** went further and tried to build a rival physics — **Energetics** — in which **energy**, not matter, was the single fundamental substance, and atoms were dispensable. Ostwald and Boltzmann clashed publicly and repeatedly; at one famous 1895 meeting in Lübeck the debate was likened to a bull (Boltzmann, defending atoms with mechanical detail) against a nimble matador (Ostwald, philosophical and quick). Boltzmann reportedly called himself *"the last pillar"* holding up the atomic theory against the energeticist tide.
 

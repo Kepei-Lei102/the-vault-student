@@ -1,5 +1,7 @@
 ---
 chinese: 沃尔夫冈·泡利与数字 137 (wò'ěrfūgāng pàolì yǔ shùzì 137)
+aliases:
+  - 沃尔夫冈·泡利与数字 137
 prerequisites:
   - "[[Famous for the Wrong Thing]]"
 leads_to: []
@@ -58,7 +60,7 @@ Pauli was the most feared critic in physics, and he earned the title *das Gewiss
 
 And then the other side of him, which he wore with delight: the **Pauli effect** — the running law among physicists that delicate apparatus broke the instant Pauli entered the building. Otto Stern, who ran a sensitive experimental lab, banned him from it on principle. Equipment in Göttingen once failed for no reason, and the culprit was later "traced" to the exact hour Pauli's train had paused at the station. The most exacting rationalist alive cheerfully half-believed he could shatter glassware by walking past it. Both things were true of him at once. They always were.
 
-![[wolfgang-pauli-effect-comic.png|560]]
+![[wolfgang-pauli-effect-comic.webp|560]]
 
 ### Act IV — The desperate remedy (1930)
 
@@ -66,7 +68,7 @@ Beta decay would not behave. When a nucleus emitted an electron, the electron ca
 
 Pauli refused. And to save the law he did something startlingly **un-Machian**: he postulated a new particle nobody had seen — electrically neutral, nearly massless, almost impossible to detect — to slip out of the nucleus carrying the missing energy and momentum. He announced it not in a paper but in a letter, dated **4 December 1930**, to a conference he couldn't be bothered to attend (he had a ball in Zürich). It opens, immortally: *"Dear Radioactive Ladies and Gentlemen…"* He called the particle a "neutron"; after Chadwick found the *real* neutron in 1932, **Fermi** renamed Pauli's ghost the **neutrino** — "little neutral one" — and built the modern theory of β-decay around it.
 
-![[wolfgang-pauli-neutrino-letter-comic.png|560]]
+![[wolfgang-pauli-neutrino-letter-comic.webp|560]]
 
 Pauli was tormented by what he'd done: *"I have done a terrible thing. I have postulated a particle that cannot be detected."* He bet a case of champagne it never would be. He lost: in **1956**, Cowan and Reines caught the neutrino, and wired him the news. Pauli wired back, *"Everything comes to him who knows how to wait,"* and paid the champagne. He died two years later. The arch-empiricist's single greatest gift to physics was an act of **faith in a conservation law over the evidence of his own eyes** — and he was right.
 

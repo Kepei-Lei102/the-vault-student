@@ -4,6 +4,7 @@ aliases:
   - Barbara McClintock
   - Jumping Genes
   - 芭芭拉·麦克林托克
+  - 不听话的玉米
 prerequisites: []
 leads_to: []
 teach_together:
@@ -40,7 +41,7 @@ On 10 October 1983, Barbara McClintock learned that she had won the Nobel Prize 
 
 This is an excellent way to receive a Nobel Prize.
 
-![[mcclintock-walnuts-comic.png|900]]
+![[mcclintock-walnuts-comic.webp|900]]
 
 *An imagined comic built around the documented walnut walk. The dialogue and the journalists helping are inventions; they are not quotations or additional historical claims.*
 

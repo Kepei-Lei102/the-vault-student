@@ -1,5 +1,7 @@
 ---
 chinese: 商法则 (shāng fǎzé)
+aliases:
+  - 商法则
 prerequisites:
   - "[[Product Rule]]"
   - "[[Chain Rule]]"
@@ -8,7 +10,6 @@ prerequisites:
 leads_to:
   - "[[Differentiation Rules]]"
   - "[[Implicit Differentiation]]"
-  - "[[Logarithmic Differentiation]]"
   - "[[Tangents and Normals]]"
   - "[[Parametric Differentiation]]"
 tags:
@@ -19,19 +20,21 @@ tags:
   - level/A-Level
   - curriculum/Cambridge-0606
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-AI
-  - curriculum/AP
   - syllabus/0606-14-4
   - syllabus/9709-2-4
   - syllabus/9709-3-4
   - type/theorem
   - type/proof
-  - type/corollary
   - notation/derivative
   - misconception/quotient-sign-flip
   - misconception/quotient-rule-when-product-is-cleaner
+  - curriculum/AP-Calculus-AB
+  - curriculum/AP-Calculus-BC
+  - curriculum/Edexcel-IAL
+  - curriculum/OxAQA-9660
+  - type/deep
 ---
 
 # Quotient Rule 商法则
@@ -56,20 +59,7 @@ Both fingerprints — the minus sign and the squared denominator — drop out of
 
 ## 中文锚点
 
-**商法则**：两个函数相除的导数。
-
-$$\left(\dfrac{u}{v}\right)' = \dfrac{u'v - uv'}{v^2}, \qquad v \neq 0$$
-
-读法：「**分子的导数 × 分母 减去 分子 × 分母的导数，全部除以分母的平方**」。
-
-为什么是这个形状？因为 $\dfrac{u}{v} = u \cdot v^{-1}$。这是一个乘积，可以直接套乘法法则；只是第二个因子 $v^{-1}$ 在求导时要再用一次链式法则，得到 $-v'/v^2$。所以：
-
-- 减号 —— 来自 $\dfrac{d}{dx}(v^{-1}) = -v^{-2} \cdot v' = -\dfrac{v'}{v^2}$；负指数求导自带的负号。
-- $v^2$ —— 同一个原因；$v^{-1}$ 的导数把分母升到了平方。
-
-**核心断言：商法则不是新公理，而是乘法法则 + 链式法则的推论。**
-
-> 万一记不住：$u/v = u \cdot v^{-1}$，套乘法法则 + 链式法则即可。这条退路永远成立。
+想想 AA 制分账：每人要付的钱 = 总账 ÷ 人数，也就是 $u/v$。有两件事会改变它。账单多了一点，每人多付的就是这一点除以人数——这就是第一项 $u'/v$。多来一个人，每人付的就少了，减号就是从这儿来的。少多少，要看桌上本来有多挤：100 元 4 个人分是每人 25，来第五个人每人少付 5 元；100 元 10 个人分是每人 10，来第十一个人每人只少付不到 1 元。这个降幅跟人数的平方成反比，这就是分母里的 $v^2$。两个效应合在一起就是商法则：$\dfrac{u'v - uv'}{v^2}$。减号和平方都不是装饰：一个说分的人越多、每份越小；另一个说人越多，再多一个人的影响越小。
 
 ---
 
@@ -148,7 +138,7 @@ The first-principles version is structurally identical to the [[Product Rule]] p
 >
 > $$\dfrac{dy}{dx} = \dfrac{u}{v} \cdot \dfrac{u'v - uv'}{uv} = \dfrac{u'v - uv'}{v^2}.$$
 >
-> Same result, in three lines, using nothing but $\ln(a/b) = \ln a - \ln b$ and the chain rule on $\ln$. The technique generalises beautifully — products of three or more factors, exponents that depend on $x$, anything where multiplication and division dominate. The card to read for the technique itself is [[Logarithmic Differentiation]].
+> Same result, in three lines, using nothing but $\ln(a/b) = \ln a - \ln b$ and the chain rule on $\ln$. The technique generalises beautifully — products of three or more factors, exponents that depend on $x$, anything where multiplication and division dominate. Taking logs first and differentiating implicitly ([[Implicit Differentiation]]) handles all of them.
 
 ---
 
@@ -274,7 +264,7 @@ The Quotient Rule extends naturally to:
 
 - **Parent rules:** [[Product Rule]] (the rule we derived from), [[Chain Rule]] (supplies the $-1/v^2$ on the reciprocal), [[Power Rule]] (covers $v^{-1}$ as a power).
 - **Sibling differentiation rules:** [[Differentiation Rules]] (the master table of standard derivatives — pair the table with the Quotient Rule for full-strength rational-function differentiation).
-- **Direct extensions:** [[Logarithmic Differentiation]] (the "third proof" technique — $\ln(u/v) = \ln u - \ln v$ converts every quotient into a sum, sidestepping the rule entirely for messy products-and-quotients), [[Implicit Differentiation]] (uses the Quotient Rule whenever the implicit equation involves $y/f(x)$).
+- **Direct extensions:** Logarithmic Differentiation (the "third proof" technique — $\ln(u/v) = \ln u - \ln v$ converts every quotient into a sum, sidestepping the rule entirely for messy products-and-quotients), [[Implicit Differentiation]] (uses the Quotient Rule whenever the implicit equation involves $y/f(x)$).
 - **Direct applications:** [[Tangents and Normals]] (rational-function tangents), [[Stationary Points]] (set $\dfrac{u'v - uv'}{v^2} = 0$, so the *numerator* is zero — the denominator never makes a stationary point), [[Optimisation]] (rate-of-change problems with quotient structure), [[Connected Rates of Change]] (related rates with a quotient).
 - **Reverse:** [[Integration]] — there is no "quotient rule" for integration; quotients of polynomials integrate via [[Partial Fractions]], and other quotients via substitution or by-parts. Differentiation has more closed-form rules than integration; that asymmetry first becomes visible here.
 - **Where this gets used:** every $\dfrac{dy}{dx}$ exam question involving $\tan x$, $\sec x$, $\csc x$, $\cot x$ uses the Quotient Rule under the hood (or — once the standard derivatives are memorised — uses the Chain Rule on the implicit reciprocal). [[Differentiation Rules]] tabulates the resulting standard derivatives.

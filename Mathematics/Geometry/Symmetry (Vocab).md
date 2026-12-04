@@ -1,5 +1,7 @@
 ---
 chinese: 对称 (duìchèn)
+aliases:
+  - 对称
 prerequisites:
   - "[[Geometrical Terms (Vocab)]]"
   - "[[Quadrilaterals (Vocab)]]"
@@ -15,6 +17,7 @@ tags:
   - syllabus/9260-G6
   - type/vocabulary
   - misconception/order-counting
+  - curriculum/OxAQA-9260
 ---
 
 # Symmetry 对称
@@ -30,18 +33,22 @@ Every shape has rotational order at least $1$ (the trivial $360°$ rotation). A 
 
 ### 中文锚点
 
-**对称 (duìchèn)** = symmetry. 两种：
-
-| 类型 | 中文 | 描述 |
-|---|---|---|
-| 轴对称 | line / mirror symmetry | 沿一条**对称轴 (duìchèn zhóu)** 翻折后重合 |
-| 旋转对称 | rotational symmetry | 绕一个中心**旋转 (xuánzhuǎn)** 后重合 |
-
-**对称阶数 (duìchèn jiéshù) / 旋转对称阶数** = order of rotational symmetry — 在 $[0°, 360°)$ 内能让图形重合的旋转次数。
-
-注意：阶 $= 1$ 表示**没有**旋转对称（只有 $360°$ 即"啥都不做"那一次）。
+把一张剪纸对折，如果两边能严丝合缝地叠在一起，折痕就是它的对称轴；如果用图钉钉住中心慢慢转一整圈，能跟原来的轮廓重合几次，它的旋转对称阶数就是几——刚起步的原位也算一次，所以转满一整圈才重合的图形阶数是 1 而不是 0。翻折和旋转是两码事，彼此独立：把平行四边形或字母 S 绕中心转半圈，它能原样重合，阶数为 2，可不管顺着哪条线对折，两头都会错开。
 
 ---
+
+### Key Vocabulary · 术语对照
+
+| English | 中文 | 核心辨析 |
+|---|---|---|
+| Line / mirror symmetry | 轴对称 (zhóuduìchèn) | 沿一条**对称轴**翻折后图形与自身重合 |
+| Rotational symmetry | 旋转对称 (xuánzhuǎn duìchèn) | 绕中心在 $[0^\circ, 360^\circ)$ 内旋转后与自身重合 |
+| Order of rotational symmetry | 旋转对称阶数 (jiéshù) | 转满一圈重合的位置个数（含原位；无旋转对称记阶数为 $1$） |
+| Plane of symmetry | 对称平面 | 三维立体沿该平面镜像反射后与自身重合 |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE Core (`0580` C4.5 / `9260` G6):** master **2D lines of symmetry** and **order of rotational symmetry** across triangles, quadrilaterals, regular polygons, and letters.
+> - **IGCSE Extended (`0580` E4.5):** add **3D planes and axes of symmetry** for prisms, cylinders, pyramids, and cones.
 
 ## Order of Rotational Symmetry — counting properly
 
@@ -72,7 +79,7 @@ The order is the number of *positions* (including the starting one) in which the
 | Shape | Lines of symmetry |
 |---|---|
 | Equilateral triangle | $3$ (one per vertex through the opposite midpoint) |
-| Isoceles triangle (non-equilateral) | $1$ (perpendicular bisector of the base) |
+| Isosceles triangle (non-equilateral) | $1$ (perpendicular bisector of the base) |
 | Scalene triangle | $0$ |
 | Square | $4$ (two diagonals + two perpendicular bisectors of sides) |
 | Rectangle (non-square) | $2$ (perpendicular bisectors of sides only — diagonals don't count) |
@@ -82,7 +89,7 @@ The order is the number of *positions* (including the starting one) in which the
 | Circle | $\infty$ (any diameter is a line of symmetry) |
 
 > [!info] Lines of symmetry vs rotational order — they don't always agree
-> The "S" letter has rotational order $2$ but *zero* lines of symmetry. A regular pentagon has both 5 lines and rotational order 5. Rectangle: 2 lines, order 2 — matching. Parallelogram: 0 lines, order 2 — mismatch. The two kinds of symmetry are *independent* in general; counting them separately is a 0580 mark-bait.
+> The "S" letter has rotational order $2$ but *zero* lines of symmetry. A regular pentagon has both 5 lines and rotational order 5. Rectangle: 2 lines, order 2 — matching. Parallelogram: 0 lines, order 2 — mismatch. The two kinds of symmetry are *independent* in general; count each on its own test rather than inferring one from the other.
 
 ---
 
@@ -135,6 +142,18 @@ A regular hexagon has 6 lines of symmetry → 6 planes of symmetry pass *through
 1. **Counting the do-nothing rotation as separate from order = 1.** A scalene triangle has rotational order $1$ — meaning only the trivial rotation. Saying "order = 0" or "no rotational symmetry, so it's not in any order" is wrong.
 2. **Confusing diagonal lines on rectangles with lines of symmetry.** A non-square rectangle's diagonals are *not* lines of symmetry — reflecting over a diagonal swaps the long and short sides, distorting the shape. Only the perpendicular bisectors of pairs of sides are lines of symmetry.
 3. **Thinking "rotational symmetry = mirror symmetry."** Independent. The letter "S" has order 2 but zero mirror lines; the letter "T" has zero rotational symmetry but one mirror line.
+
+## Check your understanding
+
+> [!question]- Checkpoint 1 — Rhombus vs non-square rectangle
+> Both a non-square rectangle and a non-square rhombus have $2$ lines of symmetry and rotational symmetry of order $2$. How do the *positions* of their lines of symmetry differ?
+>
+> **Answer:** In a **non-square rectangle**, the $2$ lines of symmetry are the **perpendicular bisectors of opposite sides** (folding across a diagonal swaps the long and short sides, so corners miss!). In a **non-square rhombus**, all four sides are equal, so the $2$ lines of symmetry are the **two diagonals** (whereas bisecting opposite slanted sides fails because the angles aren't $90^\circ$). A **square** inherits both pairs ($2 + 2 = 4$ lines).
+
+> [!question]- Checkpoint 2 — Square-based pyramid in 3D
+> How many planes of symmetry does a right square-based pyramid (whose slant height differs from the base edge) have, and what is the order of rotational symmetry about its vertical axis?
+>
+> **Answer:** **$4$ planes of symmetry** — each vertical plane passes through the apex and one of the square base's $4$ lines of symmetry ($2$ through opposite base vertices + $2$ bisecting opposite base edges; there is *no* horizontal plane because the apex and flat base don't match). About the vertical axis through the apex and base centre, the rotational order is **$4$**.
 
 ---
 

@@ -1,5 +1,8 @@
 ---
 chinese: 驻波 (zhùbō)
+aliases:
+  - Standing Waves
+  - 驻波
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Resonance]]"
@@ -10,7 +13,6 @@ leads_to:
   - "[[Energy Levels and Line Spectra]]"
   - "[[Superposition and Interference]]"
   - "[[Diffraction]]"
-  - "[[Sound Waves]]"
 tags:
   - subject/physics
   - domain/waves
@@ -257,7 +259,7 @@ Coherence is a two-*source* condition from [[Superposition and Interference]]. H
 
 - **Built on:** [[Progressive Waves]] — the two waves that make one, $v = f\lambda$, and $v = \sqrt{T_{\text{s}}/\mu}$ as the medium's contribution to $f_n = nv/2L$; [[Resonance]] — a stationary wave is a resonance with a shape, and the harmonic sweep is a resonance curve with several peaks; [[Simple Harmonic Motion]] — every point's $\cos\omega t$, and the $v_{\max} = \omega A$ questions.
 - **Same idea elsewhere:** [[Trigonometric Identities]] — the sum-to-product formula that turns two travelling waves into $2A\sin kx\cos\omega t$; [[Fourier Series]] — any shape a string can take is a sum of its harmonics, which is why a plucked string sounds all of them at once.
-- **Extends into:** [[Superposition and Interference]] — the same principle with two *sources*; [[Diffraction]] — a wave spreading past an edge, Topic 8's other half; [[Sound Waves]] — the pipes and strings as instruments; [[Electromagnetic Spectrum]] — the microwave experiment's wave.
+- **Extends into:** [[Superposition and Interference]] — the same principle with two *sources*; [[Diffraction]] — a wave spreading past an edge, Topic 8's other half; [[Sound|Sound Waves]] — the pipes and strings as instruments; [[Electromagnetic Spectrum]] — the microwave experiment's wave.
 
 ## Beyond Syllabus
 

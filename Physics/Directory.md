@@ -1,19 +1,24 @@
 # The Vault — Physics Directory
 
-> **86 cards across 14 bays.** Last landed: [[The Transistor as a Switch — How Analog Becomes Digital]] — field-controlled switches, reliable voltage ranges, and the time and energy needed to restore a bit.
+> **89 cards across 14 bays.** Last landed: [[Tendons as Springs]] — tendon as a material and the leg as a spring: the toe derived from crimp, hysteresis, the spring-mass runner, and power amplification.
 > One line per card: what it teaches and, where settled, which syllabus rows it closes. Open the card for the derivations, the worked papers, and the graph of what to read first.
 
 **Reading the bays.** Bays follow the Cambridge 9702 chapter structure. *Closed* bays cover their stretch end to end; *open* bays are still growing, and the italic line under each names what comes next (a link that leads nowhere yet is a card still to be written). 💎 marks enrichment beyond every syllabus. Board codes: 0625 = Cambridge IGCSE, 9702 = Cambridge A Level, 9709/9231 = the Cambridge maths boards whose mechanics papers these cards also serve, IB = IB Physics, AP-1 / AP-2 / AP-C = the AP Physics courses.
 
 See also: [[Mathematics/Directory|Mathematics]] · [[CS/Directory|Computer Science]] · [[Stories/Directory|Stories]] · [[Meta/Directory|Meta]].
 
+**Where to start (reading ladders).** Pair with [[Choosing Effective Equations]], then trace causality along these spines:
+- **Measurement & Mechanics (`0625` / `9702` AS / AP-1):** [[Physical Quantities and Units]] → [[Vectors in Physics]] → [[Newton's Laws of Motion]] → [[SUVAT]] → [[Linear Momentum]] → [[Forces and Equilibrium]] → [[Work, Energy and Power]] → [[Torque]].
+- **Thermal, Waves & DC Circuits:** [[Kinetic Theory and the Ideal Gas]] → [[First Law of Thermodynamics]] → [[Entropy and the Second Law]] · [[Simple Harmonic Motion]] → [[Progressive Waves]] → [[Superposition and Interference]] · [[Electric Current]] → [[Kirchhoff's Laws]].
+- **Fields, Quantum & Relativity (`9702` A2 / AP-C / IB HL):** [[Circular Motion]] → [[Gravitational Fields]] · [[Electric Field]] → [[Capacitors]] → [[Electromagnetic Induction]] → [[Maxwell's Equations]] · [[Wave-Particle Duality]] → [[Quantum States and the Schrödinger Equation]] · [[Special Relativity]] → [[General Relativity]].
+
 ---
 
-## Mechanics (23)
+## Mechanics (26)
 
 *Newton's laws through collisions, statics, energy, rotation, and the Further-Mechanics extensions the maths boards examine.*
 
-### Deep cards (19)
+### Deep cards (22)
 
 1. **[[Newton's Laws of Motion]]** — N1 as inertia (Aristotle vs Galileo), N2 as the operational definition of force, N3 on *different* bodies; free-body diagrams; the four canonical 9709 P4 problems.
 2. **[[Linear Momentum]]** — $\mathbf{p} = m\mathbf{v}$ as the bookkeeping of motion; conservation derived from N3 + N2; elastic vs inelastic collisions; impulse as area under the $F$–$t$ graph.
@@ -34,6 +39,9 @@ See also: [[Mathematics/Directory|Mathematics]] · [[CS/Directory|Computer Scien
 17. **[[Newton's Law of Restitution]]** — $e$ = separation ÷ approach as the second equation every collision needs; the $(1-e^2)$ energy loss; the drop test. *9231 §3.6*
 18. **[[Elastic Strings and Springs]]** — $T = \lambda x/L$ with the modulus explained by the cut-in-half experiment; EPE $\lambda x^2/2L$; the slack discipline; the bungee jump. *9231 §3.4*
 19. **[[Linear Motion under a Variable Force]]** — written upside down: five real Paper 3 questions solved first, then the method they share — when $F$ depends on $v$ or $x$, SUVAT dies and $ma = F$ becomes a differential equation: the three faces of $a$, terminal speed before integrating, the tanh fall, drag plus friction, an inverse-square resistance by energy; the coast-down test, the F1 lift-off, the takeoff roll and the rocket equation as where it lives. *9231 §3.5 · IAL M3.1, M3.3 · AP-C §2.9*
+20. **[[The Kinetic Chain]]** — 动力链: a throw starts at the floor; trunk, shoulder and elbow fire in order and each hands its motion on; measured on a three-link model, with the levers, the tendon springs and what a weak link costs the joints after it. 💎
+21. **[[The Spine Under Load]]** — 负重的脊柱: the base of the spine as a lever with its muscles 5 cm behind the joint; stoop against squat (the distance, not the knees), the disc as a pressure vessel against in vivo measurements, shear and the twist, one bag or two, the bowed neck, creep through a day, and where a one-muscle model goes wrong. 💎
+22. **[[Tendons as Springs]]** — 肌腱是弹簧: the toe of tendon's stress–strain curve derived from crimped fibres going taut, the hysteresis loop and its heat, the Achilles tendon measured in running, a runner as a mass on a spring (contact time from SHM, and why it is longer than half a period), springs as power amplifiers from the flea to your jump, the kangaroo, and how tendons adapt and tear. 💎
 
 ### Vocab cards (4)
 

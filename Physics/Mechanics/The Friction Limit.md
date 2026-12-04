@@ -1,5 +1,7 @@
 ---
 chinese: 摩擦极限 (mócā jíxiàn)
+aliases:
+  - 摩擦极限
 prerequisites:
   - "[[Friction (Vocab)]]"
   - "[[Newton's Laws of Motion]]"
@@ -10,9 +12,9 @@ prerequisites:
   - "[[Circular Motion]]"
 leads_to:
   - "[[Braking Systems]]"
-  - "[[Stories/From the Grid to the Garage]]"
-  - "[[Drag and Terminal Velocity]]"
   - "[[From the Grid to the Garage]]"
+  - "[[Linear Motion under a Variable Force]]"
+  - "[[The Kinetic Chain]]"
 tags:
   - subject/physics
   - subject/mathematics
@@ -27,6 +29,8 @@ tags:
   - curriculum/IB-Physics
   - curriculum/AP-Physics-1
   - curriculum/AP-Physics-C-Mechanics
+  - curriculum/Cambridge-9709
+  - curriculum/Cambridge-9231
   - syllabus/9702-3-2
   - syllabus/0625-1-5
   - syllabus/IB-Physics-A-2-2
@@ -66,22 +70,25 @@ The hunter's target stated in one sentence: **trace exactly when friction *gives
 
 ### 中文锚点
 
-**摩擦极限 (mócā jíxiàn)** = 静摩擦力的上限值 $\mu_s N$。超过这个上限，物体开始打滑，摩擦力骤降到动摩擦值 $\mu_k N$。
+用一根手指轻轻推沉重的书柜，书柜纹丝不动——地板此刻回敬的静摩擦力恰好等于你这一指头的力，一牛顿也不会多给；换成用双肩使劲顶，静摩擦力也跟着水涨船高死死顶住，直到推力越过某个上限，书柜猛地向前一滑，一旦滑起来，反而比刚开始推动它时更省力。抓地力既不是印在地上的固定常数，也不是取之不尽的预算，而是一个**有上限的额度**：无论是刹车、过弯还是踩住岩点，只要合计需求没越界，它就按需供给；一旦越界打滑，抓地力就会断崖式骤降。
 
-| English | 中文 | Symbol / formula |
+### Key Vocabulary · 术语对照
+
+| English | 中文 | Symbol / relation |
 |---|---|---|
 | Static friction | 静摩擦力 (jìng mócā lì) | $F_s \leq \mu_s N$ |
-| Static coefficient | 静摩擦系数 (jìng mócā xìshù) | $\mu_s$, 无量纲 |
-| Kinetic friction | 动摩擦力 (dòng mócā lì) | $F_k = \mu_k N$ |
-| Kinetic coefficient | 动摩擦系数 (dòng mócā xìshù) | $\mu_k < \mu_s$ in general |
-| Normal force | 法向力 / 支持力 | $N$ |
-| Friction circle | 摩擦圆 / 抓地圆 (zhuādì yuán) | tangential + radial grip ≤ $\mu N$ |
+| Static coefficient | 静摩擦系数 (jìng mócā xìshù) | $\mu_s$ (dimensionless) |
+| Kinetic / dynamic friction | 动摩擦力 (dòng mócā lì) | $F_k = \mu_k N$ |
+| Kinetic coefficient | 动摩擦系数 (dòng mócā xìshù) | $\mu_k < \mu_s$ typically |
+| Normal force | 法向力 / 支持力 | $N$ (or $R$, $F_N$) |
+| Friction circle | 摩擦圆 / 抓地圆 (zhuādì yuán) | $\sqrt{F_{\text{lat}}^2 + F_{\text{long}}^2} \leq \mu_s N$ |
 | Slip | 打滑 (dǎ huá) | $F_{\text{needed}} > \mu_s N$ |
-| Threshold | 极限 / 临界 (jíxiàn / línjiè) | the equality boundary |
+| Limiting equilibrium | 临界平衡 (línjiè pínghéng) | $F_s = \mu_s N$ (on the verge of slipping) |
 
-中文物理教材通常把 $F = \mu N$ 当成一个公式来记，不强调 $\leq$ 的重要性。这是一个有损的简化。**真实情况是：静摩擦力像一根「智能弹簧」**——它会自动调整大小和方向去阻止相对运动，直到撑不住为止。撑不住的那一刻叫做「摩擦极限」，整张卡讲的就是这个临界点。
-
-英语物理 (Cambridge 9702、IB Physics、AP Physics) 都直接讲 $\leq$ 这个不等式，把它当作摩擦的核心概念。
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE & A-Level Physics (`0625` §1.5, `9702` §3.2):** Qualitative only — understand why friction opposes relative motion, distinguishes static grip from skidding, and converts kinetic energy into internal (thermal) energy; **neither `0625` nor `9702` examines $\mu$ calculations**.
+> - **Cambridge Maths Mechanics (`9709` P4 §4.1, `9231` P3 §3.2):** Quantitative $F \le \mu R$ (single $\mu$: strict inequality in static equilibrium, equality in *limiting equilibrium* or sliding — memorised, not on MF19).
+> - **IB Physics (A.2.2) & AP Physics 1 / C (§2.7):** Full quantitative distinction between static $F_f \le \mu_s F_N$ and kinetic/dynamic $F_f = \mu_k F_N$ (**Practice Problems 1–4**); the 2D **friction circle** is beyond-syllabus enrichment.
 
 ---
 
@@ -102,7 +109,7 @@ If you push with $101~\text{N}$, the crate **starts sliding**. Friction drops to
 **This is the cliff edge.** Friction was matching your push exactly all the way up to $100~\text{N}$, then collapsed when you crossed the limit, *and the surface you'd been pushing against is suddenly less helpful than it was a moment before*. That kinetic-vs-static gap is why a car that loses grip *suddenly* loses much more grip than it had a second earlier — and why recovering from a slide requires re-establishing contact under static conditions, not just slowing down.
 
 > [!warning] $F = \mu N$ is wrong unless something is slipping or about to slip
-> The most common physics-class misconception: students treat $F = \mu N$ as a *definition* of friction. It isn't. It's only the value at the threshold of slipping (or during active slipping, using $\mu_k$). For static contact below the threshold, friction equals **whatever it needs to equal** to prevent motion, up to $\mu_s N$. Many Cambridge 9702 questions test this directly.
+> The most common physics-class misconception: treating $F = \mu N$ as a *definition* of friction. It isn't. It's only the value at the threshold of slipping (or during active slipping, using $\mu_k$). For static contact below the threshold, friction equals **whatever it needs to equal** to prevent motion, up to $\mu_s N$. Many Cambridge 9709 Paper 4, IB Physics, and AP Physics questions test this directly.
 
 ---
 
@@ -238,11 +245,13 @@ This is why MotoGP riders' knees, elbows, and shoulders graze the tarmac at full
 
 ## Exam-style practice problems
 
-The four arcs above are *narrative* problems — they show how the friction limit shows up in glamour contexts (F1, climbing, motorcycles). Exam problems are different: they test the *core inequality* in stripped-down setups where one quantity is unknown and the rest are given. Here are the four canonical exam shapes, calibrated to Cambridge 9702 / IB Physics / AP Physics 1 difficulty.
+The four arcs above are *narrative* problems — they show how the friction limit shows up in glamour contexts (F1, climbing, motorcycles). Exam problems are different: they test the *core inequality* in stripped-down setups where one quantity is unknown and the rest are given. Here are the four canonical exam shapes, calibrated to Cambridge 9709 Paper 4 / IB Physics / AP Physics 1 difficulty.
 
 ### Problem 1 — Block on an incline (slip threshold)
 
 A wooden block of mass $4.0~\text{kg}$ rests on a wooden plank. One end of the plank is gradually lifted; the block starts to slip when the plank makes an angle of $27°$ with the horizontal. Find the coefficient of static friction.
+
+*Trigger:* "Starts to slip" (limiting equilibrium) on an inclined plane at known angle $\theta = 27°$. *Tool:* Set static friction equal to its ceiling $F_s = \mu_s N$ and balance forces parallel ($mg\sin\theta = F_s$) and perpendicular ($N = mg\cos\theta$) to the plank.
 
 **Solution.** At the moment of impending slip, the friction force is at its maximum and the block is on the verge of sliding *down* the incline. Resolve along and perpendicular to the plank:
 
@@ -252,11 +261,13 @@ A wooden block of mass $4.0~\text{kg}$ rests on a wooden plank. One end of the p
 Combining:
 $$\mu_s = \tan\theta = \tan 27° \approx 0.51.$$
 
-*Notice the mass dropped out.* This is the classical "tilt the plank to find $\mu_s$" lab experiment, used in every introductory mechanics course. Cambridge 9702 P3 (Practical) sometimes tests this exact procedure with a graph of $\tan\theta$ vs slip-angle.
+*Notice the mass dropped out.* This is the classical "tilt the plank to find $\mu_s$" lab experiment, used in introductory mechanics courses by plotting $\tan\theta$ at the slip threshold.
 
 ### Problem 2 — Maximum safe cornering speed (flat curve)
 
 A car of mass $1200~\text{kg}$ rounds a flat (unbanked) curve of radius $80~\text{m}$. The coefficient of static friction between tires and tarmac is $0.7$. Find the maximum speed at which the car can corner without slipping. (Take $g = 9.81~\text{m s}^{-2}$.)
+
+*Trigger:* Maximum non-slipping speed on a flat circular curve of radius $r$. *Tool:* Lateral static friction supplies the required centripetal force up to its ceiling: $mv^2/r \le \mu_s mg$.
 
 **Solution.** Centripetal force required $= mv^2/r$. Maximum friction available $= \mu_s mg$. Setting them equal at the threshold:
 
@@ -268,15 +279,19 @@ The mass cancels — this matters for the "heavier cars don't corner faster" mis
 
 A horizontal force of $80~\text{N}$ is applied to a $20~\text{kg}$ box on a horizontal floor. The box accelerates at $0.5~\text{m s}^{-2}$. Find the coefficient of kinetic friction between the box and the floor.
 
+*Trigger:* Non-zero acceleration ($0.5~\text{m s}^{-2}$) confirms active **sliding** rather than static equilibrium. *Tool:* Kinetic friction equality $F_k = \mu_k N = \mu_k mg$ inside Newton's Second Law $F_{\text{applied}} - F_k = ma$.
+
 **Solution.** Newton's Second Law along the horizontal: $F_{\text{applied}} - \mu_k\, mg = ma$. Rearranging:
 
 $$\mu_k = \frac{F_{\text{applied}} - ma}{mg} = \frac{80 - 20 \times 0.5}{20 \times 9.81} = \frac{70}{196.2} \approx 0.36.$$
 
-The trap: students sometimes forget that *the box IS sliding* (the problem states it's accelerating), so the relevant coefficient is $\mu_k$, not $\mu_s$. The static $\mu_s$ would only appear in a "what's the minimum push force needed to *start* moving the box" problem.
+The trap: forgetting that *the box IS sliding* (the problem states it's accelerating), so the relevant coefficient is $\mu_k$, not $\mu_s$. The static $\mu_s$ would only appear in a "what's the minimum push force needed to *start* moving the box" problem.
 
 ### Problem 4 — Stopping distance comparison (skidding vs threshold-braking)
 
 A car travels at $25~\text{m s}^{-1}$ on a road with $\mu_s = 0.8$ and $\mu_k = 0.6$. Compare the stopping distance when (a) the driver threshold-brakes at the static limit, and (b) the wheels lock up and the car skids on kinetic friction.
+
+*Trigger:* Stopping distance from initial speed $u$ to $v = 0$ with no time mentioned, comparing rolling threshold grip ($\mu_s$) against locked-wheel skidding ($\mu_k$). *Tool:* Deceleration $a = \mu g$ substituted into $v^2 = u^2 - 2as \Rightarrow s = u^2/(2\mu g)$ (or work–energy $\mu mg s = \tfrac12 mu^2$).
 
 **Solution.** In both cases, the only horizontal force is friction. Using $v^2 = u^2 - 2 a s$ with $v = 0$, $u = 25~\text{m s}^{-1}$, and $a = \mu g$:
 
@@ -287,19 +302,19 @@ A car travels at $25~\text{m s}^{-1}$ on a road with $\mu_s = 0.8$ and $\mu_k = 
 **The skidding car takes 33% longer to stop.** This is exactly what ABS prevents — by modulating brake pressure to keep the wheels at the threshold rather than fully locked, ABS recovers most of that 33% distance penalty. *Exam questions often pair this with "explain why ABS reduces stopping distance" — the static-kinetic gap is the answer.*
 
 > [!info] How to spot which formula a problem wants
-> Cambridge / IB / AP exam questions on friction are almost always one of four shapes:
+> Quantitative friction questions (Cambridge 9709 P4 / 9231 P3, IB Physics, AP Physics 1 & C) are almost always one of four shapes:
 > - **"At what angle / speed does it start to slip?"** → set $F_{\text{needed}} = \mu_s N$ and solve.
 > - **"What is $\mu$?"** → measure something at the slip threshold (angle, force, acceleration), then back out $\mu$.
 > - **"What force / acceleration arises during sliding?"** → use $\mu_k$ in Newton's Second Law: $F_{\text{net}} = F_{\text{applied}} - \mu_k N$.
 > - **"What's the stopping/cornering limit?"** → solve $\mu_s N \geq F_{\text{required}}$ at equality.
 >
-> Master these four shapes and you've covered ~90% of Cambridge 9702 and AP Physics 1 friction problems.
+> Master these four shapes and you've covered ~90% of quantitative friction problems across 9709 Paper 4, IB Physics, and AP Physics 1.
 
 ---
 
-## The hunter's payoff — what this card teaches you to trace
+## The hunter's payoff — three causal traces
 
-Three causal traces this card equips you with:
+Three causal traces to run on every contact problem:
 
 1. **"Is the system at the limit?"** Given any contact scenario, compute the friction needed to prevent slipping and compare to $\mu_s N$. If smaller, system is gripping. If equal, system is on the cliff edge. If greater, system is *already slipping* and you should be using $\mu_k$ instead. *The inequality direction tells you which regime you're in.*
 
@@ -370,17 +385,33 @@ These all share the structure: a **smooth equation valid below a threshold**, a 
 
 ---
 
+## Check your understanding
+
+1. A $200\text{ N}$ crate sits at rest on a horizontal warehouse floor with $\mu_s = 0.50$ and $\mu_k = 0.40$. You push it horizontally with $60\text{ N}$. What is the magnitude of the friction force acting on the crate?
+   > [!success]- Check your reasoning
+   > **$60\text{ N}$** (not $100\text{ N}$ and not $80\text{ N}$!). The static friction ceiling is $\mu_s N = 0.50 \times 200 = 100\text{ N}$; since your $60\text{ N}$ push is below $100\text{ N}$, the crate stays at rest and static friction matches your push at exactly $60\text{ N}$.
+
+2. Two road cars with identical tyres ($\mu_s = 0.85$) and negligible aerodynamic downforce enter the same flat (unbanked) bend of radius $60\text{ m}$: Car A has mass $1000\text{ kg}$ and Car B has mass $2000\text{ kg}$. Which car has the higher theoretical non-slipping corner speed?
+   > [!success]- Check your reasoning
+   > **Neither — both have the exact same $v_{\max} = \sqrt{\mu_s g r}$.** Doubling mass doubles the normal force $N = mg$ (and hence $\mu_s N$), while *also* doubling the required centripetal force $mv^2/r$, so $m$ cancels out completely. Only mass-independent aerodynamic downforce breaks that tie.
+
+3. (Beyond-syllabus friction circle) Entering a corner, a driver uses $80\%$ of the tyre's maximum grip $\mu_s N$ on straight-line braking. At that instant, what maximum percentage of $\mu_s N$ remains available for lateral cornering force without skidding?
+   > [!success]- Check your reasoning
+   > **$60\%$** (not $20\%$!). Because longitudinal and lateral friction are perpendicular components inside a circle of radius $\mu_s N$, $\sqrt{0.80^2 + f_{\text{lat}}^2} \le 1 \Rightarrow f_{\text{lat}} \le \sqrt{1 - 0.64} = \sqrt{0.36} = 0.60$.
+
+---
+
 ## Exam Notes
 
 ### Cambridge 9709 Paper 4 (§4.1) — the quantitative home
 
-- For Cambridge students, $\mu$ lives in the *maths* mechanics paper, not the physics one: $F \le \mu R$, with equality only in **limiting equilibrium** or during sliding — the inequality-vs-equation distinction this card drills is precisely the mark scheme's.
+- For Cambridge students, $\mu$ lives in the *maths* mechanics paper, not the physics one: $F \le \mu R$, with equality only in **limiting equilibrium** or during sliding — the inequality-vs-equation distinction drilled above is precisely the mark scheme's.
 - Classic structures: limiting equilibrium on a rough slope (find $\mu$, or the critical angle via $\mu = \tan\theta$); Newton's-second-law motion with kinetic friction $F = \mu R$; "on the point of slipping" as the trigger phrase for switching from $\le$ to $=$.
 
 ### Cambridge 9702 (§3.2 + Topic 4) — qualitative only
 
 - 9702 wants friction and viscous drag **qualitatively**: where the forces come from, that they oppose relative motion, and the energy account (kinetic energy → internal energy of the surfaces). **The coefficient of friction is not on 9702** — answer with mechanisms and energy language, not $\mu$.
-- The other half of the §3.2 row — motion with air resistance and terminal velocity — belongs to [[Drag and Terminal Velocity]].
+- The other half of the §3.2 row — motion with air resistance and terminal velocity — belongs to [[Linear Motion under a Variable Force|Drag and Terminal Velocity]].
 
 ### Cambridge 9231 Further Mechanics (§3.2)
 
@@ -402,32 +433,32 @@ These all share the structure: a **smooth equation valid below a threshold**, a 
 
 ## Formula sheet status
 
-| Board | $F \leq \mu N$ | $\mu_s$ vs $\mu_k$ explicitly tested? | Friction circle on syllabus? |
+| Board | $F \leq \mu N$ formula | $\mu_s$ vs $\mu_k$ explicitly distinguished? | Friction circle on syllabus? |
 |---|---|---|---|
-| Cambridge 0625 | Qualitative only | No | No |
-| Cambridge 9702 | **On data sheet** ($F = \mu R$ form) | Yes — distinction tested | No (mentioned in beyond-syllabus only) |
-| IB Physics | On data booklet | Yes | No |
-| AP Physics 1 | **On formula sheet** | Yes, including kinetic vs static | No |
-| AP Physics C Mech | **On formula sheet** | Yes, with calculus extensions in §2.9 | No (concept appears in lab-prac context) |
+| Cambridge 0625 | Qualitative only ($\mu$ not examined) | No | No |
+| Cambridge 9702 | Qualitative only ($\mu$ not examined) | Qualitative origin & thermal transfer only | No |
+| Cambridge 9709 P4 / 9231 P3 | **Memorise** ($F \le \mu R$; **not** on [[MF19 Reference (9709)\|MF19]]) | Single $\mu$ (limiting equilibrium vs sliding) | No |
+| IB Physics (A.2.2) | **On data booklet** ($F_f \le \mu_s F_N$, $F_f = \mu_d F_N$) | Yes (static vs dynamic) | No |
+| AP Physics 1 & C Mech | **On formula sheet** ($\lvert \vec{f} \rvert \le \mu \lvert \vec{F}_N \rvert$) | Yes (static vs kinetic) | No |
 
-**Takeaway.** The static-vs-kinetic distinction is universally tested at A-Level and above. The friction *circle* — combined-grip-as-vector — is **not** on any standard A-Level/IB/AP syllabus but is foundational to any further physics or engineering work involving tires, contact patches, or bearings. Use the circle freely in beyond-syllabus reasoning; expect formal exam questions to test only the scalar inequality.
+**Takeaway.** Cambridge splits friction across subjects: qualitative mechanisms and thermal energy transfer sit in `9702` Physics, while quantitative $F \le \mu R$ (memorised, not printed on MF19) sits in `9709` Paper 4 and `9231` Paper 3. IB Physics and AP Physics 1/C examine the full static-vs-kinetic inequality quantitatively and print it on their formula booklets. The 2D *friction circle* is beyond every high-school syllabus, yet foundational to vehicle dynamics and robotics.
 
-For 9702 students: the Cambridge data sheet uses $R$ (reaction) where this card uses $N$ (normal) — they mean the same thing. The notation choice depends on which historical convention the textbook follows.
+Notation note: Cambridge `9709`/`9231` writes $R$ (normal reaction) where IB/AP write $F_N$ and the derivations above write $N$ — all three denote the perpendicular contact force.
 
 ---
 
 ## Connections
 
 - **Prerequisites:**
-   - [[Friction (Vocab)]] — the vocabulary card with the basic definitions. This deep card is the promised forward-link from there.
+   - [[Friction (Vocab)]] — the vocabulary entry with the basic definitions, extended here to the quantitative inequality and 2D grip circle.
    - [[Newton's Laws of Motion]] — Newton's Second Law applied at the moment of slip; static equilibrium ($\sum F = 0$) below the limit.
-   - [[Forces and Equilibrium]] — the static-side companion already in the vault; the climber image in that card is the static-limit visual partner to this card's F1 framing.
+   - [[Forces and Equilibrium]] — the static-equilibrium partner; its climber diagram pairs directly with the dynamic F1 framing above.
    - [[Vectors]] — the friction circle is a 2D vector-magnitude inequality; understanding vector resolution is essential.
    - [[Trigonometric Ratios]] — the lean-angle and slope-angle calculations use $\tan\theta = $ (slip ratio).
 
 - **Children:**
    - [[Circular Motion]] — the formal treatment of centripetal force, $F = mv^2/r$ and its sources (friction, tension, gravity, a tilted normal reaction), and the banked bend $v^2 = rg\tan\theta$ where the friction limit changes; the corner-speed-limit derivation here is its flat-road special case.
-   - [[Drag and Terminal Velocity]] — dynamic friction's air-resistance cousin; closes the §3.2 row's remaining content alongside this card.
+   - [[Linear Motion under a Variable Force|Drag and Terminal Velocity]] — dynamic friction's air-resistance cousin; closes the `9702` §3.2 row's remaining content.
 
 - **Cross-domain bridges:**
    - **Control engineering** — the Stribeck curve, ABS, and traction-control systems are all closed-loop controllers operating around the friction-limit boundary.

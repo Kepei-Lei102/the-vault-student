@@ -1,15 +1,16 @@
 ---
 chinese: 夹逼定理 (jiā bī dìnglǐ)
+aliases:
+  - 夹逼定理
 prerequisites:
   - "[[Limit]]"
   - "[[Trigonometric Functions]]"
   - "[[Radians]]"
-  - "[[Inequalities (Vocab)]]"
-  - "[[L'Hôpital's Rule]]"
+  - "[[Linear Inequalities (Vocab)]]"
 leads_to:
   - "[[Differentiation Rules]]"
-  - "[[Sequences and Series]]"
-  - "[[Multivariable Limits]]"
+  - "[[Summation of Series]]"
+  - "[[Partial Derivatives and the Gradient]]"
 tags:
   - subject/mathematics
   - domain/calculus
@@ -55,7 +56,9 @@ Three things to notice:
 
 ### 中文锚点
 
-**夹逼定理 (jiā bī dìnglǐ)** = 如果 $g(x) \leq f(x) \leq h(x)$ 并且 $g$ 与 $h$ 都收敛到同一个极限 $L$，那么夹在中间的 $f$ 也必然收敛到 $L$。
+想象你走在一条走廊里，左右两个朋友各牵着你一只手，你根本不看路——也不用看。只要他们俩都朝同一扇门走，你就一定也到那扇门，因为你哪儿也去不了。这就是夹逼定理。要知道函数 $f$ 最后去哪儿，不需要 $f$ 的公式，只需要两个你看得懂的函数：一个始终在 $f$ 下面，一个始终在 $f$ 上面，而且两者收敛到同一个值 $L$。那 $f$ 被夹住了，只能也收敛到 $L$。最经典的用法是 $x$ 趋于 $0$ 时的 $\dfrac{\sin x}{x}$：这个函数本身不好办，但一段圆弧正好夹在两个三角形之间，而这俩三角形的面积都好算，两边一起逼向同一个数 $1$。功夫全在挑那两个朋友：界要简单到算得出来，又要紧到能在同一处会合。
+
+### 术语对照
 
 | English | 中文 | Note |
 |---|---|---|
@@ -67,11 +70,6 @@ Three things to notice:
 | Trapped between | 夹在中间 / 介于…之间 | The inequality $g \leq f \leq h$ |
 
 中文数学教材标准用「夹逼定理」这个名字，**这是英文 "Squeeze Theorem" 的直译**。少数旧教材会写「夹逼准则」(zhǔn zé, "criterion")，意思一样。中文常常配合「三明治」这个口语化的比喻——函数 $f$ 像三明治里的火腿，被上下两片面包夹住。
-
-考试角度：
-- 9709 Cambridge A-Level **不直接考夹逼定理**，但 §3.4 的 $(\sin x)' = \cos x$ 推导依赖于 $\sin h / h \to 1$，而这个极限的标准证明就是夹逼。
-- IB AA HL 显式包含这个定理。
-- AP Calculus BC §1.8 显式名为 "Squeeze Theorem"。
 
 ---
 
@@ -346,14 +344,14 @@ Each generalisation has the same shape: **a thing trapped between two things con
    - [[Limit]] — the foundational definition of convergence; squeeze is one of the main tools for proving limits exist.
    - [[Trigonometric Functions]] — the canonical application is the $\sin h/h$ limit.
    - [[Radians]] — the geometric setup for the unit-circle proof of $\sin h/h \to 1$, including the radians-vs-degrees subtlety.
-   - [[Inequalities (Vocab)]] — the chain $g \leq f \leq h$ is the entire structure; comfort with inequality manipulation is essential.
+   - [[Linear Inequalities (Vocab)|Inequalities (Vocab)]] — the chain $g \leq f \leq h$ is the entire structure; comfort with inequality manipulation is essential.
 
 - **Children / forward applications:**
    - [[Differentiation Rules]] — $(\sin x)' = \cos x$ derivation depends on the $\sin h/h$ limit, which depends on this theorem.
    - [[L'Hôpital's Rule]] — the complementary tool for $0/0$ and $\infty/\infty$ limits. Squeeze handles bounded-oscillation cases L'Hôpital can't.
-   - [[Sequences and Series]] — the sequence form is used in proving Bolzano-Weierstrass and the convergence of $(1+1/n)^n$ to $e$.
+   - [[Summation of Series|Sequences and Series]] — the sequence form is used in proving Bolzano-Weierstrass and the convergence of $(1+1/n)^n$ to $e$.
    - [[The Hidden Number]] / [[Euler's Number]] — squeeze on a sequence is one of the standard routes to defining $e$.
-   - [[Multivariable Limits]] — polar-coordinate squeeze is the workhorse of vector-calculus limit calculations.
+   - [[Partial Derivatives and the Gradient|Multivariable Limits]] — polar-coordinate squeeze is the workhorse of vector-calculus limit calculations.
 
 - **Cross-domain bridges:**
    - **Probability theory** — the Dominated Convergence Theorem is the squeeze applied to sequences of integrable functions; foundational for the law of large numbers.

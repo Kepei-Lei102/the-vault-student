@@ -1,13 +1,13 @@
 # The Vault — Meta Directory
 
-> **21 cards.** Last landed: [[Change the Representation]] (2026-09-22) — choose a description from the operation, then check the round trip and what information survives.
+> **23 cards.** Last landed: [[Where It Hurts Might Not Be Where It Broke]] (2026-09-28) — a symptom travels down a chain and shows at the end; when to trace back, how, and when to stop.
 > Cards whose subject is *how to think across domains* — methods that apply to mathematics, physics, computer science and ordinary life alike. One line per card; the card carries the argument.
 
 See also: [[Mathematics/Directory|Mathematics]] · [[Physics/Directory|Physics]] · [[CS/Directory|Computer Science]] · [[Stories/Directory|Stories]].
 
 ---
 
-## Methodology (16)
+## Methodology (17)
 
 1. **[[Chain of Thought]]** — Pólya's four phases, the "show that" chain, command and signal words, and the rule that a worked example names its trigger, not just its technique.
 2. **[[Choosing Effective Equations]]** — framework recognition (SUVAT / N2 / momentum / energy / power / friction at the limit) plus forward reading for what each clause of a question locks down.
@@ -26,18 +26,20 @@ See also: [[Mathematics/Directory|Mathematics]] · [[Physics/Directory|Physics]]
 15. **[[Learning with the Whole Body]]** 用整个身体学习 — held bicycle wheels, handwriting and 提笔忘字, gesture; *Tetris* shows it is not the amount of brain activity but what an idea is connected to; the toy banknotes and the failed laptop replication mark the limits; a climbing wall as a mechanics laboratory.
 
 16. **[[Change the Representation]]** — the same information can support different work: algebraic forms, normal coordinates, Fourier filtering and task-specific summaries, with domains and reconstruction kept honest.
+17. **[[Where It Hurts Might Not Be Where It Broke]]** 疼的地方，未必是坏的地方 — referred pain, the crash line that is not the bug (a runnable lab), the sign slip that surfaces as √−167, 226 km planned and 57 km flown; the decision table for when to trace back, and the hip that turned out to be downstream.
 
 
 ## Productivity / Cognitive Models (1)
 
 1. **[[Inertia and Bootstrapping]]** — Newton's First Law as a literal description of the nervous system: static vs kinetic friction, activation energy, cold starts, and task initiation.
 
-## Vault Philosophy (4)
+## Vault Philosophy (5)
 
 1. **[[The Love of Wisdom]]** 爱智慧 — philosophy is the *love* of wisdom, not its possession: Diotima's Eros as the in-between who knows it lacks and therefore reaches.
 2. **[[The Gift of the Gradient]]** 梯度的礼物 — the hope-lesson read out of the second law: what matters is not the amount of disorder but whether a difference is left to fall through.
 3. **[[The True IO Bound]]** 真正的 I/O 瓶颈 — a ladder of I/O bounds: the chip waiting for bytes, the four-slot working memory, and the ego's filter that drops exactly the highest-value packets; why this vault is external memory plus an anti-filter.
 4. **[[Compression Is Intelligence]]** 压缩即智能 — compression is prediction, measured from letter frequencies to a language model on the vault's own English; memory as seed plus decompressor, perception as a predictive codec, no free lunch, encoding as search; why the vault is a corpus compressed once.
+5. **[[God Syndrome]]** 神明综合症 — Baldur's spell and William's park: a win is worth what you could have lost (happiness tracks surprise, measured), numbing does not choose, and Jo Cameron is a miracle to honour, not a method to copy.
 
 ---
 

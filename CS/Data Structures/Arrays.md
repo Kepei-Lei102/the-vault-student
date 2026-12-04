@@ -1,5 +1,7 @@
 ---
 chinese: 数组 (shùzǔ)
+aliases:
+  - 数组
 prerequisites:
   - "[[Programming Fundamentals]]"
   - "[[RAM and the Memory Hierarchy]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 拉格朗日恒等式 (Lāgélǎngrì héngděngshì)
+aliases:
+  - 拉格朗日恒等式
 prerequisites:
   - "[[3D Vectors and the Scalar Product]]"
   - "[[Cross Product]]"
@@ -14,6 +16,8 @@ tags:
   - notation/summation
   - misconception/equality-case
   - misconception/correlation-is-agreement
+  - level/enrichment
+  - type/deep
 ---
 
 # Lagrange's Identity 拉格朗日恒等式

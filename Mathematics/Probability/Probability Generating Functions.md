@@ -1,5 +1,7 @@
 ---
 chinese: 概率生成函数 (gàilǜ shēngchéng hánshù) — 又称概率母函数
+aliases:
+  - 概率生成函数 (gàilǜ shēngchéng hánshù) — 又称概率母函数
 prerequisites:
   - "[[Discrete Random Variables]]"
   - "[[Poisson Distribution]]"
@@ -14,7 +16,6 @@ tags:
   - domain/statistics
   - level/A-Level
   - curriculum/Cambridge-9231
-  - curriculum/A-Level
   - syllabus/9231-4-5
   - type/deep
   - type/technique
@@ -49,9 +50,15 @@ $t$ is not a probability and not a variable you will ever solve for. It is a **c
 
 ![[pgf-coat-hooks.svg|860]]
 
-### 中文锚点 (Chinese Anchor)
+### 中文锚点
 
-一句话：概率生成函数把一张"取值—概率"的表**打包成一个式子**——每个概率挂在写着 $t^x$ 的钩子上，$t$ 本身不是概率、也不用解，只是钩子。打包以后，原本要一项一项做的事变成一步：**代 $t=1$** 得到概率之和 $1$（顺手求出未知常数）；**求导再代 $t=1$** 得到均值，**求两次导**得到方差；两个**独立**变量之和的生成函数就是两个生成函数**相乘**（多项式相乘正好把"凑出同一个和"的方式全部收集起来）。反过来，把式子展开，$t^k$ 的系数就是 $P(X=k)$，认出形状就认出了分布（$(q+pt)^n$ 是二项分布，$e^{\lambda(t-1)}$ 是泊松分布）。要求：变量取非负整数值；相乘那一步**必须独立**。考试常见的坑：先代 $t=1$ 再求导（顺序反了）、方差公式漏掉 $+G'(1)$、把不独立的变量的生成函数相乘。
+想象墙上一排衣帽钩依次贴着 $t^0, t^1, t^2, \dots$ 的号码牌，把每个取值 $k$ 对应的概率 $P(X=k)$ 当成重量挂在第 $k$ 号钩子上；把这一排钩子写成一个多项式或幂级数，它就是**概率生成函数** $G_X(t)$。这里的字母 $t$ 不是要求解的未知数，也不是概率；它只是一个带编号的挂钩，把散落的概率分隔开、收进同一个代数式，便于整体做代数运算：令 $t = 1$ 就是把所有挂钩上的概率加起来核对总和为 $1$；先对 $t$ 求导再令 $t = 1$，求导会把每个钩子的号码摘下来乘到概率上，从而提取均值与方差（方差需二阶导）；如果把两个**相互独立**的随机变量的生成函数直接相乘，相乘时 $t^i \cdot t^j = t^{i+j}$，指数相加会自动把所有凑成同一总和的配对归拢到同一个钩子上。
+
+---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge 9231 Paper 4 (§4.5):** read all four moves in full — building $G_X(t)$ (including $G_{aX+b}(t) = t^b G_X(t^a)$), extracting $E(X) = G_X'(1)$ and $\operatorname{Var}(X) = G_X''(1) + G_X'(1) - \{G_X'(1)\}^2$, reading coefficients via binomial expansion, and multiplying PGFs of **independent** variables.
+> - **Cambridge 9709 / Edexcel IAL / IB / AP:** not examined (even though the shared MF19 booklet prints the PGF moment lines).
 
 ## Notation
 
@@ -217,7 +224,7 @@ Every PGF question on the paper is one or more of four moves: **build** a PGF fr
 - **Random sums — insurance and queues.** If $N$ claims arrive in a year (PGF $G_N$) and each claim's size has PGF $G_X$, the total has PGF $G_N\big(G_X(t)\big)$ — a PGF *of* a PGF, and the branching process is the same composition run generation after generation. Actuaries, telecom engineers and epidemiologists modelling superspreading all live in this expression.
 - **Physics.** A partition function $Z = \sum e^{-E_i/kT}$ is a generating function over energy states, and the statistical-mechanics shortcut that pulls the internal energy out of it by differentiating — the *Beyond* callout of [[Internal Energy]] shows $U = -\partial \ln Z/\partial\beta$ — is $G'(1) = E(X)$ in a different costume.
 
-## Common Misconceptions (Teaching Notes)
+## Common Misconceptions
 
 ### 1. Substituting $t = 1$ before differentiating
 $G_X(1) = 1$ always; its derivative is $0$. **Fix:** differentiate the *function of $t$*, and only then put $t = 1$ — write $G'(t) = \dots$ as a line of its own.
@@ -240,6 +247,18 @@ Leaving $k$ unknown, or "finding" it some harder way. **Fix:** every printed PGF
 ### 7. Expanding the whole series when two terms are asked
 Case 3B needs the coefficients of $t^3$ and $t^4$, nothing more. **Fix:** decide which powers you need *before* expanding, and stop there.
 
+## Check your understanding
+
+> [!success]- 1. $X$ has probability generating function $G_X(t) = k(1 + 2t + t^3)$. Find $k$, $E(X)$, and $\operatorname{Var}(X)$.
+> Total probability: $G_X(1) = k(1 + 2 + 1) = 4k = 1 \Rightarrow k = \tfrac14$.
+> Differentiate **before** substituting $t = 1$: $G_X'(t) = \tfrac14(2 + 3t^2) \Rightarrow E(X) = G_X'(1) = \tfrac54$; and $G_X''(t) = \tfrac14(6t) \Rightarrow G_X''(1) = \tfrac32$. Remember the $+G_X'(1)$ term: $\operatorname{Var}(X) = \tfrac32 + \tfrac54 - \big(\tfrac54\big)^2 = \tfrac{11}{4} - \tfrac{25}{16} = \tfrac{19}{16}$.
+
+> [!success]- 2. Independent random variables $X \sim \mathrm{Po}(2)$ and $Y \sim \mathrm{Po}(5)$ have PGFs $e^{2(t-1)}$ and $e^{5(t-1)}$. Use PGFs to identify the distribution of $X + Y$, and find the PGF of $W = 2X + 1$.
+> Because $X$ and $Y$ are **independent**, $G_{X+Y}(t) = e^{2(t-1)}e^{5(t-1)} = e^{7(t-1)}$, which is the PGF of **$\mathrm{Po}(7)$**. For $W = 2X + 1$, relabel the hooks: $G_W(t) = E(t^{2X+1}) = t\,G_X(t^2) = t\,e^{2(t^2 - 1)}$.
+
+> [!success]- 3. Why is $\operatorname{Var}(X) = G_X''(1) + G_X'(1) - \{G_X'(1)\}^2$ rather than $G_X''(1) - \{G_X'(1)\}^2$?
+> Differentiating $t^x$ twice yields $x(x-1)t^{x-2}$, so at $t = 1$ we get the second factorial moment $G_X''(1) = E[X(X-1)] = E(X^2) - E(X)$. Adding back $G_X'(1) = E(X)$ recovers $E(X^2)$ before subtracting $\{E(X)\}^2$.
+
 ## Exam Notes
 
 ### Cambridge 9231 — Further Probability & Statistics, §4.5
@@ -253,7 +272,7 @@ Three learning objectives, and a PGF question on every recent Paper 4 (6–9 mar
 
 ### Where it is *not* examined
 
-Among the boards this vault covers, **9231 is the only one that examines PGFs** — verified against the syllabus PDFs: **Cambridge 9709** never asks them (its shared MF19 booklet prints the three PGF lines, which is not an invitation); **Edexcel IAL** lists $G(t)$ in its notation appendix but no unit examines it; **OxAQA 9660**'s formula booklet carries a generating-functions page that belongs to its *Further* Mathematics sibling, not to 9660; **AP Statistics**, **IB AA / AI**, **0580** and **0606** have none of it. Outside the vault's boards, UK Edexcel Further Statistics 2 and OCR MEI examine PGFs in the same shape.
+Among the major international syllabuses, **Cambridge 9231 is the only one that examines PGFs** — verified against the syllabus PDFs: **Cambridge 9709** never asks them (its shared MF19 booklet prints the three PGF lines, which is not an invitation); **Edexcel IAL** lists $G(t)$ in its notation appendix but no unit examines it; **OxAQA 9660**'s formula booklet carries a generating-functions page that belongs to its *Further* Mathematics sibling, not to 9660; **AP Statistics**, **IB AA / AI**, **0580** and **0606** have none of it. Domestic UK Edexcel Further Statistics 2 and OCR MEI examine PGFs in the same shape.
 
 ### Beyond high school — University
 
@@ -264,15 +283,15 @@ The PGF is the discrete member of a family. Replace $t^X$ by $e^{tX}$ and you ha
 
 ## Connections
 
-- **Parent:** [[Discrete Random Variables]] — the pmf, $E(X)$, $\operatorname{Var}(X)$, binomial and geometric; the PGF is that card's table written as one expression, and the binomial and geometric results are re-derived here in two lines each.
+- **Parent:** [[Discrete Random Variables]] — the pmf, $E(X)$, $\operatorname{Var}(X)$, binomial and geometric; the PGF packages that distribution table into one expression and re-derives the binomial and geometric moments in two lines each.
 - **The distributions it packages:** [[Poisson Distribution]] ($e^{\lambda(t-1)}$ and the pooling rule proved by multiplication), [[Discrete Random Variables]] (binomial $(q+pt)^n$, geometric $\tfrac{pt}{1-qt}$).
 - **The rules it re-proves:** [[Linear Combinations of Random Variables]] — $E(X+Y) = E(X) + E(Y)$ always, but the product of PGFs (like the sum of variances) needs independence.
 - **The algebra it borrows:** [[Binomial Series]] (negative-power expansions for reading probabilities out of fractions), [[Arithmetic and Geometric Progressions]] (the uniform and geometric PGFs), [[Differentiation]] (quotient and chain rules at $t = 1$), [[Permutations and Combinations]] (Case 1B's counting; the coefficient of $t^k$ as a count of ways).
 - **The counting it shares:** [[Chi-Squared Tests]] and [[Non-Parametric Tests]] — *count the ways* by hand there, by polynomial multiplication here.
 - **For 9231 students:** [[MF19 Reference (9231)]] — $G_X(t) = E(t^X)$, $E(X) = G_X'(1)$ and the variance line are printed; the named PGFs, the product rule and $G_{aX+b}(t) = t^bG_X(t^a)$ are **not** — build them.
+- **Story:** [[Ramanujan and Hardy]] — Euler's partition product $\prod(1-x^k)^{-1}$ is the first famous generating function, and the 1918 Hardy–Ramanujan formula for its coefficients is the story's mathematics.
 
 ---
-- **Story:** [[Ramanujan and Hardy]] — Euler's partition product $\prod(1-x^k)^{-1}$ is the first famous generating function, and the 1918 Hardy–Ramanujan formula for its coefficients is the story's mathematics.
 
 ## LaTeX Reference
 

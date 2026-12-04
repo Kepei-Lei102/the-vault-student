@@ -1,10 +1,10 @@
 ---
 chinese: 伦理与所有权 (lúnlǐ yǔ suǒyǒuquán)
+aliases:
+  - 伦理与所有权
 prerequisites:
   - "[[Data Security]]"
   - "[[Program Development Life Cycle and Testing]]"
-  - "[[Learning as Verification]]"
-  - "[[Stats Lies Hall of Fame]]"
   - "[[Automated Systems and Robotics]]"
 leads_to:
   - "[[Data Protection and Privacy]]"
@@ -102,7 +102,7 @@ Read the three side by side and the same skeleton shows through: **the public be
 
 The syllabus asks for *the impact of acting ethically or unethically for a given situation*, and the exam's situations are small: a developer unfamiliar with the IDE, a tester who finds a bug in code already signed off, a manager and her team. The right answers are small too — say so, ask for training, report the fault — and the reason they matter is that the same choice, scaled up, produced the following.
 
-![[ethics-horizon-comic.png|640]]
+![[ethics-horizon-comic.webp|640]]
 
 **The Post Office Horizon scandal (UK, 1999–2024).** Horizon was the accounting system installed in every British sub-post office. It contained bugs that created phantom shortfalls in branch accounts. Rather than doubt the software, the Post Office prosecuted the sub-postmasters — more than **900** of them between 1999 and 2015 — for theft and false accounting; people were bankrupted, imprisoned, and several took their own lives. Engineers at the supplier knew of the bugs; internal knowledge of remote access to branch accounts was not disclosed in court. The convictions began to be overturned in 2021 after a group of sub-postmasters won a civil case in 2019, and in 2024 Parliament passed an Act quashing them wholesale. Every layer failed: the law took two decades, the company's incentive was to defend its system, and the people who knew the software was unreliable did not say so where it counted. *Duty to the public interest; honesty about what the software does.*
 

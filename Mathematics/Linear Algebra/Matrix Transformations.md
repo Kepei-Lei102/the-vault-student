@@ -1,5 +1,7 @@
 ---
 chinese: 矩阵变换 (jǔzhèn biànhuàn)
+aliases:
+  - 矩阵变换
 prerequisites:
   - "[[Matrix]]"
   - "[[Identity Matrix]]"
@@ -26,6 +28,7 @@ tags:
   - notation/matrix
   - misconception/reflection-axis-confusion
   - misconception/rotation-direction
+  - curriculum/Cambridge-9231
 ---
 
 # Matrix Transformations 矩阵变换
@@ -46,11 +49,11 @@ At 9260, all transformations are centred on the origin.
 
 Every $2 \times 2$ matrix encodes a rule for moving points around the plane. To find where a point ends up, you multiply the matrix by the point's coordinates (written as a column). The matrix is the machine; the column vector is the input; the result is the output.
 
-### 中文锚点 (Chinese Anchor)
+### 中文锚点
 
-矩阵变换：用一个$2 \times 2$矩阵乘以坐标来实现几何变换。
+用两根手指在手机屏幕上旋转、缩放一张照片，几百万个像素同时移动，但原本笔直、等间距的网格线依然笔直、平行、间距均匀，坐标原点也稳稳钉在原地。正因为整张网格步调一致地变形，根本不需要给每个像素单独写规则——只要盯住横向一步 $(1, 0)$ 和纵向一步 $(0, 1)$ 各自落到了哪里，整张图上所有点的新位置就全都定了；把这两个落点的坐标各自竖着写成一列、并排放好，就得到那个 $2 \times 2$ 变换矩阵的两列。
 
-每种变换（旋转、反射、放大）都对应一个特定的矩阵。
+---
 
 ## The Unit Square
 

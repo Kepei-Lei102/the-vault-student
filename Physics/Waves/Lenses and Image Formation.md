@@ -3,6 +3,7 @@ chinese: 透镜与成像 (tòujìng yǔ chéngxiàng)
 aliases:
   - Thin Lenses
   - Converging and Diverging Lenses
+  - 透镜与成像
 prerequisites:
   - "[[Reflection and Refraction]]"
 leads_to: []

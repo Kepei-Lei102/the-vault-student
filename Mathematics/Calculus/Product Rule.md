@@ -1,5 +1,7 @@
 ---
 chinese: 乘法法则 (chéngfǎ fǎzé)
+aliases:
+  - 乘法法则
 prerequisites:
   - "[[Differentiation]]"
   - "[[Power Rule]]"
@@ -18,7 +20,6 @@ tags:
   - level/pre-IB
   - level/pre-AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
   - curriculum/IB-AI
   - curriculum/AP-Calculus-BC
@@ -33,6 +34,8 @@ tags:
   - type/proof
   - notation/derivative
   - misconception/derivative-of-product-is-product-of-derivatives
+  - curriculum/Cambridge-9709
+  - type/deep
 ---
 
 # Product Rule 乘法法则
@@ -62,13 +65,7 @@ This is **not a separate axiom** — we derive it from the Product Rule below. B
 
 ## 中文锚点 (Chinese Anchor)
 
-乘法法则：**两个函数相乘的导数 = 第一个的导数 × 第二个 + 第一个 × 第二个的导数**。
-
-$$\bigl(uv\bigr)' = u'v + uv'$$
-
-关键直觉：当 $u$ 和 $v$ 同时变化一点点时，乘积 $uv$ 的变化由两部分组成 —— $u$ 变化带来的 $v \cdot du$，加上 $v$ 变化带来的 $u \cdot dv$。还有一块二阶小项 $du \cdot dv$，但它比一阶项小得多，取极限时就消失了。下面的矩形图让这件事一目了然。
-
-商法则：$\left(\dfrac{u}{v}\right)' = \dfrac{u'v - uv'}{v^2}$ —— 注意分子的顺序和减号，别写反。
+一家店每天的营业额 = 单价 × 卖出的件数。假设下周单价涨了一点，卖出的件数也多了一点，营业额会多出多少？多出来的部分可以分成两条：原来的每一件都多收了一点单价，这是一条；多卖出的那几件按原来的单价收钱，这是另一条。还有一个小角——涨的那点单价 × 多卖的那几件——但它是"小 × 小"，变化一缩小它就先消失。乘法法则说的就是这件事：$(uv)' = u'v + uv'$，每个因子变一下、另一个按住不动，各贡献一条，再相加。它也解释了为什么想当然的 $u'v'$ 是错的：那只是那个小角，恰恰是唯一会消失的部分。下面的矩形图画的就是这两条和那个角。
 
 ## Why It Works — First Principles Proof
 

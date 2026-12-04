@@ -1,0 +1,156 @@
+{
+ "git_version": "git version 2.54.0 (Apple Git-157)",
+ "A": {
+  "fsck_returncode": 0,
+  "fsck_output": "",
+  "log": [
+   "2bedc86 Explain the period",
+   "77505b6 Add the measurements",
+   "635b985 First draft"
+  ],
+  "show_report": "# Pendulum lab\n\nMethod: time 10 swings, divide by 10.\n\nResults: see data.csv\n",
+  "ours": [
+   "635b9856ef98909cf2e830dd2f6709595af32ef0",
+   "77505b617e40eb1f144e261ab83c3fc53eeaa9a7",
+   "2bedc8653c80c051531917852c5f0293dab80700"
+  ],
+  "git": [
+   "635b9856ef98909cf2e830dd2f6709595af32ef0",
+   "77505b617e40eb1f144e261ab83c3fc53eeaa9a7",
+   "2bedc8653c80c051531917852c5f0293dab80700"
+  ],
+  "identical": true,
+  "hello_ours": "ce013625030ba8dba906f756967f9e9ca394464a",
+  "hello_git": "ce013625030ba8dba906f756967f9e9ca394464a",
+  "cat_commit": "tree 01a2b528ba08256ce5100ea01d464817847fd855\nparent 635b9856ef98909cf2e830dd2f6709595af32ef0\nauthor Lin Wei <lin@example.com> 1790003600 +0800\ncommitter Lin Wei <lin@example.com> 1790003600 +0800\n\nAdd the measurements\n",
+  "cat_tree": "100644 blob e1a19f3530a288430491b17cd6db587c674f6c43\tdata.csv\n040000 tree 8b2d0f2cc8def5f1439620e2f7cdeb055cf2f330\tfigures\n100644 blob c30147b2558570ad454901dba907bd0af1b18d79\treport.md\n"
+ },
+ "B": {
+  "bytes_packed": 26653,
+  "files": 50,
+  "commits": 100,
+  "full_copies": 5000,
+  "blobs": 149,
+  "objects": 349,
+  "objects_expected": 349,
+  "bytes_one_file": 1007,
+  "bytes_full_copies": 5077745,
+  "bytes_objects": 153472
+ },
+ "C": {
+  "commits": 10,
+  "changed": 10,
+  "last_before": "6cc6fe5c26c3",
+  "last_after": "9a665df010e3"
+ },
+ "D": {
+  "trials": 400,
+  "agree_on_conflict": 400,
+  "both_clean": 240,
+  "agree_clean_output": 240,
+  "disagreements": [],
+  "n_disagreements": 0,
+  "clean_demo": {
+   "returncode": 0,
+   "output": "Auto-merging report.md\nMerge made by the 'ort' strategy.\n report.md | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+   "file": "# Pendulum lab\n\nMethod: time 10 swings, divide by 10.\n\nResult: T = 1.27 s (+/- 0.02 s) at 40 cm.\n\nConclusion: T grows like the square root of length.\n"
+  },
+  "conflict_demo": {
+   "returncode": 1,
+   "output": "Auto-merging report.md\nCONFLICT (content): Merge conflict in report.md\nAutomatic merge failed; fix conflicts and then commit the result.",
+   "file": "# Pendulum lab\n\nMethod: time 10 swings, divide by 10.\n\n<<<<<<< HEAD\nResult: T = 1.27 s (+/- 0.02 s) at 40 cm.\n=======\nResult: T = 1.29 s at 40 cm.\n>>>>>>> partner\n\nConclusion: T grows with length.\n"
+  }
+ },
+ "E": {
+  "rows": [
+   {
+    "commits": 16,
+    "steps": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "max_steps": 4,
+    "log2": 4.0
+   },
+   {
+    "commits": 64,
+    "steps": [
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    "max_steps": 6,
+    "log2": 6.0
+   },
+   {
+    "commits": 256,
+    "steps": [
+     8,
+     8,
+     8,
+     8,
+     8,
+     8
+    ],
+    "max_steps": 8,
+    "log2": 8.0
+   },
+   {
+    "commits": 1024,
+    "steps": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "max_steps": 10,
+    "log2": 10.0
+   },
+   {
+    "commits": 4096,
+    "steps": [
+     12,
+     12,
+     12,
+     12,
+     12,
+     12
+    ],
+    "max_steps": 12,
+    "log2": 12.0
+   }
+  ],
+  "example": {
+   "bad": 813,
+   "log": [
+    "# bad: [71ac23ffb5523812fbda95e52f38cbeafe4bb6ac] c1023",
+    "# good: [b56076e32f01bb4161bdf9ba37cc203b4015fc48] c0",
+    "# good: [4c398fb0f6305f87da87ccfd477311d3cd80fae9] c511",
+    "# good: [ee5c7b156b9aa2d99759962f10c4c5f03c9c9194] c767",
+    "# bad: [dd596dd85af9b6cc3cada291c9920de1152218c5] c895",
+    "# bad: [ef828cae349bb1a16025ec5d1e3540a732a45715] c831",
+    "# good: [56d086c93231772befa6ebcf378aa3342e41b1fa] c799",
+    "# bad: [62bb277fa21397a2a19efef8740f20fd1c57b5c9] c815",
+    "# good: [95ebd28182378ec2d44c8eac02f1787067c61a8e] c807",
+    "# good: [6ded4a4b4199a96ea67b6cbb324661c49b627f6f] c811",
+    "# bad: [5c16a211fb874d33f158f462cb7a06979accc072] c813",
+    "# good: [a56ce24624e704699efeac40eb8eb59bd7157596] c812",
+    "# first bad commit: [5c16a211fb874d33f158f462cb7a06979accc072] c813"
+   ]
+  }
+ },
+ "F": {
+  "ref_bytes": 41,
+  "ref_text": "3f4b5a3415bdcce84a9e12c85a7a35f0fa814cfb",
+  "head": "ref: refs/heads/main"
+ }
+}

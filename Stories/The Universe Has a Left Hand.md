@@ -1,5 +1,7 @@
 ---
 chinese: 宇宙竟然分左右 (yǔzhòu jìngrán fēn zuǒyòu)
+aliases:
+  - 宇宙竟然分左右
 prerequisites:
   - "[[Nuclear Physics]]"
 leads_to: []
@@ -56,7 +58,7 @@ Lee and Yang investigated a puzzle in particle decays. In their 1956 paper, they
 
 This was not a declaration that evidence did not matter. It was a demand to stop lending one set of evidence to another question.
 
-![[wu-mirror-comic.png|680]]
+![[wu-mirror-comic.webp|680]]
 
 *An imagined 1950s magazine cartoon: the dialogue and literal mirror are a joke, not a reconstruction. The real experiment used radioactive nuclei and counters.*
 

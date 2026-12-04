@@ -1,10 +1,11 @@
 ---
 chinese: 结构化查询语言 (jiégòuhuà cháxún yǔyán) / SQL
+aliases:
+  - 结构化查询语言 (jiégòuhuà cháxún yǔyán)
 prerequisites:
   - "[[Relational Databases]]"
 leads_to:
   - "[[NoSQL and Distributed Data]]"
-  - "[[Data Security]]"
   - "[[Programming Paradigms]]"
 tags:
   - subject/computer-science
@@ -305,7 +306,7 @@ Donald Chamberlin and Raymond Boyce designed SEQUEL at IBM's San José laborator
 
 ### Declarative, and what that buys
 
-You never told the database to loop. That is not a convenience; it is the reason the same query can run on a laptop or on a thousand-machine cluster unchanged — the *how* was never in the statement, so the engine is free to change it. [[Decouple and Recouple]] would call this knowledge-axis decoupling; [[Program Design]]'s modules are the same idea inside a program. Declarative languages are a 9618 §20.1 paradigm in their own right ([[Declarative Programming]]), and SQL is the one every student has already used.
+You never told the database to loop. That is not a convenience; it is the reason the same query can run on a laptop or on a thousand-machine cluster unchanged — the *how* was never in the statement, so the engine is free to change it. [[Decouple and Recouple]] would call this knowledge-axis decoupling; [[Program Design]]'s modules are the same idea inside a program. Declarative languages are a 9618 §20.1 paradigm in their own right ([[Programming Paradigms|Declarative Programming]]), and SQL is the one every student has already used.
 
 ## Exam Notes
 

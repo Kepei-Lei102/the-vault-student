@@ -1,5 +1,7 @@
 ---
 chinese: 内存与存储层级 (nèicún yǔ cúnchǔ céngjí)
+aliases:
+  - 内存与存储层级
 prerequisites:
   - "[[Logic Gates]]"
   - "[[Flip-Flops]]"

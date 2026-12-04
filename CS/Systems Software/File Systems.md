@@ -1,5 +1,7 @@
 ---
 chinese: 文件系统 (wénjiàn xìtǒng)
+aliases:
+  - 文件系统
 prerequisites:
   - "[[Secondary Storage]]"
   - "[[Operating Systems]]"

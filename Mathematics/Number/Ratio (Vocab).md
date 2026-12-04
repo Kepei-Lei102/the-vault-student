@@ -35,10 +35,14 @@ A ratio is the **part-to-part** picture; a fraction is the **part-to-whole** pic
 
 ### 中文锚点
 
-比 = 几个量之间"份数"的对照。$3 : 5$ 读作"三比五"；英文读 "three to five"。把 $A$ 比作 3 份，$B$ 比作 5 份，两者的比值 $\dfrac{A}{B} = \dfrac{3}{5}$。
+按 $1 : 4$ 的比例冲酸梅汤——一份原浆兑四份水，不管冲一小杯还是一大壶，只要两个数按同一个倍数一起放大，酸甜味就丝毫不差。日常最容易栽的跟头，就是把「部分比部分」和「部分比整体」搞混：$1 : 4$ 兑进杯子，一共是 $1 + 4 = 5$ 份，所以原浆占整杯饮料的 $\tfrac{1}{5}$，而不是 $\tfrac{1}{4}$。
+
+---
 
 > [!warning] Ratio vs fraction
 > Ratio $3 : 5$ is **not** $\dfrac{3}{5}$ of anything. If boys and girls are in ratio $3 : 5$, then boys are $\dfrac{3}{8}$ of the class (not $\dfrac{3}{5}$), because the whole class is $3 + 5 = 8$ parts. Ratio compares **part to part**; the fraction compares **part to whole**.
+
+---
 
 ## Key Vocabulary
 

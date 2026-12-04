@@ -1,5 +1,7 @@
 ---
 chinese: t 检验 (t jiǎnyàn) — 小样本下的均值推断
+aliases:
+  - t 检验 (t jiǎnyàn) — 小样本下的均值推断
 prerequisites:
   - "[[Hypothesis Tests]]"
   - "[[Sampling and Estimation]]"
@@ -16,7 +18,6 @@ tags:
   - level/AP
   - level/IB
   - curriculum/Cambridge-9231
-  - curriculum/A-Level
   - curriculum/AP-Statistics
   - curriculum/IB-AI
   - syllabus/9231-4-2
@@ -32,7 +33,7 @@ tags:
 
 # t-Tests t 检验
 
-> *Every test of a mean you have met so far quietly assumed you knew the population's spread, or had so much data that guessing it cost nothing. A brewer with four barrels has neither. This card is what he did about it — and it turns out that almost every real experiment is the brewer's situation, not the textbook's.*
+> *Every test of a mean you have met so far quietly assumed you knew the population's spread, or had so much data that guessing it cost nothing. A brewer with four barrels has neither. Student's $t$-test is what he did about it — and it turns out that almost every real experiment is the brewer's situation, not the textbook's.*
 
 ## Definition
 
@@ -52,11 +53,23 @@ Recall from [[Sampling and Estimation]] that $\bar{X}$ has standard error $\sigm
 
 The whole subject then reduces to a swap: wherever the $z$-machinery of the parent cards said "look up $1.96$", you now look up $t_{n-1}$'s value instead — larger, by an amount that shrinks as $n$ grows.
 
-### 中文锚点 (Chinese Anchor)
+### 中文锚点
 
-**t 检验**（也叫**学生 t 检验**，Student's t-test）解决的是：总体方差**未知**、样本又**小**的时候，怎样对均值下结论。中国教材里这一节通常就排在正态分布 z 检验后面，关键差别只有一个：把未知的 $\sigma$ 换成样本标准差 $s$ 之后，统计量不再服从标准正态，而服从**自由度**为 $n-1$ 的 t 分布——尾巴更厚，临界值更大，样本越小差得越多。
+一百多年前都柏林吉尼斯酒厂的化学家抽检新到的大麦时，每批只舍得打开四桶：样本太少，谁也不知道整批大麦真实的波动幅度 $\sigma$，只能拿这四桶数据自己算出的样本标准差 $s$ 顶替上去。可只有四个数的时候，它们完全可能纯属巧合地挤成小小一团；一旦分母里的 $s$ 碰巧偏小，除出来的 $t$ 值（检验统计量）就会被猛然放大，如果还照搬标准正态曲线去下结论，就会把普通的运气起伏误判成显著差异。**学生 $t$ 分布**正是把「用 $s$ 估计 $\sigma$ 带来的额外摇晃」如实算进账里的标尺：它在**自由度** $\nu = n - 1$ 较小时两侧尾部明显更厚、临界门槛更高；随着样本量增大，$s$ 越来越稳，这条曲线就会平滑地贴回标准正态曲线。
 
-术语对照：**自由度**（degrees of freedom, $\nu$）；**单样本 t 检验**（one-sample）；**双样本 t 检验**（two-sample，独立样本）；**配对 t 检验**（paired，同一对象前后两次）；**合并方差**（pooled variance, $s_p^2$）；**置信区间**（confidence interval）。中文的"配对"二字比英文 *paired* 更直白：一对一对地比，而不是两堆一起比——这正是本卡最大的考点。
+### Key Vocabulary · 术语对照
+
+| English | 中文 | 核心区分 |
+|---|---|---|
+| degrees of freedom ($\nu$) | 自由度 | 均值固定后可自由变动的离差个数（单样本 $n-1$，合并双样本 $n_1+n_2-2$） |
+| one-sample $t$-test | 单样本 $t$ 检验 | 单组小样本对比目标均值 $\mu_0$（总体正态、$\sigma$ 未知） |
+| paired $t$-test | 配对 $t$ 检验 | **同一批对象**测前后两次，先作差 $d_i = x_i - y_i$ 再跑单样本 $t$ |
+| two-sample pooled $t$-test | 合并方差双样本 $t$ 检验 | **两批独立对象**，且已知两总体方差相等时合并算 $s_p^2$ |
+| confidence interval | 置信区间 | $\bar{x} \pm t_{\nu}(p)\,s/\sqrt{n}$ |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge 9231 Paper 4 (§4.2):** read all **four engines** — one-sample $t$, paired $t$, **pooled** two-sample $t$ (when equal variances are assumed), and large-sample two-sample $z$ (when equal variances are *not* assumed).
+> - **AP Statistics (Unit 7) & IB AI SL/HL:** use one-sample $t$, paired $t$, and **unpooled Welch two-sample $t$** (`Beyond syllabus` box) via calculator; do not pool two-sample variances unless instructed.
 
 ## Notation
 
@@ -119,7 +132,7 @@ $$f(t) \;\propto\; \left(1 + \frac{t^2}{\nu}\right)^{-\frac{\nu+1}{2}}, \qquad \
 
 Read the marksman off it: it decays like a *power* of $t$, not like $e^{-t^2/2}$ — that is the fat tail in symbols. And as $\nu \to \infty$, $\left(1 + \frac{t^2}{\nu}\right)^{-\nu/2} \to e^{-t^2/2}$ — the limit $\left(1 + \frac{x}{n}\right)^n \to e^x$ from [[Exponential Function]] in disguise — which *is* the standard normal. The collapse you watched in the animation is that limit happening.
 
-**So was it Gosset's trial and error?** Half. In 1908 he worked out the first four moments of $S^2$, matched them to a curve, and — with no proof that $\bar{X}$ and $S$ were independent, which he admitted — **checked it by hand simulation**: three thousand measurements written on cards, shuffled, dealt into 750 samples of four, the ratio computed for each and tallied against his curve. It fitted. Fisher supplied the proof (1912, in a letter; in print by 1925), gave the exact density, and christened the letter $t$. So for a normal population the $t$-test is **not an approximation — it is exact**, a theorem about a ratio. The only approximation anywhere in this card enters when the population is *not* normal, and that is a separate question (robustness, in the Beyond notes).
+**So was it Gosset's trial and error?** Half. In 1908 he worked out the first four moments of $S^2$, matched them to a curve, and — with no proof that $\bar{X}$ and $S$ were independent, which he admitted — **checked it by hand simulation**: three thousand measurements written on cards, shuffled, dealt into 750 samples of four, the ratio computed for each and tallied against his curve. It fitted. Fisher supplied the proof (1912, in a letter; in print by 1925), gave the exact density, and christened the letter $t$. So for a normal population the $t$-test is **not an approximation — it is exact**, a theorem about a ratio. The only approximation enters when the population is *not* normal, and that is a separate question (robustness, in the Beyond notes).
 
 **Check it yourself — Gosset's experiment, rerun on a laptop.** Twenty thousand samples of four from a normal population, the ratio computed for each:
 
@@ -129,7 +142,7 @@ The tally follows $t_3$, not the normal — and the tail is not a nuance: about 
 
 ## The four engines — each with the real case it was built for
 
-Recall the five-step ritual of [[Hypothesis Tests]]: **state** $H_0, H_1$ with the parameter defined in words; **read the tails** off $H_1$'s wording; **compute** the statistic; **compare** with the critical value; **conclude in context** without over-claiming. Nothing about the ritual changes across this card. What changes is the engine in step 3 and the table in step 4 — and there are four engines. Each is stated below in a few lines and then **immediately run on the real Paper 4 question it exists for**, worked with the mark-scheme values, so no formula floats free of a case. Read tool, then case, then move on; the four together are the whole section.
+Recall the five-step ritual of [[Hypothesis Tests]]: **state** $H_0, H_1$ with the parameter defined in words; **read the tails** off $H_1$'s wording; **compute** the statistic; **compare** with the critical value; **conclude in context** without over-claiming. Nothing about the ritual changes here. What changes is the engine in step 3 and the table in step 4 — and there are four engines. Each is stated below in a few lines and then **immediately run on the real Paper 4 question it exists for**, worked with the mark-scheme values, so no formula floats free of a case. Read tool, then case, then move on; the four together are the whole section.
 
 ### Engine 1 — one sample, $\sigma$ unknown, $n$ small: the $t$-test and $t$-interval
 
@@ -230,7 +243,7 @@ $$5.7 \pm 2.120\sqrt{341.725\left(\frac{1}{10} + \frac{1}{8}\right)} = 5.7 \pm 2
 
 In words: **we are 95% confident that the true difference in mean scores, $\mu_X - \mu_Y$, lies between $-12.9$ and $24.3$.** Say it carefully — the 95% belongs to the *method*: intervals built this way capture the true difference in 95% of repeated samplings, and this one either did or did not (misconception 6 below). What it certainly says is that every difference from $-12.9$ to $24.3$ is compatible with the data at this level — including $0$.
 
-**(b)** *Tool: an interval is a test read backwards.* A 95% interval for $\mu_X - \mu_Y$ contains every value of the difference that a two-tailed 5% test would *not* reject. Zero lies inside $[-12.9, 24.3]$, so $H_0: \mu_X = \mu_Y$ is not rejected at 5%. One sentence, one mark — and worth understanding rather than memorising, because the same reading works for every interval on this card.
+**(b)** *Tool: an interval is a test read backwards.* A 95% interval for $\mu_X - \mu_Y$ contains every value of the difference that a two-tailed 5% test would *not* reject. Zero lies inside $[-12.9, 24.3]$, so $H_0: \mu_X = \mu_Y$ is not rejected at 5%. One sentence, one mark — and worth understanding rather than memorising, because the same reading works for every confidence interval.
 
 ---
 
@@ -277,12 +290,12 @@ This is one of the few techniques on the syllabus that was **invented at work, f
 
 - **The brewery.** William Sealy Gosset joined Guinness in Dublin in 1899 as a chemist, and his problem was that a brewery cannot afford large samples: a trial of a barley strain is a handful of plots, a check on a batch of stout is a few casks. The $z$-machinery of the day needed $\sigma$ known, or thirty-plus observations; he had four. So he worked out — by hand, and by shuffling three thousand cards of measurements to simulate samples of four — what the ratio $(\bar{x}-\mu)/(s/\sqrt{n})$ actually does, and published the answer in 1908 under the name **"Student"** because Guinness would not let employees publish. Fisher later proved his guess exact and gave the curve its letter. The alias story is in [[Stories/Inventing Variance]]; the point here is that the small sample was not a textbook simplification — it was the *cost constraint of a real factory*.
 - **Before and after — the paired design as medicine's workhorse.** Measure the same patients before and after a treatment, and the paired $t$ is the standard first analysis: blood pressure, reaction time, a symptom score. It works for exactly the reason engine 2's case shows — patients differ from one another far more than a treatment changes any one of them, and pairing removes that spread. Almost every "significant improvement" you read in a small clinical or psychology study is a $t$ statistic on differences.
-- **A/B testing.** Every dashboard that reports whether version B of a web page beat version A is running a two-sample test on means (or proportions) — and the default engine in that industry is the *unequal-variance* form, Welch's $t$ (below), because nobody assumes two live populations share a variance. The nightly decision "ship B / keep A" is this card's engine 4, run millions of times a day, with the same one-tailed-versus-two-tailed discipline and the same temptation to peek at the data before choosing the tail that [[Hypothesis Tests]] warns about.
+- **A/B testing.** Every dashboard that reports whether version B of a web page beat version A is running a two-sample test on means (or proportions) — and the default engine in that industry is the *unequal-variance* form, Welch's $t$ (below), because nobody assumes two live populations share a variance. The nightly decision "ship B / keep A" is Engine 4 above, run millions of times a day, with the same one-tailed-versus-two-tailed discipline and the same temptation to peek at the data before choosing the tail that [[Hypothesis Tests]] warns about.
 - **Benchmarking anything.** Two versions of a program timed on the same set of inputs; two models scored on the same test questions — that is a *paired* comparison, and the paired $t$ (or its non-parametric cousin) is the honest way to say whether one really beats the other rather than merely won a coin flip. Reporting an "improvement" without it is the most common statistical sin in technical writing.
 
 The honest edge is the parent card's: a significant $t$ says the effect is *detectable*, not that it is *large*. Nine athletes improved by four seconds; whether four seconds matters is a coaching question, and no table answers it.
 
-## Common Misconceptions (Teaching Notes)
+## Common Misconceptions
 
 ### 1. Using $z$ (1.96) with $s$ on a small sample
 
@@ -318,6 +331,18 @@ The parent card's misconception, still alive here.
 
 **Fix:** recall from [[Sampling and Estimation]] — the *method* catches $\mu$ 95% of the time; *this* interval either did or did not. The 95% belongs to the procedure, not to the interval you happen to hold.
 
+## Check your understanding
+
+> [!success]- 1. Twelve patients have blood pressure measured before and after a medication, vs twelve patients on drug $A$ compared with ten different patients on drug $B$ (assuming normal populations with common variance). State which $t$-engine and how many degrees of freedom $\nu$ apply to each study.
+> - **Same twelve patients before/after:** **paired $t$-test** on the $12$ differences, with $\nu = 12 - 1 = 11$ (never $22$).
+> - **Twelve on $A$ vs ten independent patients on $B$ (common variance):** **two-sample pooled $t$-test** using $s_p^2$, with $\nu = 12 + 10 - 2 = 20$.
+
+> [!success]- 2. From a random sample of $n = 9$ observations from a normal population, $\bar{x} = 52.0$ and $\sum(x - \bar{x})^2 = 72$. Find the unbiased variance estimate $s^2$ and set up a 95% confidence interval for $\mu$ (given $t_8(0.975) = 2.306$).
+> Unbiased sample variance: $s^2 = \dfrac{72}{9 - 1} = 9 \Rightarrow s = 3$. Standard error: $s/\sqrt{n} = 3/\sqrt{9} = 1$. Thus the 95% confidence interval is $52.0 \pm 2.306(1) = [49.7,\ 54.3]$.
+
+> [!success]- 3. Why must a small-sample one-sample $t$-test state the assumption *"the population is normally distributed"*, whereas a sample of $n = 60$ does not depend critically on population normality?
+> At small $n$, both $\bar{X}$'s normality and the exact $\chi^2_{n-1}$ distribution (and independence) of $S^2$ rely on the **population** being normal so their ratio follows $t_{n-1}$. At $n = 60$, the Central Limit Theorem makes $\bar{X}$ approximately normal and $S$ concentrates tightly near $\sigma$ regardless of moderate population skew.
+
 ## Exam Notes
 
 ### Cambridge 9231 — Further Probability & Statistics, §4.2
@@ -337,15 +362,15 @@ The same tools with two cultural differences worth knowing. AP builds the one-sa
 
 ### IB Mathematics: Applications and Interpretation
 
-$t$-tests live in **AI, at both SL and HL** — the two-sample $t$ with the $p$-value read from the GDC, hypotheses and tails set up by hand, and at HL the one-sample test for a mean with unknown variance. The calculator does the arithmetic; the marks are for hypotheses, tails, and the conclusion. **AA has no hypothesis testing at all** — for an AA student this card is enrichment their AI classmates sit exams on.
+$t$-tests live in **AI, at both SL and HL** — the two-sample $t$ with the $p$-value read from the GDC, hypotheses and tails set up by hand, and at HL the one-sample test for a mean with unknown variance. The calculator does the arithmetic; the marks are for hypotheses, tails, and the conclusion. **AA has no hypothesis testing at all** — for an AA student, $t$-inference is university-bound enrichment that AI classmates sit exams on.
 
 ### Where it is *not* examined
 
-**Cambridge 9709** stops at the parent cards' $z$-tests and large-sample intervals — its own fine print ("$\sigma$ known or $n$ large") is precisely the boundary this card crosses. **Edexcel IAL** states in its S3 unit that "a knowledge of the $t$-distribution is not required". **OxAQA 9660**, **0580**, **0606** and **IB AA** have none of it.
+**Cambridge 9709** stops at $z$-tests and large-sample intervals — its fine print ("$\sigma$ known or $n$ large") is precisely the boundary $t$-inference crosses. **Edexcel IAL** states in its S3 unit that "a knowledge of the $t$-distribution is not required". **OxAQA 9660**, **0580**, **0606** and **IB AA** have none of it.
 
 ### Beyond high school — University
 
-Every introductory statistics course runs on this card for a term; the additions are Welch's unequal-variance $t$ (below), the $F$-test for whether two variances are equal (which is why 9231 politely tells you to *assume* it), the ANOVA that generalises the two-sample $t$ to many groups, and — increasingly — the honest question of *effect size* alongside significance.
+Every introductory statistics course builds on these four engines for a term; the additions are Welch's unequal-variance $t$ (below), the $F$-test for whether two variances are equal (which is why 9231 politely tells you to *assume* it), the ANOVA that generalises the two-sample $t$ to many groups, and — increasingly — the honest question of *effect size* alongside significance.
 
 > [!info] Beyond syllabus — Welch's $t$: two small samples, variances not assumed equal
 > Recall engine 4's statistic, $\dfrac{\bar{x}-\bar{y}}{\sqrt{s_1^2/n_1 + s_2^2/n_2}}$. For **large** samples it is normal. For **small** samples with unequal variances it is approximately $t$, but with a fractional number of degrees of freedom given by the Welch–Satterthwaite formula
@@ -357,7 +382,7 @@ Every introductory statistics course runs on this card for a term; the additions
 
 ## Connections
 
-- **Parents:** [[Hypothesis Tests]] — the five-step ritual, tails from the claim, and the conclusion discipline, all reused verbatim; [[Sampling and Estimation]] — the standard error, the unbiased $s^2$ with its $n-1$, and the interval whose fine print this card removes.
+- **Parents:** [[Hypothesis Tests]] — the five-step ritual, tails from the claim, and the conclusion discipline, all reused verbatim; [[Sampling and Estimation]] — the standard error, the unbiased $s^2$ with its $n-1$, and the interval whose known-$\sigma$ restriction is lifted here.
 - **Engine underneath:** [[Normal Distribution]] — the $t$-curve is the normal with the wobble of $s$ priced in, and returns to it as $\nu \to \infty$; [[Linear Combinations of Random Variables]] — why the two-sample standard error adds variances.
 - **Continues in:** [[Chi-Squared Tests]] — the distribution already hiding in the $t$-statistic's denominator, examined in its own right; [[Non-Parametric Tests]] — the fallback the exam asks you to name when the normal assumption fails.
 - **The story:** [[Stories/Inventing Variance]] — Gosset, the brewery, and the alias.

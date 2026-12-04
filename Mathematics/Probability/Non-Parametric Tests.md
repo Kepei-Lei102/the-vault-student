@@ -1,5 +1,7 @@
 ---
 chinese: 非参数检验 (fēi cānshù jiǎnyàn) — 符号检验与 Wilcoxon 秩检验
+aliases:
+  - 非参数检验 (fēi cānshù jiǎnyàn) — 符号检验与 Wilcoxon 秩检验
 prerequisites:
   - "[[Hypothesis Tests]]"
   - "[[t-Tests]]"
@@ -15,7 +17,6 @@ tags:
   - domain/probability
   - level/A-Level
   - curriculum/Cambridge-9231
-  - curriculum/A-Level
   - syllabus/9231-4-4
   - type/deep
   - type/technique
@@ -63,15 +64,15 @@ And when there are **two separate groups** rather than one sample against a clai
 
 Each rung up the ladder uses more of the data and demands more of the population. The syllabus's own words: use a non-parametric test *"when sampling from a population which cannot be assumed to be normally distributed"* — and the Wilcoxon tests *"are valid only for symmetrical distributions"*.
 
-### 中文锚点 (Chinese Anchor)
+### 中文锚点
 
-一句话：数据长得不像正态、或者带着离谱的极端值时，别硬用 $t$ 检验——改用只看"在哪一边"或"排第几名"的检验。三个工具，各自**能说什么、要什么、差在哪**：
+十五名员工核对公司宣称的「薪资中位数 32,500 元」，屋里恰好坐着一位年薪 125,000 元的高管：只要直接拿平均数来判断，这一个极端高薪就会把整组结论带偏。**非参数检验**的办法是主动放弃具体数值的大小，改看「落在哪一边」或「排第几名」，不让单个离群值左右结果：**符号检验**（sign test）只数有多少人高过中位数、多少人低于中位数，把问题变成抛一枚均匀的硬币，对分布形状毫无要求；而 **Wilcoxon 符号秩检验**（signed-rank）与**秩和检验**（rank-sum）还会把差距的大小排成 $1$ 到 $n$ 的名次再加总——只要总体围绕中位数对称（或两组独立样本的分布形状相同），即使不服从正态分布，也能挖出比只看正负号多得多的信息。
 
-- **符号检验**（sign test）：只数每个数据落在假设中位数的**哪一边**。要求几乎没有——只要"高于/低于"说得清就行，工资、房价、排队时间都能用。能说的是：中位数是不是这个值（配对数据：两次测量的差是不是没有偏向）。代价是最不灵敏——它把"差多少"全扔了，十对数据里要九对同向它才肯开口。
-- **Wilcoxon 符号秩检验**（signed-rank）：既看哪一边，也看**差多远——但只按名次**。要求：总体要**对称**（不必正态）。能说的还是中位数，但灵敏得多——拼图那道题，符号检验说"证据不够"，它说"够了"，因为它听见了两个反例恰好是差得最小的两个。缺点：数据一歪（工资、房价这种一头长尾的），名次大的会天然堆到长尾那边，它就会冤枉一个其实成立的中位数——所以考题问"为什么 Wilcoxon 不合适"，答案是"数据有偏/有极端值，总体不一定对称"。
-- **Wilcoxon 秩和检验**（rank-sum）：两组**不同的人**（不是同一批人测两次），混在一起排名次，看小组的名次是不是集中在一头。要求：两组分布形状一样，同样不要正态。能说的是：两组是不是同一个总体（中位数是否相同）。缺点：如果数据本来是配对的，用它等于把配对信息扔掉了。
+---
 
-样本大到表里查不到临界值时用正态近似，别忘了 ±½ 的修正。考纲承诺不会出现并列名次、也不会出现恰好等于中位数的观测。考试里另一句常问的话："为什么配对 $t$ 检验不合适？"——因为差值的总体不一定正态。
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge 9231 Paper 4 (§4.4):** read the entire page — single-sample and paired **sign tests**, **Wilcoxon signed-rank** ($T = \min(P, Q)$) and **rank-sum** ($W = \min(R_m, m(m+n+1)-R_m)$) tests, rejecting when $T \le$ or $W \le$ the printed MF19 critical value, plus large-sample normal approximations with $\pm 0.5$ continuity correction.
+> - **Cambridge 9709 / Edexcel IAL / IB / AP Statistics:** not examined on those syllabuses (university and applied-research bridge).
 
 ## Notation
 
@@ -299,7 +300,7 @@ Two questions decide it: **is the data paired or two separate groups?** and **wh
 - **A/B tests on money.** Revenue per user, time on site, order value — right-skewed, zero-heavy, with occasional whales. Product-analytics teams test *medians* with sign and rank tests (and their bootstrap cousins) because a $t$-test on the mean is a test on whichever whale showed up this week.
 - **Robustness as a design principle.** One corrupted sensor reading, one mistyped salary, one child who stopped to tie a shoelace: in a rank test that observation moves by *one rank* at most, and the verdict barely notices. In a $t$-test it can *become* the verdict. Every branch of statistics that meets messy data — environmental monitoring, psychology, economics of income — leans on ranks for exactly this reason.
 
-## Common Misconceptions (Teaching Notes)
+## Common Misconceptions
 
 ### 1. Hypotheses about the mean
 
@@ -343,6 +344,17 @@ $T - 0.5$ instead of $T + 0.5$ in Case 2C.
 
 **Fix:** you are approximating $P(\text{integer statistic} \le t)$ by a continuous curve, so extend the region to $t + \tfrac12$; for $P(\ge t)$ use $t - \tfrac12$. Always toward the centre from the tail you are pricing.
 
+## Check your understanding
+
+> [!success]- 1. Eight paired differences $d_i$ have values $-3, +12, +1, +9, -5, +15, +7, +20$. Compute $P$, $Q$, and $T$ for a Wilcoxon matched-pairs signed-rank test.
+> Rank the magnitudes $\lvert d_i \rvert$: $1_1, 3_2, 5_3, 7_4, 9_5, 12_6, 15_7, 20_8$. The negative differences are $-3$ (rank $2$) and $-5$ (rank $3$), so $Q = 2 + 3 = 5$, $P = \tfrac12(8)(9) - 5 = 36 - 5 = 31$, and $T = \min(P, Q) = 5$.
+
+> [!success]- 2. Two independent samples of sizes $m = 5$ and $n = 9$ are pooled and ranked $1..14$, and the smaller sample's rank sum is $R_5 = 52$. What is the Wilcoxon rank-sum test statistic $W$, and do you reject $H_0$ when $W \le w_{\text{crit}}$ or $W \ge w_{\text{crit}}$?
+> Compute $m(m + n + 1) - R_m = 5(15) - 52 = 75 - 52 = 23$, so $W = \min(52, 23) = 23$. Wilcoxon critical tables list the **largest** value that leads to rejection, so you reject $H_0$ when **$W \le w_{\text{crit}}$** (provided the direction matches $H_1$ in a one-tailed test).
+
+> [!success]- 3. A dataset of $12$ household incomes is strongly right-skewed with one extreme millionaire value. Why is the **sign test** valid for testing a hypothesised population median, whereas both the **one-sample $t$-test** and the **Wilcoxon signed-rank test** fail their assumptions?
+> The $t$-test assumes a **normal** population (and tests the mean, which the outlier distorts), while the Wilcoxon signed-rank test requires a **symmetric** population about the median so positive and negative ranks are equally likely. Only the sign test makes no symmetry or normality assumption at all.
+
 ## Exam Notes
 
 ### Cambridge 9231 — Further Probability & Statistics, §4.4
@@ -358,7 +370,7 @@ Four learning objectives; a non-parametric question appears on almost every Pape
 
 ### Where it is *not* examined
 
-Among the boards this vault covers, **9231 is the only one that examines these tests** — verified against the syllabus PDFs: **Cambridge 9709** never asks them (its formula booklet is the shared MF19, so the Wilcoxon tables are printed there — do not be misled); **Edexcel IAL** has no sign or Wilcoxon test (its formula book's "non-parametric tests" heading holds only the $\chi^2$ statistic, and S3's only rank method is Spearman's correlation); **OxAQA 9660**, **AP Statistics**, **IB AA / AI**, **0580** and **0606** have none of it. Outside the vault's boards, the UK OCR MEI Further Statistics option carries both Wilcoxon tests, so British textbooks are a good second source.
+Among the major international boards, **Cambridge 9231 is the only one that examines these tests** — verified against the syllabus PDFs: **Cambridge 9709** never asks them (its formula booklet is the shared MF19, so the Wilcoxon tables are printed there — do not be misled); **Edexcel IAL** has no sign or Wilcoxon test (its formula book's "non-parametric tests" heading holds only the $\chi^2$ statistic, and S3's only rank method is Spearman's correlation); **OxAQA 9660**, **AP Statistics**, **IB AA / AI**, **0580** and **0606** have none of it. Domestic UK OCR MEI Further Statistics carries both Wilcoxon tests in the same form.
 
 ### Beyond high school — University
 

@@ -1,5 +1,7 @@
 ---
 chinese: TI-84 CE 使用指南
+aliases:
+  - TI-84 CE 使用指南
 prerequisites:
   - "[[Calculator Skills (Vocab)]]"
   - "[[Order of Operations (Vocab)]]"
@@ -8,9 +10,10 @@ tags:
   - subject/mathematics
   - domain/number
   - level/AP
-  - curriculum/AP
   - type/reference
   - calculator/ti-84-ce
+  - curriculum/AP-Calculus-AB
+  - curriculum/AP-Calculus-BC
 ---
 
 # TI-84 Plus CE Reference
@@ -35,9 +38,7 @@ The non-CAS TI-Nspire CX II is allowed on AP Calc; CAS versions of any model are
 
 ### 中文锚点
 
-**TI-84 Plus CE** 是美国 AP 考试的标准计算器（AP Calculus AB/BC、AP Statistics、AP Physics）。本卡列出基础操作、菜单导航、考试技巧。
-
-颜色屏幕，USB 充电，2015 年后的标准款。CAS 系列（如 TI-89, TI-Nspire CAS）在 AP Calc 是**禁用**的；TI-84 CE 是非 CAS，所有 AP 都允许。
+跟直接替你摆弄字母符号的计算机代数系统（CAS）不同，像 **TI-84 Plus CE** 这样的数值型图形计算器靠的是**画图、采样与数值逼近**：它在你划定的坐标窗口里描出函数曲线，用数值搜索定位零点与交点（`2nd CALC`），高精度算出某点的导数与定积分（`nDeriv`、`fnInt`），还能直接处理统计列表与概率分布（`STAT` / `DISTR`）。正因为它只看得到你框定的那一小块坐标区域，想用得稳，关键只有两件事：先把角度模式（弧度还是角度）和窗口范围设好，别让极值点或交点被切到屏幕外；再把最核心的五个菜单（`Y=`、`GRAPH`、`2nd CALC`、`MATH`、`STAT`）摸熟，让数值结果和解析推导互相印证。
 
 ---
 
@@ -268,8 +269,6 @@ This is the TI-84 CE equivalent of Casio's `SHIFT + SOLVE`.
 ---
 
 ## LaTeX Reference
-
-(For typing buttons in vault notes referring to the calculator.)
 
 | Button / sequence | Notes |
 |---|---|

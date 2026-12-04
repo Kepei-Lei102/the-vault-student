@@ -10,8 +10,8 @@ not a claim that the point is unimportant. Ask your tutor (or the AI reading thi
 vault) to search the cards before concluding anything is missing: the same content
 is often taught under a different heading.
 
-> **Edition** `student-2026-09-22` · built 2026-09-22 from commit `898c063` + uncommitted changes  
-> 485 cards · 793 diagrams · 175 explainers · 162 illustrations
+> **Edition** `student-2026-12-04` · built 2026-12-04 from commit `3b9494f` + uncommitted changes  
+> 494 cards · 802 diagrams · 179 explainers · 165 illustrations
 
 ---
 

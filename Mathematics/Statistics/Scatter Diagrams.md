@@ -1,5 +1,7 @@
 ---
 chinese: 散点图 (sǎndiǎn tú)
+aliases:
+  - 散点图
 prerequisites:
   - "[[Classifying Data]]"
   - "[[Statistical Charts]]"
@@ -11,7 +13,6 @@ leads_to:
 tags:
   - subject/mathematics
   - domain/statistics
-  - level/GCSE
   - level/IGCSE
   - level/pre-IB
   - level/pre-AP
@@ -23,6 +24,7 @@ tags:
   - type/visual-tool
   - misconception/correlation-vs-causation
   - misconception/extrapolation-reliability
+  - type/deep
 ---
 
 # Scatter Diagrams 散点图
@@ -41,7 +43,13 @@ Every other chart you've seen so far deals with **one variable at a time**: how 
 
 Plot one variable on each axis, mark a dot for each person (or item), and step back. If the cloud of dots slopes upward, the variables tend to increase together. If it slopes downward, one increases as the other decreases. If the dots look like someone sneezed on the page — there's no relationship.
 
-### 中文 Anchor
+### 中文锚点
+
+把夏天每一天的最高气温跟冰美式销量画在一张图上，一天只落一个点，横纵坐标各取当天的气温和销量这两个测量值，几十天攒下来就是一张**散点图**。这些点要是整体往右上爬，说明天越热冰咖啡卖得越多（**正相关**）；也可能一路往右下走（**负相关**），或者散成一团、看不出什么规律。不过，就算把冰美式销量跟泳池溺水救援人数画在一起，这堆点照样往右上爬，却绝不意味着喝冰咖啡导致溺水——背后是高温同时推高了这两件事；另外，拟合线只在有数据点的温度段里靠谱（**内插**），硬往零下二十度的寒冬延伸去猜销量（**外推**），迈出数据地盘一步就可能闹笑话。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|
@@ -305,7 +313,7 @@ $$r = \dfrac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sqrt{\sum (x_i - \bar{x})^2 \
 - **Correlation ≠ causation — and why this matters for AI.** Large language models (including the one helping build this vault) learn from vast amounts of data by finding statistical correlations — patterns like "these words tend to appear near those words." They are extraordinarily good at finding correlations, but they do **not** understand causation. They can tell you that umbrella sales and rain are correlated, but they cannot reason about *why* — they have no internal model of weather causing people to buy umbrellas. This is exactly why critical thinking remains essential when using AI: the model finds patterns, but **you** must judge whether those patterns reflect genuine causal relationships. The skill you're learning in this card — asking "is this correlation or causation?" — is the same skill you need when evaluating any AI output. (See also [[Probability Basics]] and [[Conditional Probability]] — the probability framework is the mathematical foundation underneath all of this.)
 
 > [!tip] Interactive exploration
-> Scatter diagrams and lines of best fit can be explored interactively using Python/Jupyter — try `matplotlib.pyplot.scatter()` and `numpy.polyfit()` to generate and fit your own data. See [[Jupyter Notebooks]].
+> Scatter diagrams and lines of best fit can be explored interactively using Python/Jupyter — try `matplotlib.pyplot.scatter()` and `numpy.polyfit()` to generate and fit your own data.
 
 ---
 

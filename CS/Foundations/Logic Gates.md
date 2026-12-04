@@ -1,9 +1,11 @@
 ---
 chinese: 逻辑门 (luójí mén)
+aliases:
+  - 逻辑门
 prerequisites:
   - "[[Logic]]"
+  - "[[Number Bases]]"
   - "[[Set Operations]]"
-  - "[[Truth Table (Vocab)]]"
 leads_to:
   - "[[The Transistor as a Switch — How Analog Becomes Digital]]"
   - "[[Half-Adder and Full-Adder]]"
@@ -11,7 +13,6 @@ leads_to:
   - "[[Karnaugh Maps]]"
   - "[[Flip-Flops]]"
   - "[[Recursion]]"
-  - "[[Number Bases]]"
   - "[[Bitwise Operations]]"
   - "[[Pipelining and Simultaneous Multithreading]]"
   - "[[CPU Architecture and the Fetch-Execute Cycle]]"
@@ -440,10 +441,12 @@ Exam notes:
 
 - **Mathematical foundation:** [[Logic]] — the same connectives ($\land$, $\lor$, $\lnot$) live as AND, OR, NOT in hardware. Logic gates are the *physical realisation* of propositional logic; this card is what makes [[Logic]] more than chalkboard symbol-pushing.
 
+- **Digits first:** [[Number Bases]] — a gate's inputs and outputs are the 0 and 1 that card defines; binary as a way of writing numbers comes before the circuits that switch it.
+
 - **CS application:** [[Bitwise Operations]] — these same gates applied to *every bit of a whole word at once* (AND/OR/XOR/NOT as masks), plus shifts; how the gates become an everyday programming tool.
 
 - **Mathematical extensions:**
-   - [[Truth Table (Vocab)]] — the lookup-table notation used throughout this card.
+   - [[Logic|Truth Table (Vocab)]] — the lookup-table notation used throughout this card.
    - [[Set Operations]] — AND/OR are isomorphic to intersection/union on sets; the Boolean algebra of $\{0, 1\}$ and the Boolean algebra of sets are the same algebra.
    - [[Boolean Algebra]] — formal manipulation of AND/OR/NOT expressions; the *minimisation* problem that DNF leaves open.
    - [[Karnaugh Maps]] — visual minimisation technique for up to 4–6 variables.
@@ -452,7 +455,7 @@ Exam notes:
    - [[Half-Adder and Full-Adder]] — arithmetic from gates; XOR + AND combine into a single-bit adder, then chained for multi-bit arithmetic.
    - [[Recursion]] — a different way of building complex things from simple parts; the dual to "compose gates from simpler gates."
 
-- **Physics floor:** [[The Transistor as a Switch — How Analog Becomes Digital]] — field-controlled channels, CMOS, noise margins, restoration, switching delay and energy. [[Semiconductors]] is the broader materials connection.
+- **Physics floor:** [[The Transistor as a Switch — How Analog Becomes Digital]] — field-controlled channels, CMOS, noise margins, restoration, switching delay and energy. [[The Transistor as a Switch — How Analog Becomes Digital|Semiconductors]] is the broader materials connection.
 
 - **History bridge:** [[Stories/The Boolean-to-Silicon Bridge]] — Sheffer 1913 (the algebraic universality of the stroke), Shannon's 1937 MIT Master's thesis (the first to realise Boolean algebra could describe switching circuits, often called *the most important Master's thesis of the twentieth century*), and von Neumann + Turing on the universality of computation. Three classical milestones; one through-line.
 

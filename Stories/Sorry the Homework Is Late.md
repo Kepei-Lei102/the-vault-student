@@ -1,5 +1,7 @@
 ---
 chinese: 抱歉，作业交晚了 (bàoqiàn, zuòyè jiāo wǎn le)
+aliases:
+  - 抱歉，作业交晚了
 prerequisites:
   - "[[Hypothesis Tests]]"
   - "[[Graphical Inequalities (Vocab)]]"
@@ -67,7 +69,7 @@ In his first year there, 1939, he arrived late to one of Neyman's classes. Two p
 
 Six weeks passed.
 
-![[homework-late-sunday-door-comic.png|620]]
+![[homework-late-sunday-door-comic.webp|620]]
 
 > "One Sunday morning about eight o'clock, Anne and I were awakened by someone banging on our front door. It was Neyman. He rushed in with papers in hand, all excited: 'I've just written an introduction to one of your papers. Read it so I can send it out right away for publication.' For a minute I had no idea what he was talking about."
 
@@ -113,7 +115,7 @@ He wrote up his own proof for his office and never published it. Asked years lat
 
 Meanwhile the method needed a test. The economist George Stigler had posed a puzzle in 1945: from 77 foods, find the cheapest diet that meets nine nutritional requirements for a year. Stigler had found by ingenuity and trial a diet costing \$39.93 a year at 1939 prices, and remarked that there seemed to be no direct way to find the true minimum. In the autumn of 1947 Jack Laderman at the National Bureau of Standards gave the problem to **nine clerks with desk calculators**. They ran the simplex method by hand for about 120 person-days.
 
-![[homework-late-clerks-diet-comic.png|620]]
+![[homework-late-clerks-diet-comic.webp|620]]
 
 The answer was \$39.69. Stigler had been 24 cents out. The optimal diet was wheat flour, cabbage, spinach, dried navy beans and a little beef liver, every day, for a year. The mathematics was flawless. Nobody had told it that people need to want to eat.
 

@@ -1,9 +1,11 @@
 ---
 chinese: 蓝光二极管 (lánguāng èrjíguǎn)
+aliases:
+  - 蓝光二极管
 prerequisites:
   - "[[Input and Output Devices]]"
 leads_to:
-  - "[[Semiconductors]]"
+  - "[[The Transistor as a Switch — How Analog Becomes Digital]]"
 tags:
   - type/story
   - subject/physics
@@ -20,7 +22,7 @@ tags:
 
 > *For thirty years, humanity could make light-emitting diodes in red and in green — but not in blue. Without blue there is no white, and without white an LED is a glowing indicator, not a lamp. The whole industry knew which crystal would crack the problem, and bet accordingly. The man who actually cracked it worked for a phosphor company nobody had heard of, on an island most Japanese couldn't place on a map, using a reactor he re-welded himself every morning — on the one material everyone agreed was hopeless.*
 
-![[blue-led-comic.png|640]]
+![[blue-led-comic.webp|640]]
 
 ## Cast of Characters
 
@@ -121,7 +123,7 @@ And the driver underneath it all, by the laureate's own account, was never seren
 
 - [[Input and Output Devices]] — the "LED screen" misconception (LED-backlit LCD vs OLED): the backlight that makes the modern screen possible is this story's white light.
 - [[Secondary Storage]] — the CD→DVD→Blu-ray wavelength ladder (780→650→**405 nm**): the ladder's final rung is Nakamura's violet laser.
-- [[Semiconductors]] — the band gap, doping, and the p-n junction, told properly.
+- [[The Transistor as a Switch — How Analog Becomes Digital|Semiconductors]] — the band gap, doping, and the p-n junction, told properly.
 - [[Stories/The War of the Currents]] — the electricity shelf's other bet-the-company story; Ogawa's yes belongs on the same shelf as Westinghouse's.
 
 ## Receipts

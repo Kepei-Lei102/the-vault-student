@@ -1,5 +1,7 @@
 ---
 chinese: 自定义数据类型 (zì dìngyì shùjù lèixíng)
+aliases:
+  - 自定义数据类型
 prerequisites:
   - "[[Arrays]]"
   - "[[Cambridge Pseudocode]]"

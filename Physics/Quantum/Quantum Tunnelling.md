@@ -3,6 +3,7 @@ chinese: 量子隧穿 (liàngzǐ suìchuān)
 aliases:
   - Quantum Tunneling
   - Barrier Penetration
+  - 量子隧穿
 prerequisites:
   - "[[Quantum States and the Schrödinger Equation]]"
   - "[[Second-Order Differential Equations]]"
@@ -18,6 +19,7 @@ tags:
   - notation/transmission-coefficient
   - misconception/tunnelling-borrows-energy
   - misconception/insulators-are-perfect
+  - level/enrichment
 ---
 
 # Quantum Tunnelling 量子隧穿

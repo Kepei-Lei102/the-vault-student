@@ -1,11 +1,12 @@
 ---
 chinese: 叠加与干涉 (diéjiā yǔ gānshè)
+aliases:
+  - 叠加与干涉
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Stationary Waves]]"
 leads_to:
   - "[[Diffraction]]"
-  - "[[Sound Waves]]"
   - "[[Electromagnetic Spectrum]]"
   - "[[Wave-Particle Duality]]"
 tags:
@@ -315,7 +316,7 @@ C.3.3: superposition of waves and pulses; the conditions for two-source interfer
 ## Connections
 
 - **Builds on:** [[Progressive Waves]] — phase difference $2\pi\Delta x/\lambda$, now applied to two waves from two places; [[Stationary Waves]] — the superposition principle and its reason, the $\pi$ phase change at a fixed end that Part VII reuses.
-- **Extends into:** [[Diffraction]] — the single slit's own pattern, the envelope on Young's fringes, and the grating that sharpens them; [[Sound Waves]] — beats and loudspeaker interference with air as the medium; [[Electromagnetic Spectrum]] — the coatings and interferometers that measure light with itself.
+- **Extends into:** [[Diffraction]] — the single slit's own pattern, the envelope on Young's fringes, and the grating that sharpens them; [[Sound|Sound Waves]] — beats and loudspeaker interference with air as the medium; [[Electromagnetic Spectrum]] — the coatings and interferometers that measure light with itself.
 - **Bridges:** [[Trigonometric Identities]] — the sum-to-product formula that turns two tones into a carrier and an envelope in Part VI; the hyperbola of Part II is the locus of points with a constant difference of distances to two foci, the same curve as in [[Hyperbolic Functions]]' name.
 - **Extends into:** [[Wave-Particle Duality]] — the two-slit pattern as a probability density: photons drawn from it one at a time still draw the fringes.
 

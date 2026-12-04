@@ -1,5 +1,7 @@
 ---
 chinese: 圆、弧和扇形 (yuán, hú hé shànxíng)
+aliases:
+  - 圆、弧和扇形
 prerequisites:
   - "[[Circle Vocabulary (Vocab)]]"
   - "[[Angle Properties (Vocab)]]"
@@ -36,7 +38,11 @@ Once you know what a circle's parts are called (see [[Circle Vocabulary (Vocab)]
 
 ### 中文锚点
 
-圆的周长 $C = 2\pi r$，面积 $A = \pi r^2$。弧长按角度比例分：$s = \frac{\theta}{360°} \cdot 2\pi r$；扇形面积 $A_{扇} = \frac{\theta}{360°} \cdot \pi r^2$。中国学生这些公式早就熟了 — 这张卡的重点是 **英文术语** 和 **精确答案留 $\pi$**。
+把一张披萨平均切成八块。每一块分到八分之一的饼边，也分到八分之一的披萨。弧长和扇形面积说的就是这个：它们占整个圆的比例，等于圆心角占一整圈的比例。圆心角为 $\theta$ 的一块，弧长是周长 $2\pi r$ 的 $\frac{\theta}{360}$，扇形面积是 $\pi r^2$ 的 $\frac{\theta}{360}$。不用另外背公式：先想整个圆，再乘上这个比例。能留 $\pi$ 的时候就留着："$4\pi$ 厘米"是完全准确的，而 12.57 厘米已经有一点点不准了，太早取近似，下一步只会更不准。
+
+#### 术语对照
+
+圆的周长 $C = 2\pi r$，面积 $A = \pi r^2$。弧长按角度比例分：$s = \frac{\theta}{360°} \cdot 2\pi r$；扇形面积 $A_{扇} = \frac{\theta}{360°} \cdot \pi r^2$。
 
 ## Core Formulas (Degrees)
 

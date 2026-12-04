@@ -1,5 +1,7 @@
 ---
 chinese: 感知机与第78手 (gǎnzhījī yǔ dì qīshíbā shǒu)
+aliases:
+  - 感知机与第78手
 prerequisites:
   - "[[Artificial Intelligence]]"
   - "[[Graphs]]"
@@ -10,7 +12,7 @@ leads_to:
   - "[[You Are a Reinforcement Learner]]"
 tags:
   - type/story
-  - subject/cs
+  - subject/computer-science
   - domain/artificial-intelligence
   - era/20c
   - era/21c
@@ -49,13 +51,13 @@ tags:
 
 ## 中文锚点
 
-人工智能的历史不是一架梯子，而是两条各自奔流了五十年的血脉。**符号派**写规则、搜空间：专家系统、下棋程序、蒙特卡洛树搜索。**统计派**从数据里学规则：1958 年罗森布拉特的感知机——海军的发布会上，《纽约时报》说它将会"走路、说话、看、写、自我复制并意识到自己的存在"——但它连异或（XOR）都学不会，1969 年明斯基和帕珀特用一本书证明了这一点，经费随之枯竭，罗森布拉特两年后在四十三岁生日那天溺水身亡。1973 年英国的莱特希尔报告让整个领域进入第一个"冬天"；八十年代专家系统的热潮和崩盘带来第二个。反向传播算法 1986 年被重新发现（真正的发明更早：林纳因马 1970 年，韦伯斯 1974 年），却又被支持向量机和随机森林压了十年，直到 2012 年 AlexNet 用两块游戏显卡把图像识别的错误率从 26% 打到 15%。2016 年，两条血脉结婚了：AlphaGo 用深度网络判断局面、用树搜索向前推演、用自我对弈的强化学习训练自己。第二局的第 37 手，是人类认为出现的概率只有万分之一的一手棋；第四局，李世石回敬了第 78 手——同样万分之一，机器随即崩溃，这是人类赢下的唯一一局。2017 年的 Transformer 只是一种新的网络结构，大语言模型是"深度学习 + 预测下一个词 + 人类反馈的强化学习"；2024 年的推理模型，又是 AlphaGo 的配方：一个评估器、一次搜索、一份可验证的奖励。这张卡讲的是两条血脉、两个冬天、一场婚礼，以及那一步棋。
+人工智能的前五十年并非一条笔直坦途，而是两支几乎老死不相往来的血脉：一支是写规则、搜索博弈树的**符号主义**，另一支是从数据里调权重的**连接主义**——1958 年罗森布拉特亮出「感知机」时，《纽约时报》吹嘘它很快就能看、能说、能写字，甚至产生自我意识，结果 1969 年明斯基和佩珀特合著一本书，指出单层感知机连最简单的异或（XOR）都学不会，经费瞬间断流，整个领域接连捱过两场漫长的「AI 寒冬」。直到 2012 年两块游戏显卡跑出的 AlexNet 让深度神经网络重回舞台中央，两条血脉终于在 2016 年春天合流：**AlphaGo** 用深度网络形成大局直觉、用蒙特卡洛树搜索向前推演变化、用左右互搏的强化学习超越人类棋谱的水平。第二局机器下出人类眼里概率仅万分之一的「第 37 手」，举世哗然；而第四局绝境中的李世石，硬是回敬了一手同样万分之一的妙手——**第 78 手**，一举搅乱机器的价值评估，替人类赢下了面对顶级围棋 AI 的最后一盘胜利。
 
 ---
 
 ## Act I — The press conference (1958)
 
-![[perceptron-press-conference-comic.png|560]]
+![[perceptron-press-conference-comic.webp|560]]
 
 On 8 July 1958 the United States Navy held a press conference in Washington to show off a machine it had paid for, and let a thirty-year-old psychologist from Cornell describe it. Frank Rosenblatt's **perceptron** was, at that moment, a program on an IBM 704 that occupied a room; it took a grid of four hundred light-sensitive cells as an eye, multiplied each cell's reading by a weight, added them up, and said yes or no. What made it new was that nobody set the weights. Show it a triangle and say "triangle", show it a square and say "not triangle", and Rosenblatt's rule nudged every weight a little towards the right answer each time it was wrong. After enough examples it drew the line itself.
 
@@ -105,7 +107,7 @@ In March 2016 it played Lee Sedol, holder of eighteen world titles, in Seoul, fo
 
 **Move 78.** Three games down, in game four, Lee found the answer nobody had found: a wedge into the centre of the board that the network had rated at the same one in ten thousand, a move so unexpected that AlphaGo's evaluation, confident of victory a moment before, collapsed, and the program spent the next dozen moves playing nonsense, as a search does when its judge has been told something it cannot believe. Lee won. Asked about it, he said it was the only move he could see. It is the only game a human has won against a top program since, and Lee Sedol retired from professional Go in 2019, saying that with AI in the game, the top was no longer a place a human could hold.
 
-![[move-78-comic.png|620]]
+![[move-78-comic.webp|620]]
 
 A year later **AlphaZero** dropped the thirty million human games. Given the rules alone, it learned Go, chess and shogi from self-play in days and beat every previous program, including AlphaGo. The supervised half of the marriage had been a scaffold; reinforcement and search were the building. [Silver et al. 2017]
 

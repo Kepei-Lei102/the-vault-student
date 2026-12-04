@@ -1,5 +1,7 @@
 ---
 chinese: 定积分的性质 (dìngjīfēn de xìngzhì)
+aliases:
+  - 定积分的性质
 prerequisites:
   - "[[Integration]]"
   - "[[Mean Value Theorem]]"
@@ -11,9 +13,7 @@ tags:
   - level/A-Level
   - level/IB
   - level/AP
-  - curriculum/A-Level
   - curriculum/IB-AA
-  - curriculum/AP
   - syllabus/AP-Calculus-BC-6-6
   - syllabus/AP-Calculus-BC-8-1
   - type/deep
@@ -22,6 +22,12 @@ tags:
   - notation/definite-integral
   - misconception/swapping-limits
   - misconception/comparison-without-bounds
+  - curriculum/AP-Calculus-AB
+  - curriculum/AP-Calculus-BC
+  - curriculum/Edexcel-IAL
+  - curriculum/OxAQA-9660
+  - curriculum/Cambridge-9709
+  - curriculum/Cambridge-0606
 ---
 
 # Properties of Definite Integrals 定积分的性质
@@ -34,7 +40,7 @@ The seven properties below are AP Calculus Topic 6.6 ("Applying Properties of De
 
 ### 中文锚点
 
-定积分的性质 = 不需要算出具体值就可以使用的代数和不等式规则。线性、可加性、上下限交换变号、空区间为零、比较不等式、平均值定理 — 它们都是黎曼和定义的直接推论，证明只需要把性质翻译到求和上，然后取极限。这些性质在 FTC 的推导和绝大多数定积分计算中反复出现。
+把定积分想成一辆车在两个时刻之间走过的路程：把每一瞬间的速度一点点累加起来。这样一来，这张卡上的每条性质都是你不用知道路线就知道的旅程常识。8 点到 10 点的路程加上 10 点到 12 点的路程，就是 8 点到 12 点的路程；把时钟倒着拨，同一段路就记成负的；从 9 点到 9 点哪儿也没去；速度从没超过 100 km/h，两小时最多走 200 km；而且某一刻你的速度一定恰好等于全程的平均速度，因为你不可能一路都比平均快。积分本质上就是一本累计的流水账，流水账的规矩就是它的规矩——证明无非是把同一句话对"一小段一小段的和"说一遍，再让每一段缩到无穷小。
 
 ---
 

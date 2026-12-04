@@ -1,5 +1,7 @@
 ---
 chinese: 英国金融常识 (yīngguó jīnróng chángshí)
+aliases:
+  - 英国金融常识
 prerequisites:
   - "[[Financial Literacy (Life)]]"
   - "[[Simple and Compound Interest (Vocab)]]"
@@ -7,13 +9,13 @@ leads_to: []
 tags:
   - subject/mathematics
   - domain/number
-  - type/life-card
-  - topic/finance
-  - topic/financial-literacy
-  - region/united-kingdom
+  - type/life
+  - domain/finance
+  - region/uk
   - misconception/uk-student-loan-is-not-us-debt
   - misconception/isa-tax-wrapper-not-investment
   - misconception/tax-code-is-allowance-not-rate
+  - level/life
 ---
 
 # Additional Financial Literacy — United Kingdom 英国金融常识
@@ -24,10 +26,14 @@ A **life card** supplementing [[Financial Literacy (Life)]]. For the student arr
 
 ### 中文锚点
 
-与美国相比，英国的优势在于：**NHS (国民医疗服务)** 基本覆盖医疗，税制较简单 (HMRC 一家管), 即时转账 (Faster Payments) 普及。复杂的地方：**ISA (免税储蓄账户)** 没有中国对应物; **英国学生贷款**虽名为"贷款"，实为 *按收入征收的毕业税*，千万不要按美式债务思维理解。
+在英国读书或刚工作时，去 **NHS** 看病不会收到逐项收费的医院账单，所得税也由雇主通过 **PAYE** 系统自动代扣，省心不少；但有两套常见机制，最容易让新来的人按老习惯吃亏：一是同样存钱或买基金，放进 **ISA** 这个免税账户里，投资收益完全免资本利得税和股息税，同样的账户放在外面就得交税；二是英国的**学生贷款**虽然叫贷款，算起来却更像一笔有期限的「毕业生税」——只对超过收入门槛的部分征收，收入没过门槛一分不用还，到了年限剩余欠款直接一笔勾销，要是拿传统「欠债要趁早还清」的思路去算，反而容易得出相反的结论。
 
-> [!info] Numbers in this card are 2024–2026
+---
+
+> [!info] Figures here are 2024–2026
 > Tax thresholds, ISA allowances, and student-loan repayment thresholds change in the April budget each year. Values here are accurate as of early 2026; check gov.uk for current-year figures.
+
+---
 
 ## 1. Banking
 

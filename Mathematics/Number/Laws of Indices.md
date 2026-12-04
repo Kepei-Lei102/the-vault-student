@@ -1,5 +1,8 @@
 ---
 chinese: 指数定律 (zhǐshù dìnglǜ)
+aliases:
+  - Indices
+  - 指数定律
 prerequisites:
   - "[[Powers and Roots (Vocab)]]"
   - "[[Four Operations (Vocab)]]"
@@ -17,6 +20,7 @@ leads_to:
   - "[[Direct and Inverse Proportion (Vocab)]]"
   - "[[Indices in Algebra (Vocab)]]"
   - "[[Logarithms]]"
+  - "[[Number Bases]]"
   - "[[Exponential Function]]"
   - "[[Arithmetic and Geometric Progressions]]"
   - "[[Simple and Compound Interest (Vocab)]]"
@@ -30,6 +34,7 @@ tags:
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-0606
+  - curriculum/Cambridge-9709
   - syllabus/9260-N6
   - syllabus/9260-N6-Ext
   - syllabus/9260-A6
@@ -40,6 +45,7 @@ tags:
   - notation/fractional-index
   - misconception/zero-power
   - misconception/negative-index
+  - type/deep
 ---
 
 # Laws of Indices 指数定律
@@ -57,9 +63,13 @@ Every law below is a *consequence* of this definition — none are arbitrary rul
 
 ### 中文锚点
 
-指数定律 = 处理幂运算的规则。所有规则都来自一个核心想法：$a^n$ 就是 "$a$ 乘以自己 $n$ 次"。理解了这个定义，每一条定律都是自然推出的。
+把一张纸对折三次，会叠出 $2^3 = 8$ 层；接着再对折四次，原有的每一层又各自翻倍四回，总共变成 $2^{3+4} = 2^7$ 层——反复翻倍本来是相乘，落到对折次数上就变成相加了。反过来，把这段过程倒着放一遍：每摊开一次，层数就除以 $2$；把三次对折全部摊平，回到手里的是一张完整的纸（$2^0 = 1$）而不是凭空消失为零；顺着这个“每摊开一次就除以 $2$”的节奏再退一步，就是把整张纸裁成两半、手里只留半张（$2^{-1} = \tfrac{1}{2}$）。指数为零、为负、为分数，说到底都是让这个计数器保持前后一致——它记的是“翻倍走了几步，甚至只走了半步”，不管你是往前走、往后退，还是停在半路上。
 
 ---
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE Core (`0580` C1.7 / C2.4, OxAQA `9260` N6 Core):** Focus on **§1 The Seven Laws** (positive, zero, and negative **integer** indices) and **Worked Examples 1, 2, 4**; pause before §2 Fractional Indices.
+> - **IGCSE Extended & Beyond (`0580` E1.7 / E2.4, `9260` N6 Ext / A6, `0606`, `9709`):** Read through **§2 Fractional Indices** (including the reciprocal-power equation move $x^{a/b} = c \Rightarrow x = c^{b/a}$) and **Worked Examples 3, 5, 6** — these algebraic rewrites ($1/x^2 = x^{-2}$, $\sqrt{x} = x^{1/2}$) feed directly into [[Surds]], [[Logarithms]], and [[Power Rule]].
 
 ## §1 The Seven Laws
 
@@ -208,25 +218,37 @@ The same move handles negative fractional exponents: $x^{-2/3} = 4 \;\Rightarrow
 
 ### Example 1 — Simplify $(5x^3)^2$
 
+*Trigger:* A product $(5 \cdot x^3)$ raised as a whole to an outer power $2$. *Tool:* Distribute the outer exponent across every factor in the bracket (Law 4), then multiply nested exponents (Law 3) — including the numerical coefficient $5$.
+
 $$(5x^3)^2 = 5^2 \times (x^3)^2 = 25x^6 \qquad \text{(Laws 4, 3)}$$
 
 ### Example 2 — Simplify $\dfrac{12a^5}{3a^{-2}}$
+
+*Trigger:* Quotient combining numerical coefficients and powers of the same base $a$, with a negative index in the denominator. *Tool:* Divide numbers directly ($12 \div 3$) and subtract exponents top-minus-bottom (Law 2), keeping brackets around $-2$.
 
 $$\dfrac{12a^5}{3a^{-2}} = 4a^{5-(-2)} = 4a^7 \qquad \text{(Laws 2, 7)}$$
 
 ### Example 3 — Evaluate $16^{-3/4}$
 
+*Trigger:* Numerical base ($16 = 2^4$) raised to a negative fractional index without a calculator. *Tool:* Take the reciprocal to clear the minus sign (Law 7), then take the $4$th root **before** cubing so intermediate numbers stay small.
+
 $$16^{-3/4} = \dfrac{1}{16^{3/4}} = \dfrac{1}{(\sqrt[4]{16})^3} = \dfrac{1}{2^3} = \dfrac{1}{8}$$
 
 ### Example 4 — Solve $2^x = 32$
+
+*Trigger:* Unknown $x$ sits in the **exponent**, and $32$ is an integer power of the base $2$. *Tool:* Rewrite $32 = 2^5$ and equate exponents of the common base $2$.
 
 $$32 = 2^5 \qquad \Rightarrow \qquad 2^x = 2^5 \qquad \Rightarrow \qquad x = 5$$
 
 ### Example 5 — Solve $9^x = 27$
 
+*Trigger:* Unknown $x$ sits in the **exponent**, and $27$ is not an integer power of $9$, yet both $9$ and $27$ are powers of a shared prime base $3$. *Tool:* Rewrite both sides in base $3$, collapse $(3^2)^x = 3^{2x}$ via Law 3, and equate indices.
+
 $$9 = 3^2, \quad 27 = 3^3 \qquad \Rightarrow \qquad (3^2)^x = 3^3 \qquad \Rightarrow \qquad 3^{2x} = 3^3 \qquad \Rightarrow \qquad x = \dfrac{3}{2}$$
 
 ### Example 6 — Solve $x^{2/3} = 9$ (reciprocal-power trick)
+
+*Trigger:* Unknown $x$ is the **base** raised to a known rational power $a/b = 2/3$. *Tool:* Raise both sides to the reciprocal exponent $b/a = 3/2$ so Law 3 collapses $(x^{2/3})^{3/2}$ to $x^1$.
 
 Raise both sides to the reciprocal power $3/2$:
 
@@ -244,11 +266,20 @@ On a calculator: $8 \;\hat{}\; (-4 \div 3) = 0.0625 = 1/16$. ✓
 
 ---
 
-## §5 Common Misconceptions (Teaching Notes)
+## §4a Where Index Laws Do Real Work
+
+- **Earthquake energy and decibels (ratio scales):** Seismologists use moment magnitude $M$, where radiated seismic energy scales as $E \propto 10^{1.5 M}$. Comparing a magnitude-$7$ earthquake with a magnitude-$5$ one is pure Law 2 + fractional indices:
+  $$\dfrac{E_7}{E_5} = \dfrac{10^{1.5 \times 7}}{10^{1.5 \times 5}} = 10^{10.5 - 7.5} = 10^3 = 1000,$$
+  whereas a $+1$ step in magnitude multiplies energy by $10^{3/2} = (\sqrt{10})^3 \approx 31.6$.
+- **Binary storage and radioactive half-life:** A computer with $1\text{ KiB} = 2^{10}\text{ bytes}$ per page and $2^{20}$ pages holds $2^{10} \times 2^{20} = 2^{30}\text{ bytes} = 1\text{ GiB}$ (Law 1; see [[Number Bases]]). In nuclear physics, a sample with half-life $T$ after time $t$ retains fraction $2^{-t/T}$ — negative fractional indices evaluate remaining mass at any non-integer fraction of a half-life.
+
+---
+
+## §5 Common Misconceptions
 
 1. **Adding indices when multiplying different bases.** $2^3 \times 3^2 \neq 6^5$. Law 1 requires the **same base**. $2^3 \times 3^2 = 8 \times 9 = 72$ — just multiply the values.
 
-2. **Thinking $a^0 = 0$.** The pattern and the division argument both show $a^0 = 1$. It's the most tested misconception on exams.
+2. **Thinking $a^0 = 0$.** Both the halving pattern and $a^n \div a^n = a^{n-n}$ show $a^0 = 1$ for every $a \neq 0$.
 
 3. **Negative index makes a negative answer.** $2^{-3} = \dfrac{1}{8}$, NOT $-8$. The negative index creates a **reciprocal**, not a negative number.
 
@@ -259,6 +290,23 @@ On a calculator: $8 \;\hat{}\; (-4 \div 3) = 0.0625 = 1/16$. ✓
 6. **Confusing $(a^m)^n$ with $a^m \times a^n$.** $(a^m)^n = a^{mn}$ (multiply indices) but $a^m \times a^n = a^{m+n}$ (add indices). The bracket makes the difference.
 
 7. **Applying Law 1 to addition.** $a^m + a^n \neq a^{m+n}$. The laws only work with multiplication and division, NOT addition and subtraction. There is no "law of indices" for $2^3 + 2^4$.
+
+---
+
+## Check your understanding
+
+1. Without a calculator, evaluate $\left(\dfrac{8}{27}\right)^{-2/3}$.
+   > [!success]- Check your reasoning
+   > Clear the negative exponent by flipping the fraction first (Laws 5 & 7): $\left(\dfrac{27}{8}\right)^{2/3}$. Take cube roots before squaring: $\left(\dfrac{\sqrt[3]{27}}{\sqrt[3]{8}}\right)^2 = \left(\dfrac{3}{2}\right)^2 = \mathbf{\dfrac{9}{4}}$.
+
+2. Solve both equations without a calculator and name what differs structurally between them: (a) $8^x = \dfrac{1}{4}$, and (b) $x^{-3/2} = 8$.
+   > [!success]- Check your reasoning
+   > - **(a) Unknown in the exponent** — rewrite in shared prime base $2$: $(2^3)^x = 2^{-2} \Rightarrow 2^{3x} = 2^{-2} \Rightarrow x = \mathbf{-\dfrac{2}{3}}$.
+   > - **(b) Unknown in the base** — raise both sides to the reciprocal power $-2/3$: $x = 8^{-2/3} = \dfrac{1}{(\sqrt[3]{8})^2} = \mathbf{\dfrac{1}{4}}$.
+
+3. Simplify $2^5 + 2^5$ as a single power of $2$, and explain why the answer is neither $4^5$ nor $2^{10}$.
+   > [!success]- Check your reasoning
+   > Index laws do not apply directly to addition; factor out how many copies of $2^5$ are being added: $2^5 + 2^5 = 2 \times 2^5 = 2^1 \times 2^5 = \mathbf{2^6}$ ($32 + 32 = 64$). Writing $2^{10}$ confuses $2^5 + 2^5$ with $2^5 \times 2^5$.
 
 ---
 

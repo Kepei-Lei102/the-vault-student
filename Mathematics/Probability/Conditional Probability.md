@@ -1,5 +1,7 @@
 ---
 chinese: 条件概率 (tiáojiàn gàilǜ)
+aliases:
+  - 条件概率
 prerequisites:
   - "[[Probability Basics]]"
   - "[[Combined Probability]]"
@@ -11,7 +13,6 @@ leads_to:
 tags:
   - subject/mathematics
   - domain/probability
-  - level/GCSE
   - level/IGCSE
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
@@ -22,6 +23,8 @@ tags:
   - notation/P-notation
   - notation/set-notation
   - misconception/conditional-vs-unconditional
+  - curriculum/Cambridge-9709
+  - type/deep
 ---
 
 # Conditional Probability
@@ -44,7 +47,13 @@ When you learn that $B$ happened, you're no longer looking at the entire sample 
 
 Think of it as a camera zoom: $B$ becomes your new "whole world," and you ask what proportion of that world overlaps with $A$.
 
-### 中文 Anchor
+### 中文锚点
+
+早上猜中午会不会下雨，只知道今天是四月，只能凭月份估个概率；拉开窗帘看见满天乌云，概率立刻大涨。拉开窗帘并没有改变老天爷的脾气，改变的是**哪些日子还算数**——所有晴朗的早晨，都被这一眼直接划掉了。**条件概率**做的就是这件事：把被新线索排除掉的那些日子统统扔掉，只在剩下的「乌云早晨」这个缩小了的池子里，重新算下雨占几成。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|

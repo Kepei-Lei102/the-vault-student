@@ -1,5 +1,7 @@
 ---
 chinese: 计算机网络 (jìsuànjī wǎngluò) — 协议栈、分组交换与数据传输方式
+aliases:
+  - 计算机网络 (jìsuànjī wǎngluò) — 协议栈、分组交换与数据传输方式
 prerequisites:
   - "[[Error Detection and Correction]]"
   - "[[Encryption]]"
@@ -7,6 +9,10 @@ prerequisites:
 leads_to:
   - "[[The Internet and the Web]]"
   - "[[NoSQL and Distributed Data]]"
+  - "[[Three Networks and a Van]]"
+  - "[[Why Seven Layers]]"
+teach_together:
+  - "[[Hedy Lamarr and the Frequency-Hopping Piano]]"
 tags:
   - subject/computer-science
   - domain/networks
@@ -27,8 +33,6 @@ tags:
   - misconception/bandwidth-is-speed
   - misconception/the-router-knows-the-whole-path
   - misconception/full-duplex-doubles-the-bandwidth
-teach_together:
-  - "[[Hedy Lamarr and the Frequency-Hopping Piano]]"
 ---
 
 # Networks 计算机网络
@@ -129,6 +133,8 @@ Three lines of text, a blank line, and a web server on another continent answers
 ![[networks-packet.svg|900]]
 
 A message too big to send whole — and on the internet anything over about **1 500 bytes** is — is cut into packets. Each carries a **header** with the destination address, the originator's address and the packet's number in the sequence; a **payload**, the slice of data; and a **trailer** with an error check ([[Error Detection and Correction]]'s checksum or CRC) so that the receiver can tell a damaged packet from a good one. The addresses are for the routers; the number is for the receiver; the check is for both.
+
+**离线试玩 · Play offline**　[三张明信片 · Three Postcards](../../Explorables%20离线互动馆/邮政与网络/三张明信片.html)。按邮编把明信片分给下一站的邮差。再打开路由器漫画，跟着月亮图逐跳选出口。
 
 ### Packet switching
 
@@ -280,6 +286,7 @@ Everything here runs on your own machine, with tools already installed.
 ### Cambridge 9618 — Section 14 (A2 Paper 3)
 
 - **§14.1 Protocols:** why a protocol is essential; protocol implementation as a **stack**, each layer with its own functionality; the **TCP/IP suite's four layers** (Application, Transport, Internet, Link), the purpose of each, and what happens when a message is sent from one host to another; the purposes of **HTTP, FTP, POP3, IMAP, SMTP, BitTorrent** (peer-to-peer).
+- **Naming the model:** Cambridge 9618 §14.1 names Application, Transport, Internet and Link. The 2027 IB CS guide A2.1.5 (HL) calls the bottom layer *network interface*. The seven-layer OSI reference model is a separate historical comparison.
 - **§14.2 Circuit switching, packet switching:** each described, with benefits, drawbacks and where applicable; the **function of a router**; how packet switching passes messages across a network including the internet.
 - **Question shapes:** define a protocol's purpose (2); describe a layer's purpose (2–3 each, often two layers for 5–6); how the layers interact (4); describe packet switching (4); describe circuit switching (3) plus benefit/drawback (2) or where appropriate (2); name-and-describe two protocols (4); a fill-in-the-gaps paragraph with a word list (BitTorrent, peer-to-peer, stack, layered…).
 
@@ -321,6 +328,8 @@ Everything here runs on your own machine, with tools already installed.
 ---
 
 ## Connections
+
+- **Two histories:** [[Three Networks and a Van]] follows the choice to let unlike networks keep their internal rules. [[Why Seven Layers]] follows a different choice: where to draw the boundaries in a common reference model.
 
 - **Parents:** [[Error Detection and Correction]] — the packet's trailer and the re-send request are its parity, checksum and ARQ, deployed on every packet; [[Encryption]] — HTTPS is HTTP inside TLS at the top of this stack, and the padlock's handshake rides on TCP; [[Operating Systems]] — the TCP/IP stack is implemented in the OS, and USB's plug-and-play is its device management.
 - **Children:** [[The Internet and the Web]] — DNS, URLs, browsers, the World Wide Web as the largest application on this stack; [[NoSQL and Distributed Data]] — what happens when the machines at both ends are a data centre: partitions, and the CAP theorem as packet loss made into a design constraint.

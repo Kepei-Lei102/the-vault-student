@@ -1,12 +1,14 @@
 ---
 chinese: 现代 CPU 与课本模型 (xiàndài CPU yǔ kèběn móxíng)
+aliases:
+  - 现代 CPU 与课本模型
 prerequisites:
   - "[[CPU Architecture and the Fetch-Execute Cycle]]"
   - "[[Pipelining and Simultaneous Multithreading]]"
   - "[[RAM and the Memory Hierarchy]]"
 leads_to: []
 tags:
-  - subject/cs
+  - subject/computer-science
   - domain/hardware
   - domain/computer-architecture
   - level/A-Level
@@ -15,7 +17,7 @@ tags:
   - curriculum/Cambridge-9618
   - curriculum/Cambridge-0478
   - curriculum/IB-CS
-  - type/theory
+  - type/concept
   - type/hands-on
   - type/visual-tool
   - notation/ipc
@@ -24,6 +26,7 @@ tags:
   - misconception/out-of-order-changes-the-answer
   - misconception/branch-prediction-is-the-compilers-job
   - misconception/more-cores-make-one-program-faster
+  - type/deep
 ---
 
 # The Modern CPU vs the Textbook Model 现代 CPU 与课本模型

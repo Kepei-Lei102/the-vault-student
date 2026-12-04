@@ -1,5 +1,7 @@
 ---
 chinese: 数学家刘易斯·卡罗尔 (shùxuéjiā Liú yì sī · Kǎluó'ěr)
+aliases:
+  - 数学家刘易斯·卡罗尔
 prerequisites:
   - "[[Logic]]"
   - "[[Logic Gates]]"
@@ -38,11 +40,7 @@ tags:
 
 ## 中文锚点
 
-**刘易斯·卡罗尔 (Liú yì sī Kǎluó'ěr)** 是笔名；本名 **道奇森 (Dodgson)**，牛津 Christ Church 学院数学讲师，终身住在学院宿舍，没结过婚。他白天教数学（写了《Symbolic Logic》逻辑教科书、《Pillow Problems》睡前心算题、《Euclid and His Modern Rivals》一部为欧几里得辩护的四幕剧），晚上给学院院长 Liddell 家的三个女儿讲故事，其中一个故事在 1865 年成为了《Alice's Adventures in Wonderland》(《爱丽丝梦游仙境》)。
-
-这张卡讲的不是「爱丽丝」的故事——而是讲卡罗尔本人。**他的杰作来自一个想留住童年的愿望**。结巴在小孩面前消失。Christ Church 的房间一直没换。72 道睡前数学题在黑暗里口算解出来。《Sylvie and Bruno》是一部成年人拜访仙境的自传体作品。爱丽丝在《Looking-Glass》里从小卒升到皇后——代价是离开棋盘。
-
-后面的故事是文化继承：宫崎骏《千与千寻》(2001) 和《君たちはどう生きるか / 你想活出怎样的人生》(2023)、Connolly《失物之书》(2006)、Tomb Raider《古墓丽影：暗影》(2018)——每一部都从卡罗尔继承了同一套**架构**：奇幻世界有它自己的内在逻辑，孩子在其中**穿行**而不是**承受**它，旅程改变了孩子本身。卡罗尔的愿望是温和的（他童年完整、幸福，只是不想长大）；他建造的架构却恰好是后人——特别是经历了亲人离去的后人——需要的东西。
+在牛津大学基督堂学院一住就是四十七年的数学讲师道奇森（Charles Dodgson），白天是位拘谨的逻辑学家：在成年人面前口吃得厉害，为欧几里得写过四幕辩护剧，夜里睡不着就摸黑心算七十二道几何与代数《睡前数学题》；可只要一坐上泰晤士河上的小船，给院长家的三个小女孩讲故事，他的口吃就奇迹般地消失了。1862 年 7 月那个夏日下午即兴讲的故事，最终让他以笔名**刘易斯·卡罗尔**（Lewis Carroll）写出了《爱丽丝漫游奇境》。仙境之所以迷倒一代代读者，恰恰因为掌舵的是位逻辑学家——那里的疯帽子和红心皇后看似荒诞不经，规则却像钟表一样严丝合缝地运转；卡罗尔怀着留住童年的温和心愿，搭起一座逻辑自洽的异世界，让一个目光清醒的孩子自己穿行其间、完成蜕变。一百多年后，宫崎骏的《千与千寻》和《你想活出怎样的人生》接过同一副骨架，陪读者走过失去，也走过成长。
 
 ---
 
@@ -60,7 +58,7 @@ The stutter vanished around children. This is the single best-attested fact abou
 
 On 4 July 1862, Dodgson, his friend Robinson Duckworth, and the three Liddell sisters — Lorina (13), Alice (10), and Edith (8) — rowed three miles up the Thames from Folly Bridge to Godstow. The day was overcast (the *romantic* "golden afternoon" Dodgson later claimed was a literary embellishment; the actual Oxford weather records show a cool, cloudy day). To entertain the children, Dodgson made up a story about a girl named Alice who fell down a rabbit hole into a world of talking animals and impossible logic.
 
-![[lewis-carroll-golden-afternoon-comic.png|560]]
+![[lewis-carroll-golden-afternoon-comic.webp|560]]
 
 Alice Liddell, ten years old, asked him to write it down.
 
@@ -75,7 +73,7 @@ What's pedagogically remarkable is how much actual mathematics is hidden inside 
 
 ## Act III — The mathematician at night
 
-![[lewis-carroll-by-day-by-night-comic.png|620]]
+![[lewis-carroll-by-day-by-night-comic.webp|620]]
 
 The Carroll most readers don't know is the one who lay awake at night solving geometric problems in his head to ward off insomnia. He published 72 of them as *Pillow Problems* in 1893, with a preface explaining the method:
 

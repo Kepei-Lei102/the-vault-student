@@ -1,5 +1,7 @@
 ---
 chinese: 时间计算 (shíjiān jìsuàn)
+aliases:
+  - 时间计算
 prerequisites:
   - "[[Four Operations (Vocab)]]"
 leads_to:

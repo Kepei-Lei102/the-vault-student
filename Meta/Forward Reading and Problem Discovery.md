@@ -1,7 +1,9 @@
 ---
 chinese: 向前阅读与问题发现 (xiàng qián yuèdú yǔ wèntí fāxiàn) / 追因之术 (zhuī yīn zhī shù)
+aliases:
+  - 向前阅读与问题发现 (xiàng qián yuèdú yǔ wèntí fāxiàn)
+  - 追因之术
 prerequisites:
-  - "[[Stats Lies Hall of Fame]]"
   - "[[Choosing Effective Equations]]"
   - "[[Chain of Thought]]"
   - "[[Product Rule]]"
@@ -16,6 +18,7 @@ leads_to:
   - "[[The True IO Bound]]"
   - "[[Compression Is Intelligence]]"
   - "[[Humans Are Story Animals]]"
+  - "[[Where It Hurts Might Not Be Where It Broke]]"
 tags:
   - subject/methodology
   - subject/philosophy
@@ -25,8 +28,6 @@ tags:
   - level/university
   - level/life
   - type/methodology
-  - type/meta
-  - type/philosophical
   - type/cross-domain
 ---
 
@@ -261,7 +262,7 @@ A short field guide. None of this is original; all of it is the same skill rephr
 - **Sibling — also in Meta/:** [[Choosing Effective Equations]] (the M1-applied version of forward reading), [[Chain of Thought]] (the within-topic version of structured reasoning), [[Why Probability and Statistics]] (the same hunter framing applied to the specific question of when to trust statistical thinking — *stats lie, causality tends not to*), [[Inertia and Bootstrapping]] (the *execution* counterpart — *that* card asks how the hunter actually starts doing the thing every morning, treating Newton's First Law as a literal description of the human nervous system; pair them as "what kind of person solves problems" + "how that person initiates the act").
 - **Direct application:** every problem-solving card in the vault — particularly the worked examples in [[Newton's Laws of Motion]], [[Linear Momentum]], [[Forces and Equilibrium]], [[SUVAT]], [[Work, Energy and Power]] — is an instance of forward-reading in the small. This card is the explanation of *why* those worked-example narrations are written in the order they're written.
 - **Attention prerequisite:** [[Product Rule]] and [[Chain Rule]] — the 注意力 (attention-allocation) framing first lands there. Forward-reading spends ~70% of attention on invariant-collection and ~30% on computation; that 70/30 split is the same shape as the attention budget in differentiation chains.
-- **Cross-domain (formal):** rank-nullity in [[Linear Algebra]], sufficient statistics in statistics, KKT conditions in optimisation, fixed-point theorems across analysis. Each is a formal expression of "constraints reduce degrees of freedom" — the mathematical face of the hunter's accumulating-invariants pattern.
+- **Cross-domain (formal):** rank-nullity in [[Matrix|Linear Algebra]], sufficient statistics in statistics, KKT conditions in optimisation, fixed-point theorems across analysis. Each is a formal expression of "constraints reduce degrees of freedom" — the mathematical face of the hunter's accumulating-invariants pattern.
 - **Cross-domain (cultural):** Cogito, ergo sum (Descartes); the Y combinator (combinatory logic); self-hosting compilers (programming languages). All three are bootstrap-arguments structurally equivalent to the opening of this card.
 - **Beyond syllabus — popular:** Sherlock Holmes ("you see but you do not observe"), House MD (medical-diagnostic version of the same cognitive act), Investigative journalism (Watergate as a forward-reading masterclass).
 - **Beyond syllabus — formal:** Judea Pearl, *Causality* (2000) — the technical monograph that formalises causal reasoning into structural causal models + do-calculus; pair with *The Book of Why* (2018, with Mackenzie) referenced from [[Why Probability and Statistics]] as the accessible entry. Read *The Book of Why* first; *Causality* second.

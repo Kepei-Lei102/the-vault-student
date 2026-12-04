@@ -1,5 +1,7 @@
 ---
 chinese: 共振 (gòngzhèn)
+aliases:
+  - 共振
 prerequisites:
   - "[[Simple Harmonic Motion]]"
   - "[[Damped Oscillations]]"
@@ -8,7 +10,6 @@ prerequisites:
 leads_to:
   - "[[Ultrasound]]"
   - "[[Coupled Oscillators]]"
-  - "[[Suspension]]"
   - "[[Stationary Waves]]"
 tags:
   - subject/physics
@@ -44,7 +45,7 @@ A **forced oscillation** (受迫振动) is what a system does when a periodic ex
 
 $$m\,\frac{d^2x}{dt^2} + b\,\frac{dx}{dt} + kx = F_0\cos\omega t, \qquad \omega_0 = \sqrt{\frac{k}{m}},\quad \gamma = \frac{b}{2m},\quad Q = \frac{\omega_0}{2\gamma}.$$
 
-**Resonance** (共振) is the condition in which the amplitude of the forced oscillation is a **maximum**, and it occurs when the **driving frequency equals the natural frequency** of the system, $\omega = \omega_0$. Those two clauses — *maximum amplitude* and *driving frequency equals natural frequency* — are the definition the exam awards two marks for, and they are the whole syllabus statement. Everything else on this card is the *why*: why the amplitude peaks there, how tall the peak is, how wide, how long it takes to grow, and what the world does with it.
+**Resonance** (共振) is the condition in which the amplitude of the forced oscillation reaches a **maximum** — at school syllabus level (and under light damping, $Q \gg 1$), when the **driving frequency equals the natural frequency** of the system, $\omega = \omega_0$. Those two clauses — *maximum amplitude* and *driving frequency equals natural frequency* — are the two-mark syllabus definition; more precisely, velocity amplitude and mean power absorbed peak at $\omega = \omega_0$ for *every* damping, while displacement amplitude peaks at $\omega_{\text{peak}} = \omega_0\sqrt{1 - 1/(2Q^2)}$ ($\approx \omega_0$ when $Q \gg 1$). What follows is the *why*: why the amplitude peaks there, how tall the peak is, how wide, how long it takes to grow, and what the world does with it.
 
 ### Intuitive
 
@@ -73,8 +74,12 @@ At half the natural frequency the ball meekly follows the platform, a little big
 | Resonance curve | 共振曲线 (gòngzhèn qūxiàn) | amplitude against driving frequency |
 | Steady state | 稳态 (wěntài) | after the transient has died: constant amplitude |
 | Transient | 暂态 / 过渡过程 (zàntài) | the start-up, decaying like a damped oscillation |
-| Phase lag | 相位滞后 (xiàngwèi zhìhòu) | $\phi$ — how far $x$ trails the force; $90°$ at resonance |
+| Phase lag | 相位滞后 (xiàngwèi zhìhòu) | $\phi$ — how far $x$ trails the force; $90°$ at $\omega = \omega_0$ |
 | Quality factor | 品质因数 (pǐnzhì yīnshù) | $Q$ — peak height and sharpness, from the damping |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge 9702 (§17.3), IB Physics (C.4.3), & AP Physics C: Mechanics (§7.3.A.4):** focus on **Definition**, **Part I**, **Part III** (resonance curve shape and damping effect), **Part V** (useful vs destructive examples), and **Worked examples 1–5**; the ODE derivation in **Part II** and quantitative $Q$/bandwidth formulas are enrichment for current syllabuses.
+> - **University mechanics / circuits bridge:** read **Parts II–IV** and **Beyond Syllabus** in full.
 
 ---
 
@@ -86,17 +91,17 @@ A force does work at the rate $P = Fv$. Over one cycle of a steady oscillation t
 - force a quarter cycle out of step with the velocity — which is the same as being *in step with the displacement*: $Fv$ is positive for half of each cycle and negative for the other half, and the net work per cycle is **zero**;
 - force **opposing** the velocity: energy flows out.
 
-The steady state is the amplitude at which *energy in per cycle from the driver equals energy out per cycle to the drag*. The drag's bill grows with amplitude (it is $\propto v^2$, so $\propto A^2$), while the driver's deposit grows only $\propto A$; so there is always an amplitude where the two balance, and the system settles there. **Resonance is the frequency at which the driver's deposit per cycle is largest for a given amplitude** — the frequency at which the force is exactly in step with the velocity. Since velocity leads displacement by a quarter cycle in any oscillation, that is the frequency at which the displacement trails the force by **$90°$**. Hold onto that number; it is the most useful fact on this card and the one most students never hear.
+The steady state is the amplitude at which *energy in per cycle from the driver equals energy out per cycle to the drag*. The drag's bill grows with amplitude (it is $\propto v^2$, so $\propto A^2$), while the driver's deposit grows only $\propto A$; so there is always an amplitude where the two balance, and the system settles there. **Velocity/power resonance ($\omega = \omega_0$) is the frequency at which the driver's deposit per cycle is largest for a given amplitude** — the frequency at which the force is exactly in step with the velocity. Since velocity leads displacement by a quarter cycle in any sinusoidal oscillation, that is the frequency at which the displacement trails the force by **$90°$**. Hold onto that number; it is the single sharpest physical landmark of forced oscillation.
 
 ![[resonance-phase.svg|1000]]
 
-*The driving force (amber) and the displacement (blue) at three frequencies, from `resonance-curves.py`. Below resonance the mass simply follows the force — the spring is in charge, and pushing harder just stretches it further. Above resonance the mass is always a half cycle behind — inertia is in charge, and by the time the mass has responded the force has reversed. At resonance the lag is exactly a quarter cycle, so the force is in step with the velocity and every push does positive work.*
+*The driving force (amber) and the displacement (blue) at three frequencies, from `resonance-curves.py`. Below resonance the mass simply follows the force — the spring is in charge, and pushing harder just stretches it further. Above resonance the mass is always a half cycle behind — inertia is in charge, and by the time the mass has responded the force has reversed. At $\omega = \omega_0$ the lag is exactly a quarter cycle, so the force is in step with the velocity and every push does positive work.*
 
 ---
 
 ## Part II — The steady state, solved
 
-The driven equation is [[Second-Order Differential Equations]] with a $\cos\omega t$ on the right, and that card's structure applies: the general solution is a **complementary function** plus a **particular integral**. The complementary function is the damped ring of [[Damped Oscillations]], multiplied by $e^{-\gamma t}$, so it dies — that is the **transient**. The particular integral does not die; it is the **steady state**, and it is the only thing left after a few multiples of $1/\gamma$. So the question is just: *find one particular solution.*
+The driven equation is [[Second-Order Differential Equations]] with a $\cos\omega t$ on the right, so its general solution is a **complementary function** plus a **particular integral**. The complementary function is the damped ring of [[Damped Oscillations]], multiplied by $e^{-\gamma t}$, so it dies — that is the **transient**. The particular integral does not die; it is the **steady state**, and it is the only thing left after a few multiples of $1/\gamma$. So the question is just: *find one particular solution.*
 
 ### Step 1 — decide what to look for
 
@@ -152,26 +157,26 @@ Then $X = (F_0/D)\,e^{-i\phi}$, so $z = (F_0/D)\,e^{i(\omega t - \phi)}$, and ta
 
 ### Step 4 — check it where it matters
 
-*At resonance,* $\omega = \omega_0$, so $k - m\omega_0^2 = 0$: the denominator of $\tan\phi$ vanishes, $\phi = 90°$ exactly, and
+*At the natural frequency,* $\omega = \omega_0$, so $k - m\omega_0^2 = 0$: the denominator of $\tan\phi$ vanishes, $\phi = 90°$ exactly, and
 
-$$A = \frac{F_0}{b\,\omega_0} = \frac{m\omega_0}{b}\cdot\frac{F_0}{m\omega_0^2} = Q\,\frac{F_0}{k},$$
+$$A(\omega_0) = \frac{F_0}{b\,\omega_0} = \frac{m\omega_0}{b}\cdot\frac{F_0}{m\omega_0^2} = Q\,\frac{F_0}{k},$$
 
-using $Q = m\omega_0/b$ from [[Damped Oscillations]] and $k = m\omega_0^2$. *At very low frequency,* $\omega \to 0$: $A \to F_0/k$ and $\phi \to 0$ — the mass sits where a steady force $F_0$ would hold it. *At very high frequency,* the $m\omega^2$ term swamps everything: $A \to F_0/(m\omega^2) \to 0$ and $\tan\phi \to 0$ from the negative side, so $\phi \to 180°$.
+using $Q = m\omega_0/b$ from [[Damped Oscillations]] and $k = m\omega_0^2$. (Minimising the denominator of $A(\omega)$ with respect to $\omega^2$ puts the exact displacement maximum at $\omega_{\text{peak}} = \sqrt{\omega_0^2 - 2\gamma^2} = \omega_0\sqrt{1 - 1/(2Q^2)}$ for $Q > 1/\sqrt2$, with $A_{\max} = \dfrac{Q\,F_0/k}{\sqrt{1 - 1/(4Q^2)}}$; for $Q = 10$ the two heights already agree to $0.13\%$.) *At very low frequency,* $\omega \to 0$: $A \to F_0/k$ and $\phi \to 0$ — the mass sits where a steady force $F_0$ would hold it. *At very high frequency,* the $m\omega^2$ term swamps everything: $A \to F_0/(m\omega^2) \to 0$ and $\tan\phi \to 0$ from the negative side, so $\phi \to 180°$.
 
-The script `resonance-sim.py` refuses to take the algebra's word for it: it integrates the differential equation by brute force (fourth-order Runge–Kutta), waits for the transient to die, measures the amplitude and phase from the motion itself, and prints them beside the formula at nine frequencies. They agree to three or four figures; at $\omega = \omega_0$ the measured lag is $90.0°$.
+The script `resonance-sim.py` refuses to take the algebra's word for it: it integrates the differential equation by brute force (fourth-order Runge–Kutta), waits for the transient to die, measures the amplitude and phase from the motion itself, and prints them beside the formula at nine frequencies. They agree to four figures; at $\omega = \omega_0$ the measured lag is $90.0°$.
 
 Three readings of the formula, one per regime:
 
 | Regime | $\omega$ | Amplitude | Phase lag | Who is in charge |
 |---|---|---|---|---|
 | Below resonance | $\omega \ll \omega_0$ | $A \to F_0/k$, the **static deflection** | $\phi \to 0$ | the spring: the mass just follows the force |
-| At resonance | $\omega = \omega_0$ | $A = \dfrac{F_0}{2m\gamma\omega_0} = \dfrac{F_0}{b\,\omega_0} = Q\,\dfrac{F_0}{k}$ | $\phi = 90°$ exactly | the damping: only the drag limits it |
+| At $\omega = \omega_0$ | $\omega = \omega_0$ | $A(\omega_0) = \dfrac{F_0}{2m\gamma\omega_0} = \dfrac{F_0}{b\,\omega_0} = Q\,\dfrac{F_0}{k}$ | $\phi = 90°$ exactly | the damping: only the drag limits it |
 | Above resonance | $\omega \gg \omega_0$ | $A \to F_0/(m\omega^2) \to 0$ | $\phi \to 180°$ | the mass: too much inertia to follow |
 
-The middle row is the headline: **the resonant amplitude is $Q$ times the static deflection.** A guitar string with $Q \sim 10^3$ driven at its own pitch by a force that would stretch it a hair's breadth statically moves a thousand hair's breadths. The formula also says something the exam's sentence hides: at resonance the spring and the inertia have cancelled each other exactly ($m\omega_0^2 = k$), leaving the driver to fight *only the drag* — which is precisely why the peak height is set by $b$ alone, and why a system with no damping would have no limit.
+The middle row is the headline: **at $\omega = \omega_0$ (and to $O(1/Q^2)$ at the peak), the amplitude is $Q$ times the static deflection.** A guitar string with $Q \sim 10^3$ driven at its own pitch by a force that would stretch it a hair's breadth statically moves a thousand hair's breadths. The formula also says something the exam's sentence hides: at $\omega = \omega_0$ the spring and the inertia have cancelled each other exactly ($m\omega_0^2 = k$), leaving the driver to fight *only the drag* — which is precisely why the height is set by $b$ alone, and why a system with no damping would have no limit.
 
 > [!info] The same equation in copper
-> Recall that the series RLC circuit obeys $L\,\frac{d^2q}{dt^2} + R\,\frac{dq}{dt} + \frac{q}{C} = V_0\cos\omega t$: inductance for mass, resistance for drag, $1/C$ for the spring constant. Everything above transfers word for word — $\omega_0 = 1/\sqrt{LC}$, $Q = \omega_0L/R$, current in phase with voltage at resonance, a peak $Q$ times the low-frequency response. The [[Alternating Current]] card draws that curve and checks it the same brute-force way; a radio tuning to one station is this card with the mass swapped for a coil.
+> Recall that the series RLC circuit obeys $L\,\frac{d^2q}{dt^2} + R\,\frac{dq}{dt} + \frac{q}{C} = V_0\cos\omega t$: inductance for mass, resistance for drag, $1/C$ for the spring constant. Everything above transfers word for word — $\omega_0 = 1/\sqrt{LC}$, $Q = \omega_0L/R$, current in phase with voltage at $\omega = \omega_0$, a charge amplitude $Q$ times the d.c. response. [[Alternating Current]] draws that curve and checks it the same brute-force way; a radio tuning to one station is forced oscillation with the mass swapped for a coil.
 
 ---
 
@@ -296,7 +301,7 @@ Now look at the number. $1.6$ rad is $\pi/2$ — **a quarter cycle** — and the
 
 ---
 
-## Common Misconceptions (Teaching Notes)
+## Common Misconceptions
 
 ### 1. "A driven system oscillates at its natural frequency"
 
@@ -304,15 +309,15 @@ It oscillates at the **driver's** frequency, always, once the transient has gone
 
 ### 2. "At resonance the amplitude becomes infinite" / "keeps growing"
 
-Only with zero damping, which no real system has. Damping caps the amplitude at $Q$ times the static deflection, and the cap is reached after about $Q/\pi$ cycles through the balance of Part IV: energy in per cycle equals energy out. The infinite amplitude is the *undamped* particular integral of [[Second-Order Differential Equations]] §Example 3 — the $x\cos 2x$ that grows without bound — and the exam's oscillator always has drag.
+Only with zero damping, which no real system has. Damping caps the amplitude at $Q$ times the static deflection (to $O(1/Q^2)$), and the cap is reached after about $Q/\pi$ cycles through the balance of Part IV: energy in per cycle equals energy out. The infinite amplitude is the *undamped* particular integral of [[Second-Order Differential Equations]] §Example 3 — the $x\cos 2x$ that grows without bound — and the exam's oscillator always has drag.
 
 ### 3. "At resonance the driven object moves in step with the driver"
 
-It is a **quarter cycle behind**. In-step motion is the *low-frequency* regime, where the mass simply follows the force. At resonance the force is in step with the *velocity*, which is what makes every push count — Part I. Example 3's $1.6$ rad is the exam confirming it.
+At $\omega = \omega_0$ it is a **quarter cycle behind** ($\phi = 90°$). In-step motion is the *low-frequency* regime, where the mass simply follows the force. At $\omega = \omega_0$ the force is in step with the *velocity*, which is what makes every push count — Part I. Example 3's $1.6$ rad is the exam confirming it.
 
 ### 4. "More damping shifts the peak to a higher frequency"
 
-Lower — by a fraction $1/4Q^2$, so slightly. The main effects of more damping are a *lower* and *broader* peak; the shift is the third, smallest effect, and the direction is down. (The phase crossing at $90°$ does not move at all.)
+Lower — $\omega_{\text{peak}} = \omega_0\sqrt{1 - 1/(2Q^2)} \approx \omega_0(1 - 1/(4Q^2))$. The main effects of more damping are a *lower* and *broader* peak; the frequency shift is the third, smallest effect, and its direction is **down** (disappearing altogether once $Q \le 1/\sqrt2$). The phase crossing at $90°$ stays pinned at $\omega_0$ for every $Q$.
 
 ### 5. "Resonance means something breaks"
 
@@ -320,7 +325,24 @@ Most resonances are wanted: every radio, clock, MRI scanner and musical instrume
 
 ### 6. "Tacoma Narrows was resonance" — and "microwave ovens are tuned to water's resonance"
 
-Neither. The 1940 bridge collapse was **aeroelastic flutter**, a feedback between the deck's twist and the airflow, not a periodic driver matching a natural frequency — [[Stories/The Pendulum Story]] carries the correction and the source. And a microwave oven's 2.45 GHz is far *below* water's molecular resonance (tens of GHz); the frequency was chosen so that the waves penetrate a few centimetres rather than cooking the surface. The Millennium Bridge, the Broughton bridge and Mexico City are the honest destructive examples.
+Neither. The 1940 bridge collapse was **aeroelastic flutter**, a self-excited feedback between the deck's twist and the steady wind, not an external periodic force matching a natural frequency — [[Stories/The Pendulum Story]] carries the source. And a microwave oven's $2.45\ \text{GHz}$ does **not** tune to a sharp molecular resonance of water: while isolated water-vapour molecules have rotational transitions near $22.2\ \text{GHz}$ and higher, hydrogen bonding in **liquid water** prevents free rotation and turns the response into broad, overdamped **dielectric (Debye) relaxation** peaking smoothly around $\sim 20\ \text{GHz}$ at room temperature. Operating in the $2.45\ \text{GHz}$ ISM band sits on the low-frequency shoulder of that broad loss curve so microwaves penetrate a few centimetres to heat food throughout rather than dumping all their energy into a thin outer skin. The Millennium Bridge, the Broughton bridge, and Mexico City are genuine resonance disasters.
+
+---
+
+## Check your understanding
+
+> [!success]- 1. A lightly damped spring–mass system has natural frequency $f_0 = 3.0\ \text{Hz}$ and static deflection $2.0\ \text{mm}$ under force $F_0$. It is driven at $f = 5.0\ \text{Hz}$ until steady state. At what frequency does the mass oscillate?
+> **$5.0\ \text{Hz}$** — in steady state, a forced oscillator always oscillates at the **driving frequency**, never at its natural frequency (unless the driver happens to be set to $3.0\ \text{Hz}$).
+
+> [!success]- 2. Sketching amplitude against driving frequency from $f = 0$ upward, how do **three** features of the curve change when light damping is increased to moderate damping?
+> 1. **Lower peak** (peak height scales roughly as $Q \propto 1/b$).
+> 2. **Broader peak** (half-power bandwidth $\Delta\omega \approx 2\gamma = b/m$ widens).
+> 3. **Peak shifts slightly to a lower frequency** ($\omega_{\text{peak}} = \omega_0\sqrt{1 - 1/(2Q^2)} < \omega_0$), while the $f = 0$ intercept stays fixed at the static deflection $F_0/k > 0$.
+
+> [!success]- 3. At $\omega = \omega_0$, what is the phase difference between (a) driving force and velocity, and (b) driving force and displacement? Why does the steady amplitude stop growing even though the driver does positive work every cycle?
+> (a) **$0\ \text{rad}$ ($0°$)** — force and velocity are in phase, so $P = Fv \ge 0$ throughout every cycle.
+> (b) **$\pi/2\ \text{rad}$ ($90°$)** — displacement lags behind the driving force by a quarter cycle.
+> Steady state is reached when the energy supplied per cycle by the driver ($\propto A$) equals the energy dissipated per cycle against resistive damping ($\propto A^2$).
 
 ---
 
@@ -340,7 +362,7 @@ Neither. The 1940 bridge collapse was **aeroelastic flutter**, a feedback betwee
 
 - The guide asks for *the nature of resonance including natural frequency and amplitude of oscillation based on driving frequency*, and for **useful and destructive examples** — have two of each ready from Part V. The damping vocabulary of the same row is [[Damped Oscillations]]'.
 - Favourite graph: displacement against time with the driver switched on at $t = 0$ and off at $t_B$ — amplitude *increasing as energy is added*, then steady because *energy input equals energy lost to damping*, then the damped decay (November 2016 Paper 3 Q14, whose scheme is those exact phrases).
-- The **2016–2023 HL Option B** papers examined $Q$ quantitatively (Examples 5 and 6). $Q$ is not on the 2025 syllabus, but those questions are the best practice for this card that any board has printed.
+- The **2016–2023 HL Option B** papers examined $Q$ quantitatively (Examples 5 and 6). $Q$ is not on the 2025 syllabus, but those questions remain first-rate practice on forced oscillations.
 
 ### AP Physics C: Mechanics — §7.3.A.4
 
@@ -358,11 +380,11 @@ The current CED explicitly requires resonance under a sinusoidal external force:
 
 - **Imaging application:** [[Ultrasound]] — pulse timing, impedance matching and attenuation turn sound into an internal image.
 
-- **Parent:** [[Simple Harmonic Motion]] — supplies $\omega_0$, $v_0 = \omega x_0$ (Example 2), and the fact that velocity leads displacement by a quarter cycle, on which Part I rests. Its §"Driven oscillations and resonance" is a preview; this card is the treatment.
-- **Parent:** [[Damped Oscillations]] — the transient of Part IV *is* that card's ring; $\gamma$ and $Q$ are defined there and reused here as peak height, peak width and build-up time. Its §"The atom's ring" linewidth $2\gamma$ is this card's resonance width.
+- **Parent:** [[Simple Harmonic Motion]] — supplies $\omega_0$, $v_0 = \omega x_0$ (Example 2), and the fact that velocity leads displacement by a quarter cycle, on which Part I rests.
+- **Parent:** [[Damped Oscillations]] — the transient of Part IV *is* its damped ring; $\gamma$ and $Q$ are defined there and reused here as peak height, peak width and build-up time, with atomic linewidth $2\gamma$ matching the resonance half-power width.
 - **Mathematical engine:** [[Second-Order Differential Equations]] — the particular integral of the forced equation; §Example 3 is the undamped resonance with its unbounded $x\cos 2x$, and the "multiply the trial by $x$" rule is resonance seen from the algebra.
 - **The same equation in copper:** [[Alternating Current]] — the series RLC resonance curve, $\omega_0 = 1/\sqrt{LC}$, $Q = \omega_0L/R$, and the complex-impedance method Part II borrows.
-- **Children:** [[Coupled Oscillators]] — two resonators that share energy have *two* natural frequencies, and the resonance peak splits; [[Suspension]] — the quarter-car of the damped card driven by a road, i.e. Part V's isolation argument grown to a full engineering story; [[Standing Waves]] — a string or a pipe has many natural frequencies, and each is a resonance.
+- **Children:** [[Coupled Oscillators]] — two resonators that share energy have *two* natural frequencies, and the resonance peak splits; [[Stationary Waves|Standing Waves]] — a string or a pipe has many natural frequencies, and each is a resonance.
 - **Story:** [[Stories/The Pendulum Story]] — the escapement is a driven oscillator kept at resonance by the smallest possible push, and Tacoma Narrows is the destructive example that was *not* resonance.
 
 ---
@@ -371,11 +393,11 @@ The current CED explicitly requires resonance under a sinusoidal external force:
 
 ### Power absorbed, and why a spectral line is a resonance curve
 
-Recall that the driver's mean power is $\tfrac12F_0A\omega\sin\phi$. Substitute Part II's $A$ and $\phi$ and the result is
+Recall that the driver's mean power is $\langle P\rangle = \tfrac12F_0A\omega\sin\phi$. Substitute Part II's $A$ and $\sin\phi = 2\gamma\omega / \sqrt{(\omega_0^2-\omega^2)^2 + 4\gamma^2\omega^2}$ to obtain the exact curve, then approximate $\omega_0^2 - \omega^2 \approx -2\omega_0(\omega - \omega_0)$ and $\omega \approx \omega_0$ for light damping ($Q \gg 1$):
 
-$$\langle P\rangle(\omega) = \frac{F_0^2}{2m}\,\frac{2\gamma\omega^2}{(\omega_0^2-\omega^2)^2 + 4\gamma^2\omega^2} \;\approx\; \frac{F_0^2}{8m}\,\frac{1}{(\omega-\omega_0)^2 + \gamma^2}\quad(\text{near } \omega_0),$$
+$$\langle P\rangle(\omega) = \frac{F_0^2}{2m}\,\frac{2\gamma\omega^2}{(\omega_0^2-\omega^2)^2 + 4\gamma^2\omega^2} \;\approx\; \frac{F_0^2}{4m}\,\frac{\gamma}{(\omega-\omega_0)^2 + \gamma^2}\quad(\text{near } \omega_0,\ Q \gg 1),$$
 
-a **Lorentzian** centred exactly on $\omega_0$ with full width $2\gamma$ at half height. An atom driven by light is this oscillator; the *absorption line* is its power curve; the width of the line measures $\gamma$, hence the lifetime of the excited state. Every spectrometer that reads a line's width is reading the damping of a resonance, and a laser locked to an atomic line is a driver sitting on top of a peak with $Q \sim 10^7$ or more.
+a **Lorentzian** peaking **exactly** at $\omega = \omega_0$ with peak power $\langle P\rangle_{\max} = \dfrac{F_0^2}{4m\gamma} = \dfrac{F_0^2}{2b}$ and full width $2\gamma$ at half maximum ($\langle P\rangle = \tfrac12\langle P\rangle_{\max}$ when $\lvert\omega - \omega_0\rvert = \gamma$). An atom driven by light is a quantum cousin of this oscillator: its *absorption line* follows the Lorentzian profile, and the linewidth $2\gamma$ measures the decay rate — hence the lifetime — of the excited state.
 
 ### Base excitation and isolation: the platform, done properly
 
@@ -383,19 +405,19 @@ The June 2026 platform does not push the ball with a force; it moves the *spring
 
 $$\frac{A}{a} = \sqrt{\frac{1 + (2\zeta r)^2}{(1-r^2)^2 + (2\zeta r)^2}}, \qquad r = \frac{\omega}{\omega_0},\ \zeta = \frac{1}{2Q},$$
 
-the **transmissibility**, and the Manim clip integrates exactly this. It has one property the force-driven curve lacks: every curve, whatever the damping, passes through $A/a = 1$ at $r = \sqrt2$, and *above* $\sqrt2 f_0$ the ball moves *less* than the platform. That is the whole theory of **vibration isolation**: mount the instrument, the engine or the building on springs soft enough that $f_0$ is well below the shaking frequency, and the shaking does not get through. Adding damping *helps* at resonance and *hurts* above $\sqrt2 f_0$ — the engineer's dilemma that [[Suspension]] takes up.
+the **transmissibility**, and the Manim clip integrates this model directly. Every curve, whatever the damping, passes through $A/a = 1$ at $r = \sqrt2$, and *above* $\sqrt2 f_0$ the ball moves *less* than the platform. That is the whole theory of **vibration isolation**: mount the instrument, the engine or the building on springs soft enough that $f_0$ sits well below the shaking frequency, and the shaking is attenuated. Adding damping *helps* near resonance and *hurts* above $\sqrt2 f_0$.
 
 ### Parametric resonance: the swing you pump yourself
 
-Stand on a swing and pump — crouch at the ends, stand at the bottom — and it goes higher with no one pushing. There is no external periodic *force*; you are periodically changing a *parameter*, the pendulum's length, and the trick works only at **twice** the natural frequency (once per half swing). This is parametric resonance, governed by the Mathieu equation rather than the driven one, and it is how the Botafumeiro, the 50-kilogram censer of Santiago de Compostela, has been pumped to $80°$ swings by eight men on a rope since the middle ages.
+Stand on a swing and pump — crouch at the ends, stand at the bottom — and it goes higher with no one pushing. There is no external periodic *force*; you are periodically changing a *parameter*, the pendulum's effective length, and the primary instability runs at **twice** the natural frequency (once per half swing). This is parametric resonance, governed by the Mathieu equation, and it is how the Botafumeiro, the 50-kilogram censer of Santiago de Compostela, has been pumped to $80°$ swings by men pulling on a rope since the middle ages.
 
 ### When the peak bends: the nonlinear oscillator
 
-Real springs stiffen or soften at large amplitude, so $\omega_0$ itself depends on $A$. The resonance curve then *leans* — to the right for a hardening spring — and for strong enough driving it folds over, so that sweeping the frequency up and sweeping it down give *different* amplitudes, with a sudden jump between them. This Duffing behaviour is why a resonance measured on a real guitar string or a MEMS sensor depends on which way you swept, and it is the first step from this card into nonlinear dynamics.
+Real springs stiffen or soften at large amplitude, so the effective restoring rate depends on $A$. The resonance curve then *leans* — to the right for a hardening spring — and for strong enough driving it folds over, so sweeping the frequency up and sweeping it down give *different* amplitudes with hysteresis jumps between them. This Duffing behaviour is why a resonance measured on a strongly plucked guitar string or a MEMS resonator depends on sweep direction.
 
-### MRI: resonance you have probably lain inside
+### MRI: Larmor resonance and spatial gradient encoding
 
-A proton in a magnetic field $B$ precesses at the Larmor frequency $f = 42.58\ \text{MHz T}^{-1}\times B$ — about $64$ MHz in a $1.5$ T scanner. A radio pulse at *exactly* that frequency is a driver at resonance: the protons absorb it and tip; when the pulse stops they relax and re-emit at the same frequency, and that echo is the signal. A *gradient* field makes $B$, hence the resonant frequency, vary across the body, so that only one slice resonates with a given pulse — which is how the scanner knows where the signal came from. The legacy Cambridge medical-physics question (March 2021 Paper 42) and the former IB imaging option (November 2016 Paper 3 Q20) examined it in exactly those words: *frequency equals natural frequency, resonance occurs, energy is absorbed*. These are historical exam contexts, not MRI requirements in the current Cambridge or IB guides.
+In a strong static magnetic field $B_0$, hydrogen nuclei (protons) acquire a small net longitudinal magnetisation and precess at the **Larmor frequency** $f_0 = \frac{\gamma_p}{2\pi} B_0 \approx 42.58\ \text{MHz T}^{-1}\times B_0$ — about $64\ \text{MHz}$ in a $1.5\ \text{T}$ scanner. A radio-frequency (RF) magnetic pulse oscillating at *that* Larmor frequency drives nuclear magnetic resonance, tipping the net magnetisation into the transverse plane. Once the RF pulse ends, the coherently precessing transverse magnetisation induces a weak alternating e.m.f. at $f_0$ in nearby receiver coils via [[Electromagnetic Induction|Faraday's law]] (a free-induction decay, or a refocused spin/gradient echo) while longitudinal ($T_1$) and transverse ($T_2$) relaxation restore equilibrium. Linear **magnetic field gradients** make $B$ — and hence $f_0$ — vary with position: a slice-select gradient during the RF pulse excites one plane of tissue, and subsequent frequency- and phase-encoding gradients map the remaining two coordinates from the received signal's spectrum. Legacy Cambridge (March 2021 Paper 42) and former IB imaging-option papers examined the core resonance match (*RF frequency equals Larmor natural frequency, energy is absorbed*), though MRI is not part of the current Cambridge 9702 §24 or 2025 IB guides.
 
 ---
 
@@ -404,10 +426,11 @@ A proton in a magnetic field $B$ precesses at the Larmor frequency $f = 42.58\ \
 | Quantity | LaTeX | Rendered |
 |---|---|---|
 | Driven equation | `m\ddot{x} + b\dot{x} + kx = F_0\cos\omega t` | $m\ddot{x} + b\dot{x} + kx = F_0\cos\omega t$ |
-| Steady amplitude | `A = \dfrac{F_0/m}{\sqrt{(\omega_0^2-\omega^2)^2 + 4\gamma^2\omega^2}}` | $A = \dfrac{F_0/m}{\sqrt{(\omega_0^2-\omega^2)^2 + 4\gamma^2\omega^2}}$ |
+| Steady amplitude | `A(\omega) = \dfrac{F_0/m}{\sqrt{(\omega_0^2-\omega^2)^2 + 4\gamma^2\omega^2}}` | $A(\omega) = \dfrac{F_0/m}{\sqrt{(\omega_0^2-\omega^2)^2 + 4\gamma^2\omega^2}}$ |
 | Phase lag | `\tan\phi = \dfrac{2\gamma\omega}{\omega_0^2-\omega^2}` | $\tan\phi = \dfrac{2\gamma\omega}{\omega_0^2-\omega^2}$ |
-| Resonant amplitude | `A_{\max} = Q\,\dfrac{F_0}{k} = \dfrac{F_0}{b\,\omega_0}` | $A_{\max} = Q\,\dfrac{F_0}{k} = \dfrac{F_0}{b\,\omega_0}$ |
-| Peak width | `\Delta\omega \approx 2\gamma = \omega_0/Q` | $\Delta\omega \approx 2\gamma = \omega_0/Q$ |
-| Peak position | `\omega_{\text{peak}} = \omega_0\sqrt{1 - 1/2Q^2}` | $\omega_{\text{peak}} = \omega_0\sqrt{1 - 1/2Q^2}$ |
-| Build-up | `x \approx Q\dfrac{F_0}{k}(1 - e^{-\gamma t})\sin\omega_0 t` | $x \approx Q\dfrac{F_0}{k}(1 - e^{-\gamma t})\sin\omega_0 t$ |
+| Amplitude at $\omega = \omega_0$ | `A(\omega_0) = Q\,\dfrac{F_0}{k} = \dfrac{F_0}{b\,\omega_0}` | $A(\omega_0) = Q\,\dfrac{F_0}{k} = \dfrac{F_0}{b\,\omega_0}$ |
+| Half-power width ($Q \gg 1$) | `\Delta\omega \approx 2\gamma = \omega_0/Q` | $\Delta\omega \approx 2\gamma = \omega_0/Q$ |
+| Exact displacement peak ($Q > 1/\sqrt2$) | `\omega_{\text{peak}} = \omega_0\sqrt{1 - \tfrac{1}{2Q^2}},\; A_{\max} = \dfrac{Q\,F_0/k}{\sqrt{1 - \tfrac{1}{4Q^2}}}` | $\omega_{\text{peak}} = \omega_0\sqrt{1 - \tfrac{1}{2Q^2}},\; A_{\max} = \dfrac{Q\,F_0/k}{\sqrt{1 - \tfrac{1}{4Q^2}}}$ |
+| Mean absorbed power (near $\omega_0$) | `\langle P\rangle \approx \dfrac{F_0^2}{4m}\dfrac{\gamma}{(\omega-\omega_0)^2+\gamma^2}` | $\langle P\rangle \approx \dfrac{F_0^2}{4m}\dfrac{\gamma}{(\omega-\omega_0)^2+\gamma^2}$ |
+| Build-up at $\omega_0$ | `x \approx Q\dfrac{F_0}{k}(1 - e^{-\gamma t})\sin\omega_0 t` | $x \approx Q\dfrac{F_0}{k}(1 - e^{-\gamma t})\sin\omega_0 t$ |
 | Transmissibility | `\dfrac{A}{a} = \sqrt{\dfrac{1+(2\zeta r)^2}{(1-r^2)^2+(2\zeta r)^2}}` | $\dfrac{A}{a} = \sqrt{\dfrac{1+(2\zeta r)^2}{(1-r^2)^2+(2\zeta r)^2}}$ |

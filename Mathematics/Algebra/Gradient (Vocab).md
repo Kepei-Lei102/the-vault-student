@@ -1,5 +1,7 @@
 ---
 chinese: 斜率 (xiélǜ)
+aliases:
+  - 斜率
 prerequisites:
   - "[[Cartesian Coordinates (Vocab)]]"
   - "[[Linear Graphs (Vocab)]]"
@@ -23,6 +25,7 @@ tags:
   - type/vocabulary
   - notation/delta
   - misconception/rise-over-run-order
+  - curriculum/Cambridge-9709
 ---
 
 # Gradient 斜率

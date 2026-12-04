@@ -1,13 +1,13 @@
 ---
 chinese: 假设检验 (jiǎshè jiǎnyàn)
+aliases:
+  - 假设检验
 prerequisites:
-  - "[[Stats Lies Hall of Fame]]"
   - "[[Sampling and Estimation]]"
   - "[[Normal Distribution]]"
   - "[[Discrete Random Variables]]"
   - "[[Poisson Distribution]]"
   - "[[Continuous Random Variables]]"
-  - "[[Inventing Variance]]"
 leads_to:
   - "[[Sorry the Homework Is Late]]"
   - "[[t-Tests]]"
@@ -20,8 +20,8 @@ tags:
   - domain/probability
   - level/A-Level
   - curriculum/Cambridge-9709
-  - curriculum/A-Level
   - curriculum/AP-Statistics
+  - curriculum/Cambridge-9231
   - syllabus/9709-6-5
   - type/deep
   - type/methodology
@@ -30,11 +30,18 @@ tags:
   - misconception/significant-means-important
   - misconception/tail-chosen-after-data
 ---
+
 # Hypothesis Tests 假设检验
 
 > *Cambridge, the 1920s. At an afternoon tea, a lady — Dr Muriel Bristol, an algae biologist — declares she can taste whether the milk was poured before or after the tea. The bearded man beside her doesn't scoff; he starts designing. Eight cups, four each way, randomised order: how many must she get right before "she's just guessing" becomes unbelievable? The man is R. A. Fisher, the same Fisher who named variance — and the little tea experiment in his 1935 book became the template for every drug trial, quality check, and A/B test since. The idea is a courtroom: the boring explanation is* presumed innocent, *and evidence convicts only when it would be absurdly unlikely under that presumption. This card is the ritual, its two ways of being wrong — convicting the innocent and acquitting the guilty — and the see-saw that forever trades one against the other. (She got them all right.)*
 
 ## 中文锚点
+
+朋友掏出一枚硬币说「抛十次定谁请喝奶茶」，结果一连抛出九次正面。讲道理的做法是先按「无罪推定」来，默认硬币没问题（**原假设** $H_0$），然后算一算：如果硬币真的均匀，单靠运气就抛出九次甚至十次正面的概率有多低？只有当这个概率低于事先定好的怀疑红线（**显著性水平**）时，才推翻「只是运气」的说法；红线定得越严，越不容易冤枉好人，但也越容易放过那些被动过手脚、但偏差没那么夸张的硬币。
+
+---
+
+## Key Vocabulary · 术语对照
 
 | English | 中文 | one-line meaning |
 |---|---|---|
@@ -48,6 +55,8 @@ tags:
 | one-tailed / two-tailed | 单尾 / 双尾 | is the suspicion directional ("increased") or open ("changed")? |
 | Type I error | 第一类错误 | convicting the innocent: rejecting a true $H_0$ |
 | Type II error | 第二类错误 | acquitting the guilty: failing to reject a false $H_0$ |
+
+---
 
 ## The logic — a courtroom for claims
 

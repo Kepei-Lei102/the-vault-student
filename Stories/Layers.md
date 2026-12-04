@@ -1,5 +1,7 @@
 ---
 chinese: 图层 (túcéng)
+aliases:
+  - 图层
 prerequisites: []
 leads_to:
   - "[[Image Encoding]]"
@@ -101,7 +103,7 @@ A simple way to understand the trick is to cover part of the image during an exp
 
 In *L'Homme-orchestre*—*The One-Man Band* (1900)—Méliès multiplies into seven musicians. One performer becomes the ensemble. The Cinémathèque québécoise aptly treats the film as a metaphorical self-portrait: he was already doing an extraordinary number of jobs in his own productions. [Cinémathèque québécoise](https://www.cinematheque.qc.ca/fr/publications/no10-propos-sur-les-vues-animees/)
 
-![[layers-melies-comic.png|900]]
+![[layers-melies-comic.webp|900]]
 
 *An imagined comic inspired by the film; the captions are a joke, not quotations or a reconstruction of its shots.*
 

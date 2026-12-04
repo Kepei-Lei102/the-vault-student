@@ -1,5 +1,7 @@
 ---
 chinese: 分数 (fēnshù)
+aliases:
+  - 分数
 prerequisites:
   - "[[Four Operations (Vocab)]]"
   - "[[Factors and Multiples (Vocab)]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 频率直方图 (pínlǜ zhífāng tú)
+aliases:
+  - 频率直方图
 prerequisites:
   - "[[Classifying Data]]"
   - "[[Statistical Charts]]"
@@ -11,7 +13,6 @@ leads_to:
 tags:
   - subject/mathematics
   - domain/statistics
-  - level/GCSE
   - level/IGCSE
   - level/pre-IB
   - level/pre-AP
@@ -24,6 +25,8 @@ tags:
   - type/visual-tool
   - misconception/bar-chart-vs-histogram
   - misconception/frequency-vs-frequency-density
+  - curriculum/Cambridge-9709
+  - type/deep
 ---
 
 # Histograms 频率直方图
@@ -46,7 +49,13 @@ Why does this matter? Because classes can have different widths. If you just use
 
 On the left (wrong), the bar for $20 \leq t < 40$ is wide and prominent — your eye reads it as "important" — yet it only contains 6 values. On the right (correct), frequency density shrinks that bar down because those 6 values are spread thinly across 20 minutes. The class $5 \leq t < 10$ (15 values packed into just 5 minutes) correctly stands out as the densest region.
 
-### 中文 Anchor
+### 中文锚点
+
+在高速路口数车：某十分钟里过了 $10$ 辆车，而下午的整整一个小时里过了 $30$ 辆车。要是直接拿车辆数当柱子高度，后一根柱子会是前一根的三倍高，给人「下午车流暴涨」的错觉——其实折算到每分钟，下午每分钟只有半辆车，车流反而少了一半！分组宽窄不一时，人的眼睛天生是按**长方形面积**来感知总量的，所以**直方图**必须拿「每单位宽度里挤了多少频数」（**频率密度**）当高度，让「宽 × 高」的面积来承载真正的频数。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|
@@ -318,7 +327,7 @@ This spans two classes, so split the estimate:
 - The choice of class width (bin width) is a miniature version of the **bias-variance tradeoff** from machine learning. Too few, wide bins → smoothed out, loses detail (high bias / underfitting). Too many, narrow bins → noisy, random spikes (high variance / overfitting). The **Freedman–Diaconis rule** ($\text{bin width} = 2 \times \dfrac{\text{IQR}}{\sqrt[3]{n}}$) balances these using the IQR and sample size.
 
 > [!tip] Interactive exploration
-> Histograms can be explored interactively using Python/Jupyter — try `matplotlib.pyplot.hist()` with the `bins` parameter to see how changing bin width affects the shape. Compare with `seaborn.kdeplot()` for smooth density estimation. See [[Jupyter Notebooks]].
+> Histograms can be explored interactively using Python/Jupyter — try `matplotlib.pyplot.hist()` with the `bins` parameter to see how changing bin width affects the shape. Compare with `seaborn.kdeplot()` for smooth density estimation.
 
 ---
 

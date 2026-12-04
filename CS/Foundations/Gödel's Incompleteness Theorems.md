@@ -1,9 +1,9 @@
 ---
 chinese: 哥德尔不完备定理 (Gēdé'ěr bù wánbèi dìnglǐ)
+aliases:
+  - 哥德尔不完备定理
 prerequisites:
   - "[[Turing Machine]]"
-  - "[[Russell's Paradox in the Post]]"
-  - "[[Hilbert vs Brouwer]]"
 leads_to:
   - "[[The Love of Wisdom]]"
 tags:
@@ -21,6 +21,7 @@ tags:
   - misconception/godel-means-math-is-broken
   - misconception/godel-applies-to-everything
   - misconception/godel-proves-minds-beat-machines
+  - level/enrichment
 ---
 
 # Gödel's Incompleteness Theorems 哥德尔不完备定理
@@ -163,11 +164,11 @@ The same relentless logic that found the limits of reason eventually turned inwa
 
 ## Exam Notes
 
-Like the rest of this trio ([[Turing Machine]], [[The Turing Test]], [[P vs NP]]), Gödel's theorems are **not named on Cambridge IGCSE 0478 or A-Level 9618** — they are theory-of-computation / mathematical-logic enrichment. They earn their place as the logical twin of the halting problem and the philosophical capstone of the Foundations bay:
+Gödel's theorems are **not named on any board on file**: the words do not occur in the Cambridge 0478 or 9618 syllabuses, the IB Computer Science guide (2027) or the AP Computer Science A course description. Like [[Turing Machine]], [[The Turing Test]] and [[P vs NP]], this is theory-of-computation and mathematical-logic enrichment, and it earns its place because the result is invoked constantly and almost always wrongly.
 
-- **A-Level / IB further mathematics, Theory of Knowledge.** Incompleteness is a standard TOK touchstone for "the limits of mathematical knowledge" — and this card is the version that states it *correctly* rather than via the usual pop-misquotes.
-- **University** — a fixture of mathematical logic, theory of computation, and philosophy of mathematics; the standard route is via computability (Turing) then Gödel numbering, exactly the lineage built here. Boolos, Burgess & Jeffrey's *Computability and Logic* is the classic text.
-- **General literacy** — Gödel's name is invoked constantly and almost always wrongly. Knowing the real statement, its conditions, and its limits is the difference between understanding a deep result and parroting a slogan.
+- **IB Theory of Knowledge** treats incompleteness as a touchstone for the limits of mathematical knowledge; that guide is not on file, so the placement is customary rather than verified.
+- **University** — a fixture of mathematical logic, theory of computation and philosophy of mathematics; the standard route is computability (Turing) then Gödel numbering, exactly the lineage built here. Boolos, Burgess and Jeffrey's *Computability and Logic* is the textbook.
+- **General literacy** — knowing the real statement, its conditions (consistency, enough arithmetic) and its limits is the difference between understanding a deep result and repeating a slogan.
 
 ## Connections
 

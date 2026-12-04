@@ -1,5 +1,7 @@
 ---
 chinese: 排序 (páixù)
+aliases:
+  - 排序
 prerequisites:
   - "[[Arrays]]"
   - "[[Searching]]"

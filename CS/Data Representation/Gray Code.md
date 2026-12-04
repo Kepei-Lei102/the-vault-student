@@ -1,5 +1,7 @@
 ---
 chinese: 格雷码 (géléimǎ)
+aliases:
+  - 格雷码
 prerequisites:
   - "[[Number Bases]]"
   - "[[Bitwise Operations]]"
@@ -20,6 +22,7 @@ tags:
   - misconception/gray-is-just-another-value
   - misconception/gray-code-is-unique
   - misconception/gray-needs-more-bits
+  - level/enrichment
 ---
 
 # Gray Code 格雷码
@@ -148,7 +151,7 @@ This is the honest reason Gray codes exist and matter: "change one bit" *means* 
 
 Count in Gray, and the single flipping bit *is* the instruction: in the Tower of Hanoi it names the one disc to lift, and in **九连环** it names the one ring to slip free. Two puzzles centuries and a continent apart, both running the same one-bit-at-a-time sequence.
 
-![[gray-hanoi-and-chinese-rings.png|697]]
+![[gray-hanoi-and-chinese-rings.webp|697]]
 
 ---
 
@@ -164,14 +167,17 @@ Count in Gray, and the single flipping bit *is* the instruction: in the Tower of
 
 ## Exam Notes
 
-### Cambridge 9618 (A Level, §15.2)
-Gray code is the (usually unnamed) ordering along the axes of a [[Karnaugh Maps|Karnaugh map]] — `00, 01, 11, 10`, not `00, 01, 10, 11`. Knowing *why* that order is used — so physically adjacent cells differ in one variable and can be grouped — is knowing why K-maps work at all. The conversion algorithms and encoders are enrichment, but the one-bit-adjacency idea is directly load-bearing for the examined K-map technique.
+### Cambridge 9618 (A Level), §15.2
 
-### Cambridge 0478 / AP / IB CS
-Not examined on any of them — the IB 2027 guide's logic content (A1.2) stops at gates processing binary data, with no Karnaugh maps, so Gray code doesn't even get the unnamed-axis appearance it has on 9618. It surfaces first in real digital design and embedded work.
+Gray code is the unnamed ordering along the axes of a [[Karnaugh Maps|Karnaugh map]]: `00, 01, 11, 10`, not `00, 01, 10, 11`, so that physically adjacent cells differ in one variable and can be looped. The syllabus row asks candidates to "Solve logic problems using Karnaugh maps"; it never names Gray code, so knowing *why* the axes run that way is the only examinable trace.
+
+### Where this is *not* examined
+
+Cambridge 0478 stops at gates and truth tables. The IB Computer Science guide (2027) names Karnaugh maps in A1.2.4 but not Gray code; AP Computer Science A has neither. The phrase does not occur in any syllabus on file. It surfaces first in digital-design courses and in engineering practice.
 
 ### Where it surfaces
-Absolute rotary/linear encoders, clock-domain-crossing FIFOs, Gray-coded modulation in comms, and error-tolerant counters — Gray code is a working engineer's everyday tool wherever a multi-bit value is read asynchronously.
+
+Absolute rotary and linear encoders, clock-domain-crossing FIFOs ([[Clock Domains and Metastability]]), Gray-coded modulation in communications, and error-tolerant counters: an everyday tool wherever a multi-bit value is read asynchronously.
 
 ---
 

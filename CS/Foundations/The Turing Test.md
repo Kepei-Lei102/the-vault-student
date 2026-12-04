@@ -1,9 +1,10 @@
 ---
 chinese: 图灵测试 (Túlíng cèshì)
+aliases:
+  - 图灵测试
 prerequisites:
   - "[[Turing Machine]]"
   - "[[Artificial Intelligence]]"
-  - "[[The Perceptron and Move 78]]"
 leads_to: []
 tags:
   - subject/computer-science
@@ -18,6 +19,7 @@ tags:
   - misconception/turing-test-measures-intelligence
   - misconception/passing-means-conscious
   - misconception/turing-test-is-a-formal-benchmark
+  - level/enrichment
 ---
 
 # The Turing Test 图灵测试
@@ -152,18 +154,13 @@ What did passing prove? Less than Turing's framing promised — and that is the 
 
 ## Exam Notes
 
-The Turing Test is **not a named, examinable topic** on Cambridge IGCSE 0478 or A-Level 9618 in the way the [[CPU Architecture and the Fetch-Execute Cycle|von Neumann model]] is. It belongs to the **philosophy of artificial intelligence**, and it earns its place here as the natural companion to [[Turing Machine]] (Turing's "other machine") and as the conceptual anchor for any AI unit:
+The Turing Test is **not a named, examinable topic on any board on file**. It belongs to the philosophy of artificial intelligence, and the boards examine AI as method, not as philosophy of mind.
 
-- **Cambridge A-Level 9618** — the A2 **Artificial Intelligence** material (types of AI, machine learning, neural networks) is where this card's *"can a machine think?"* framing and the Lovelace/learning-machine point give students the history their syllabus assumes but doesn't teach.
-- **AP Computer Science Principles** — the *Impact of Computing* big idea raises exactly these questions (machine intelligence, its limits, its social effect); the Turing Test is the standard entry point.
-- **University** — a fixture of first courses in AI, philosophy of mind, and cognitive science. The Turing Test, the Chinese Room, Strong vs Weak AI, functionalism, and the symbol-grounding problem are a single connected unit, and this card is its on-ramp.
-- **General literacy** — in the age of LLMs this is no longer abstract. Knowing what the test does and doesn't establish is the difference between *"the AI is alive"* and *"the AI is indistinguishable in conversation, which is a fact about behaviour."*
-
-### IB Computer Science (first assessment 2027)
-
-- **Not a named statement, but closer to the syllabus than the Cambridge boards.** Theme A's fourth strand is **A4 Machine Learning**, and two of its sub-topics sit directly against this material: **A4.1 Machine learning fundamentals**, where *"can a machine think?"* is the question the whole strand presupposes and never states, and **A4.4 Ethical considerations**, where the behaviour-versus-understanding distinction is the load-bearing one — an argument about whether a system *understands* its outputs is an argument about the Chinese Room whether or not anyone names it.
-- What is examined there is machine learning as **method** (approaches, preprocessing, evaluation, the HL-only A4.2 and A4.3), not philosophy of mind. So nothing on this card is directly assessed. It is the conceptual on-ramp: a student who has read it can say *why* "the model passed a benchmark" is a claim about behaviour rather than about cognition, which is exactly the sort of qualification A4.4 rewards.
-- No `syllabus/IB-CS-A4` tags are carried, correctly — the card supports the strand rather than closing any statement in it.
+- **Cambridge 9618, §18.1 Artificial Intelligence** — types of AI, machine learning and neural networks are examined ([[Artificial Intelligence]]); "can a machine think?" and the Lovelace objection are the framing behind them, not a row. Cambridge 0478 §6 examines AI and robotics at IGCSE depth with the same boundary.
+- **IB Computer Science (2027), A4 Machine Learning** — A4.1 fundamentals and the HL-only A4.2 and A4.3 examine machine learning as method (approaches, preprocessing, evaluation); nothing on this card is directly assessed, which is why the card carries no A4 syllabus tag. It is the conceptual on-ramp: a student who has thought about what "indistinguishable in conversation" establishes reads the ML strand with the right suspicion.
+- **AP Computer Science Principles** is often said to raise machine intelligence under its impact-of-computing big idea; that course description is not on file, so the claim is unverified here. AP Computer Science A does not mention it.
+- **University** — a fixture of first courses in AI, philosophy of mind and cognitive science; the Turing Test, the Chinese Room, strong versus weak AI, functionalism and symbol grounding form one connected unit.
+- **General literacy** — in the age of language models this is no longer abstract: the test establishes indistinguishability in conversation, which is a fact about the judge as much as the machine.
 
 ## Connections
 

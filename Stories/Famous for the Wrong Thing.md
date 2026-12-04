@@ -1,5 +1,7 @@
 ---
-chinese: "费曼：出名出错了地方 (Fèimàn — chūmíng chū cuò le dìfāng)"
+chinese: 费曼：出名出错了地方 (Fèimàn — chūmíng chū cuò le dìfāng)
+aliases:
+  - 费曼：出名出错了地方
 prerequisites:
   - "[[The Feynman Technique]]"
   - "[[Probability Basics]]"
@@ -36,7 +38,9 @@ tags:
 
 ## 中文锚点
 
-**理查德·费曼**（Richard Feynman，1918–1988）是二十世纪最出名的物理学家之一，但他出名的地方几乎全"错"了。他 1965 年拿诺贝尔奖，是因为**量子电动力学**：一套用**小图画**做计算的方法——每张图是事件发生的一种可能路径，把所有图加起来，就算出电子的磁性，和实验结果相符，一直到**小数点后十一位**（这张卡真的把这个数算了一遍）。可是记住这件事的人很少。人们记住的是：他在**洛斯阿拉莫斯**造原子弹的那几年，把存放全部机密的保险柜一个个打开，留下纸条"猜猜是谁？"（保险柜标着一百万种组合，他发现机械公差让每个转盘只剩二十个有效位置，于是一百万变成八千；再加上物理学家都爱用 π 和 e 当密码——这正是 [[Data Security]] 里"密码强度取决于攻击者知道什么"的那一课）；他在康奈尔食堂里看一个**盘子**在空中摇晃，为了好玩去算晃动和旋转的比例，结果一路算到了诺贝尔奖；他在巴西的桑巴乐队里打**鼓**；他花十年想去一个叫**图瓦**的地方，只因为它的邮票好看；他写了一本叫《**别闹了，费曼先生**》的书，全世界都当笑话集读；1986 年**挑战者号**爆炸后，他在电视直播的听证会上把一个橡胶 **O 形环**夹进一杯**冰水**，几秒钟就说明了 NASA 几个月没说清的事——而这张卡把工程师在前一天晚上**没画出来**的那张图补上了：他们只画了出过事故的七次发射，看不出规律；把没出事的十六次也画上，低温和事故的关系一目了然。还有一件他自己完全不知道的事：今天全世界学生都在用的"**费曼学习法**"——把一个概念讲给小孩听、讲不通的地方就是没懂的地方——是他死后几十年别人替他起的名字，他从未写过这样一套方法（[[Stigler's Law of Eponymy]] 的又一个例子）。这张卡讲六幕：远洛克威的父亲和收音机；阿琳，那个他明知会死也娶了的姑娘，和她那句"**你管别人怎么想**"；原子弹、保险柜和一封写给亡妻的信；盘子、小图画和那个算到十一位的数；讲课、打鼓和一本书；最后是冰水，以及他留在报告附录里的那句话：**大自然不能被糊弄**。
+提起理查德·费曼（Richard Feynman，1918–1988），大众津津乐道的几乎全不是他拿诺贝尔奖的本行：人们记得他在洛斯阿拉莫斯造原子弹时，把装着绝密文件的保险柜一个个撬开、还留张纸条；记得他在巴西桑巴乐队敲鼓、在康奈尔食堂看盘子晃动；记得他在电视听证会上把橡胶 **O 形环**按进冰水，几秒钟就揭穿了挑战者号航天飞机失事的真相；反倒没几个人提他用几张涂鸦般的小图（费曼图），把电子磁矩算到小数点后十一位、跟实验值严丝合缝，更不知道满大街宣传的「费曼学习法」其实是他去世多年后别人借他名字编出来的总结。可把这些碎片串起来看，撬保险柜的顽童、物理大师、还有那个明知未婚妻患上绝症仍坚持娶她的年轻人，骨子里守的其实是同一条死理——阿琳教他的那句「别人怎么想，关你什么事？」，以及他写在调查报告结尾的那句名言：**第一条原则是绝不要骗自己，因为大自然是糊弄不了的**——不管是注意到物理学家会拿 $\pi$ 和 $e$ 当保险柜密码，还是把 NASA 没画进图里的十六次气温较高、平安无事的发射补到图上，让低温隐患无处遁形。
+
+---
 
 ## The Story
 
@@ -58,7 +62,7 @@ She died on 16 June 1945, a month before the first bomb. The clock in her room h
 
 At Los Alamos he was twenty-five, running the group that did the hand and machine computation for the bomb's design. Boredom is dangerous in such a man. He noticed that the filing cabinets holding the entire secret of the atomic bomb were locked with three-wheel combination locks, and he set out to understand them the way he had understood radios.
 
-![[feynman-safecracker-comic.png|720]]
+![[feynman-safecracker-comic.webp|720]]
 
 *A colleague's office, 1944. The nine filing cabinets of the Manhattan Project's theoretical division, containing every secret there was, opened one after another in an afternoon; and the note. He signed some of them "Feynman the safecracker"; this one he did not sign.*
 
@@ -72,7 +76,7 @@ On 16 July 1945 he watched the Trinity test through a truck windscreen, the only
 
 At Cornell, in 1946, he could not work. Then one lunchtime someone in the cafeteria threw a plate in the air, and he watched the red Cornell medallion on its rim go round as the plate wobbled, and noticed the medallion went round faster than the wobble. He went off to work out the ratio from the equations of a spinning rigid body — two to one (his memoir remembers which of the two was faster the wrong way round; it is the wobble) — and showed Hans Bethe, who asked what the importance of it was. *"There's no importance whatsoever. I'm just doing it for fun."*
 
-![[feynman-plate-comic.png|720]]
+![[feynman-plate-comic.webp|720]]
 
 *The Cornell cafeteria. In his own telling the whole of the Nobel Prize came out of "piddling around with the wobbling plate": from the rotation to the electron's spin to the Dirac equation to the pictures.*
 
@@ -98,7 +102,7 @@ And then the thing he never wrote at all. Somewhere in the 2010s a four-step stu
 
 On 28 January 1986 the shuttle *Challenger* broke up seventy-three seconds after launch. The presidential commission under William Rogers was mostly officials; Feynman, already ill with the cancer that would kill him, was the one member who went to the engineers rather than the managers. General Kutyna, an Air Force officer on the commission, told him one Saturday morning about the carburettor on his Corvette and how rubber seals stiffen when the weather is cold, and then said nothing more. Kutyna had heard it from the astronaut Sally Ride, who had been shown the data and could not say so.
 
-![[feynman-ice-water-comic.png|720]]
+![[feynman-ice-water-comic.webp|720]]
 
 *The public hearing, 11 February 1986. He had a piece of the O-ring rubber, a small clamp and a pair of pliers from a hardware store, and a glass of ice water he asked the staff for. He squeezed the rubber, held it in the ice for a while, and released it: it did not spring back. "I believe that has some significance for our problem." It had been thirty-one degrees Fahrenheit at the launch pad.*
 

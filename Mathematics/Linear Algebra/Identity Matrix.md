@@ -1,5 +1,7 @@
 ---
 chinese: 单位矩阵 (dānwèi jǔzhèn)
+aliases:
+  - 单位矩阵
 prerequisites:
   - "[[Matrix]]"
 leads_to:
@@ -18,6 +20,8 @@ tags:
   - type/vocabulary
   - notation/identity-matrix
   - misconception/identity-vs-zero-matrix
+  - curriculum/Cambridge-9231
+  - curriculum/Edexcel-IAL
 ---
 
 # Identity Matrix 单位矩阵
@@ -44,13 +48,11 @@ The identity matrix is the "do nothing" matrix — it's the matrix equivalent of
 
 In transformation terms: applying $\mathbf{I}$ to a shape leaves every point exactly where it is.
 
-### 中文锚点 (Chinese Anchor)
+### 中文锚点
 
-单位矩阵：矩阵里的"1"。
+透过一块平整干净的玻璃窗看街景，跟隔着放大镜或哈哈镜看完全不同：窗外每一个点都停在原来的位置，既没拉伸也没旋转。矩阵里的**单位矩阵** $\mathbf{I}$ 就是这块透明平玻璃——乘上它等于什么都没动，就像算术里乘以 $1$。特意给「不动」起一个名字，是为了给「撤销」这件事定一个基准：所谓逆变换 $\mathbf{A}^{-1}$，就是把扭曲后的画面恢复成平玻璃窗里原样的那个动作（$\mathbf{A}^{-1}\mathbf{A} = \mathbf{I}$）。
 
-就像 $5 \times 1 = 5$（乘1不变），矩阵也有一个"乘了等于没乘"的矩阵，就是单位矩阵 $\mathbf{I}$。
-
-对角线上是1，其余位置是0。
+---
 
 ## Notation
 

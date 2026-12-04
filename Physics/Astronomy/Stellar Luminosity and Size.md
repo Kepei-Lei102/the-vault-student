@@ -1,5 +1,7 @@
 ---
 chinese: 恒星的光度与大小 (héngxīng de guāngdù yǔ dàxiǎo)
+aliases:
+  - 恒星的光度与大小
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Electromagnetic Spectrum]]"

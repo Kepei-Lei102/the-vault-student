@@ -1,5 +1,7 @@
 ---
 chinese: 卡西欧 fx-991 使用指南 (kǎxī'ōu)
+aliases:
+  - 卡西欧 fx-991 使用指南
 prerequisites:
   - "[[Calculator Skills (Vocab)]]"
   - "[[Order of Operations (Vocab)]]"
@@ -12,7 +14,6 @@ tags:
   - level/IB
   - curriculum/Cambridge-0580
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - curriculum/IB-AA
   - type/reference
   - calculator/casio-fx991
@@ -33,17 +34,11 @@ This is a model-specific reference for the **Casio fx-991** family — the domin
 | **fx-991CN X** | 2018 | same as EX | Chinese-market version — same engine + a few extras (unit conversion, larger LCM/GCD, Chinese UI) |
 | fx-991ES Plus | 2008 | lower-res | older; phasing out but still in some Asian schools |
 
-This card uses **fx-991EX ClassWiz** as the default since it's the most-encountered model. The fx-991CW reorganises menus but the underlying capabilities are the same; differences are noted below where they matter.
+Default keystroke sequences below follow **fx-991EX ClassWiz**; the fx-991CW reorganises menus over the same engine, with differences noted where they matter.
 
 ### 中文锚点
 
-**Casio fx-991 系列** 是 Cambridge / A-Level / IB SL 学生的主力计算器。本卡列出常用功能、按键序列、及考试技巧。
-
-主流型号：
-- **fx-991EX ClassWiz** (2015)：最常见
-- **fx-991CW** (2022)：新版 ClassWiz，菜单结构改了
-- **fx-991CN X** (2018)：中国大陆版，引擎相同，多了单位换算等
-- fx-991ES Plus (2008)：老款，正在淘汰
+把一台科学计算器交到只按加减乘除的人手里，它不过是个买菜算账的小工具；可只要把菜单再往里翻一层，里面其实藏着多项式方程求解器、三元线性方程组求解器、函数表格采样和数值微积分等一整套验算工具——同时也埋着一些不易察觉的坑：不加括号输入 `-3^2` 会算出 `-9`（而不是 `+9`）；或者状态栏悄悄显示弧度制 `R`（而不是角度制 `D`），你却拿它去算三角函数。真正摸透一台非图形科学计算器，就是把它练成手边的**独立验算搭档**：开机先确认角度单位，用自然分式模板固定运算顺序，再用内置的方程和表格模式交叉核对手工推导的结果。
 
 ---
 
@@ -228,8 +223,6 @@ Type `X^3 + X = 5` (the X is `ALPHA + )` — wait, that's the equals sign on EX;
 ---
 
 ## LaTeX Reference
-
-(For typing buttons in vault notes referring to the calculator.)
 
 | Button | LaTeX | Notes |
 |---|---|---|

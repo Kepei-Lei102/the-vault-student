@@ -1,5 +1,8 @@
 ---
 chinese: 非关系型数据库与分布式数据 (fēi guānxì xíng shùjùkù yǔ fēnbùshì shùjù) / NoSQL
+aliases:
+  - 非关系型数据库与分布式数据 (fēi guānxì xíng shùjùkù yǔ fēnbùshì shùjù)
+  - NoSQL
 prerequisites:
   - "[[Relational Databases]]"
   - "[[SQL]]"
@@ -118,7 +121,7 @@ Eric Brewer stated it as a conjecture in a 2000 keynote; Seth Gilbert and Nancy 
 
 Two things students get wrong. **P is not a choice.** Networks partition — a switch reboots, a cable is cut, a data centre floods — so every real distributed system is partition-tolerant or it is broken; the actual decision is *C or A when the partition happens*. And **the trade is per operation, not per system.** A bank's balance read is CP (wait, or refuse, rather than show a wrong number); Amazon's shopping cart is AP (Dynamo's paper is explicit: a customer must always be able to add to the cart, and two divergent carts are merged later — an extra item beats a lost sale). Most stores let you choose per request.
 
-![[nosql-cap-comic.png|880]]
+![[nosql-cap-comic.webp|880]]
 
 One railway company, two ticket windows, and the wire between them cut by the storm — a partition. The northern clerk hangs 线路中断 暂停售票 and sells nothing: he cannot know what the south has sold, so he refuses rather than risk a seat twice — **consistent, not available**. The southern clerk keeps stamping and writes 稍后对账 in the ledger: every traveller gets a ticket now and the books are settled when the wire is back — **available, not consistent** — and the two tickets for 12车 08A on the counter are what "settled later" costs. The messenger splashing down the road is the only consistency left while the wire is down, and the cat has read Gilbert and Lynch. Both clerks are right; they just work for different products. The north is a bank; the south is a shopping cart.
 
@@ -140,7 +143,7 @@ Everything so far has been **OLTP** — online transaction processing: many smal
 
 A **data warehouse** is a separate database built for these questions. Bill Inmon's 1992 definition, still quoted in every syllabus, names four properties: **subject-oriented** (organised around customers, products, sales — not around the operational systems), **integrated** (data from every source cleaned into one consistent form), **time-variant** (every fact carries its date, so history is kept, not overwritten) and **non-volatile** (append-only: loaded, never edited). Data is copied in from the transaction systems on a schedule, and the warehouse answers the analysts while the OLTP stores serve the customers.
 
-Two technical consequences worth knowing. Warehouses are **columnar**: they store each column together on disk rather than each row, so a query touching three columns reads three streams instead of forty, and a column of a million similar values compresses enormously ([[Compression]] explains why runs of similar values are cheap). And they are queried in [[SQL]] — the language survived its supposed replacement here too. The analysis itself — **data mining** — has a standard menu: *classification* (which customers will churn?), *clustering* (what groups do they fall into?), *regression* (what drives spend?), *association rules* (what sells with what?), *sequential patterns* (what do people buy next?), *anomaly detection* (which transaction is fraud?). The first three are the bread of [[Machine Learning]]; the rest are the warehouse's own.
+Two technical consequences worth knowing. Warehouses are **columnar**: they store each column together on disk rather than each row, so a query touching three columns reads three streams instead of forty, and a column of a million similar values compresses enormously ([[Compression]] explains why runs of similar values are cheap). And they are queried in [[SQL]] — the language survived its supposed replacement here too. The analysis itself — **data mining** — has a standard menu: *classification* (which customers will churn?), *clustering* (what groups do they fall into?), *regression* (what drives spend?), *association rules* (what sells with what?), *sequential patterns* (what do people buy next?), *anomaly detection* (which transaction is fraud?). The first three are the bread of [[Artificial Intelligence|Machine Learning]]; the rest are the warehouse's own.
 
 Three further shapes appear on the IB list. **In-memory** databases (Redis, GemFire, SAP HANA) keep the working set in RAM for speed, with disk as backup — 12306's move. **Spatial** databases (PostGIS, the engine under most GIS) index by location so *"everything within 2 km"* is a tree walk, not a scan; [[Graphs]]' navigation is a spatial query. **Cloud** databases are any of the above as a managed service — someone else's machines, someone else's replication — which is what most companies now run.
 
@@ -205,7 +208,7 @@ Bigtable's sibling paper, *MapReduce* (Dean and Ghemawat, 2004), described how G
 
 - **Uses:** [[Decouple and Recouple]] — sharding and replication as decouplings (data from one machine's capacity, availability from one machine's health), and the transaction as the coupling NewSQL refuses to give up; [[Compression]] — why columnar storage compresses; [[Parallel and External Sorting]] — MapReduce as its merge phase at data-centre scale; [[Secondary Storage]] and [[RAM and the Memory Hierarchy]] — why an in-memory store is a thousand times faster than a disk-backed one.
 
-- **Related:** [[Machine Learning]] — classification, clustering and regression as the data-mining techniques the warehouse feeds; [[Dual-Core Craft]] — another system that chose one hard coupling (lockstep) for a bandwidth reason and lived with the bill.
+- **Related:** [[Artificial Intelligence|Machine Learning]] — classification, clustering and regression as the data-mining techniques the warehouse feeds; [[Dual-Core Craft]] — another system that chose one hard coupling (lockstep) for a bandwidth reason and lived with the bill.
 
 - **Misconception traps cleared:** NoSQL = no SQL; NoSQL is faster; schemaless = no schema; CAP = pick any two; NoSQL replaced relational; eventual consistency is a bug.
 

@@ -1,5 +1,7 @@
 ---
 chinese: 函数 (hánshù)
+aliases:
+  - 函数
 prerequisites:
   - "[[Algebraic Expressions (Vocab)]]"
   - "[[Cartesian Coordinates (Vocab)]]"
@@ -16,7 +18,6 @@ leads_to:
 tags:
   - subject/mathematics
   - domain/functions
-  - level/GCSE
   - level/IGCSE
   - level/pre-IB
   - level/pre-AP
@@ -33,9 +34,9 @@ tags:
   - syllabus/9709-1-2
   - type/definition
   - type/vocabulary
-  - type/notation
   - misconception/function-vs-equation
   - misconception/one-to-one-vs-many-to-one
+  - curriculum/Cambridge-9709
 ---
 
 # Function 函数
@@ -73,7 +74,11 @@ Think of a vending machine: you press button B3 (input), and you always get the 
 >
 > The strict mathematical definition — one input set, one output per input, no side effects — is what this card is about. The broader concept lives in [[#Beyond Syllabus]].
 
-### 中文 Anchor
+### 中文锚点
+
+自动售货机就是一个函数。按下一个按钮，就恰好出来一瓶饮料，而且同一个按钮每次出来的都是同一种。两个按钮都出可乐，没问题；但如果一个按钮有时出可乐、有时出矿泉水，那这台机器就坏了——这就不是函数。所以函数是一条规则：每一个允许的输入，都对应恰好一个输出。能用的那些按钮是定义域，真正会掉出来的饮料是值域。"恰好一个"是全部的关键：正因为如此，你才能预测结果。
+
+#### 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|

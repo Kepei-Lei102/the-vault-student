@@ -1,5 +1,7 @@
 ---
 chinese: 熵与热力学第二定律 (shāng yǔ rèlìxué dì-èr dìnglǜ)
+aliases:
+  - 熵与热力学第二定律
 prerequisites:
   - "[[First Law of Thermodynamics]]"
   - "[[Internal Energy]]"
@@ -23,6 +25,9 @@ tags:
   - misconception/entropy-cannot-decrease-locally
   - misconception/heat-engine-can-be-100-percent
   - misconception/life-violates-second-law
+  - level/IB
+  - level/AP
+  - type/deep
 ---
 
 # Entropy and the Second Law  熵与热力学第二定律
@@ -129,7 +134,7 @@ So entropy is **missing information** — the number of yes/no questions you wou
 
 $$\Delta S = k\ln 2^N = Nk\ln 2 \;\;\longleftrightarrow\;\; N \text{ bits.}$$
 
-Exactly one bit of entropy per molecule — the one bit that answers "which half are you in?" And the exchange rate runs the other way too: **Landauer's principle** says *erasing* one bit of information must dump at least $kT\ln 2$ of heat to the surroundings. Information is physical. It is why **Maxwell's demon** — the imp who seems to violate the second law by sorting fast molecules from slow — cannot win: to sort, it must *remember*, and eventually erasing that memory pays back every joule it seemed to save. (The information side is developed in [[Information Theory]]; the demon and Landauer are a bridge waiting at [[Maxwell's Demon]].)
+Exactly one bit of entropy per molecule — the one bit that answers "which half are you in?" And the exchange rate runs the other way too: **Landauer's principle** says *erasing* one bit of information must dump at least $kT\ln 2$ of heat to the surroundings. Information is physical. It is why **Maxwell's demon** — the imp who seems to violate the second law by sorting fast molecules from slow — cannot win: to sort, it must *remember*, and eventually erasing that memory pays back every joule it seemed to save. (The information side is developed in [[Information Theory]], where physical entropy meets bit erasure.)
 
 ## Does life break the second law?
 
@@ -138,7 +143,7 @@ A living cell builds exquisite order from a soup of molecules; a forest grows; a
 > [!warning] "Entropy is disorder" — a lossy metaphor
 > The disorder slogan is a crutch that breaks under weight: a messy bedroom is not measurably higher-entropy than a tidy one in the thermodynamic sense, and "disorder" tempts you to think entropy is subjective. The precise pictures are the two definitions themselves — **the number of microstates** ($S=k\ln W$) and **the spreading of energy** across them. Reach for "how many ways?" and "how spread out is the energy?", not "how messy?"
 
-![[entropy-classroom-comic.png]]
+![[entropy-classroom-comic.webp]]
 *A better picture than "disorder," in three panels. **Scattered:** zillions of ways for kids to be spread around a room ($W$ huge) — so that's what you almost always see. **In one corner:** only a handful of ways ($W$ tiny) — possible, but you'd wait longer than the universe has existed. **The teacher's trick:** to force order *here* (a tidy line), the teacher does work, and the sound stirs the air into more disorder *there* — the room's **total** entropy still climbs. Entropy isn't "messiness"; it's* how many ways *— and you never beat the second law, you just relocate the mess.*
 
 ## Worked examples
@@ -158,7 +163,7 @@ which, converted to bits, is $N = 6.0\times10^{23}$ bits — one per molecule, t
 ## Beyond syllabus
 
 - **The third law completes the joke.** As $T \to 0$, a perfect crystal approaches a single microstate ($W\to 1$, $S\to 0$: **Nernst's theorem**). A corollary is that absolute zero is **unreachable** in finitely many steps — the third leg of the physicists' summary: *first law, you can't win; second law, you can't break even; third law, you can't get out of the game.*
-- **Free energy — why reactions go.** At constant temperature and pressure the quantity that must decrease is not entropy alone but the **[[Gibbs Free Energy|Gibbs free energy]]** $G = H - TS$ (with $H$ the [[Enthalpy|enthalpy]]): a process is spontaneous when $\Delta G < 0$, balancing energy's pull downhill against entropy's pull toward multiplicity. It is the criterion that governs every chemical reaction, protein fold, and battery.
+- **Free energy — why reactions go.** At constant temperature and pressure the quantity that must decrease is not entropy alone but the **Gibbs free energy** $G = H - TS$ (with $H$ the enthalpy): a process is spontaneous when $\Delta G < 0$, balancing energy's pull downhill against entropy's pull toward multiplicity. It is the criterion that governs every chemical reaction, protein fold, and battery.
 - **Black holes are the most entropic objects there are.** Bekenstein and Hawking found that a black hole carries entropy $S = \dfrac{k c^3 A}{4 G \hbar}$ — proportional to the *area* $A$ of its horizon, not its volume. This single formula welds thermodynamics, gravity, and quantum theory, forces black holes to slowly evaporate (**Hawking radiation**), and seeds the *holographic principle*: the deepest frontier where the entropy we met counting molecules in a box turns out to be counting the information capacity of spacetime itself.
 
 ## Exam Notes
@@ -179,8 +184,8 @@ Entropy and the second law are not named topics in Cambridge **9702** (Topic 16 
 
 - **Prerequisites:** [[First Law of Thermodynamics]] — the cyclic-area heat engine seeded there is limited here; [[Internal Energy]] — $U$ is conserved round a cycle, forcing $W = Q_h - Q_c$; [[Kinetic Theory and the Ideal Gas]] — the molecular picture whose microstates $W$ counts.
 - **Dual residency:** [[Stories/Boltzmann's Tombstone]] — the human drama, the $S=k\ln W$ counting, *why* the logarithm, and the reversibility/recurrence paradoxes; the pedagogy (statements, $Q/T$, heat engines, Carnot) lives here.
-- **The information bridge:** [[Information Theory]] — $S=k\ln W$ and $H=-\sum p\log p$ are one object; entropy is missing information, and [[Logarithms|the logarithm]] is forced by additivity in both. Seeds [[Maxwell's Demon]] (the thermodynamics-of-computation crossing).
-- **Toward chemistry:** [[Gibbs Free Energy]] + [[Enthalpy]] — where $\Delta S$ meets energy to decide which reactions run (a bay the vault hasn't opened yet).
+- **The information bridge:** [[Information Theory]] — $S=k\ln W$ and $H=-\sum p\log p$ are one object; entropy is missing information, and [[Logarithms|the logarithm]] is forced by additivity in both.
+- **Toward chemistry:** Gibbs Free Energy + Enthalpy — where $\Delta S$ meets energy to decide which reactions run.
 - **The statistics underneath:** [[Normal Distribution]] — the Maxwell–Boltzmann speed distribution and the sharply-peaked multiplicity are the same central-limit machinery.
 
 ## Where it came from

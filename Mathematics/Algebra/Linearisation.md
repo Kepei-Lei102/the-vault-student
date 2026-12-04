@@ -1,5 +1,7 @@
 ---
 chinese: 线性化 (xiànxìnghuà)
+aliases:
+  - 线性化
 prerequisites:
   - "[[Logarithms]]"
   - "[[Equation of a Straight Line (Vocab)]]"
@@ -19,7 +21,6 @@ tags:
   - level/IB
   - level/AP
   - curriculum/Cambridge-0606
-  - curriculum/A-Level
   - syllabus/9709-2-2
   - syllabus/9709-3-2
   - syllabus/0606-7-4
@@ -30,6 +31,8 @@ tags:
   - notation/semi-log
   - misconception/log-of-A-vs-A
   - misconception/gradient-in-original-units
+  - curriculum/Cambridge-9709
+  - curriculum/Edexcel-IAL
 ---
 
 # Linearisation 线性化

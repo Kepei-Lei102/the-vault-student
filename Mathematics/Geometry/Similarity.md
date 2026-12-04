@@ -1,13 +1,13 @@
 ---
 chinese: 相似 (xiāngsì)
+aliases:
+  - 相似
 prerequisites:
   - "[[Triangles (Vocab)]]"
   - "[[Angles in Parallel Lines (Vocab)]]"
   - "[[Congruence]]"
   - "[[Transformations (Vocab)]]"
   - "[[Fractions (Vocab)]]"
-  - "[[Circle Theorems I]]"
-  - "[[Circle Theorems II]]"
   - "[[Polygon Angles (Vocab)]]"
   - "[[Ratio (Vocab)]]"
 leads_to:
@@ -27,7 +27,6 @@ tags:
   - level/pre-AP
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
-  - curriculum/A-Level
   - curriculum/IB-AA
   - syllabus/9260-G7
   - syllabus/9260-G17
@@ -40,6 +39,7 @@ tags:
   - misconception/aaa-fails-for-congruence-but-works-for-similarity
   - misconception/scale-factor-for-area-volume
   - misconception/wrong-vertex-order
+  - type/deep
 ---
 
 # Similarity 相似
@@ -69,11 +69,14 @@ Same shape, possibly different size. Take a photo of a triangle and print it lar
 
 ### 中文锚点
 
-**相似 (xiāngsì) vs 全等 (quánděng).** 相似 = 形状相同，大小可不同；全等 = 相似 且 $k = 1$.
+在手机上双指放大一张照片，只要不把画面拉扁，屋顶的夹角不会变大，门框的直角也不会歪斜，只是每条线段的长度都乘上了同一个倍数——这就是相似：平移、旋转或翻折都不碍事，留住形状，放开大小；当放大倍数刚好等于 1，相似就回到了全等。三角形最省心的地方在于它的“定型”本领：一旦定下两个内角，第三个角就被内角和 180° 定死，整张图除了整体缩放再无别的变法；四边形却没这份默契，窄门和方桌四个角都是直角，长宽比例却可以完全两样。
 
-Chinese students meet 相似三角形 systematically in 初中 (middle school). Three conditions taught: 两角对应相等 (AA), 两边成比例夹角相等 (SAS), 三边对应成比例 (SSS). Also meet 平行线分线段成比例定理 (Basic Proportionality Theorem) before high school.
+---
 
-English exam vocabulary to watch: "similar" (not "same"), "scale factor" (not "ratio" alone — be precise), "corresponding sides", "enlargement".
+> [!tip] Reading signpost · 阶段停靠路标
+> - **IGCSE Core (`9260` G7):** focus on **Definition**, **Notation** (vertex order!), and **Example 1** (missing lengths).
+> - **IGCSE Extended (`0580` E4.4 / `9260` G17):** master the **Four Similarity Conditions** (especially AA proofs), the **$k, k^2, k^3$ Scale Factor Laws** (including root-taking in reverse), and the **Basic Proportionality Theorem**.
+> - **A-Level / IB / Calculus horizon:** read the **Integration Jacobian** and **Galileo square–cube** callouts.
 
 ## Notation
 
@@ -138,7 +141,7 @@ Same argument in 3D. A box of dimensions $a \times b \times c$ has volume $abc$;
 > [!info] The strict proof is integration
 > "Approximating by a grid of rectangles" is exactly the Riemann-sum idea that defines the [[Integration|integral]]. The rigorous proof — valid for any region with a well-defined area, not just rectangles — is the change-of-variables formula:
 > $$\iint_{kR} 1 \, dA = k^2 \iint_R 1 \, dA$$
-> where $kR$ denotes the region $R$ enlarged by factor $k$. The factor $k^2$ falls out of the Jacobian determinant of the scaling map. The 3D version gives $k^3$ via a triple integral. The same machinery justifies the scaling law for *any* shape — spheres, cones, irregular blobs — not just rectangles and boxes. Students meet this formally in first-year university calculus. (See [[Integration]] — to be written.)
+> where $kR$ denotes the region $R$ enlarged by factor $k$. The factor $k^2$ falls out of the Jacobian determinant of the scaling map. The 3D version gives $k^3$ via a triple integral. The same machinery justifies the scaling law for *any* shape — spheres, cones, irregular blobs — not just rectangles and boxes. Students meet this formally in first-year university calculus (see [[Integration]]).
 
 ### Using the laws in both directions
 
@@ -191,6 +194,9 @@ In a right triangle, dropping the altitude from the right angle to the hypotenus
 
 $\triangle ABC \sim \triangle PQR$ with $AB = 6$ cm, $BC = 8$ cm, $PQ = 9$ cm. Find $QR$.
 
+- *Trigger:* Explicit similarity statement $\triangle ABC \sim \triangle PQR$ with two matching sides ($AB, PQ$) known and a third side ($BC$) seeking its partner ($QR$).
+- *Tool:* Equal side-ratio law read directly off vertex order ($A\leftrightarrow P,\; B\leftrightarrow Q,\; C\leftrightarrow R$).
+
 **Solution.** Vertex correspondence gives $\dfrac{PQ}{AB} = \dfrac{QR}{BC}$, so
 $$\frac{9}{6} = \frac{QR}{8} \quad \Rightarrow \quad QR = \frac{9 \times 8}{6} = 12 \text{ cm}.$$
 
@@ -199,6 +205,9 @@ Scale factor $k = \dfrac{9}{6} = 1.5$, so every length in $\triangle PQR$ is $1.
 ### Example 2 (9260 Extension / 0580 Extended) — Volume scaling
 
 Two similar cones have volumes $V_1 = 54$ cm³ and $V_2 = 128$ cm³. The radius of the first cone is $3$ cm. Find the radius of the second.
+
+- *Trigger:* Two **similar 3D solids** with a known *volume* ratio and a requested *linear* dimension.
+- *Tool:* Simplify $V_2 / V_1$ first, then take the **cube root** $k = \sqrt[3]{V_2/V_1}$ to recover the linear scale factor before scaling the radius.
 
 **Solution.** Volumes are in ratio $\dfrac{V_2}{V_1} = \dfrac{128}{54} = \dfrac{64}{27}$.
 
@@ -210,9 +219,29 @@ So radius of cone 2 is $3 \times \dfrac{4}{3} = 4$ cm.
 
 In $\triangle ABC$, $D$ is on $AB$ and $E$ on $AC$ with $DE \parallel BC$. Given $AD = 4$, $DB = 6$, $AE = 3$. Find $AC$.
 
+- *Trigger:* A line parallel to one side of a triangle cutting the other two sides ($DE \parallel BC$).
+- *Tool:* Basic Proportionality Theorem ($\triangle ADE \sim \triangle ABC$ by AA), matching split segments $AD/DB = AE/EC$ (and remembering the question asks for the **whole side** $AC = AE + EC$, not $EC$ alone!).
+
 **Solution.** BPT gives $\dfrac{AD}{DB} = \dfrac{AE}{EC}$, so $\dfrac{4}{6} = \dfrac{3}{EC}$, giving $EC = \dfrac{18}{4} = 4.5$.
 
 Therefore $AC = AE + EC = 3 + 4.5 = 7.5$.
+
+## Check your understanding
+
+> [!question]- Checkpoint 1 — Area ratio from a volume ratio
+> Two mathematically similar statues have volumes $250~\text{cm}^3$ and $686~\text{cm}^3$. The smaller statue requires $98~\text{cm}^2$ of gold leaf to gild its surface. What area of gold leaf does the larger statue require?
+>
+> **Answer:** Reduce the volume ratio first: $686 / 250 = 343 / 125 = (7/5)^3$, so the linear scale factor is $k = 7/5$. Surface area scales by $k^2 = (7/5)^2 = 49/25$, giving $98 \times \tfrac{49}{25} = \mathbf{192.08~\text{cm}^2}$.
+
+> [!question]- Checkpoint 2 — Parallel chord vs full base in BPT
+> In $\triangle ABC$ with $DE \parallel BC$ ($D$ on $AB$, $E$ on $AC$), $AD = 3~\text{cm}$, $DB = 5~\text{cm}$, and $DE = 4.5~\text{cm}$. Why is $\dfrac{DE}{BC} = \dfrac{3}{5}$ **wrong**, and what is $BC$?
+>
+> **Answer:** $DE$ and $BC$ are whole sides of $\triangle ADE$ and $\triangle ABC$, whereas $DB = 5~\text{cm}$ is only the lower strip, *not* a side of $\triangle ABC$! The full side is $AB = AD + DB = 8~\text{cm}$, so $\dfrac{DE}{BC} = \dfrac{AD}{AB} = \dfrac{3}{8}$, giving $BC = 4.5 \times \tfrac{8}{3} = \mathbf{12~\text{cm}}$.
+
+> [!question]- Checkpoint 3 — Are all rhombuses similar?
+> Every rhombus has four equal sides ($s_2 / s_1 = k$ on all four sides). Does SSS similarity guarantee that any two rhombuses are similar?
+>
+> **Answer:** **No.** SSS similarity applies to **triangles**, whose three side lengths lock the angles rigidly. A four-bar rhombus is hinged: a square ($90^\circ, 90^\circ$) and a narrow diamond ($30^\circ, 150^\circ$) have proportional sides yet unequal angles, so they are not similar.
 
 ## Common Misconceptions (Teaching Notes)
 

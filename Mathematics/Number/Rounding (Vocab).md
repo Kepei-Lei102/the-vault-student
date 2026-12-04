@@ -1,5 +1,7 @@
 ---
 chinese: 取近似值 (qǔ jìnsì zhí)
+aliases:
+  - 取近似值
 prerequisites:
   - "[[Four Operations (Vocab)]]"
 leads_to:

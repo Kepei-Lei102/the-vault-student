@@ -1,5 +1,7 @@
 ---
 chinese: 复杂指令集与精简指令集 (fùzá zhǐlìngjí yǔ jīngjiǎn zhǐlìngjí)
+aliases:
+  - 复杂指令集与精简指令集
 prerequisites:
   - "[[Assembly Language]]"
   - "[[Pipelining and Simultaneous Multithreading]]"
@@ -89,7 +91,7 @@ The war's ending is the best part. In the mid-1990s, x86 — the definitive CISC
 
 Say the trade out loud, because it is the whole point. The **reward is compatibility**: a vast body of older x86 machine code remained usable when the required execution mode, operating system and interfaces were available — and that mountain of working software is the moat no rival ISA has crossed on the desktop. The **price is the translating decoder**, and the bill arrives in **watts**.
 
-![[cisc-risc-classroom-comic.png|697]]
+![[cisc-risc-classroom-comic.webp|697]]
 
 ![[cisc-risc-convergence.svg|697]]
 

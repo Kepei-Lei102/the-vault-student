@@ -1,5 +1,7 @@
 ---
 chinese: 正电子发射断层成像 (zhèng diànzǐ fāshè duàncéng chéngxiàng)
+aliases:
+  - 正电子发射断层成像
 prerequisites:
   - "[[Nuclear Physics]]"
   - "[[Wave-Particle Duality]]"

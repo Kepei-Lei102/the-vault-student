@@ -1,5 +1,7 @@
 ---
 chinese: 存储单位 (cúnchǔ dānwèi)
+aliases:
+  - 存储单位
 prerequisites:
   - "[[Number Bases]]"
 leads_to:
@@ -14,7 +16,7 @@ tags:
   - curriculum/Cambridge-9618
   - syllabus/0478-1-3
   - syllabus/9618-1-1
-  - type/vocab
+  - type/vocabulary
   - type/definition
   - notation/binary
   - misconception/kilo-is-always-1000

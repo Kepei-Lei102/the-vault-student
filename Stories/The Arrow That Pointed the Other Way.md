@@ -1,5 +1,7 @@
 ---
 chinese: 指向另一边的箭头 (zhǐxiàng lìng yībiān de jiàntóu) — 赋值符号的跨洋之争
+aliases:
+  - 指向另一边的箭头 (zhǐxiàng lìng yībiān de jiàntóu) — 赋值符号的跨洋之争
 prerequisites:
   - "[[Arrays]]"
   - "[[Cambridge Pseudocode]]"
@@ -38,7 +40,7 @@ tags:
 
 ## 中文锚点
 
-赋值符号——把一个值**放进**一个变量——用什么写？这个问题在计算机史上从来没有共识，而且真的吵过架。中文的"**赋值**"二字自带方向：赋予一个值，值流向变量。英文的 `=` 却借用了"等于"，于是 `x = x + 1` 成了每个初学者遇到的第一句"假话"。故事从楚泽（Zuse）1945 年的右指箭头 `Z + 1 ⇒ Z` 开始（先算、后存，机器的顺序），经过 1958 年苏黎世 ALGOL 会议上欧美两派的争执与妥协 `:=`，Fortran 的 `=`，艾佛森（Iverson）需要定制打字球才能打出的 `←`，贝尔实验室把 `:=` 削成 `=`（代价是 `if (x = 5)` 悄悄编译通过），最后到 2018 年：Python 之父吉多（Guido van Rossum）为"海象运算符" `:=` 力排众议之后宣布辞去终身仁慈独裁者——1958 年为结束一场争吵而选出的符号，六十年后又引发了另一场。剑桥考试的伪代码用 `←`，站在了当年输掉的那一边。
+每个刚学编程的人第一天看到 `x = x + 1`，都会对着这句算术里根本不成立的等式愣一下——而在整整六十年里，一代代语言设计者都必须在这几个符号之间做选择：是借用写惯公式的人熟悉的等号 `=`，是顺着机器“先算后存”的流向画右箭头 `⇒`，是用一个老老实实的左箭头 `←` 直指数值要存进去的那个盒子，还是采用折中的冒号等号 `:=`。从 1958 年苏黎世八个人的会议室，到六十年后吉多·范罗苏姆因 `:=` 的激烈争论卸任 Python 掌门人，这两个字符的取舍，决定了往后几百万程序员会不知不觉写出哪种漏洞，又会被页面上那个符号逼着追问哪些问题。
 
 ## The Story
 
@@ -72,7 +74,7 @@ And they fought about the arrow.
 
 The Europeans wanted assignment written the Zuse–Rutishauser way — Peter Naur's later account of the European side puts the case as it was argued: the natural flow of computation is a notation of the form *b + 7 → z*. Compute, then store; arrow pointing at the destination. The Americans wanted it the other way round. They arrived, Naur wrote, with preconceptions formed by their experience of Fortran — where the destination came first and the sign between was `=`.
 
-![[assignment-arrow-zurich-comic.png|720]]
+![[assignment-arrow-zurich-comic.webp|720]]
 
 The compromise was `:=` — read *becomes* — with the destination on the left, as the Americans wanted, and a symbol that at least was not the equals sign, as the Europeans insisted. It has been suggested since, politely, that the Europeans were simply out-pressured. ALGOL 60 kept it; Pascal, Modula, Ada, and later Go inherited it. **Every `:=` and every `=` you will ever type has the destination on the left, which is the way the losing side didn't want it.**
 
@@ -110,7 +112,7 @@ Python's assignment had always been a *statement*, not an expression — you cou
 
 The ALGOL sign. Zurich's compromise, sixty years on, chosen for exactly Zurich's reason — it is not the equals sign — and immediately nicknamed the **walrus**, because sideways it has eyes and tusks — tilt your head to the left and the colon is the two eyes, the equals sign the two tusks.
 
-![[assignment-arrow-walrus-comic.png|520]]
+![[assignment-arrow-walrus-comic.webp|520]]
 
 The argument that followed was the worst in the language's history — months of it, hundreds of messages, and unusually personal. Van Rossum, who had guided Python by consensus-and-final-say for twenty-seven years, accepted the PEP in early July. On 12 July 2018 he posted a message titled *Transfer of power* to the core developers. He did not want, he wrote, to have to fight that hard for a proposal again and find that "so many people despise my decisions"; he was removing himself from the decision process entirely; he named no successor and left the community to decide whether it wanted a democracy, an anarchy, a dictatorship or a federation. He ended: "I'm tired, and need a very long break."
 
@@ -135,7 +137,7 @@ And the exam board sided with the losers. Every algorithm you write in the Cambr
 - **The word "becomes"** — how ALGOL programmers pronounced `:=`, and still the best way to read `=` aloud to a beginner: *x becomes x plus one* is true.
 - **The steering council** that governs Python today exists because of a fight about two characters.
 
-## Where this surfaces in the vault
+## Connections
 
 - [[Arrays]] — the aliasing section, where `b ← a` forces the question `=` hides.
 - [[Cambridge Pseudocode]] — the exam's publication language, using Iverson's arrow.

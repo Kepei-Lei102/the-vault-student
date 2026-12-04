@@ -1,6 +1,9 @@
 ---
 chinese: 电流之战 (diànliú zhī zhàn)
-prerequisites: []
+aliases:
+  - 电流之战
+prerequisites:
+  - "[[The Bookbinder's Apprentice]]"
 leads_to:
   - "[[Lorentz Force]]"
   - "[[Maxwell's Equations]]"
@@ -31,11 +34,9 @@ tags:
 
 ## 中文锚点
 
-**电流之战**（diànliú zhī zhàn）：1880s–1890s 美国，三个人争夺哪一种电力制式统治世界——爱迪生（Edison）的**直流电**（zhíliú, DC）对特斯拉（Tesla）+ 威斯汀豪斯（Westinghouse）的**交流电**（jiāoliú, AC）。
+十九世纪八十年代末的美国，爱迪生（Edison）的**直流电**帝国与威斯汀豪斯（Westinghouse）、特斯拉（Tesla）联手主推的**交流电**打得不可开交。爱迪生在报纸上死咬「交流电会电死人」，不仅当众用交流电处死猫狗等动物，还暗中推动纽约州的监狱当局选用对手的交流发电机，造出了世界上第一把**电椅**（至于后来疯传的「爱迪生电死大象 Topsy」，其实是电流之战结束十多年后马戏团的一场公开电刑，当时爱迪生早已被挤出自家电力公司）。爱迪生之所以慌不择路，是因为物理账本早就判了胜负：低压直流电往远处一送，输电线上的发热损耗 $P = I^2R$ 就大得吓人，几乎每隔一两公里就得建一座发电厂；而交流电只要配上一台没有运动部件的铁芯**变压器**，就能轻松把电压升上去、把电流压下来做远距离输送，进门前再降回安全电压。
 
-表面上吵的是"安全"，**真正的胜负手是"距离"**。直流电压低，长距离输电时电流大、损耗 $P=I^2R$ 惊人——发电厂得每隔一英里建一座。交流配上**变压器**（biànyāqì, transformer）就能把电压**升高**再远距离输送（高压 → 小电流 → 损耗极小），到用户端再**降下来**。这就是交流取胜的物理原因。
-
-故事的黑暗面：爱迪生为抹黑交流，公开电死动物、并推动用交流电做**电椅**（diànyǐ）。而广为流传的"爱迪生电死大象 Topsy"是**谣言**——见下文"诚实的边角"。
+---
 
 ## Act I — Edison's direct-current empire (1882)
 
@@ -49,7 +50,7 @@ DC had one fatal flaw, and Edison knew it. At the safe, usable voltage of a hous
 
 AC's superpower is the **transformer**. Because an alternating current's changing magnetic field can induce a voltage in a second coil (Faraday's law of induction), AC voltage can be *stepped up* and *stepped down* almost losslessly. Generate power, **transform it up to very high voltage** for the journey — high voltage means *low current* for the same power $P = VI$, and low current means almost no $I^2 R$ loss — then **transform it back down** to a safe voltage at the customer's wall. Suddenly one power station could serve a whole region. Distance was solved.
 
-![[war-of-currents-one-per-mile-comic.png|620]]
+![[war-of-currents-one-per-mile-comic.webp|620]]
 
 ## Act III — The campaign to make AC mean death (1888–1890)
 
@@ -69,7 +70,7 @@ The campaign lost anyway, because distance always wins. In **1893**, Westinghous
 
 Then the decisive blow: the **Niagara Falls** hydroelectric project chose Westinghouse and Tesla's AC. In **1895–96** the Adams Power Plant began sending power from the falls all the way to **Buffalo, 26 miles away** — a distance DC could never have reached. That transmission is the unofficial end of the war. Within a generation, the entire planet was wired for alternating current.
 
-![[war-of-currents-niagara-comic.png|560]]
+![[war-of-currents-niagara-comic.webp|560]]
 
 ## The physics — why AC really won
 

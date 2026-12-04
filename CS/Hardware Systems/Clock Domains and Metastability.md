@@ -1,5 +1,7 @@
 ---
 chinese: 时钟域与亚稳态 (shízhōngyù yǔ yàwěntài)
+aliases:
+  - 时钟域与亚稳态
 prerequisites:
   - "[[Flip-Flops]]"
   - "[[CPU Architecture and the Fetch-Execute Cycle]]"
@@ -17,6 +19,7 @@ tags:
   - misconception/multiplier-uses-a-multiplier
   - misconception/metastability-is-a-bug-you-can-fix
   - misconception/synchronizer-works-on-buses
+  - level/enrichment
 ---
 
 # Clock Domains and Metastability 时钟域与亚稳态

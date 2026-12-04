@@ -1,17 +1,16 @@
 ---
 chinese: 圆定理（一）(yuán dìnglǐ yī)
+aliases:
+  - 圆定理（一）
 prerequisites:
   - "[[Circle Vocabulary (Vocab)]]"
   - "[[Angle Properties (Vocab)]]"
   - "[[Angles in Parallel Lines (Vocab)]]"
   - "[[Triangles (Vocab)]]"
   - "[[Polygon Angles (Vocab)]]"
-  - "[[Sine and Cosine Rules]]"
-  - "[[Trigonometric Ratios]]"
 leads_to:
   - "[[Circle Theorems II]]"
   - "[[Geometrical Proof]]"
-  - "[[Similarity]]"
 tags:
   - subject/mathematics
   - domain/geometry
@@ -20,7 +19,6 @@ tags:
   - level/pre-AP
   - curriculum/OxAQA-9260
   - curriculum/Cambridge-0580
-  - curriculum/A-Level
   - curriculum/IB-AA
   - syllabus/9260-G8
   - syllabus/0580-C4-7
@@ -30,6 +28,7 @@ tags:
   - notation/angle
   - misconception/centre-vs-circumference
   - misconception/cyclic-quad-adjacent-angles
+  - type/deep
 ---
 
 # Circle Theorems I 圆定理（一）
@@ -46,14 +45,14 @@ That's the key insight. Every proof in this card starts by drawing radii and exp
 
 ## 中文锚点
 
-圆定理是英国课程的重点，中国初中虽然学过"圆周角等于圆心角的一半"等内容，但英国考试对**定理名称**和**证明推理链**的要求远高于中国中考。四个定理：
+木匠有个小窍门：在木板上钉两根钉子，拿一块三角尺，让它的两条直角边始终贴着两根钉子滑动，三角尺的直角顶点就会画出一个完美的半圆，两根钉子正好是直径的两端。这就是"直径所对的圆周角是直角"：圆上每一个点看这条直径，看到的角度都恰好是 90°。它其实是一个更普遍的结论的特例：站在同一段弧上的任何位置看同一条弦，看到的角度都一样，而且这个角正好是圆心角的一半。只要画出半径，原因就一目了然：半径都相等，它们把图形切成一个个等腰三角形，于是圆心处的角恰好是圆周上的角的两倍。第四条定理——圆内接四边形的对角互补——也是同样的"减半"，只不过用在了合起来正好是整个圆的两段弧上。
+
+### 术语对照
 
 1. **圆心角 = 2 × 圆周角**（同弧）
 2. **半圆上的圆周角 = 90°**（直径对的角是直角）
 3. **同弧上的圆周角相等**
 4. **圆内接四边形对角互补**（对角之和 = 180°）
-
-每个定理都要能用英文陈述、画图标注、写出证明推理。
 
 ---
 

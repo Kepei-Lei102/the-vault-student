@@ -1,5 +1,7 @@
 ---
 chinese: 变化率 (biànhuàlǜ) / 率
+aliases:
+  - 变化率 (biànhuàlǜ)
 prerequisites:
   - "[[Proportion (Vocab)]]"
   - "[[Ratio (Vocab)]]"

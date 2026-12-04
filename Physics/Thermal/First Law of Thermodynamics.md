@@ -1,5 +1,7 @@
 ---
 chinese: 热力学第一定律 (rèlìxué dì-yī dìnglǜ)
+aliases:
+  - 热力学第一定律
 prerequisites:
   - "[[Internal Energy]]"
   - "[[Kinetic Theory and the Ideal Gas]]"
@@ -12,7 +14,6 @@ tags:
   - domain/thermal-physics
   - level/A-Level
   - curriculum/Cambridge-9702
-  - curriculum/A-Level
   - curriculum/IB-Physics
   - curriculum/AP-Physics-2
   - syllabus/9702-16-2
@@ -26,6 +27,7 @@ tags:
   - misconception/heat-equals-internal-energy
   - misconception/adiabatic-equals-isothermal
   - misconception/gas-work-only-at-constant-pressure
+  - type/deep
 ---
 
 # First Law of Thermodynamics  热力学第一定律
@@ -116,7 +118,7 @@ Two of these are the pedagogical jewels:
 > [!warning] Adiabatic ≠ isothermal
 > A tempting error: "no heat added, so the temperature stays the same." Exactly wrong. *Isothermal* holds $T$ fixed **by** letting heat flow in or out. *Adiabatic* forbids heat flow, so the temperature is *free to move* — and it does, because the work has nowhere to go but into $U$. The two are opposites, and on the $p$–$V$ diagram the adiabat is always the **steeper** curve.
 
-![[first-law-four-processes-comic.png]]
+![[first-law-four-processes-comic.webp]]
 *The same four processes as everyday scenes — watch the thermometer in each. **Isochoric:** a bolted, rigid can on a fire; nothing moves, so every joule of heat becomes temperature. **Isobaric:** a free piston with a weight on top; heat both warms the gas and lifts the load. **Isothermal:** a cylinder in a warm bath; the bath trades heat in for work out and the temperature never budges. **Adiabatic:** an insulated pump squeezed fast; no heat crosses the wall, yet the compression alone drives the temperature up. The bottom banner is the whole misconception in one line — **"no heat added" is not the same as "same temperature."***
 
 ## Cycles: where the work comes from
@@ -163,16 +165,27 @@ One mole of ideal gas expands slowly at constant $T = 300\,\text{K}$ from $V_1$ 
 ## Beyond syllabus
 
 - **Heat and work are not equal citizens.** The first law treats $Q$ and $W$ symmetrically — both just change $U$. But they are not interchangeable in practice: **work can be converted entirely into heat** (friction, Joule's paddle) while **heat can never be converted entirely into work.** Work is *ordered* energy transfer, heat is *disordered*. That asymmetry is invisible to the first law and is the entire content of the second — the reason [[Stories/Boltzmann's Tombstone|entropy]] and [[Information Theory|information]] turn out to be the same idea.
-- **[[Enthalpy]].** Chemists, who mostly work at constant atmospheric pressure, bundle the expansion-work term into a new state function $H = U + pV$, so that $\Delta H = Q_p$ — the heat of a constant-pressure reaction. It is the first law wearing a lab coat, and it is where thermodynamics crosses the hall into chemistry.
+- **Enthalpy.** Chemists, who mostly work at constant atmospheric pressure, bundle the expansion-work term into a new state function $H = U + pV$, so that $\Delta H = Q_p$ — the heat of a constant-pressure reaction. It is the first law wearing a lab coat, and it is where thermodynamics crosses the hall into chemistry.
 - **The adiabatic curve.** For a reversible adiabatic change, $pV^{\gamma} = \text{const}$ with $\gamma = C_p/C_V$ — steeper than the isotherm $pV = \text{const}$ by exactly the factor $\gamma$, which is *why* the purple curve outruns the red one on the diagram.
 - **The universe's ledger.** Applied to an isolated system with no boundary to cross, $\Delta U = 0$: the total energy of an isolated system is constant. Whether that statement holds for the expanding universe as a whole is subtle (energy conservation and general relativity make uneasy neighbours) — a genuine research-level caveat, not a school one.
 
 ## Exam Notes
 
-- **Cambridge 9702 — §16.2.** The core home. State the first law $\Delta U = Q + W$ (their $W$ is work done **on** the system; some papers write $q$ for heat). Know $W = -p\,\Delta V$ at constant pressure and the sign conventions cold — the classic structured question defines internal energy in part (a) via [[Internal Energy]] §16.1 and applies the first law to a process in part (b). Adiabatic/isothermal *reasoning* is expected; the $pV^\gamma$ equation is **not** required here.
-- **IB Physics — B.4.1 (HL only).** The whole of B.4 Thermodynamics is Higher Level. Required: $\Delta U = Q + W$ with the sign convention, and reading **work done by/on a gas as the area under the $p$–$V$ curve.** The theme's next step is B.4.3 — the second law and entropy.
-- **AP Physics 2 — §9.4.** Algebra-based $\Delta U = Q + W$; interpret $p$–$V$ diagrams, identify the four processes, and compute work as area. Leads straight into §9.6 (entropy and the second law). AP often writes internal energy as $E_{\text{int}}$.
-- **Universal trap:** the sign of $W$. Decide it from the principle (energy in $=+$), not a memorised formula, and adiabatic-is-not-isothermal.
+### Cambridge 9702 (A Level Physics), §16.1 and §16.2
+
+§16.1: "understand that internal energy is determined by the state of the system and that it can be expressed as the sum of a random distribution of kinetic and potential energies associated with the molecules of a system"; "relate a rise in temperature of an object to an increase in its internal energy". §16.2: "recall and use the first law of thermodynamics $\Delta U = q + W$ expressed in terms of the increase in internal energy, the heating of the system (energy transferred to the system by heating) and the work done on the system". So Cambridge's $W$ is work done **on** the gas, and the syllabus writes the heat as $q$; $W = -p\Delta V$ at constant pressure and the sign conventions are the whole examination.
+
+### IB Physics, B.4 Thermodynamics (HL only)
+
+"There is no standard level content in B.4." The Additional higher level list opens with "the first law of thermodynamics as given by $Q = \Delta U + W$ results from the application of conservation of energy to a closed system and relates the internal energy of a system to the transfer of energy as heat and as work", and "the change in internal energy as given by $\Delta U = \tfrac32 Nk_B\Delta T = \tfrac32 nR\Delta T$". **IB's $W$ is work done by the gas**, the opposite sign convention from Cambridge; read the area under the $p$–$V$ curve accordingly. B.4 continues to the second law and entropy ([[Entropy and the Second Law]]).
+
+### AP Physics 2, Unit 9, Topic 9.4 The First Law of Thermodynamics
+
+Algebra-based $\Delta U = Q + W$ with $W$ the work done on the gas (the same convention as Cambridge); interpret $p$–$V$ diagrams, identify isobaric, isochoric, isothermal and adiabatic processes, compute work as area. AP writes internal energy as $E_{\text{int}}$ in places. Entropy and the second law follow in 9.6.
+
+### Where this is *not* examined, and what is unverified
+
+Cambridge 0625 has no first law: its §2.2.2 states only that a rise in temperature increases internal energy. Cambridge 9709, AP Physics 1 and AP Physics C have no thermodynamics. Universal trap on every board that does examine it: decide the sign of $W$ from the principle (energy in is positive) and from the board's stated convention, never from a remembered formula.
 
 ## Connections
 

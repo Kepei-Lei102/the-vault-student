@@ -1,8 +1,8 @@
 ---
 chinese: 程序设计 (chéngxù shèjì)
-prerequisites:
-  - "[[Forward Reading and Problem Discovery]]"
-  - "[[Decouple and Recouple]]"
+aliases:
+  - 程序设计
+prerequisites: []
 leads_to:
   - "[[Programming Fundamentals]]"
   - "[[Object-Oriented Programming]]"

@@ -1,11 +1,10 @@
 ---
 chinese: 数据安全 (shùjù ānquán)
+aliases:
+  - 数据安全
 prerequisites:
   - "[[Operating Systems]]"
-  - "[[SQL]]"
   - "[[Error Detection and Correction]]"
-  - "[[Famous for the Wrong Thing]]"
-  - "[[The Internet and the Web]]"
 leads_to:
   - "[[Ethics and Ownership]]"
   - "[[Encryption]]"

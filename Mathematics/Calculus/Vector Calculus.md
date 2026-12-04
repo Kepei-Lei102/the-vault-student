@@ -1,5 +1,7 @@
 ---
 chinese: 向量微积分 (xiàngliàng wēijīfēn)
+aliases:
+  - 向量微积分
 prerequisites:
   - "[[Partial Derivatives and the Gradient]]"
   - "[[Multiple Integrals]]"
@@ -23,6 +25,8 @@ tags:
   - misconception/divergence-means-the-arrows-point-outward
   - misconception/the-work-along-a-path-is-always-path-independent
   - misconception/flux-through-a-closed-surface-is-always-zero
+  - level/enrichment
+  - type/deep
 ---
 
 # Vector Calculus 向量微积分

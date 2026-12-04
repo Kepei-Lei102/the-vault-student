@@ -1,5 +1,7 @@
 ---
 chinese: Java 的数组与 ArrayList (Java de shùzǔ yǔ ArrayList)
+aliases:
+  - Java 的数组与 ArrayList
 prerequisites:
   - "[[Java Classes]]"
   - "[[Arrays]]"

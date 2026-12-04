@@ -1,8 +1,10 @@
 ---
 chinese: 思维链 (sīwéi liàn) / 解题思路 (jiětí sīlù)
+aliases:
+  - 思维链 (sīwéi liàn)
+  - 解题思路
 prerequisites:
   - "[[Set]]"
-  - "[[Compression Is Intelligence]]"
 leads_to:
   - "[[Change the Representation]]"
   - "[[You're the Architect, the AI is the Bricklayer]]"
@@ -70,9 +72,13 @@ Real chains aren't always straight lines. They branch: "**if** the venue is avai
 >
 > A proof that compiles in Lean. A business plan that survives contact with customers. A physics prediction that matches the lab data. These are System 3 at work: reality checking what your reasoning claimed.
 
-### 中文锚点 (Chinese Anchor)
+### 中文锚点
 
-思维链：**每一步都有理由，每一步都写出来。**
+遇到一道陌生难题，或碰上一个诡异的程序故障时，最容易卡死人的念头是想一眼直接看到底牌；真正能破局的做法，是先认出眼前最显眼的那个特征（**触发特征**），问它能解锁哪一件趁手工具，然后把这一步连同理由老老实实写在纸上。**思维链**从来不要求你在第一步就看到第五步——每写下一个有依据的推理环节，你就换到一个更有利的观察角度，原本看不见的下一步自然就浮现出来；万一走偏了，纸上留下的一路脚印也能让你回头复核，查出是哪一环断了。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | 中文 | English | Key idea |
 |------|---------|----------|
@@ -83,13 +89,15 @@ Real chains aren't always straight lines. They branch: "**if** the venue is avai
 | 已知 (yǐ zhī) | Given / known | The starting point — information you're told |
 | 求证 (qiúzhèng) | Required to prove | What you need to reach — the destination |
 | 证明 (zhèngmíng) | Proof | A complete, unbroken chain from given to conclusion |
-| 复盘 (fùpán) | Review / post-mortem | Replaying the chain after the fact to find what worked and what didn't (see [[复盘]]) |
+| 复盘 (fùpán) | Review / post-mortem | Replaying the chain after the fact to find what worked and what didn't |
 | 如果…那么 (rúguǒ…nàme) | If…then | Branching — the chain splits based on conditions |
 | 触发特征 (chùfā tèzhēng) | Trigger | The feature of the question that selects the tool — find it before the technique |
 | 预测 (yùcè) | Prediction | Running the chain forward to anticipate outcomes before they happen |
 
 > [!tip] 已知 → 求证 is the Chinese exam structure
 > Chinese maths education frames every proof problem as **已知** (given) → **求证** (to prove) → **证明** (proof). This is exactly the same structure as "Show that" in English exams — different language, same skeleton.
+
+---
 
 ## Key Facts
 
@@ -109,7 +117,7 @@ Most students jump straight from Understand to Execute. That's where errors come
 > [!important] WHY "Look Back" matters — 复盘 (fùpán)
 > Checking doesn't mean repeating the same work. It means asking: *Is this answer reasonable?* If a probability comes out as 1.3, or a length is negative, or a percentage is 400% when you expected something small — stop. Something went wrong.
 >
-> In Chinese, this is **复盘** — literally "replay the board" (from Go/chess: after the game, replay every move to find where you went wrong). In maths, 复盘 means tracing back through your chain to find the broken link. In life, it's the post-mortem after a project. See [[复盘]] for the full treatment.
+> In Chinese, this is **复盘** — literally "replay the board" (from Go/chess: after the game, replay every move to find where you went wrong). In maths, 复盘 means tracing back through your chain to find the broken link. In life, it's the post-mortem after a project.
 
 ### 2. The Strategy Toolkit
 
@@ -310,7 +318,7 @@ Since $n + 1 \in \mathbb{Z}$, the sum is $3 \times \text{(an integer)}$, which i
 
 **Chain:**
 
-**Step 1 — Assume the opposite.** Suppose $\sqrt{2}$ is rational (see [[Rational Numbers]]). Then we can write $\sqrt{2} = \dfrac{a}{b}$ where $a, b \in \mathbb{Z}$, $b \neq 0$, and $\dfrac{a}{b}$ is in lowest terms (i.e. $a$ and $b$ share no common factor).
+**Step 1 — Assume the opposite.** Suppose $\sqrt{2}$ is rational (see [[Number Sets (Vocab)|Rational Numbers]]). Then we can write $\sqrt{2} = \dfrac{a}{b}$ where $a, b \in \mathbb{Z}$, $b \neq 0$, and $\dfrac{a}{b}$ is in lowest terms (i.e. $a$ and $b$ share no common factor).
 
 **Step 2 — Square both sides.** $2 = \dfrac{a^2}{b^2}$, so $a^2 = 2b^2$.
 
@@ -404,7 +412,7 @@ Each type is a different chain architecture — but they all share the same requ
 
 **Formal logic and proof assistants**
 
-At university, chains of thought become formal objects. A proof in first-order logic is literally a sequence of formulas where each one follows from the previous by a rule of inference (modus ponens, universal instantiation, etc.). See [[Formal Logic]] for where this leads.
+At university, chains of thought become formal objects. A proof in first-order logic is literally a sequence of formulas where each one follows from the previous by a rule of inference (modus ponens, universal instantiation, etc.). See [[Logic|Formal Logic]] for where this leads.
 
 This has been taken to its extreme in **proof assistants** like Lean, Coq, and Isabelle — software that checks every link in a mathematical chain mechanically. In 2023, the entire proof of Fermat's Last Theorem was being formalised in Lean, requiring every step to be machine-verified. The chain of thought must leave no gap — not even one a human would consider "obvious." This is System 3 in its purest form — the computer is the external validator that doesn't care how "obvious" a step feels to you.
 

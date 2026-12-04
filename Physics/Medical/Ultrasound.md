@@ -1,5 +1,7 @@
 ---
 chinese: 超声波 (chāoshēngbō)
+aliases:
+  - 超声波
 prerequisites:
   - "[[Progressive Waves]]"
   - "[[Resonance]]"

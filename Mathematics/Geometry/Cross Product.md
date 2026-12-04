@@ -1,5 +1,7 @@
 ---
 chinese: 叉积 (chā jī)
+aliases:
+  - 叉积
 prerequisites:
   - "[[3D Vectors and the Scalar Product]]"
   - "[[Vectors]]"
@@ -20,7 +22,6 @@ tags:
   - domain/linear-algebra
   - level/A-Level
   - level/pre-IB
-  - curriculum/A-Level-Further
   - curriculum/IB-AA
   - syllabus/9231-1-6
   - type/definition
@@ -32,6 +33,9 @@ tags:
   - misconception/forgetting-anticommutativity
   - misconception/cross-is-associative
   - misconception/sin-vs-cos-mixup
+  - curriculum/Cambridge-9231
+  - curriculum/Edexcel-IAL
+  - type/deep
 ---
 
 # Cross Product 叉积

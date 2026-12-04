@@ -1,11 +1,12 @@
 ---
 chinese: 电磁感应 (diàncí gǎnyìng)
+aliases:
+  - 电磁感应
 prerequisites:
   - "[[Lorentz Force]]"
 leads_to:
   - "[[Maxwell's Equations]]"
   - "[[Alternating Current]]"
-  - "[[Stories/The Bookbinder's Apprentice]]"
   - "[[The Bookbinder's Apprentice]]"
 tags:
   - subject/physics
@@ -14,7 +15,6 @@ tags:
   - level/A-Level
   - curriculum/Cambridge-9702
   - curriculum/Cambridge-0625
-  - curriculum/A-Level
   - curriculum/AP-Physics-2
   - curriculum/AP-Physics-C-EM
   - syllabus/9702-20-5
@@ -33,6 +33,12 @@ tags:
 
 ## 中文锚点
 
+刷公交卡过地铁闸机，或者骑着装了摩擦发电机的老式自行车：哪怕把一块磁性再强的磁铁塞进线圈里**一动不动**，灯泡也一点不亮；只有抽拉磁铁或转动线圈、让穿过线圈的**磁通量发生变化**的那一刻，感应电动势才会冒出来——大自然认的不是磁通量本身，而是它的变化快慢，变化越快电压越高（**法拉第电磁感应定律**）。更妙的是，一旦闭合电路、有感应电流流过，这股电流产生的磁力就一定会反过来拖住你的手（**楞次定律**）——大自然靠这股阻力收账，逼你用实打实的机械功去换每一焦耳的电能。
+
+---
+
+## Key Vocabulary · 术语对照
+
 | English | 中文 | one-line meaning |
 |---|---|---|
 | electromagnetic induction | 电磁感应 | a changing magnetic flux inducing an e.m.f. in a conductor |
@@ -47,6 +53,8 @@ tags:
 | slip rings | 滑环 | the generator's continuous contacts (the commutator's honest siblings) |
 | transformer | 变压器 | two coils sharing changing flux through an iron core — a.c. voltage exchanged for current |
 | primary / secondary | 原线圈 / 副线圈 | the driven coil / the coil the changed voltage comes out of |
+
+---
 
 ## The symmetric question
 
@@ -138,7 +146,7 @@ The animation's central skill is *the* examined skill — reading the two graphs
 
 One piece of hardware distinguishes generator from motor at a glance: **slip rings** — two full, continuous rings, one per coil end — replace the motor's split-ring commutator. The commutator's job was to *flip* the connection every half-turn to force d.c. rotation; the slip rings' job is to *never flip anything*, handing out the honest alternating e.m.f. as-is. (Swap them for a commutator and you have a d.c. dynamo; keep the rings and let the current alternate.)
 
-![[emi-generator-vs-motor.png|697]]
+![[emi-generator-vs-motor.webp|697]]
 
 ## The transformer — induction with no moving parts
 
@@ -156,7 +164,7 @@ More secondary turns → **step-up** (voltage rises); fewer → **step-down**. B
 
 Two housekeeping facts with marks attached. **First: the transformer's iron core is laminated** — built not from solid iron but from thin sheets, each varnish-insulated from its neighbours, stacked like a ream of lacquered paper. The reason is an unwanted guest you have already met: the core is itself a conductor sitting in relentlessly changing flux, so induction would happily drive the same swirling **eddy currents** that braked the magnet in the copper tube — except here they brake nothing useful and simply heat the iron. Slicing the core *across* the swirls' would-be path leaves them nowhere to run: the flux still travels freely *along* the sheets, but the eddies starve in loops a fraction of a millimetre wide.
 
-![[emi-laminated-core.png|640]]
+![[emi-laminated-core.webp|640]]
 
 **Second: a transformer fed d.c. does nothing** — steady current, steady flux, no change, no induction. (Worse than nothing: with no induced back-e.m.f. to limit it, the primary overheats. A d.c. transformer is a slowly cooking paperweight.)
 

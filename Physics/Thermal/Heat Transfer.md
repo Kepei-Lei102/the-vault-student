@@ -3,6 +3,7 @@ chinese: 热传递 (rè chuándì)
 aliases:
   - Thermal Energy Transfer
   - Conduction Convection and Radiation
+  - 热传递
 prerequisites:
   - "[[Internal Energy]]"
   - "[[Temperature and Thermometry]]"

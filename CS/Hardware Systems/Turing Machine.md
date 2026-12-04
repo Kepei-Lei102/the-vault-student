@@ -1,12 +1,10 @@
 ---
 chinese: 图灵机 (Túlíng jī)
+aliases:
+  - 图灵机
 prerequisites:
   - "[[Recursion]]"
-  - "[[Turing at Bletchley]]"
-  - "[[von Neumann the Martian]]"
-  - "[[Hilbert vs Brouwer]]"
 leads_to:
-  - "[[Von Neumann machine]]"
   - "[[P vs NP]]"
   - "[[Gödel's Incompleteness Theorems]]"
   - "[[The Turing Test]]"
@@ -23,6 +21,7 @@ tags:
   - misconception/turing-machine-is-a-real-machine
   - misconception/halting-problem-is-just-hard
   - misconception/turing-built-the-first-computer
+  - level/enrichment
 ---
 
 # Turing Machine 图灵机
@@ -150,7 +149,7 @@ We argue **by contradiction**. The shape is *"if a halting-decider exists, then 
 
 The trick — feed a machine a description of *itself* and make it disagree with its own verdict — is the same **diagonal argument** Cantor used to show the real numbers cannot be listed. Turing turned that piece of set theory into a fact about *machines*: there are perfectly precise yes/no questions ("does this program halt?") that **no algorithm can ever answer in general**. Not "we haven't found the algorithm yet" — *there is no such algorithm, and there never will be.* Mathematics has a hard edge, and Turing found it with a machine made of paper.
 
-![[halting-problem-comic.png|697]]
+![[halting-problem-comic.webp|697]]
 *The proof has a sense of humour. **H** is the would-be oracle; **D** is the troublemaker built to do the **opposite** of whatever H predicts. Ask H about D running on *itself*, and no answer it gives can avoid coming true backwards — so H melts down.*
 
 The same collision, drawn as a precise diagram:
@@ -182,14 +181,13 @@ The busy beaver is the halting problem made tangible. Define $BB(n)$ = the most 
 
 ## Exam Notes
 
-The Turing machine is **not a named topic** on Cambridge IGCSE 0478 or A-Level 9618 — those treat the *real* processor (the [[CPU Architecture and the Fetch-Execute Cycle|von Neumann model and FDE cycle]]), not the theory of computation. It is included here as the **conceptual ancestor** of everything in the architecture bay, and because it is unavoidable the moment a student goes further:
+The Turing machine is **not a named topic on any board on file.** Cambridge 0478 and 9618 examine the real processor ([[CPU Architecture and the Fetch-Execute Cycle]]) and never mention Turing, halting or decidability (the words do not occur in either syllabus). The IB Computer Science guide (2027) mentions "Alan Turing's theoretical universal computing machine" only in its introductory nature-of-the-subject prose; no assessment statement names it. AP Computer Science A does not mention it.
 
-- **IB CS (2027)** — **not a named statement** anywhere in the published outline: A1.1's computer-organisation strand stops at CPU, memory and the fetch-decode-execute cycle, and no theory-of-computation topic exists. Enrichment behind "general-purpose," exactly as for Cambridge.
-- **AP Computer Science Principles** — Big Idea 4 explicitly includes that *some problems cannot be solved by any algorithm* (undecidable problems). The halting problem is the canonical example; this card is the full version of that one bullet.
-- **University (first-year CS / "Theory of Computation")** — the Turing machine, the Church–Turing thesis, decidability, and the halting problem are core. Cross-links to formal languages, the Chomsky hierarchy, and complexity (P vs NP) start here.
-- **General literacy** — "Turing-complete" is said of any system (a language, a spreadsheet, even some games) powerful enough to simulate a universal Turing machine. It means: *as capable as computation gets.*
+- **AP Computer Science Principles** is often said to include undecidable problems under its algorithms big idea; that course description is not on file, so the claim is recorded as unverified rather than made.
+- **University (first-year CS, "Theory of Computation")** — the Turing machine, the Church–Turing thesis, decidability and the halting problem are core, with formal languages, the Chomsky hierarchy and complexity ([[P vs NP]]) beside them.
+- **General literacy** — "Turing-complete" is said of any system powerful enough to simulate a universal Turing machine; it means as capable as computation gets.
 
-For 0478/9618 students this card is enrichment — but it is the single best answer to "why is a computer called *general*-purpose?", which the syllabus does ask.
+For 0478 and 9618 students this card is enrichment, but it is the honest answer to "why is a computer called *general*-purpose?", which the syllabus does ask in its stored-program row.
 
 ## Connections
 

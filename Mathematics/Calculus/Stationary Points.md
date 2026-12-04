@@ -1,5 +1,8 @@
 ---
 chinese: 驻点 / 极值点 (zhùdiǎn / jízhídiǎn)
+aliases:
+  - 驻点
+  - 极值点
 prerequisites:
   - "[[Differentiation]]"
   - "[[Power Rule]]"
@@ -7,7 +10,6 @@ prerequisites:
 leads_to:
   - "[[Sketching Curves (Vocab)]]"
   - "[[Optimisation]]"
-  - "[[Second Derivative Test]]"
   - "[[Kinematics Calculus]]"
   - "[[Mean Value Theorem]]"
   - "[[Partial Derivatives and the Gradient]]"
@@ -32,9 +34,10 @@ tags:
   - syllabus/AP-BC-5-3
   - syllabus/AP-BC-5-6
   - type/definition
-  - type/method
+  - type/technique
   - notation/derivative
   - misconception/stationary-means-not-moving
+  - type/deep
 ---
 
 # Stationary Points 驻点 / 极值点
@@ -348,7 +351,7 @@ In Example 3 above, the maximum is at $y = 11$ and the minimum is at $y = -16$. 
 
 - **Parent:** [[Differentiation]] — stationary points are defined by $f'(x) = 0$
 - **Tool:** [[Power Rule]] — used to differentiate polynomials before solving $f'(x) = 0$
-- **Companion:** [[Second Derivative Test]] — formal treatment of $f''(x)$ for determining nature (0606 depth)
+- **Companion:** [[Optimisation|Second Derivative Test]] — formal treatment of $f''(x)$ for determining nature (0606 depth)
 - **Application:** [[Optimisation]] — real-world max/min problems using stationary points (0606 14.8)
 - **Application:** [[Sketching Curves (Vocab)\|Sketching Curves]] — stationary points are key features when drawing graphs
 - **Builds on:** [[Limit]] — the derivative that defines stationary points is itself a limit

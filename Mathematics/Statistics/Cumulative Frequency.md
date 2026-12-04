@@ -1,5 +1,7 @@
 ---
 chinese: 累积频数 (lěijī pínshu)
+aliases:
+  - 累积频数
 prerequisites:
   - "[[Classifying Data]]"
   - "[[Averages and Spread]]"
@@ -12,7 +14,6 @@ leads_to:
 tags:
   - subject/mathematics
   - domain/statistics
-  - level/GCSE
   - level/IGCSE
   - level/pre-IB
   - level/pre-AP
@@ -25,6 +26,8 @@ tags:
   - type/visual-tool
   - misconception/plotting-cumulative-frequency
   - misconception/reading-quartiles
+  - curriculum/Cambridge-9709
+  - type/deep
 ---
 
 # Cumulative Frequency 累积频数
@@ -41,7 +44,13 @@ Imagine you're queueing for a ride at a theme park and the sign says "estimated 
 
 This running total is surprisingly powerful. Once you have it, you can read off the **median**, **quartiles**, and **percentiles** directly from a smooth curve — no sorting needed, no matter how large the data set.
 
-### 中文 Anchor
+### 中文锚点
+
+体检完想知道 $175$ 厘米在同龄人里排到第几百分位，光知道「$170$ 到 $175$ 厘米这一档有几个人」还不够，得把**从最矮一路累加到 $175$ 厘米为止的总人数**算出来，这就是**累积频数**。把每个区间上界对应的累计人数连成一条从零爬升到总人数的 S 形曲线，想找中位数或四分位数时，只需在纵轴找准总人数的一半或四分之一，先横着画到曲线上，再竖着落回横轴读数就行。
+
+---
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Pinyin |
 |---------|------|--------|
@@ -323,7 +332,7 @@ This means approximately 80% of parcels weigh 7.8 kg or less.
 - **Survival analysis** in medicine uses a related concept: the **survival function** $S(t) = 1 - F(t) = P(T > t)$, which is a "reverse" cumulative frequency — it counts down instead of up, tracking the proportion of patients surviving past time $t$. The **Kaplan–Meier estimator** is the standard way to construct this curve from real clinical trial data.
 
 > [!tip] Interactive exploration
-> Cumulative frequency curves and percentile readings can be explored interactively using Python/Jupyter — try `matplotlib.pyplot.step()` for empirical CDFs and `numpy.percentile()` for exact percentile calculations. See [[Jupyter Notebooks]].
+> Cumulative frequency curves and percentile readings can be explored interactively using Python/Jupyter — try `matplotlib.pyplot.step()` for empirical CDFs and `numpy.percentile()` for exact percentile calculations.
 
 ---
 

@@ -1,5 +1,7 @@
 ---
-chinese: "阿基米德与那个士兵 (Ājīmǐdé yǔ nàge shìbīng) — 别碰我的圆"
+chinese: 阿基米德与那个士兵 (Ājīmǐdé yǔ nàge shìbīng) — 别碰我的圆
+aliases:
+  - 阿基米德与那个士兵 (Ājīmǐdé yǔ nàge shìbīng) — 别碰我的圆
 prerequisites:
   - "[[Density and Pressure]]"
   - "[[Surface Area and Volume (Vocab)]]"
@@ -44,7 +46,9 @@ tags:
 
 ## 中文锚点
 
-**阿基米德**（Archimedes，约公元前 287–212）是叙拉古人——叙拉古是西西里岛东岸的一座希腊城邦。人人都知道他从澡盆里跳出来喊"**我找到了**"的故事：国王希伦怀疑金匠在王冠里掺了银，阿基米德在澡盆里发现身体排开的水和自己的体积一样多。这张卡先把这个故事**算了一遍**：一顶一罗马磅重的王冠，把其中一成黄金换成了银，比同重的纯金王冠只多排开 1.4 立方厘米的水，在一个脸盆里水面只升高**十分之一毫米**——公元前 250 年根本量不出来。伽利略二十二岁时指出了这一点：阿基米德真正用的一定是**天平**——王冠和等重的金块在空气里平衡，一起浸入水里，天平就会倾斜，那是 1.4 克的差别，一眼就能看见。这正是阿基米德自己在《论浮体》里写下的原理，也是[[Density and Pressure|密度与压强]]那张卡的定理。他真正的骄傲不是王冠：是用 96 边形把 π 夹在 $3\tfrac{10}{71}$ 和 $3\tfrac17$ 之间（这张卡照他的办法重算了一遍）；是**球的体积和表面积都恰好是其外切圆柱的三分之二**——他要求把这个图刻在自己墓上；是《数沙者》里为了数清填满宇宙要多少粒沙子而造出的一套能写到 $10^{8\times10^{16}}$ 的记数法；是《方法》里用杠杆**称**面积的办法——微积分的雏形，失传两千年，1906 年才在一本被刮掉重写的祈祷书底下被读出来。公元前 214 年罗马人围城，他的抛石机和"铁爪"把罗马舰队挡了两年；公元前 212 年城破，一个士兵在他画图时把他杀了——普鲁塔克记了三个版本，最出名的那句"**别碰我的圆**"其实出自更晚的罗马作家。罗马统帅马塞卢斯为此难过。一百三十七年后，年轻的西塞罗在叙拉古当财务官，在荆棘丛里找到了那块刻着球和圆柱的墓碑——连叙拉古当地人都已经不知道它在哪儿了。
+人人都听过叙拉古的**阿基米德**（约公元前 287–212）从澡盆里跳出来大喊「我找到了」的故事：国王怀疑金匠在王冠里掺了白银，澡盆溢水让他想到，物体的体积可以用排开水的多少来量。可二十二岁的伽利略动手算了一遍：一顶重一罗马磅的王冠，就算掺进一成白银，放进脸盆里水面也只多升高**十分之一毫米**——搁在公元前 250 年，肉眼根本分辨不出来；阿基米德当年多半用的是他自己在《论浮体》里写下的水下天平：把王冠和等重的纯金挂在天平两端一起浸入水中，掺银的王冠体积略大、浮力略大，天平立刻就会往纯金那头沉。不过阿基米德一生最看重的，既不是王冠的传说，也不是罗马大军围城两年间把罗马舰队挡在城外的投石机与铁爪，而是他证明了**球的体积和表面积都恰好是它外切圆柱的三分之二**；公元前 212 年城破那天，他正在沙地上画图，死于罗马士兵剑下，墓碑上照他生前遗愿刻下的，只有那颗球和那只圆柱。
+
+---
 
 ## The Story
 
@@ -52,7 +56,7 @@ tags:
 
 The story everyone knows is told by Vitruvius, a Roman architect writing two centuries after the event, in a book about buildings. Hiero had given a goldsmith a weight of gold for a votive crown; the crown came back weighing the same, and a rumour said silver had been mixed in. The king asked Archimedes to find out without damaging it. Archimedes, worrying at the problem, went to the public baths, noticed as he sat down that the water rose and ran over in proportion to how much of him went under, and saw the answer: *volume*, which he could not measure on a crown of twisted leaves, could be measured as displaced water. He ran home naked through the streets shouting *heurēka* — I have found it — and, Vitruvius says, filled a vessel to the brim three times, lowering in the crown, then an equal weight of gold, then of silver, and compared the overflow.
 
-![[archimedes-eureka-comic.png|720]]
+![[archimedes-eureka-comic.webp|720]]
 
 *Syracuse, c. 250 BC, as Vitruvius tells it. The crown waits by the door. Whether any of it happened is the subject of Act II, but the shout is the one Greek word most people know, and it is the right word: not "I have thought of it" but "I have* found *it".*
 
@@ -98,7 +102,7 @@ The burning mirrors are not in Polybius, Livy or Plutarch. They first appear fou
 
 The city fell in 212 through a gate left unguarded during a festival. Marcellus gave orders that Archimedes was to be taken alive. Plutarch gives three versions of what happened instead, and says he cannot choose between them. In the first, Archimedes is bent over a diagram when a soldier orders him to come to Marcellus; he refuses to leave the problem unfinished, and the soldier, enraged, kills him. In the second, the soldier comes to kill him from the start, and Archimedes asks only for a moment to complete the proof. In the third, he is carrying a box of instruments — sundials, spheres, angle-measures — to Marcellus, and soldiers who think it is gold kill him for it. Livy's version is a single sentence: in the confusion of the sack, a soldier who did not know who he was.
 
-![[archimedes-soldier-comic.png|720]]
+![[archimedes-soldier-comic.webp|720]]
 
 *The courtyard, in the version the Romans themselves preferred. The famous last words are not in Plutarch: "Do not disturb my circles" —* noli turbare circulos meos *— comes from Valerius Maximus, a century and a half later, and reaches us in Latin, not Greek. What all the sources agree on is that Marcellus was distressed, turned away from the soldier as from a polluted man, and sought out the family to honour them.*
 
@@ -106,7 +110,7 @@ The city fell in 212 through a gate left unguarded during a festival. Marcellus 
 
 Cicero, at thirty-one, was sent to Sicily as quaestor — a junior treasury post — and, being Cicero, wanted to see the tomb of the most famous Syracusan. The Syracusans told him there was no such tomb. He remembered the sphere and the cylinder, went outside the Agrigentine gate to the old burial ground, and had the brambles cut back until a small column showed a sphere and a cylinder on its top. Verses carved beneath had half worn away. He wrote it up in the *Tusculan Disputations*, twenty-five years later, with the sting intact: one of the noblest cities of Greece, once the most learned, would have remained ignorant of the tomb of its most ingenious citizen, had a man from Arpinum not pointed it out.
 
-![[archimedes-cicero-tomb-comic.png|720]]
+![[archimedes-cicero-tomb-comic.webp|720]]
 
 *Outside the walls, 75 BC. The stone remembered what the city forgot. The tomb has not been seen since; the "Tomb of Archimedes" shown to tourists in Syracuse today is a Roman columbarium.*
 

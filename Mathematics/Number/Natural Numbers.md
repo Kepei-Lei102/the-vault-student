@@ -1,5 +1,7 @@
 ---
 chinese: 自然数 (zìránshù)
+aliases:
+  - 自然数
 prerequisites:
   - "[[Number Sets (Vocab)]]"
   - "[[Set]]"
@@ -25,6 +27,7 @@ tags:
   - misconception/zero-not-natural
   - misconception/successor-is-already-addition
   - misconception/infinity-is-a-natural-number
+  - type/deep
 ---
 
 # Natural Numbers 自然数
@@ -290,7 +293,7 @@ Predict before running:
 - **“The empty set and its singleton are the same.”** One has no elements; the other has one. Ask what is *inside the outermost braces*.
 - **“Induction is testing lots of cases.”** Testing checks a finite sample. The successor step proves a general implication.
 - **“Defining arithmetic makes its laws arbitrary.”** Once the structure and recursive definitions are fixed, theorems follow from them. Commutativity was not an extra switch we flipped.
-- **“An infinite set contains an infinite natural.”** Every member of $\mathbb N$ is finite. The size of the whole set is a different question; see [[Countability]].
+- **“An infinite set contains an infinite natural.”** Every member of $\mathbb N$ is finite. The size of the whole set is a different question; see [[Cardinality|Countability]].
 
 ## Beyond syllabus — where the foundation has limits
 
@@ -325,7 +328,7 @@ The inspected AP Calculus AB/BC CED does not prescribe Peano arithmetic, set-the
 - **Prerequisites:** [[Number Sets (Vocab)]] — the number-system vocabulary; [[Set]] — membership and collections.
 - **Teach together:** [[Proof by Induction]] — proving every case; [[Recursion]] — computing from base and step.
 - **Set machinery:** [[Empty Set]], [[Element]], [[Subset]], [[Union]], [[Cardinality]] — what the construction's braces actually mean.
-- **Extensions:** [[Integers]] — make subtraction generally possible; [[Countability]] — compare infinite collections.
+- **Extensions:** [[Integers]] — make subtraction generally possible; [[Cardinality|Countability]] — compare infinite collections.
 - **Limits:** [[Gödel's Incompleteness Theorems]] — distinguish formal proof from truth in the intended naturals.
 - **Story:** [[von Neumann the Martian]] — the mathematician behind the standard set representation, alongside very different work in computing.
 - **Method:** [[Forward Reading and Problem Discovery]] — follow the changing state, preserve the invariant and identify what makes progress irreversible.

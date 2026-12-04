@@ -1,5 +1,7 @@
 ---
 chinese: 复合图形 (fùhé túxíng)
+aliases:
+  - 复合图形
 prerequisites:
   - "[[Area and Perimeter (Vocab)]]"
   - "[[Surface Area and Volume (Vocab)]]"
@@ -28,6 +30,10 @@ The strategy:
 Both work; pick whichever splits the shape into simpler sub-pieces.
 
 ### 中文锚点
+
+给一间 L 形的房间铺地砖，不需要新公式。把地面切成两个长方形再相加，或者用围住整个 L 的大长方形减去缺掉的那一角。两种算法的答案必须一样，这就白送了一个检验。面积能相加，因为它只是"有多少地面"：切开的那条缝本身没有面积，所以哪儿都不会被数两遍。周长就不一样了。你画的那条分割线藏在房间里面，又不贴着墙，不能算进周长。踢脚线只沿着房间外面的那一圈走。
+
+#### 术语对照
 
 **复合图形 (fùhé túxíng)** = 由几个基本形状（矩形、三角形、半圆、棱柱、半球等）拼接而成的图形。
 

@@ -1,5 +1,7 @@
 ---
 chinese: 计算器使用 (jìsuànqì shǐyòng)
+aliases:
+  - 计算器使用
 prerequisites:
   - "[[Order of Operations (Vocab)]]"
   - "[[Fractions (Vocab)]]"

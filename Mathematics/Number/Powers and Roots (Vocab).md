@@ -1,5 +1,7 @@
 ---
 chinese: 幂与根 (mì yǔ gēn)
+aliases:
+  - 幂与根
 prerequisites:
   - "[[Four Operations (Vocab)]]"
   - "[[Prime Factorisation (Vocab)]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 子集 (zǐjí)
+aliases:
+  - 子集
 prerequisites:
   - "[[Set]]"
   - "[[Element]]"
@@ -16,7 +18,6 @@ tags:
   - curriculum/Cambridge-0580
   - curriculum/IB-AA
   - curriculum/IB-AI
-  - curriculum/AP
   - syllabus/0580-E1-2
   - curriculum/OxAQA-9260
   - type/definition
@@ -57,6 +58,10 @@ If sets are bags, then $A \subseteq B$ means everything in bag $A$ is also in ba
 A **proper** subset means $A$ fits inside $B$ but $B$ has extra stuff — they're not the same bag.
 
 ### 中文锚点 (Chinese Anchor)
+
+学校管弦乐团里的每一个人，也都是这所学校的学生。子集说的就是这个：如果 $A$ 里的每一个元素都在 $B$ 里，$A$ 就是 $B$ 的子集，记作 $A \subseteq B$。要检验它，就把 $A$ 里的元素一个个拿出来对照——只要有一个不在 $B$ 里，就不成立。从这条规则能推出两个出人意料的结论。全体学生构成的集合，也算它自己的子集（每个学生都是学生），所以 $\subseteq$ 允许两者相等；"真子集" $A \subsetneq B$ 才表示 $A$ 在 $B$ 里面，而且比 $B$ 小。还有，空集是任何集合的子集：你找不出它的哪个元素不在 $B$ 里，因为它根本没有元素。
+
+#### 术语对照
 
 子集：如果集合 $A$ 中的**每一个**元素都属于集合 $B$，则 $A$ 是 $B$ 的子集。
 
@@ -103,7 +108,7 @@ See [[Empty Set]] for more on vacuous truth.
 
 ### Counting subsets
 
-A set with $n$ elements has exactly $2^n$ subsets (including $\emptyset$ and the set itself). See [[Indices]] for more on powers.
+A set with $n$ elements has exactly $2^n$ subsets (including $\emptyset$ and the set itself). See [[Laws of Indices|Indices]] for more on powers.
 
 | Set | Elements | Subsets | Count |
 |-----|----------|---------|-------|
@@ -167,7 +172,7 @@ $A \subseteq B$ means $A$ is inside $B$ — the "open" side of $\subseteq$ faces
 - **Parent concepts:** [[Set]], [[Element]]
 - **Sibling:** [[Empty Set]] — the empty set is a subset of everything
 - **Leads to:** [[Universal Set]], [[Set Operations]], [[Venn Diagram]]
-- **Counting:** [[Cardinality]] — $2^{n(A)}$ subsets; [[Indices]] — why $2^n$
+- **Counting:** [[Cardinality]] — $2^{n(A)}$ subsets; [[Laws of Indices|Indices]] — why $2^n$
 - **Logic bridge:** $A \subseteq B$ is equivalent to "if $x \in A$ then $x \in B$" — this is an implication ([[Boolean Algebra]])
 - **CS bridge:** `A.issubset(B)` or `A <= B` in Python
 

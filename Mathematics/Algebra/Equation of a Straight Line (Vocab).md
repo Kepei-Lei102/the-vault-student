@@ -1,5 +1,7 @@
 ---
 chinese: 直线方程 (zhíxiàn fāngchéng)
+aliases:
+  - 直线方程
 prerequisites:
   - "[[Cartesian Coordinates (Vocab)]]"
   - "[[Linear Graphs (Vocab)]]"
@@ -28,6 +30,8 @@ tags:
   - type/vocabulary
   - notation/mx-plus-c
   - misconception/parallel-vs-perpendicular
+  - curriculum/Cambridge-0606
+  - curriculum/Cambridge-9709
 ---
 
 # Equation of a Straight Line 直线方程

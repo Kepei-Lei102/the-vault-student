@@ -1,12 +1,16 @@
 ---
 chinese: 微积分优先权之争 (wēi-jī-fēn yōuxiānquán zhī zhēng)
+aliases:
+  - 微积分优先权之争
 prerequisites:
   - "[[Differentiation]]"
   - "[[Integration]]"
   - "[[Fundamental Theorem of Calculus]]"
   - "[[Archimedes and the Soldier]]"
 leads_to:
-  - "[[Stories/The Bernoulli Family]]"
+  - "[[The Bernoulli Family]]"
+  - "[[Newton vs Hooke]]"
+  - "[[Stigler's Law of Eponymy]]"
 tags:
   - type/story
   - subject/mathematics
@@ -29,7 +33,7 @@ tags:
 > *"I would rather be Leibniz, dying poor and forgotten, than Newton, who went to extreme lengths in his attacks."*
 > — apocryphally, every continental mathematician for the next century.
 
-![[calculus-priority-timeline.png|697]]
+![[calculus-priority-timeline.webp|697]]
 
 ## Cast of Characters
 
@@ -44,22 +48,7 @@ tags:
 
 ## 中文锚点
 
-**微积分优先权之争**：科学史上最长、最丑陋的发明权纠纷之一。
-
-牛顿在 1665-66 年瘟疫期间独立发明了微积分（他叫「流数法」），但没有发表。莱布尼茨在 1675-76 年独立发明了微积分，并使用了我们今天还在用的记号（$dy$、$dx$、$\int$），并于 1684 年率先发表。
-
-英国（牛顿派）和欧洲大陆（莱布尼茨派）各执一词。1712 年，皇家学会任命「中立委员会」调查，结论：牛顿先，莱布尼茨剽窃。**这份报告其实是牛顿亲自匿名写的**——他当时是皇家学会的会长。
-
-莱布尼茨 1716 年死在汉诺威，孤独贫困；牛顿 1727 年葬于威斯敏斯特大教堂，国葬规格。
-
-历史的最终判决：两人独立发明。牛顿想法更早，莱布尼茨发表更早，**莱布尼茨的记号最终胜出**。但代价是英国数学落后欧洲大陆将近 100 年——直到 1812 年剑桥本科生 Babbage、Herschel、Peacock 三人成立「分析学会」(Analytical Society)，强行把 Leibniz 记号带入英国，英国数学才追上来。
-
-教训（按重要程度排）：
-
-1. **独立发现本身就是巨大的胜利。** 莱布尼茨没有输——牛顿只是「技术上没赢」而已。两个人各自从零推出同一套微积分，本身就是这套数学「成熟到该出现」的最好证据。承认对方独立发现，自己一点也不会变小。
-2. **真正的祸根是牛顿的性格 + 拖延发表。** 把成果搁抽屉里几十年，被别人独立发现后又指控对方剽窃 —— 这是自找的。如果牛顿 1669 年写完 *De Analysi* 当年就发表，1684 年莱布尼茨独立发表时大家会觉得「漂亮，两个人都对」，整件事根本不会发生。
-3. **承认没赢比硬要赢体面得多。** 同时期的反例：达尔文与华莱士 1858 年关于自然选择的「联合发表」，两个独立发现者一起在林奈学会公布，两人事业都因此加分而非受损。牛顿选了相反的路。
-4. **记号本身没有国籍**。爱国主义只是表象，真正的病根是把「忠于人」误当作「忠于科学」。
+1665–1666 年瘟疫封校期间，二十出头的牛顿在乡下独立发明了微积分（他称为「流数法」），却照老习惯把写好的手稿锁进抽屉，秘而不宣；十年后，德国博学家莱布尼茨沿着另一条思路独立发明了微积分，设计出今天全世界仍在沿用的 $\frac{dy}{dx}$ 与拉长 S 形积分号 $\int$，并在 1684 年光明正大地及时发表。本来，两个独立的头脑各自登上同一座山顶，是科学史上最美的一段佳话——就像后来 1858 年达尔文与华莱士体面地联合发表自然选择学说一样——大权在握的晚年牛顿却选了最阴暗的一条路：1712 年，身为皇家学会会长的牛顿授意成立所谓「公正」委员会来调查剽窃指控，端坐在会长宝座上的牛顿竟亲自秘密地匿名执笔写下判词，判自己获胜、判莱布尼茨抄袭。莱布尼茨四年后在汉诺威冷清离世，牛顿则风光国葬于威斯敏斯特教堂；但历史的回旋镖很快打回英国——死守牛顿那套笨重记号、赌气不用莱布尼茨符号的英国数学界，硬生生落后欧洲大陆将近一百年。
 
 ---
 
@@ -119,7 +108,7 @@ He was about to learn what investigation by the Royal Society meant when Newton 
 
 ## Act III — The Royal Society's verdict, 1712
 
-![[calculus-priority-rs-verdict.png|697]]
+![[calculus-priority-rs-verdict.webp|697]]
 
 In response to Leibniz's complaint, the Royal Society in 1711 appointed an investigating committee. The committee was billed as "neutral" and "international." It was neither. The members were drawn from Newton's London circle. The committee did not invite Leibniz to testify. It did not publish a transparent process.
 

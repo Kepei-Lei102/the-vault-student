@@ -1,5 +1,8 @@
 ---
 chinese: 人工智能 (réngōng zhìnéng)
+aliases:
+  - Machine Learning
+  - 人工智能
 prerequisites:
   - "[[Graphs]]"
   - "[[Ethics and Ownership]]"
@@ -16,7 +19,7 @@ leads_to:
   - "[[Privacy-Preserving Computation]]"
   - "[[Affective Computing]]"
 tags:
-  - subject/cs
+  - subject/computer-science
   - domain/artificial-intelligence
   - domain/machine-learning
   - level/IGCSE

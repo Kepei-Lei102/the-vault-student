@@ -1,5 +1,7 @@
 ---
 chinese: 排序与不等号 (páixù yǔ bùděnghào)
+aliases:
+  - 排序与不等号
 prerequisites:
   - "[[Number Sets (Vocab)]]"
 leads_to:

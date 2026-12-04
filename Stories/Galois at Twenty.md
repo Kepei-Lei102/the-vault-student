@@ -1,5 +1,7 @@
 ---
 chinese: 二十岁的伽罗瓦 (èrshí suì de Jiāluówǎ) — 一夜写完，十一年无人能读
+aliases:
+  - 二十岁的伽罗瓦 (èrshí suì de Jiāluówǎ) — 一夜写完，十一年无人能读
 prerequisites:
   - "[[Cubic Graphs]]"
   - "[[Complex Numbers]]"
@@ -48,13 +50,7 @@ He died at twenty. It took the world eleven years to open the envelope, and anot
 
 ## 中文锚点
 
-**核心论题**：伽罗瓦（1811–1832）在**二十岁**死于一场决斗。传说他在决斗前一夜"发明了整个近世代数"——这是**假的**。真相更残酷也更动人：他的工作早在三年间就写好了、投出去了**三次**，却没有一个活着的人愿意读它。那封通宵写就的信不是"创造"，而是一份**遗嘱**。
-
-他要回答的问题有三百年历史：**五次方程有没有求根公式？**（二次有，三次、四次也有——见 [[Cubic Graphs]]。）阿贝尔在 1824 年证明了"一般五次方程**没有**根式解"。伽罗瓦更进一步，回答了**为什么**、以及**哪些**方程有解：他把每个方程配上一个"对称群"（他造的词 *groupe*），方程可用根式求解 **当且仅当** 这个群是"可解群"。五次方程的群 $S_5$ 里藏着一个"打不碎的对称原子" $A_5$——它非交换、且单——于是没有公式。
-
-最深的一条线索，正是本库反复讲的**猎人式提问**：伽罗瓦不问"根是什么"，他问"**哪些置换让根之间所有的（有理）关系保持不变？**"——问的是**不变量**，不是未知数（见 [[Forward Reading and Problem Discovery]]）。这就是伽罗瓦群的定义，也是全部代数结构的种子。
-
-十一年后 Liouville 才读懂并发表了它。今天，从魔方到粒子物理的规范群，对称群是描述"对称"的通用语言。
+民间传说总爱讲埃瓦里斯特·伽罗瓦（Évariste Galois，1811–1832）在二十岁决斗前夜一宿之间凭空发明了群论——这个浪漫神话反而掩盖了更残酷的事实：他的核心理论其实在此前的三年里就已完成，稿件先后三次投给法国科学院，结果第一次柯西把稿子弄丢，第二次傅里叶收下稿子后在家中猝然离世，第三次被泊松以「无法理解」为由退回；决斗前夜烛光下奋笔疾书的那封长信不是灵光乍现的草稿，而是一份怕自己的心血随自己一起死去而留下的**学术遗嘱**。此前三百年，大家盯着五次方程，都在硬求「根等于多少」；十九岁的伽罗瓦却掉转枪口，问了一个截然不同的问题：**把根互相调换位置时，哪些置换能让根与根之间的一切代数关系保持不变？** 这个从「盯未知数」转向「盯对称性与不变量」的念头（[[Forward Reading and Problem Discovery]]），不仅一举弄清了五次方程为什么没有根式解，更埋下了整个现代代数的种子。
 
 ---
 
@@ -90,7 +86,7 @@ Galois's mathematics was, by 1829, already extraordinary. He had solved the prob
 
 **Third (1831): Poisson.** He rewrote it once more — *"Mémoire sur les conditions de résolubilité des équations par radicaux,"* the founding document of group theory — and submitted it to Siméon Poisson. Poisson was honest and diligent. He read it, could not follow it, and reported that the argument was *"not sufficiently clear nor sufficiently developed for us to judge its rigour,"* suggesting the author expand it. The word that survives is **"incomprehensible."**
 
-![[galois-at-twenty-three-rejections-comic.png|560]]
+![[galois-at-twenty-three-rejections-comic.webp|560]]
 
 Sit with the cruelty of the pattern. It was not stupidity that buried him, and not, mostly, spite. It was that his ideas ran fifty years ahead of the vocabulary needed to receive them, and the one gift that might have bridged the gap — patient, generous exposition — was the exact gift this boy, constitutionally, did not have. He could see the group behind the equation instantly. He could not bring himself to slow down and *show* you.
 
@@ -115,7 +111,7 @@ On the night of **29 May**, he sat up and wrote. Letters to his republican frien
 >
 > And yet the night still earns its legend — for a different reason than the myth claims. It was the night the work was **rescued.** Without that frantic transmission to Chevalier, Galois's papers scatter with a dead radical's effects, and the wait is not eleven years but forever. He did not *create* that night. He made sure it would survive him. That is the true weight of it.
 
-![[galois-at-twenty-legend-vs-record-comic.png|620]]
+![[galois-at-twenty-legend-vs-record-comic.webp|620]]
 
 At dawn he was shot in the abdomen and left in the field; his seconds were gone and there was no doctor. A passing peasant found him. He was taken to the Cochin hospital, where his younger brother Alfred arrived weeping. *"Don't cry, Alfred,"* he said — the boy raised on Roman virtue, dying like a Roman — *"I need all my courage to die at twenty."* He refused a priest. He died of peritonitis on **31 May 1832**, aged twenty, and was buried in a common grave whose location is lost. Days later Paris erupted into the June Rebellion — the barricades of *Les Misérables* — and Galois's own funeral had nearly touched it off.
 

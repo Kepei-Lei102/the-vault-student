@@ -1,13 +1,16 @@
 ---
 chinese: 斯蒂格勒命名定律 (Sīdìgélè mìngmíng dìnglǜ)
+aliases:
+  - 斯蒂格勒命名定律
 prerequisites:
-  - "[[Stories/The Calculus Priority Dispute]]"
-  - "[[Stories/Newton vs Hooke]]"
-  - "[[Stories/The Bernoulli Family]]"
-  - "[[Stories/The 1919 Eclipse]]"
-  - "[[Stories/Aristotle to Apollo]]"
+  - "[[The Calculus Priority Dispute]]"
+  - "[[Newton vs Hooke]]"
+  - "[[The Bernoulli Family]]"
+  - "[[The 1919 Eclipse]]"
+  - "[[Aristotle to Apollo]]"
   - "[[Famous for the Wrong Thing]]"
   - "[[Laplace and Napoleon]]"
+  - "[[Maclaurin Series]]"
 leads_to: []
 tags:
   - type/story
@@ -49,7 +52,7 @@ tags:
 >
 > Robert K. Merton formulated the same observation about 15 years earlier, in the 1960s sociology literature on scientific reward systems. Stigler dedicated his 1980 paper *"Stigler's Law of Eponymy"* to Merton, with full self-awareness of what he was doing. **Stigler's Law is the most flawless example of Stigler's Law.**
 
-![[stiglers-law-obeys-itself-comic.png|560]]
+![[stiglers-law-obeys-itself-comic.webp|560]]
 
 ## Cast of Characters
 
@@ -60,15 +63,9 @@ tags:
 
 ## 中文锚点
 
-**斯蒂格勒命名定律**：任何科学发现都不是以最早发现者的名字命名的 (Stigler, 1980)。这条定律本身也是它自己的例子——Merton 在 1960 年代就已经写过同样的观察。
+1980 年，统计学家斯蒂格勒（Stephen Stigler）写下一条带点揶揄意味的定律——**没有任何一项科学发现是以它最早发现者的名字命名的**——还顺手补了一句：「斯蒂格勒定律」本身就是铁证，因为社会学家默顿早在几十年前就把这条规律讲透了。哈雷彗星不是哈雷发现的，洛必达法则其实是这位法国侯爵花钱从约翰·伯努利手里买来的，连高斯分布也是棣莫弗比高斯早七十年就推出来的。名字最终落在谁头上，看的往往是谁写进了畅销教科书、谁把道理讲得最清楚、或者谁手握学术话语权；中文世界恰好守住了一个温暖的反例——英文课本一律把这张二项式系数表叫作帕斯卡三角（1654），在中国课堂上它却依然叫**杨辉三角**（1303，比帕斯卡早三百多年），因为中国的算书和课堂教学一代代传下来没断，替一位早于帕斯卡的先行者留住了名字。
 
-这条定律不是抱怨，而是社会学观察。**一项发现归到谁名下，往往取决于：**
-- 谁把它写进了流行的教科书 (Pascal, 不是 Yang Hui)
-- 谁的国家有更多读者 (Pell, 不是 Brahmagupta)
-- 谁第一个把它讲清楚到全世界都懂 (Maclaurin, 不是 Stirling)
-- 谁还活着的时候有政治力量打压对手 (Newton vs. Leibniz)
-
-中国数学史本身就给了一个温暖的反例：**杨辉三角** 在中文世界里就叫杨辉三角，不叫 Pascal 三角。这是少数 Stigler 定律没有得逞的情况——杨辉 1303 年的著作《详解九章算法》在中国本土有教学传承，所以中文教材没有跟着西方走。但翻开任何英文课本，它都还是 Pascal's Triangle，尽管 Yang Hui 早了 350 年、Al-Karaji 早了 500 年、Halayudha 早了 700 年。
+---
 
 ## The Three Mechanisms
 
@@ -142,7 +139,7 @@ That the general quintic has no solution in radicals is usually credited to **Ni
 
 Stigler's Law is **not** the claim that the credited person did nothing. In most cases the credited person did *real* mathematical work — sometimes very deep. The claim is more subtle: **the name reflects who explained it well or whose tradition won the naming war, not who first discovered the result.**
 
-![[stiglers-law-hall-of-misnomers-comic.png|620]]
+![[stiglers-law-hall-of-misnomers-comic.webp|620]]
 
 | Discovery | Named after | Actually first | Cause of misattribution |
 |---|---|---|---|
@@ -199,7 +196,7 @@ The same principle applies anywhere a name persists past its discovery: brand na
 - **[[L'Hôpital's Rule]]** — the canonical pedagogical card; its §"Why is this called l'Hôpital's Rule?" treats the eponymy directly.
 - **[[Partial Fractions]]** — mentions the Heaviside cover-up shortcut and could plausibly add a footnote pointing here.
 - **[[Hooke's Law for Springs]]** — the physics-side companion; its history sidebar references the medieval-bowmakers point.
-- **[[Pascal's Triangle (Vocab)]]** — the vocabulary card uses the Western name but cross-references Yang Hui in the 中文锚点.
+- **[[Binomial Theorem|Pascal's Triangle (Vocab)]]** — the vocabulary card uses the Western name but cross-references Yang Hui in the 中文锚点.
 
 The eponymy thread is now fully tied off: the meta-card here points back to every individual case study, and every case-study card points back here.
 - **Story:** [[Stories/Laplace and Napoleon]] — Bayes's theorem, rediscovered and made useful by Laplace, is one of the law's standard cases; so is the rule of succession he gave it.

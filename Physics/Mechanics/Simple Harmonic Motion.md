@@ -1,5 +1,7 @@
 ---
 chinese: 简谐运动 (jiǎn xié yùndòng)
+aliases:
+  - 简谐运动
 prerequisites:
   - "[[Hooke's Law for Springs]]"
   - "[[Newton's Laws of Motion]]"
@@ -16,12 +18,11 @@ leads_to:
   - "[[Damped Oscillations]]"
   - "[[Resonance]]"
   - "[[Coupled Oscillators]]"
-  - "[[Pendulums]]"
   - "[[Progressive Waves]]"
-  - "[[The Quantum Harmonic Oscillator]]"
   - "[[The Pendulum Story]]"
   - "[[Alternating Current]]"
   - "[[Sound]]"
+  - "[[Tendons as Springs]]"
 tags:
   - subject/physics
   - subject/mathematics
@@ -467,9 +468,9 @@ $$\mathcal{L} = \tfrac{1}{2}m v^2 - \tfrac{1}{2}kx^2 = \text{KE} - \text{PE}.$$
    - [[Damped Oscillations]] — adds the $-bv$ term; three regimes (light, critical, heavy).
    - [[Resonance]] — driven oscillator with sinusoidal forcing; the peak at $\omega_d = \omega_0$.
    - [[Coupled Oscillators]] — two-pendulum normal-mode decomposition; the bridge to waves.
-   - [[Pendulums]] — the simple pendulum, the physical pendulum, the conical pendulum; large-angle anharmonicity.
+   - Pendulums — the simple pendulum, the physical pendulum, the conical pendulum; large-angle anharmonicity.
    - [[Progressive Waves]] — coupled SHM of infinitely many neighbours; the spatial generalisation.
-   - [[The Quantum Harmonic Oscillator]] — the quantum version; energy levels $(n + \tfrac{1}{2})\hbar\omega$; the prototype of quantum field theory.
+   - The Quantum Harmonic Oscillator — the quantum version; energy levels $(n + \tfrac{1}{2})\hbar\omega$; the prototype of quantum field theory.
 
 - **Cross-domain bridges:**
    - [[Differential Equations]] — SHM is the canonical second-order linear homogeneous ODE.

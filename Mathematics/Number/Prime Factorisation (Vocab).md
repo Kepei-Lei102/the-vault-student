@@ -1,5 +1,7 @@
 ---
 chinese: 质因数分解 (zhì yīnshù fēnjiě)
+aliases:
+  - 质因数分解
 prerequisites:
   - "[[Factors and Multiples (Vocab)]]"
 leads_to:

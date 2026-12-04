@@ -1,5 +1,7 @@
 ---
 chinese: 百分数 (bǎifēnshù)
+aliases:
+  - 百分数
 prerequisites:
   - "[[Fractions (Vocab)]]"
   - "[[Four Operations (Vocab)]]"
@@ -33,10 +35,14 @@ A **percentage** (百分数) is a fraction with denominator 100, written with th
 
 ### 中文锚点
 
-百分数 = 以 100 为分母的分数。$25\% = \dfrac{25}{100} = 0.25$。中文读作"百分之二十五"（分母先说），英文读作"twenty-five percent"（分子先说）—— 顺序相反，和分数一样。
+两台笔记本电脑，一台显示剩余电量还能用 $18$ 小时（共 $25$ 小时），另一台显示还能用 $27$ 小时（共 $40$ 小时），分母不同很难一眼比出高低；把整体统一切成 **100 等份**来报数（$72\%$ 对 $67.5\%$），高下立刻分明，这就是**百分数**存在的理由。有趣的是中英文报数的顺序正好相反：中文先报分母再报分子（「百分之七十二」），英文先报分子再说每百份（seventy-two percent），这和各自语言里普通分数的读法一脉相承。
+
+---
 
 > [!warning] Reading order: English vs Chinese
 > English says **percent** (top first): "twenty-five percent." Chinese says **百分之…** (bottom first): "百分之二十五." Same number, opposite word order. Identical to the fraction reading convention.
+
+---
 
 ## Key Vocabulary
 

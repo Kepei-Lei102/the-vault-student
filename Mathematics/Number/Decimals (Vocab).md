@@ -1,8 +1,9 @@
 ---
 chinese: 小数 (xiǎoshù)
+aliases:
+  - 小数
 prerequisites:
   - "[[Fractions (Vocab)]]"
-  - "[[Number Sets (Vocab)]]"
 leads_to:
   - "[[Recurring Decimals (Vocab)]]"
   - "[[Standard Form (Vocab)]]"

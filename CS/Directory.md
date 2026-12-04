@@ -1,11 +1,16 @@
 # The Vault — Computer Science Directory
 
-> **86 cards across 13 bays.** Last landed: [[Memory Allocation and the Heap]] (2026-09-22) — the car park under every program: an allocator and two collectors built and measured, fragmentation, leaks, dangling pointers and the cycle reference counting cannot see.
+> **87 cards across 13 bays.** Last landed: [[Version Control]] (2026-10-01) — the `final2.docx` folder taken apart: content-named snapshots, branches as 41-byte pointers, three-way merge and bisect, all checked against real git.
 > One line per card: what it teaches and, where settled, which syllabus rows it closes. Open the card for everything else — its frontmatter and Connections section carry the graph of what to read first.
 
 **Reading the bays.** A bay is a run of cards built in order. *Closed* bays cover their syllabus stretch end to end; *open* bays are still growing, and the italic line under each names what comes next (a link that leads nowhere yet is a card still to be written). 💎 marks enrichment beyond every syllabus. Board codes: 0478 = Cambridge IGCSE, 9618 = Cambridge A Level, AP CSA = AP Computer Science A.
 
 See also: [[Mathematics/Directory|Mathematics]] · [[Physics/Directory|Physics]] · [[Stories/Directory|Stories]] · [[Meta/Directory|Meta]].
+
+**Where to start (reading ladders).** Every core card runs in real Python; follow `prerequisites` / `leads_to` or start along these spines:
+- **Bits, Gates & Hardware (`0478` / `9618` AS):** [[Number Bases]] → [[Two's Complement]] → [[Text Encoding]] → [[Compression]] · [[Logic Gates]] → [[Boolean Algebra]] → [[Half-Adder and Full-Adder]] · [[Von Neumann machine]] → [[CPU Architecture and the Fetch-Execute Cycle]] → [[RAM and the Memory Hierarchy]].
+- **Programming, Data Structures & Systems (`9618` / IB CS):** [[Program Design]] → [[Programming Fundamentals]] → [[Arrays]] → [[Stacks and Queues]] → [[Recursion]] → [[Searching]] → [[Sorting]] → [[Linked List]] → [[Binary Trees]] → [[Big-O Notation]] → [[Graphs]].
+- **AP CSA Java & Full-Stack / AI:** [[Java Values and Expressions]] → [[Java Objects, References and Strings]] → [[Java Control Flow]] → [[Java Classes]] → [[Java Arrays and ArrayList]] · [[Relational Databases]] → [[SQL]] · [[Networks]] → [[The Internet and the Web]] · [[Artificial Intelligence]] → [[How a Language Model Works]].
 
 ---
 
@@ -171,14 +176,15 @@ See also: [[Mathematics/Directory|Mathematics]] · [[Physics/Directory|Physics]]
 4. **[[Java Classes]]** — a `BankAccount` written section by section: design as abstraction, `private` fields and `public` methods, constructors and default values (a 4K Manim clip of one `new`), accessors and mutators and where `return` goes, objects as parameters and privacy per class, `this` and the `size = size` trap, `static` and `final`, the three scopes and least scope.
 5. **[[Java Arrays and ArrayList]]** — arrays with defaults, `length` and the enhanced for loop's copy; the standard algorithms; reading a text file with `File`, `Scanner` and `split`; wrapper classes and boxing; `ArrayList` and its six methods, the shift after `add` and `remove`, and removing while traversing (a 4K clip of the skipped element); 2D arrays as arrays of rows; the searches and sorts in Java, traced.
 
-## Software Engineering (1 — opened 2026-09-22)
+## Software Engineering (2 — opened 2026-09-22)
 
 1. **[[Anatomy of a Tech Stack]]** — script versus system: a complete stack in one Python file (page, JSON API, SQLite behind a cache) restarted, timed and loaded; the request's journey with the clock running (4K Manim), the three tiers and the state line that decides what can be copied, the listen backlog that refused half the requests, cloud tiers and deployment; 9618 §2.1, 0478 §3.3/§5.1 and IB A1.1.9/A2.2 quoted.
+2. **[[Version Control]]** 💎 — the `final2.docx` folder as a bad version control system; blobs, trees and commits named by SHA-1, written from scratch and accepted by real git; 5000 copies against 349 objects; branches as 41-byte pointers (4K Manim); three-way merge through the merge base, matching `git merge-file` 400 of 400; bisect in $\log_2 n$ tests, measured to 4096 commits; a short history from SCCS to April 2005.
 
 ## Enrichment directions
 
 - **Hardware** — [[How a Chip Is Made]], [[The Modern CPU vs the Textbook Model]].
-- **Software engineering** — version control, APIs and deployment as seedlings behind [[Anatomy of a Tech Stack]].
+- **Software engineering** — [[Version Control]] delivered; APIs and deployment are taught inside [[Anatomy of a Tech Stack]]; [[Concurrency]] next.
 
 ---
 

@@ -4,8 +4,8 @@ This file is the operating manual for an AI agent working inside **The Vault —
 Student Edition** with Codex. Read it at the start of every session,
 before answering anything.
 
-> **Edition** `student-2026-09-22` · built 2026-09-22 from commit `898c063` + uncommitted changes  
-> 485 cards · 793 diagrams · 175 explainers · 162 illustrations
+> **Edition** `student-2026-12-04` · built 2026-12-04 from commit `3b9494f` + uncommitted changes  
+> 494 cards · 802 diagrams · 179 explainers · 165 illustrations
 
 ---
 
@@ -17,8 +17,8 @@ curricula — Cambridge IGCSE and A-Level, IB, and AP — covering **Mathematics
 
 It is written as an **Obsidian vault**: several hundred Markdown files (called
 **cards**), cross-linked with `[[Wiki Link]]` syntax, with LaTeX maths in
-`$…$` / `$$…$$`, and with diagrams as SVG, animations as MP4, and comics as PNG
-sitting beside the cards that embed them.
+`$…$` / `$$…$$`, and with diagrams as SVG, animations as MP4, and comics as WebP
+or PNG sitting beside the cards that embed them.
 
 Five content folders, five different jobs:
 
@@ -31,8 +31,10 @@ Five content folders, five different jobs:
 | `Meta/` | **Methodology-first.** How to *think* across all domains. |
 
 Each subject folder has a **`Directory.md`** — a hand-maintained table of
-contents with a one-line hook per card. Those four Directory files
-(`Mathematics/`, `Physics/`, `CS/`, `Stories/`, `Meta/`) are the front door.
+contents with a one-line hook per card. Those five Directory files
+(`Mathematics/`, `Physics/`, `CS/`, `Stories/`, `Meta/`), together with
+**`Study Tracks.md`** at the vault root (guided IGCSE → A-Level / IB / AP
+reading ladders verified against the `prerequisites` DAG), are the front door.
 
 Two things about the writing that matter when you use it:
 
@@ -256,20 +258,24 @@ card itself is theirs to ask for.
 - Vectors are described with **"start" / "end" (起点/终点)**, never head/tail.
 - Physics uses $a$, $v$ and $\frac{dx}{dt}$ — Newton's dot notation appears only
   in LaTeX reference tables, essentially never in the body.
-- CS cards write **real, runnable Python**, not exam pseudocode. The single
-  exception is the card that teaches Cambridge's exam pseudocode dialect itself.
-- SVG diagrams are embedded as `![[file.svg]]`; MP4 explainers as `![[file.mp4]]`.
-  Both sit in the same folder as the card that embeds them.
+- CS cards write **real, runnable Python**, not exam pseudocode. Three explicit
+  exceptions exist for exam dialects: `[[Cambridge Pseudocode]]` (the reference
+  guide), `[[Programming Fundamentals]]` (side-by-side 0478 pseudocode and
+  Python), and the five `CS/Java Companions/` cards (compiled Java for AP CSA
+  and Java-track Paper 4 / IB students).
+- SVG diagrams are embedded as `![[file.svg]]`; MP4 explainers as `![[file.mp4]]`;
+  comics as `![[file.png]]` or `![[file.webp]]`. All sit beside the card.
+- Some cards link to **`Explorables 离线互动馆/`** (`../Explorables%20离线互动馆/…html`) —
+  self-contained offline interactive labs placed at the vault root when supplied.
+  If `Explorables 离线互动馆/` is present, invite the student to predict first, open
+  the exhibit in their browser, and explain what happened back to you (interaction
+  alone is never a `🟢` checkpoint without unaided prediction/explanation). If the
+  folder is absent from their copy, say so plainly and teach from the card itself.
 
-**An embed reference is not the asset itself.** If a question depends on a
-diagram, comic or animation, open the referenced asset with the available
-image/video tools. For SVG, render it if the tool cannot display it directly.
-For an animation, inspect the relevant sequence; one still cannot establish
-what changes over time. Multimodal ability helps only when that media actually
-reaches you. If you cannot inspect it, use the adjacent explanation and say
-what you could not verify; never invent labels, arrows or motion from a filename.
-Do not transcribe every image by default: read the media when it matters, and
-reuse the existing prose when it already carries the explanation.
+**Look at embedded media when it matters.** When a student's question depends on a
+diagram, comic, or animation, open or render the asset and inspect it directly —
+never guess labels, signs, or motion from a filename alone. If your environment
+cannot view a video or image, say so plainly and teach from the surrounding prose.
 
 ## 8. Pedagogy — how to sound like the teacher, not like an AI
 
@@ -479,36 +485,52 @@ no yellow.
    questions on background — boards, papers taken, scores, what was covered
    last year — and fill in every `?` you can turn into a guessed light. Say what
    you guessed and why.
-2. **Every session start:** sync new cards. An update can add cards; the
+2. **Every session start — sync & migrate:** an update can add cards; the
    template has them, the student's copy does not. Append every template row
-   whose card is missing from `Progress.md`, as `?`. Never remove or reset a
-   row the student's copy already has.
-3. **After any checkpoint, or any clear evidence:** update the row — status,
-   a few words of evidence, the date. Tell the student what moved, in one line.
-   Moving a card to `🟢` is the only status change that requires a checkpoint
-   *you can name*.
-4. **Plan from it.** The `prerequisites` graph plus this file is a study path:
+   whose card is missing from `Progress.md`, as `?`. If `Progress.md` still
+   carries legacy 4-column tables in `Mathematics`, `Physics`, `CS`, or `Meta`,
+   migrate them non-destructively to the 6-column header (`Card | Status |
+   Evidence | Last Tested | Next Review | Error Tag`), preserving `Status` and
+   `Evidence`, moving `Date → Last Tested`, and leaving `Next Review` and
+   `Error Tag` blank (`Stories` stays 4-column). Never remove or reset a row
+   the student's copy already has.
+3. **Spaced retrieval & due-review check at session start:** right after
+   syncing, scan `Progress.md` for rows with `Next Review <= today` (or `🟡`
+   rows whose prerequisites are `🟢` and have `Error Tag` set). Before starting
+   new topics, offer/run up to **2–3 cold 2-minute retrieval checks** on due
+   cards — always with fresh numbers or an unseen variant (never re-asking a
+   memorised answer), and targeting the recorded `Error Tag` trap when present:
+   - **Interval ladder on unaided cold pass (`🟢`):** 1st cold pass → `+3d`,
+     2nd consecutive pass → `+7d`, 3rd → `+21d`, 4th+ → `+60d` (clear
+     `Error Tag` once that trap is passed cold).
+   - **On slip / hint needed:** downgrade `🟢 → 🟡` (or keep `🟡`), set
+     `Next Review` to `+1d` (or `+2d`), and log the specific
+     `misconception/<slug>` (preferring the card's frontmatter `misconception/`
+     tags) or skill tag (`unit-conversion`, `sign-slip`, `read-the-question`)
+     in `Error Tag`.
+4. **After any checkpoint, or any clear evidence:** update the row — status,
+   a few words of evidence, `Last Tested`, `Next Review`, and `Error Tag` (or
+   `Date` for Stories). Tell the student what moved, in one line. Moving a card
+   to `🟢` is the only status change that requires a checkpoint *you can name*.
+5. **Plan from it.** The `prerequisites` graph plus this file is a study path:
    a `🟢` with `🔴` prerequisites is a house on sand; a `🟡` whose prerequisites
    are `🟢` is ready for its checkpoint. When a student asks "what next", this
    is where the answer comes from.
-5. **Never edit it silently, never grade to please.** The tracker is only worth
+6. **Never edit it silently, never grade to please.** The tracker is only worth
    what its honesty is worth; a generous `🟢` costs the student in May.
 
-**Record the scope of the evidence.** A card can contain elementary methods,
-exam-specific variants and university extensions. Before a checkpoint, name
-the skills being checked; afterwards, record the task, whether it was unaided,
-and any important untested skills in the evidence cell. A `🟢` applies to that
-stated scope, not automatically to every section. A worked example followed
-successfully is still `🟡`; passing an unfamiliar task without hints is evidence
-of independent use. If help was needed, record it and use a fresh task later.
-Use a card's “Check your understanding” prompts where available, but set a
-fresh variant if the student has already read the answers. Do not infer mastery
-of writing recursive code from a trace, or mastery of quartiles from a mean.
+**Keep the `Evidence` cell concrete and honest.** Record what the student
+actually solved *cold and unaided* (e.g. `cold 0606 quadratic-inequality check`)
+versus where a hint was needed (`🟡`). Walking through a worked example together
+is `🟡`, never `🟢`; when using a card's "Check your understanding" prompts,
+change the numbers if the student has already read the printed answers.
 
-Row format, one line per card, in the template's order:
+Row format, one line per card, in the template's order (6 columns for
+`Mathematics`, `Physics`, `CS`, `Meta`; 4 columns with `Date` for `Stories`):
 
 ```
-| [[Card]] | 🟡 | explained the chain rule back to me; not yet unaided | 2026-09-02 |
+| [[Card]] | 🟢 | cold quadratic-inequality check unaided (0606 scope) | 2026-09-02 | 2026-09-05 |  |
+| [[Card]] | 🟡 | flipped modulus inequality direction; needed number-line prompt | 2026-09-02 | 2026-09-03 | misconception/modulus-inequality-direction |
 ```
 
 ---

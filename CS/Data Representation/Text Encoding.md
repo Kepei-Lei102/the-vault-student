@@ -1,5 +1,7 @@
 ---
 chinese: 文本编码 (wénběn biānmǎ)
+aliases:
+  - 文本编码
 prerequisites:
   - "[[Number Bases]]"
   - "[[Bitwise Operations]]"
@@ -72,7 +74,7 @@ For ASCII the two layers coincide (one small number, one byte), which is exactly
 - `c − 'a'` — a letter's **alphabet index** (0–25);
 - `c ± 32` (or flip bit 5) — the **other case**.
 
-The classic payoff is the **Caesar shift**: rotate any letter by $k$ places with $(c - \texttt{'A'} + k) \bmod 26 + \texttt{'A'}$ — convert to alphabet index, walk $k$ steps around the circle ([[Modular Arithmetic]]), convert back. Every string algorithm you will ever write — searching, sorting, hashing, parsing — leans on character algebra somewhere. Text does maths **because the treaty was engineered to make it so.**
+The classic payoff is the **Caesar shift**: rotate any letter by $k$ places with $(c - \texttt{'A'} + k) \bmod 26 + \texttt{'A'}$ — convert to alphabet index, walk $k$ steps around the circle (Modular Arithmetic), convert back. Every string algorithm you will ever write — searching, sorting, hashing, parsing — leans on character algebra somewhere. Text does maths **because the treaty was engineered to make it so.**
 
 > [!tip] Why 7 bits, when a byte has 8?
 > In 1963 the 8th bit was spent on *parity* — a simple transmission-error check. When parity moved elsewhere, the spare bit meant every ASCII byte had a free slot on top: values 128–255, unassigned. That spare half-byte is where the trouble started.
@@ -156,7 +158,7 @@ Wrong-treaty decoding produces *recognisable species* of garbage. Each one is a 
 - **锟斤拷 (kūn jīn kǎo)** — the most famous Chinese mojibake, and a *two-stage* accident. Stage 1: some text fails to decode, and the system replaces each bad character with Unicode's official replacement character � (U+FFFD, UTF-8 `EF BF BD`). Stage 2: that repaired UTF-8 is then read as GBK, which groups bytes in *pairs*: `EF BF · BD EF · BF BD` → 锟 · 斤 · 拷. Two replacement characters, misread, spell three nonsense 汉字 — corruption *of* corruption.
 - **烫烫烫 (tàng tàng tàng)** — not an encoding error at all! Microsoft's C++ compiler fills *uninitialised stack memory* with the debug byte `CC`. Print that memory as GBK text and `CC CC` = 烫. A console screaming 烫烫烫 ("scalding!") means: you printed a variable you never assigned. (Uninitialised *heap* is filled `CD` — `CD CD` = 屯, so 屯屯屯 tells you which mistake you made.)
 
-![[text-encoding-tang-comic.png|697]]
+![[text-encoding-tang-comic.webp|697]]
 
 *(The robot's reply is the byte `0x3F` — decode it yourself with the ASCII skills above.)*
 

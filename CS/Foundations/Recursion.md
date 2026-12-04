@@ -8,13 +8,11 @@ prerequisites:
   - "[[Sequences]]"
   - "[[Proof by Induction]]"
   - "[[Logic Gates]]"
-  - "[[Programming Paradigms]]"
+  - "[[Stacks and Queues]]"
 leads_to:
-  - "[[Dynamic Programming]]"
   - "[[Searching]]"
   - "[[Sorting]]"
   - "[[Binary Trees]]"
-  - "[[Recursion as a Way of Thinking]]"
   - "[[Big-O Notation]]"
   - "[[Compilers and Interpreters]]"
   - "[[Turing Machine]]"
@@ -62,7 +60,7 @@ Every recursive definition has two parts:
 1. **The base case** — one or more *simple inputs* whose answer is known directly, with **no recursive call**.
 2. **The recursive case** — a rule that solves the problem for a general input by *calling the function on smaller inputs* and combining their answers.
 
-The canonical example, written in pseudocode:
+The canonical example, written in Python:
 
 ```python
 def factorial(n):
@@ -106,7 +104,7 @@ Two facts hide in plain sight inside this six-line definition:
 > 老和尚在给小和尚讲故事。 *The old monk was telling a story to a young monk.*  
 > 故事是这样的：从前有座山…… *The story went: Once upon a time, there was a mountain…*
 >
-> ![[recursion-monks.png|600]]
+> ![[recursion-monks.webp|600]]
 >
 > The recursion is structurally exact: the *story* the old monk tells **is itself**, so each retelling adds one layer of mountain → temple → old monk → young monk → story to the stack. **There is no termination condition.** Translated to code, this would crash with a **stack overflow** the moment the call stack ran out of memory:
 >
@@ -253,7 +251,7 @@ A recursive call is **tail-recursive** if it is the very last thing the function
 
 Compare:
 
-```python
+```text
 def factorial(n):                       def factorial_tail(n, acc=1):
     if n == 0:                              if n == 0:
         return 1                                return acc
@@ -464,7 +462,7 @@ Same complexity behaviour — exponential becomes linear — with the caching in
 
 With memoisation, **each `fib(k)` is computed exactly once** (every later call finds the answer in the memo). The number of distinct subproblems is $n+1$, so the total work is $O(n)$ — linear. A 331-million-call computation becomes a 41-call computation.
 
-This is the entry point to **dynamic programming** — the broader algorithmic paradigm of "store partial answers, reuse them, never recompute." It's one of the four foundational algorithmic paradigms (alongside divide-and-conquer, greedy, and graph search). The vault's full development lives in [[Dynamic Programming]].
+This is the entry point to **dynamic programming** — the broader algorithmic paradigm of "store partial answers, reuse them, never recompute." It's one of the four foundational algorithmic paradigms (alongside divide-and-conquer, greedy, and graph search).
 
 ### Mutual recursion
 
@@ -515,7 +513,7 @@ Recursion isn't just an algorithm pattern — it's a way of defining structures.
 - **Grammars** in linguistics and parsing: a sentence contains noun phrases that contain sentences. (Chomsky's 1957 *Syntactic Structures* is the foundational paper.)
 - **Fractals**: the Mandelbrot set, the Koch snowflake, the Sierpiński triangle are all *self-similar* — each part contains a smaller copy of the whole. Same structural pattern as a recursive function.
 
-The vault's [[Recursion as a Way of Thinking]] (a Tier-3 hunter beyond this card) develops the cognitive shift: once you start seeing the world recursively, you find self-similar structure everywhere.
+Once you start seeing the world recursively, you find self-similar structure everywhere.
 
 ### Church-Turing thesis — recursion IS computation
 
@@ -555,19 +553,19 @@ What this means: **recursion is not one programming feature among many. It is on
    - [[Logic]] — propositional structure of base cases and recursive cases.
 
 - **Computer science children:**
-   - [[Dynamic Programming]] — the systematic way to remove redundancy from recursive solutions via memoisation or tabulation.
+   - Dynamic Programming — the systematic way to remove redundancy from recursive solutions via memoisation or tabulation.
    - [[Searching]] — home of **binary search**, the canonical $O(\log n)$ recursive algorithm; divide-and-conquer in its purest form.
    - [[Sorting]] — **merge sort** is divide-and-conquer recursion at full size: split the list in half, recurse on each, merge the sorted halves.
    - [[Binary Trees]] — the recursively-defined data structure (a tree is a node plus two smaller trees) where recursive traversal is far more natural than iteration — and where the in-order walk of a search tree emits sorted output.
    - [[Big-O Notation]] — the formal language for talking about the time cost of recursive algorithms ($O(n)$ for factorial, $O(\log n)$ for binary search, $O(\varphi^n)$ for naive Fibonacci).
-   - [[Recursion as a Way of Thinking]] — the cognitive expansion beyond this card.
+   - Recursion as a Way of Thinking — the cognitive expansion beyond this card.
 
 - **Beyond all syllabuses:**
-   - [[Y Combinator]] — anonymous recursion in lambda calculus.
+   - Y Combinator — anonymous recursion in lambda calculus.
    - [[Turing Machine]] — the *machine* third of the 1936 equivalence (Turing machines = lambda calculus = general recursive functions). Also the home of the universal machine and the halting-problem proof.
    - [[Stories/Turing at Bletchley]] — Turing, who co-authored that 1936 equivalence, and what he did with the universal machine in the war.
-   - [[Ackermann Function]] — beyond primitive recursion; the growth-rate frontier.
-   - [[Fractals]] — self-similar geometric structures.
+   - Ackermann Function — beyond primitive recursion; the growth-rate frontier.
+   - Fractals — self-similar geometric structures.
 
 - **Misconception traps cleared:** recursion is **not** just "iteration with extra steps" (the call stack changes the memory model); a recursive function **must** have a base case (else stack overflow); the recursive call **must** make progress toward the base case (or it never terminates); naive recursion can be **exponentially** slow without memoisation (Fibonacci); and recursion and induction are **the same idea**, just used for different goals.
 - **Prerequisite:** [[Programming Paradigms]] — the declarative `ancestor` rule is recursion with no loop anywhere, and left recursion is the infinite-loop trap.

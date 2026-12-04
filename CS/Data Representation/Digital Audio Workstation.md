@@ -1,5 +1,7 @@
 ---
 chinese: 数字音频工作站 (shùzì yīnpín gōngzuòzhàn)
+aliases:
+  - 数字音频工作站
 prerequisites:
   - "[[Sound Encoding]]"
   - "[[Fourier Transform]]"
@@ -15,6 +17,7 @@ tags:
   - misconception/midi-is-recorded-sound
   - misconception/float-prevents-all-clipping
   - misconception/smaller-buffer-always-better
+  - level/enrichment
 ---
 
 # Digital Audio Workstation 数字音频工作站

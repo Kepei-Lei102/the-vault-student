@@ -1,5 +1,7 @@
 ---
 chinese: 文件处理与异常处理 (wénjiàn chǔlǐ yǔ yìcháng chǔlǐ)
+aliases:
+  - 文件处理与异常处理
 prerequisites:
   - "[[File Handling]]"
   - "[[Hash Tables]]"
@@ -7,7 +9,6 @@ prerequisites:
   - "[[Program Development Life Cycle and Testing]]"
 leads_to:
   - "[[File Systems]]"
-  - "[[Relational Databases]]"
 tags:
   - subject/computer-science
   - domain/software-engineering

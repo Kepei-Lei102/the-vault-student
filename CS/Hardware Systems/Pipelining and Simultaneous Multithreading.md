@@ -1,9 +1,10 @@
 ---
 chinese: 流水线与同时多线程 (liúshuǐxiàn yǔ tóngshí duō xiànchéng)
+aliases:
+  - 流水线与同时多线程
 prerequisites:
   - "[[Logic Gates]]"
   - "[[CPU Architecture and the Fetch-Execute Cycle]]"
-  - "[[Dual-Core Craft]]"
 leads_to:
   - "[[The Modern CPU vs the Textbook Model]]"
   - "[[The GPU — From Triangles to Tensors]]"

@@ -1,5 +1,7 @@
 ---
 chinese: 平均速率 (píngjūn sùlǜ)
+aliases:
+  - 平均速率
 prerequisites:
   - "[[Rates (Vocab)]]"
   - "[[Fractions (Vocab)]]"
@@ -12,6 +14,11 @@ tags:
   - domain/number
   - level/IGCSE
   - curriculum/Cambridge-0580
+  - curriculum/OxAQA-9260
+  - curriculum/Cambridge-0606
+  - curriculum/Cambridge-9709
+  - curriculum/Edexcel-IAL
+  - curriculum/OxAQA-9660
   - syllabus/0580-E1-12
   - type/vocabulary
   - misconception/mean-of-speeds

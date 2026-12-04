@@ -1,5 +1,7 @@
 ---
 chinese: 特征值与特征向量 (tèzhēngzhí yǔ tèzhēng xiàngliàng)
+aliases:
+  - 特征值与特征向量
 prerequisites:
   - "[[Invariant Points and Lines]]"
   - "[[Determinants and Inverses]]"
@@ -26,6 +28,7 @@ tags:
   - misconception/zero-vector-vs-zero-eigenvalue
   - misconception/d-must-match-p
   - misconception/substituting-matrix-into-determinant
+  - type/deep
 ---
 
 # Eigenvalues and Eigenvectors 特征值与特征向量

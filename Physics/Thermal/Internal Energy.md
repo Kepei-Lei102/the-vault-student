@@ -1,5 +1,7 @@
 ---
 chinese: 内能 (nèinéng)
+aliases:
+  - 内能
 prerequisites:
   - "[[Kinetic Theory and the Ideal Gas]]"
   - "[[Work, Energy and Power]]"
@@ -16,7 +18,6 @@ tags:
   - level/IGCSE-extension
   - curriculum/Cambridge-9702
   - curriculum/Cambridge-0625
-  - curriculum/A-Level
   - curriculum/IB-Physics
   - curriculum/AP-Physics-2
   - syllabus/9702-16-1
@@ -30,6 +31,7 @@ tags:
   - misconception/bulk-motion-is-internal-energy
   - misconception/ideal-gas-internal-energy-depends-on-pressure
   - misconception/temperature-always-rises-with-energy
+  - type/deep
 ---
 
 # Internal Energy 内能

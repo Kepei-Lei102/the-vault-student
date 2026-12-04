@@ -1,5 +1,7 @@
 ---
 chinese: 狭义相对论 (xiáyì xiāngduìlùn)
+aliases:
+  - 狭义相对论
 prerequisites:
   - "[[Pythagoras Theorem]]"
   - "[[Newton's Laws of Motion]]"
@@ -15,7 +17,7 @@ tags:
   - level/IB-HL
   - level/university
   - curriculum/IB-Physics
-  - type/theory
+  - type/concept
   - type/derivation
   - type/visual-tool
   - notation/gamma
@@ -25,6 +27,7 @@ tags:
   - misconception/simultaneity-is-absolute
   - misconception/mass-increases-with-speed
   - misconception/proper-time-is-always-the-earth-time
+  - type/deep
 ---
 
 # Special Relativity 狭义相对论

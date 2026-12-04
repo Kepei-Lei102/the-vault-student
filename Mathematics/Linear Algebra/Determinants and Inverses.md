@@ -1,10 +1,12 @@
 ---
 chinese: 行列式与逆矩阵 (hánglièshì yǔ nì jǔzhèn)
+aliases:
+  - Inverse Matrix
+  - 行列式与逆矩阵
 prerequisites:
   - "[[Matrix]]"
   - "[[Identity Matrix]]"
   - "[[Matrix Transformations]]"
-  - "[[Laplace and Napoleon]]"
 leads_to:
   - "[[Multiple Integrals]]"
   - "[[Invariant Points and Lines]]"
@@ -18,7 +20,6 @@ tags:
   - curriculum/Cambridge-9231
   - curriculum/Edexcel-IAL
   - curriculum/IB-AI
-  - curriculum/AP
   - syllabus/9231-1-4
   - type/definition
   - type/proof
@@ -28,6 +29,7 @@ tags:
   - misconception/det-scalar-multiple
   - misconception/inverse-product-order
   - misconception/adjugate-transpose
+  - type/deep
 ---
 
 # Determinants and Inverses 行列式与逆矩阵

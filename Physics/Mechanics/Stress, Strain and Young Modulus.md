@@ -1,5 +1,7 @@
 ---
-chinese: 应力、应变与杨氏模量 (yìnglì, yìngbiàn yǔ Yáng shì mókuàng)
+chinese: 应力、应变与杨氏模量 (yìnglì, yìngbiàn yǔ Yáng shì móliàng)
+aliases:
+  - 应力、应变与杨氏模量
 prerequisites:
   - "[[Hooke's Law for Springs]]"
   - "[[Newton's Laws of Motion]]"
@@ -7,11 +9,10 @@ prerequisites:
   - "[[Work, Energy and Power]]"
   - "[[Differentiation]]"
 leads_to:
-  - "[[Beam Bending]]"
-  - "[[Material Failure]]"
-  - "[[Composite Materials]]"
   - "[[Progressive Waves]]"
   - "[[Elastic Strings and Springs]]"
+  - "[[The Spine Under Load]]"
+  - "[[Tendons as Springs]]"
 tags:
   - subject/physics
   - subject/materials-science
@@ -21,7 +22,6 @@ tags:
   - level/IB
   - level/AP
   - curriculum/Cambridge-9702
-  - curriculum/Cambridge-0625
   - curriculum/IB-Physics
   - curriculum/AP-Physics-1
   - curriculum/AP-Physics-C-Mechanics
@@ -55,36 +55,37 @@ The letters:
 
 - $\sigma$ — **stress** (yìnglì 应力): force per unit cross-sectional area, $\sigma = F/A$. Units: pascals ($\text{Pa} = \text{N m}^{-2}$). Typically megapascals or gigapascals for engineering materials.
 - $\varepsilon$ — **strain** (yìngbiàn 应变): fractional change in length, $\varepsilon = \Delta L / L_0$. **Dimensionless** — a pure number, in the same sense as the radian is a pure number (arc-length over radius — see [[Radians]] §"The deepest reason — degree is a unit, radian is a pure number"). Often expressed as a percentage or in parts per thousand.
-- $E$ — **Young modulus** (Yáng shì mókuàng 杨氏模量): the stiffness of the *material*. Units: pascals (same as stress, because strain is dimensionless). Typically 10²–10³ GPa for metals.
+- $E$ — **Young modulus** (Yáng shì móliàng 杨氏模量): the stiffness of the *material*. Units: pascals (same as stress, because strain is dimensionless). Typically 10²–10³ GPa for metals.
 
 The equation $\sigma = E\varepsilon$ is **Hooke's Law re-expressed at the level of the material**, with the geometry stripped out. Where $F = -kx$ describes *a particular spring*, $\sigma = E\varepsilon$ describes *the material the spring is made of*. The bridge between them is the geometric factor:
 
 $$\boxed{\; k = \frac{E\,A}{L_0} \;}$$
 
-This is the central pedagogical claim of the card. A spring's stiffness $k$ factors cleanly into a **material part** ($E$) times a **geometric part** ($A / L_0$). Two springs made of the same steel but cut to different lengths or wire-thicknesses have **different $k$, but the same $E$**. The Young modulus is what you would tabulate for steel; the spring constant is what you would measure for your specific spring.
+A spring's stiffness $k$ factors cleanly into a **material part** ($E$) times a **geometric part** ($A / L_0$). Two springs made of the same steel but cut to different lengths or wire-thicknesses have **different $k$, but the same $E$**. The Young modulus is what you would tabulate for steel; the spring constant is what you would measure for your specific spring.
 
 ### 中文锚点
 
-**应力 (yìnglì)** = 单位面积上承受的力。**应变 (yìngbiàn)** = 相对伸长量。**杨氏模量 (Yáng shì mókuàng)** = 材料抵抗形变的本征刚度。
+把同一只装满水的重桶，分别挂在粗钢缆和一根两倍长的细吉他钢弦下面：吉他弦会明显被拉长，肉眼都看得出，钢缆却几乎纹丝不动——可它们明明是同一种钢材。直接拿「用了多大力」「伸长了几毫米」这两个原始数字去比这两样东西，会把材料的脾气和零件的胖瘦长短搅在一起：截面积越大，就相当于有更多排原子链并排分担拉力；原长越长，就相当于串起了更多小段，每一段的微小伸长累加起来。把拉力除以横截面积，算出单位面积上实际承受的**应力** $\sigma$；再把伸长量除以原长，算出每一小段按比例被拉长了多少，这就是**应变** $\varepsilon$——把几何尺寸彻底剥离之后，两者的比值就是纯粹刻画材料自身刚度的**杨氏模量**（Yáng shì móliàng）$E$。
+
+### Key Vocabulary · 术语对照
 
 | English | 中文 | Symbol | 公式 | 单位 |
 |---|---|---|---|---|
 | Stress | 应力 (yìnglì) | $\sigma$ | $F/A$ | $\text{Pa}$ |
 | Strain | 应变 (yìngbiàn) | $\varepsilon$ | $\Delta L / L_0$ | 无量纲 |
-| Young modulus | 杨氏模量 | $E$ | $\sigma / \varepsilon$ | $\text{Pa}$ (常用 GPa) |
+| Young modulus | 杨氏模量 (Yáng shì móliàng) | $E$ | $\sigma / \varepsilon$ | $\text{Pa}$ (常用 GPa) |
 | Spring constant | 弹簧常数 / 劲度系数 | $k$ | $EA/L_0$ | $\text{N m}^{-1}$ |
 | Elastic limit | 弹性极限 (tánxìng jíxiàn) | — | — | — |
 | Yield stress | 屈服应力 (qūfú yìnglì) | $\sigma_Y$ | — | $\text{Pa}$ |
 | Ultimate tensile strength | 极限拉伸强度 / 抗拉强度 | $\sigma_{\text{UTS}}$ | — | $\text{Pa}$ |
 | Strain energy density | 应变能密度 (yìngbiàn néng mìdù) | $u$ | $\tfrac{1}{2}\sigma\varepsilon$ | $\text{J m}^{-3}$ |
 
-中文物理教材有时叫杨氏模量为 **弹性模量** (tánxìng mókuàng) — 同义词，但 "Young modulus" 更精确，因为还有 shear modulus（剪切模量）和 bulk modulus（体积模量）也叫弹性模量的家族成员。Cambridge / IB / AP 课本都用 Young modulus 这个名字。
+*(注：中文教材有时也将杨氏模量泛称为**弹性模量** tánxìng móliàng；严格来说弹性模量是一个家族，还包括剪切模量 shear modulus 与体积模量 bulk modulus。英文里 "Young modulus" 与 "Young's modulus" 指同一个物理量。)*
 
-英语物理的两个拼写约定：
-- **Cambridge 0625 / 9702**: "Young modulus" (no apostrophe-s)
-- **IB / AP / most other boards**: "Young's modulus"
-
-两者指同一个量。
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge 9702 A-Level (§6.1):** read all core sections through **Worked examples** — definitions of $\sigma, \varepsilon, E$, the wire experiment, stress–strain graph landmarks, and elastic strain energy ($\tfrac12 Fx$); **Beyond syllabus** (beam bending, tensors, Ashby charts) is enrichment.
+> - **Cambridge 9231 Further Mechanics (§3.4):** connect $k = EA/L_0$ to $\lambda = EA$ in [[Elastic Strings and Springs]].
+> - **Cambridge 0625 / IB Physics (2023) / AP Physics 1 & C:** stop at [[Hooke's Law for Springs]]; $\sigma, \varepsilon, E$ are not assessed.
 
 ---
 
@@ -206,11 +207,11 @@ Since $k = EA/L_0$, this is *exactly* $U_{\text{spring}}$. The two ways agree, a
 
 ## Worked examples
 
-### Example 1 — Extension of a steel wire (Cambridge / IB level)
+### Example 1 — Extension of a steel wire
 
 A steel wire of length $2.0~\text{m}$ and diameter $0.50~\text{mm}$ is subjected to a tensile force of $50~\text{N}$. Take $E_{\text{steel}} = 2.0 \times 10^{11}~\text{Pa}$. Find (a) the stress, (b) the strain, (c) the extension.
 
-**Solution.**
+**Solution.** *Trigger:* diameter $d$ is given in millimetres rather than radius in metres — convert $r = \tfrac12 d$ to SI first so $A = \pi r^2$ does not pick up a factor-of-4 error. *Tool:* $\sigma = F/A$, then $\varepsilon = \sigma/E$, then $\Delta L = \varepsilon L_0$.
 
 Cross-sectional area: $A = \pi r^2 = \pi (0.25 \times 10^{-3})^2 = 1.96 \times 10^{-7}~\text{m}^2$.
 
@@ -220,7 +221,7 @@ Cross-sectional area: $A = \pi r^2 = \pi (0.25 \times 10^{-3})^2 = 1.96 \times 1
 
 (c) $\Delta L = \varepsilon \cdot L_0 = (1.28 \times 10^{-3})(2.0) = 2.55 \times 10^{-3}~\text{m} = 2.55~\text{mm}$.
 
-*Sanity check:* 255 MPa is well below the yield stress of mild steel (~250-400 MPa) but uncomfortably close. The wire is in the upper end of its elastic regime — a real engineer would use a thicker wire for this load.
+*Sanity check:* 255 MPa is just inside the elastic regime of high-carbon steel wire (~250–400 MPa for mild steel) — a structural engineer would choose a thicker cable for a safety margin.
 
 ### Example 2 — Finding $E$ from experimental data
 
@@ -235,7 +236,7 @@ In a lab experiment, a copper wire of length $1.50~\text{m}$ and cross-section $
 
 Find $E$ for copper.
 
-**Solution.** The data is clearly linear. Compute stress and strain at the last (largest) point and divide:
+**Solution.** *Trigger:* equal load steps ($+5~\text{N}$) produce equal extension steps ($+0.34~\text{mm}$), confirming the wire is in its linear proportional region. *Tool:* gradient of the linear region via $E = \dfrac{\Delta F / A}{\Delta L / L_0}$ (converting $\text{mm}^2 \to 10^{-6}~\text{m}^2$ and $\text{mm} \to 10^{-3}~\text{m}$).
 
 $\sigma = F/A = 20 / (0.20 \times 10^{-6}) = 1.0 \times 10^8~\text{Pa}$.
 
@@ -243,15 +244,17 @@ $\varepsilon = \Delta L / L_0 = (1.36 \times 10^{-3}) / 1.50 = 9.07 \times 10^{-
 
 $E = \sigma / \varepsilon = (1.0 \times 10^8) / (9.07 \times 10^{-4}) \approx 1.1 \times 10^{11}~\text{Pa} = 110~\text{GPa}$.
 
-This matches copper's tabulated value (~110 GPa). The proper experimental treatment is to plot all four data points as $\sigma$ vs $\varepsilon$, fit a line through them, and take the gradient — that uses all four points to estimate $E$ and gives an uncertainty bound on the gradient. Cambridge / IB practical papers expect the graph-and-gradient method explicitly.
+This matches copper's tabulated value (~110 GPa). On a practical paper, plot all four points as $\sigma$ vs $\varepsilon$ (or $F$ vs $\Delta L$), draw a line of best fit through the linear region, and compute $E$ from its gradient.
 
-### Example 3 — Elastic PE stored in a stretched wire
+### Example 3 — Dynamic load: elastic PE stored in a stretched rope
 
-A nylon climbing rope (mainly to load-share, not actually to stretch in normal use) has $E \approx 5~\text{GPa}$, length $30~\text{m}$ when slack, and cross-section $10~\text{mm}^2$. A $75~\text{kg}$ climber falls $1~\text{m}$ before the rope catches them. Assuming the rope obeys Hooke's Law throughout the catch (idealised), find the maximum extension of the rope and the maximum force on the climber.
+A nylon climbing rope has $E \approx 5~\text{GPa}$, slack length $30~\text{m}$, and cross-section $10~\text{mm}^2$. A $75~\text{kg}$ climber falls $1~\text{m}$ before the rope begins to stretch. Assuming the rope obeys Hooke's Law throughout the catch (idealised), find the maximum extension of the rope and the peak force on the climber.
 
-**Solution.** This is a famous belay-physics problem. The rope acts as a spring with $k = EA/L_0 = (5 \times 10^9)(10^{-5})/30 = 1.67 \times 10^3~\text{N m}^{-1}$.
+**Solution.** *Trigger:* the climber falls through $h + \Delta L$ before coming instantaneously to rest while the rope's tension varies from $0$ to $k\,\Delta L$ — variable force, so equate gravitational PE lost to elastic PE stored rather than setting $F = mg$. *Tool:* $k = EA/L_0$ followed by energy conservation $mg(h + \Delta L) = \tfrac12 k(\Delta L)^2$.
 
-The climber falls $h = 1~\text{m}$ in free fall, then stretches the rope by some additional distance $\Delta L$. Conservation of energy from the start of the fall to the moment of maximum extension (where the climber is instantaneously at rest):
+First convert material + geometry to spring stiffness: $k = EA/L_0 = (5 \times 10^9)(10^{-5})/30 = 1.67 \times 10^3~\text{N m}^{-1}$.
+
+From the start of the fall to maximum extension (instantaneous rest):
 
 $$m g (h + \Delta L) = \tfrac{1}{2}\,k\,(\Delta L)^2.$$
 
@@ -289,9 +292,9 @@ For an anisotropic material, $E$ is no longer a single number — it becomes a *
 
 This is the proper home of materials science. Cambridge / IB / AP all stop at the isotropic scalar $E$, but every real engineering analysis in 2026 — from aircraft composite design to bone-implant biocompatibility — uses the tensor.
 
-### Beam bending — the hunter target named in the Notebook
+### Beam bending — why structural beams are tall, not square
 
-The question behind this section is *why a beam bends the way it does.* The full story is **Euler-Bernoulli beam theory** (1750s), which derives the bending curvature of a beam in terms of $E$ and a geometric quantity called the **second moment of area** $I$.
+Why does a structural beam bend so much less standing on edge than lying flat? The full story is **Euler-Bernoulli beam theory** (1750s), which derives the bending curvature of a beam in terms of $E$ and a geometric quantity called the **second moment of area** $I$.
 
 ![[beam-bending.svg|900]]
 
@@ -305,7 +308,7 @@ For a beam of rectangular cross-section, $I = bh^3 / 12$ where $b$ is the width 
 
 The right panel above shows this concretely. Three rectangles all have the same cross-sectional area (the same amount of material). Beam A is wide and flat; beam C is tall and narrow; both have aspect ratio 10:1. Computing $I = bh^3/12$ for each gives the relative stiffnesses 1 : 10 : 100 — **a hundred-fold difference in bending resistance from the same amount of steel, just by orienting it differently**. This is the structural-engineering version of "the same lever can be a teaspoon or a crowbar depending on where you put your hand."
 
-The full derivation lives in [[Beam Bending]] (mechanics of materials course territory; beyond Cambridge A-Level). For our purposes, the takeaway is: **once you know $E$ for the material, beam stiffness becomes a problem about $I$ — pure geometry.** The I-beam profile in steel construction takes the cube-law insight to its limit by concentrating material in two flanges at the maximum distance from the neutral axis, with just enough web in between to hold them together — an optimal compromise of material-per-deflection that no rectangular cross-section can match.
+The full Euler–Bernoulli beam-bending derivation belongs to university mechanics of materials (beyond A-Level). For our purposes, the takeaway is: **once you know $E$ for the material, beam stiffness becomes a problem about $I$ — pure geometry.** The I-beam profile in steel construction takes the cube-law insight to its limit by concentrating material in two flanges at the maximum distance from the neutral axis, with just enough web in between to hold them together — an optimal compromise of material-per-deflection that no rectangular cross-section can match.
 
 ### Composite materials — engineering past the natural limits
 
@@ -324,14 +327,25 @@ Michael Ashby (Cambridge engineering, 1990s) introduced **materials property dia
 | Board | $\sigma = F/A$ | $\varepsilon = \Delta L/L_0$ | $E = \sigma/\varepsilon$ | $k = EA/L_0$ | $u = \tfrac{1}{2}\sigma\varepsilon$ |
 |---|---|---|---|---|---|
 | Cambridge 0625 | Not in syllabus | Not in syllabus | Not in syllabus | — | — |
-| Cambridge 9702 | **On data sheet** | **On data sheet** | **On data sheet** | Not printed | Not printed (derive) |
-| IB Physics | Implicit only | Implicit only | Implicit only | — | — |
-| AP Physics 1 | Not in syllabus | Not in syllabus | Not in syllabus | — | — |
-| AP Physics C Mech | Not in syllabus | Not in syllabus | Not in syllabus | — | — |
+| Cambridge 9702 | **On data sheet** | **On data sheet** | **On data sheet** | Not printed (derive) | Not printed (derive) |
+| IB Physics (2023) | Not in syllabus | Not in syllabus | Not in syllabus | — | — |
+| AP Physics 1 / C | Not in syllabus | Not in syllabus | Not in syllabus | — | — |
 
-**Takeaway.** Cambridge 9702 is the **primary syllabus** for stress / strain / Young modulus content. 0625 expects qualitative familiarity but doesn't formally test the equations. IB Physics mentions elastic forces as a contact-force type (Theme A.2.2) but the full treatment is below their A-Level/HL standard. AP Physics 1 stops at $F = -kx$ for springs and doesn't go into materials. **AP Physics C** doesn't include this either despite being calculus-based — the topic is reserved for the dedicated *Mechanics of Materials* course at college level.
+**Takeaway.** Among the Physics boards, **Cambridge 9702 (§6.1)** is the sole syllabus that examines stress, strain, and the Young modulus directly — and it prints the defining words ("Young modulus = stress / strain", "stress = force / cross-sectional area", "strain = extension / original length") on the data sheet, while leaving $k = EA/L_0$ and $u = \tfrac12\sigma\varepsilon$ to be derived on the spot. Cambridge 0625, IB Physics (2023 guide, Theme A.2.2), AP Physics 1, and AP Physics C: Mechanics all stop at macroscopic Hooke's law $F = -kx$ and elastic potential energy $\tfrac12 kx^2$, reserving $\sigma = E\varepsilon$ for university *Mechanics of Materials*.
 
-The $k = EA/L_0$ relation is essential for connecting Hooke's Law to materials, but it's not on the 9702 data sheet — students are expected to be able to derive it from $\sigma = E\varepsilon$ and $F = kx$. The strain energy density $u = \tfrac{1}{2}\sigma\varepsilon$ is similarly not on any data sheet but is derivable from $\tfrac{1}{2}k(\Delta L)^2$ divided by volume.
+---
+
+## Check your understanding
+
+> [!success]- 1. Wire $A$ and wire $B$ are made of the **same metal**. Wire $B$ has twice the original length and twice the **diameter** of wire $A$. Both carry the same tensile load $F$ within the proportional limit. Find (a) $E_B / E_A$, and (b) $\Delta L_B / \Delta L_A$.
+> (a) **$E_B / E_A = 1$**: Young modulus depends only on the material, never on dimensions.
+> (b) Twice the diameter means **four times** the cross-sectional area ($A_B = 4A_A$). From $\Delta L = \dfrac{FL_0}{EA}$, we get $\dfrac{\Delta L_B}{\Delta L_A} = \dfrac{2L_0}{4A_A} \cdot \dfrac{A_A}{L_0} = \tfrac12$: wire $B$ extends **half** as much as wire $A$.
+
+> [!success]- 2. Why is strain $\varepsilon$ dimensionless, and why does that force stress $\sigma$ and Young modulus $E$ to share the same unit ($\text{Pa}$)?
+> Strain is a length divided by a length ($\varepsilon = \Delta L / L_0$, e.g. $\text{m}/\text{m}$), so the metre units cancel completely, leaving a pure ratio. Because $E = \sigma / \varepsilon$ divides stress ($\text{N m}^{-2} = \text{Pa}$) by a unitless number, $E$ carries the exact same unit $\text{Pa}$ (typically quoted in $\text{GPa} = 10^9~\text{Pa}$).
+
+> [!success]- 3. In the standard laboratory experiment to measure $E$ for a metal wire, why do we choose a **long, thin** wire and measure its diameter in several places with a micrometer?
+> From $\Delta L = \dfrac{FL_0}{EA}$, metals have huge $E$ ($\sim 10^{11}~\text{Pa}$), so making $L_0$ large and $A$ small produces an extension $\Delta L$ of several millimetres that can be read accurately against a vernier or millimetre scale before reaching the elastic limit. Because $A = \pi d^2/4$ squares the diameter, any percentage uncertainty in $d$ is **doubled** in $A$ (and therefore in $E$), and averaging micrometer readings along the wire guards against slight non-uniformity or kinks.
 
 ---
 
@@ -346,14 +360,14 @@ The $k = EA/L_0$ relation is essential for connecting Hooke's Law to materials, 
 
 ### Other boards
 
-- **Cambridge 9231:** stress/strain as such is not a Further Mechanics topic — elastic strings appear via the modulus of elasticity $\lambda$ ($T = \lambda x/L$), treated in full in [[Elastic Strings and Springs]] (where $\lambda = EA$ closes the loop back to this card).
+- **Cambridge 9231:** stress/strain as such is not a Further Mechanics topic — elastic strings appear via the modulus of elasticity $\lambda$ ($T = \lambda x/L$), treated in full in [[Elastic Strings and Springs]] (where $\lambda = EA$ bridges back to the Young modulus).
 - **Cambridge 0625:** not examined — IGCSE stops at Hooke's law and the load–extension graph.
 - **IB Physics (2023 guide):** deformation beyond Hooke's law was dropped; Young modulus is not assessed.
 - **AP Physics 1/2/C:** not an examined topic (occasionally a passage-context in AP 2).
 
 ## Connections
 
-- **Parent:** [[Hooke's Law for Springs]] — the macroscopic version. This card explains *why* a spring has the spring constant it does, by decomposing $k$ into material ($E$) and geometric ($A$, $L_0$) factors.
+- **Parent:** [[Hooke's Law for Springs]] — the macroscopic spring law, whose stiffness $k$ factors here into material ($E$) and geometry ($A$, $L_0$).
 
 - **Mathematical prerequisites:**
    - [[Differentiation]] — the elastic regime is the linear portion of $\sigma(\varepsilon)$, i.e. the local slope at $\varepsilon = 0$. The stress-strain graph beyond yield is a study in non-linear constitutive behaviour.
@@ -364,9 +378,9 @@ The $k = EA/L_0$ relation is essential for connecting Hooke's Law to materials, 
    - [[Work, Energy and Power]] — strain energy is one of the canonical mechanical energy forms.
 
 - **Children:**
-   - [[Beam Bending]] — Euler-Bernoulli theory; the hunter target "why a beam bends the way it does" reaches its full formal statement here.
-   - [[Material Failure]] — fracture mechanics, brittle vs ductile, fatigue under cyclic loading, the Griffith criterion for crack propagation.
-   - [[Composite Materials]] — fibre + matrix combinations, the parallel-spring formula at the material level, modern aerospace applications.
+   - Beam Bending — Euler–Bernoulli beam theory in university mechanics of materials.
+   - Material Failure — fracture mechanics, brittle vs ductile, fatigue under cyclic loading, the Griffith criterion for crack propagation.
+   - Composite Materials — fibre + matrix combinations, the parallel-spring formula at the material level, modern aerospace applications.
 
 - **Forward bridges into oscillations:**
    - [[Simple Harmonic Motion]] — the SHM equation $a = -\omega^2 x$ has $\omega = \sqrt{k/m}$, and now we know $k$ comes from $E$, $A$, $L_0$. The frequency of a wire's longitudinal vibration is $\omega \propto \sqrt{E/\rho}$ — pure material property.

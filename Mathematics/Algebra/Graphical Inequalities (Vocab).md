@@ -1,5 +1,7 @@
 ---
 chinese: 图示不等式 (túshì bùděngshì)
+aliases:
+  - 图示不等式
 prerequisites:
   - "[[Linear Inequalities (Vocab)]]"
   - "[[Equation of a Straight Line (Vocab)]]"
@@ -7,7 +9,6 @@ prerequisites:
   - "[[Simultaneous Equations (Vocab)]]"
 leads_to:
   - "[[Sorry the Homework Is Late]]"
-  - "[[Linear Programming]]"
 tags:
   - subject/mathematics
   - domain/algebra
@@ -90,7 +91,7 @@ Notice the mix: two weak inequalities ($\geq$, $\leq$) and one strict ($<$). The
 
 In the diagram, solid dots (●) mark included vertices; open dots (○) mark excluded ones. The small grey squares mark the **8 integer points** in R: $(1,1)$, $(1,2)$, $(2,1)$, $(2,2)$, $(2,3)$, $(3,1)$, $(3,2)$, $(4,1)$. Note that $(2, 4)$ and $(5, 1)$ are **not** included — they sit on the dashed line $x + y = 6$, and the strict inequality $<$ excludes the boundary.
 
-A follow-up question might ask "List the points with integer coordinates in R" or "Find the maximum value of $3x + 2y$ in R" (which leads to [[Linear Programming]] at A-Level).
+A follow-up question might ask "List the points with integer coordinates in R" or "Find the maximum value of $3x + 2y$ in R" (which leads to Linear Programming at A-Level).
 
 ---
 

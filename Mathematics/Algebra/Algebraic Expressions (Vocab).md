@@ -1,5 +1,7 @@
 ---
 chinese: 代数表达式 (dàishù biǎodáshì)
+aliases:
+  - 代数表达式
 prerequisites:
   - "[[Four Operations (Vocab)]]"
   - "[[Powers and Roots (Vocab)]]"

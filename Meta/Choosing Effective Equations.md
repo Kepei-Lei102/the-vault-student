@@ -1,5 +1,8 @@
 ---
 chinese: 选取有效方程 (xuǎnqǔ yǒuxiào fāngchéng) / 选公式的艺术
+aliases:
+  - 选取有效方程 (xuǎnqǔ yǒuxiào fāngchéng)
+  - 选公式的艺术
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[Linear Momentum]]"
@@ -16,13 +19,7 @@ tags:
   - domain/mechanics
   - domain/problem-solving
   - level/A-Level
-  - curriculum/Cambridge-9709
-  - curriculum/Cambridge-9702
-  - curriculum/A-Level
-  - curriculum/IB-AA
-  - curriculum/AP
   - type/methodology
-  - type/meta
   - type/exam-technique
   - misconception/picks-equation-before-reading-fully
   - misconception/F-equals-ma-on-collision
@@ -32,27 +29,20 @@ tags:
 
 # Choosing Effective Equations 选取有效方程
 
-## What this card is for
+## Why framework choice comes first
 
-When a student reads an M1 question and **freezes** — stares at the page, doesn't know where to start, eventually writes the wrong equation and runs out of marks — what they're missing isn't *content*. It's a *navigation skill* that sits *above* every individual topic.
+When a solver reads a multi-topic mechanics question and **freezes** — stares at the page, doesn't know where to start, eventually writes the wrong equation and runs out of marks — what is missing isn't *content*. It's a *navigation skill* that sits *above* every individual topic.
 
-This card is that skill, made explicit.
+That skill can be made completely explicit.
 
-It will not teach you N2, momentum conservation, SUVAT, or the work-energy theorem — those each have their own deep card (linked in the prerequisites). What this card does is teach you to **read a question, identify which framework the problem is set up for, and pick the minimal equation set that solves it**. Two distinct sub-skills, two layers.
+Instead of re-deriving N2, momentum conservation, SUVAT, or the work–energy theorem (each developed in full on its own prerequisite card), we focus here on how to **read a question, identify which framework the problem is set up for, and pick the minimal equation set that solves it** — two distinct sub-skills, two layers.
 
-> [!info] Scope — when this card matters
-> This card is narrowly aimed at **Cambridge 9709 Paper 4 (Mechanics)** and equivalent multi-topic mechanics papers (A-Level Mechanics 1 / 2, IB AA Mechanics, AP Physics 1 / C: Mechanics). Single-topic exams (most of 0606, 0580, 9702 with one chapter at a time) don't have this problem — the topic *is* the framework, no recognition required. M1-style papers are the case where one question can cycle through SUVAT, momentum, energy, and N2 in seven marks. *That's* where the skill earns its keep.
+> [!info] Scope — when framework recognition matters
+> Multi-topic mechanics papers — **Cambridge 9709 Paper 4 (Mechanics)**, A-Level Mechanics 1 / 2, IB Physics, and AP Physics 1 / C: Mechanics — can cycle through SUVAT, momentum, energy, and N2 within a single seven-mark question. Single-chapter exercises don't test this decision because the chapter title already gave the framework away; mixed papers are where framework recognition earns its keep.
 
 ### 中文锚点
 
-**选取有效方程 (xuǎnqǔ yǒuxiào fāngchéng)** = M1-style 力学题里"选对方程"的艺术。
-
-考试关键：
-- 这张卡片**不教任何具体公式**，每个公式都有自己的深度卡片
-- 教的是**两层导航技能**：
-  - **第一层 — 认框架**：读题，识别这道题适合哪个物理框架（SUVAT / 动量守恒 / 能量法 / 功率 / N2 / 等等）
-  - **第二层 — 选方程**：在选定的框架里，数清未知数 → 列出可用方程 → 挑最少能解的那一组
-- 适用于 9709 P4 / A-Level Mechanics / IB AA / AP Physics 这类**多专题混合**的考卷；0580 / 0606 / 9702 单章考题不需要这个技能（章节本身就是框架）
+面对一颗拧不动的螺栓打开工具箱，人卡住往往不是因为箱子里缺改锥、扳手或钳子，也不是不会用力，而是还没看清螺栓头长什么样就抓起改锥硬拧，结果把槽口拧花了。在力学问题里选方程，道理也一样：动笔写任何公式之前，先把整个过程从头到尾捋一遍，盯住哪个量没变——看的是加速度是否始终不变，是两物体在极短瞬间相撞、碰撞力根本来不及追踪，还是轨道虽然弯曲、真正起作用的只有高度和速度。一旦看清哪个量保持不变，工具箱里大半公式就自动出局，真正合适的那条公式自然就留在了手里。
 
 ---
 
@@ -65,7 +55,7 @@ Read the question. *Before writing any equation*, decide which physics framework
 | Framework | Trigger phrasing in the question | Why it's the right tool |
 |---|---|---|
 | **SUVAT (constant *a*)** | "starts from rest", "constant acceleration", "decelerating uniformly", "v–t graph", explicit "use SUVAT" | Constant *a* makes the five formulae exact — fastest path |
-| **Variable-*a* calculus** | "$v=$ polynomial in $t$", "$a = kt^n$", "$\dot s$, $\ddot s$" | Non-constant *a* — must integrate / differentiate; SUVAT *fails* here |
+| **Variable-*a* calculus** | "$v=$ polynomial in $t$", "$a = kt^n$", "$ds/dt$, $dv/dt$" | Non-constant *a* — must integrate / differentiate; SUVAT *fails* here |
 | **N2 ($F = ma$) force balance** | "find acceleration / tension", masses given, forces given (or derivable), "connected particles" | Bodies + forces + masses given, motion to predict |
 | **Equilibrium ($\Sigma F = 0$)** | "in equilibrium", "remains at rest", "constant speed", "in limiting equilibrium" | $a = 0$, so net force / net moment is zero |
 | **Friction at the limit** | "rough", "coefficient of friction", "greatest value", "find $\mu$", "about to slip" | $F = \mu N$ at limiting equilibrium / kinetic |
@@ -157,12 +147,14 @@ Read it forward, one clause at a time. The invariant column is what the experien
 | "A force of magnitude 10 N is applied to A vertically upwards." | $F_{\text{ext, A}} = 10$ N upward. (Together with weights $m_A g$, $m_B g$ also downward, this is the full force census.) |
 | "Find the acceleration of the particles and the tension in the string." | the question — and we already have everything. |
 
-By the time we finish reading, we have a closed system: same $a$, same $T$, three external forces, two bodies. Two N2 equations (one per body) close the unknown count. The execution:
+By the time we finish reading, we have a closed system: same $a$, same $T$, three external forces, two bodies.
+
+*Trigger:* two connected constant-mass bodies with a taut light inextensible string and constant vertical forces, asking for both $a$ and internal $T$. *Tool:* write scalar N2 ($F_{\text{net}} = ma$) on each body separately, add the two equations to cancel $T$ and solve for $a$, then back-substitute into the simpler body's equation for $T$.
 
 - N2 on A (up positive): $10 - T - 0.5 g = 0.5 a$
 - N2 on B (up positive): $T - 0.3 g = 0.3 a$
-- Add: $10 - 0.8 g = 0.8 a$ → $a = (10 - 8)/0.8 = 2.5$ m/s² (with $g = 10$).
-- Substitute back: $T = 0.3 (g + a) = 0.3 \times 12.5 = 3.75$ N.
+- Add: $10 - 0.8 g = 0.8 a \implies a = (10 - 8)/0.8 = \mathbf{2.5\text{ m/s}^2}$ (with $g = 10\text{ m/s}^2$).
+- Substitute back into B: $T = 0.3 (g + a) = 0.3 \times 12.5 = \mathbf{3.75\text{ N}}$.
 
 Notice the answer was implicit by the time the question appeared. The forward-reading pass had already collected: masses, the connection constraints (same $T$, same $|a|$), the dimensional restriction, and the external force. The "find" line just told us *which* of the now-derivable quantities to write down.
 
@@ -222,6 +214,21 @@ A diagnostic table for "I read this question — what framework am I in?":
 | Energy-method problem | Work-energy theorem or KE↔PE conservation | "use an energy method", PE drop given |
 | Multi-stage motion (chain) | SUVAT segment → instantaneous switch (collision / barrier) → SUVAT segment | Given by the question's "(a) … (b) then …" structure |
 | Slide / curved-section motion | Energy conservation (KE↔PE), often with friction work term | Smooth+curved or rough+curved sections; height given |
+
+---
+
+## Check your understanding
+
+Without solving numerically, name the **primary framework** (and the exact trigger phrase that selected it) for each scenario below, plus the trap framework to avoid:
+
+1. *A $2\text{ kg}$ bead slides from rest down a smooth curved wire through a vertical drop of $1.8\text{ m}$. Find its speed at the bottom.*
+2. *A $1200\text{ kg}$ car whose engine works at a constant power of $24\text{ kW}$ climbs a $5°$ incline at a steady speed of $15\text{ m/s}$. Find the resistive force.*
+3. *A particle moves in a straight line so that $v = 6t - t^2$ for $0 \le t \le 6$. Find its maximum displacement from the starting point.*
+
+> [!success]- Check your reasoning
+> 1. **Energy conservation ($\text{GPE} \leftrightarrow \text{KE}$):** triggered by *"smooth curved wire"* + *"vertical drop"* + speed asked with no time mentioned. **Avoid $F = ma$ + SUVAT:** the wire's slope angle changes continuously along the curve, so acceleration is not constant!
+> 2. **Power $P = F_{\text{drive}}v$ paired with translational equilibrium ($\Sigma F_\parallel = 0$):** triggered by *"constant power"* ($F_{\text{drive}} = 24\,000 / 15 = 1600\text{ N}$) and *"steady speed"* ($a = 0$, so $F_{\text{drive}} = R + mg\sin 5°$). **Avoid $W = Fs$:** no distance or time interval is given.
+> 3. **Variable-$a$ kinematics calculus:** triggered by *$v$ given as a quadratic in $t$* ($a = dv/dt = 6 - 2t$ varies with time). Integrate $s(t) = \int_0^t (6\tau - \tau^2)\,d\tau$ and check where $v = 0$. **Avoid SUVAT:** acceleration is non-constant, so $s = ut + \tfrac{1}{2}at^2$ is invalid.
 
 ---
 

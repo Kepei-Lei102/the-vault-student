@@ -1,17 +1,14 @@
 ---
 chinese: 编译器与解释器 (biānyìqì yǔ jiěshìqì)
+aliases:
+  - 编译器与解释器
 prerequisites:
-  - "[[Four Colour Theorem]]"
   - "[[Assembly Language]]"
   - "[[CISC vs RISC]]"
   - "[[Operating Systems]]"
   - "[[Recursion]]"
-  - "[[Programming Paradigms]]"
 leads_to:
-  - "[[Stacks and Queues]]"
-  - "[[The Call Stack]]"
   - "[[A, B, C]]"
-  - "[[Program Development Life Cycle and Testing]]"
   - "[[Java Values and Expressions]]"
 teach_together:
   - "[[Grace Hopper and the Nanosecond]]"
@@ -64,7 +61,7 @@ tags:
 
 High-level languages break the 1-to-1 deal on purpose: one line — `total = price * qty + tax` — *designs into* many instructions, and the translator must choose registers, order operations, and lay out memory. Hence the programmer's comeback — a boast that lands twice, because 高级 means both *high-level* and *high-class*, and both readings are accurate: the higher the language, the further from the machine, and the fancier it sounds.
 
-![[premier-language-comic.png|700]]
+![[premier-language-comic.webp|700]]
 
 *First class rides high above the machinery — but nothing moves until the engine room below the waterline turns the fancy line into shovelfuls of machine code. The 高级 in 高级语言 is doing exactly the work it does on this ship.*
 
@@ -259,7 +256,6 @@ RPN's whole point is a single **left-to-right** pass; and on `-` or `÷`, the *f
 - **Historical companion:** [[Grace Hopper and the Nanosecond]] — reusable routines, FLOW-MATIC, the collaborative origins of COBOL, and making machine work accessible.
 
 - **Builds on:** [[Assembly Language]] — the assembler, the 1-to-1 rule this card's translators break on purpose, and the machine-code destination of stage 3; [[CISC vs RISC]] — RISC's founding bet was that compilers, not humans, write the assembly: this card is the bet's other half, honoured in stage 4; [[Operating Systems]] — the bay's government: it loads what the compiler produced, supplies the libraries the linker leans on, and hosts the hardware-level VMs this card's bytecode VMs are cousins of; [[Recursion]] — BNF's self-referring rules are recursion writing grammar.
-- **Leads to:** [[Stacks and Queues]] — RPN's engine: the pop-two-push-one discipline as a named, disciplined structure; [[The Call Stack]] — the call stack every running program lives on, frames and all; [[A, B, C]] — the story that ran this card's trade-off live: B interpreted and too slow for a kernel, C compiled and rewriting Unix within two years.
+- **Leads to:** [[Stacks and Queues]] — RPN's engine: the pop-two-push-one discipline as a named, disciplined structure; [[Recursion|The Call Stack]] — the call stack every running program lives on, frames and all; [[A, B, C]] — the story that ran this card's trade-off live: B interpreted and too slow for a kernel, C compiled and rewriting Unix within two years.
 - **Kindred:** [[Von Neumann machine]] — code-as-data is what makes translators possible at all: a compiler is a program whose *output* is a program; [[Embedded Systems]] — where compilation is the only option on the chip; [[Courage]] — binary translation shipped as a product: Rosetta translating just-in-time in 2006, Rosetta 2 translating ahead-of-time in 2020, each carrying a whole software ecosystem across a CPU change.
 - **Prerequisite:** [[Programming Paradigms]] — every paradigm is a pretence a translator pays for; the declarative one is paid for by a search engine instead.
-

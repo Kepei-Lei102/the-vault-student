@@ -1,5 +1,7 @@
 ---
 chinese: 数据压缩 (shùjù yāsuō)
+aliases:
+  - 数据压缩
 prerequisites:
   - "[[Text Encoding]]"
   - "[[Image Encoding]]"
@@ -130,7 +132,7 @@ Real-world formats are cleverer versions of the same trade. **JPEG** keeps the p
 
 ![[compression-jpeg-quality-ladder.png|820]]
 
-**Why over-compressed images turn green-and-purple — the 包浆 effect.** JPEG does not treat brightness and colour equally: the eye resolves brightness sharply but colour coarsely, so the format stores **colour at a fraction of the resolution** and quantises it hardest (*chroma subsampling* — one more perceptual deal, unpacked in full in [[Chroma and Luma]]). Each re-save compounds the colour damage first, so a meme that has been screenshotted and reposted through enough generations grows green-and-purple fringes and a muddy sheen. Chinese social media has the perfect word for it: the image **包浆了** — it has "developed a patina," like a prayer bead polished by thirty years of handling. The joke is precise engineering: the patina *is* chroma quantisation error, compounding one lossy generation at a time — misconception 3 in slow motion.
+**Why over-compressed images turn green-and-purple — the 包浆 effect.** JPEG does not treat brightness and colour equally: the eye resolves brightness sharply but colour coarsely, so the format stores **colour at a fraction of the resolution** and quantises it hardest (*chroma subsampling* — one more perceptual deal, unpacked in full in Chroma and Luma). Each re-save compounds the colour damage first, so a meme that has been screenshotted and reposted through enough generations grows green-and-purple fringes and a muddy sheen. Chinese social media has the perfect word for it: the image **包浆了** — it has "developed a patina," like a prayer bead polished by thirty years of handling. The joke is precise engineering: the patina *is* chroma quantisation error, compounding one lossy generation at a time — misconception 3 in slow motion.
 
 > [!info] What about RAW files?
 > A camera's RAW file is *not an image yet* — it is the sensor's **measurement**, saved before development: one brightness reading per photosite behind the colour-filter mosaic, at 12–14 bits, before demosaicing, white balance or gamma have happened (the pixels of [[Image Encoding]] don't exist yet). But the compression choices recur unchanged: RAW files ship losslessly compressed (or in the "visually lossless" lossy variants some cameras offer), because RAW's entire purpose is **headroom for later processing** — the master-lossless rule applied one step earlier in the pipeline. Exporting a JPEG is the moment you sign the lossy deal; RAW exists so you sign it *last*, and only once.
@@ -282,7 +284,7 @@ A compressor shrinks a file exactly as well as it can *predict* it: if you can g
 
 Decompression multiplies. `42.zip`, a famous 42-kilobyte file, unpacks through nested layers into ~4.5 **petabytes** — engineered so that a naive virus scanner that inflates everything it inspects drowns itself.
 
-![[compression-zip-bomb-comic.png|697]]
+![[compression-zip-bomb-comic.webp|697]]
 
 The defence is to **never grant decompression an unlimited budget**, enforced in layers: cap the **output size** (stop at some quota regardless of what the archive claims to contain); cap the **compression ratio** (a file promising thousand-fold expansion is treated as hostile and never unpacked); cap the **nesting depth** (an archive inside an archive inside an archive trips an alarm long before 42.zip's sixteen layers); and inspect **lazily** — an archive's headers *declare* the claimed sizes, so a scanner can read the declaration and refuse without inflating a single byte. The arms race then continued: in 2019 David Fifield built a *non-recursive* bomb — 46 MB expanding to 4.5 PB in a **single layer**, by overlapping thousands of file entries onto the same compressed data — precisely to defeat scanners that only guarded against nesting. The lesson outlives zip files: **never spend resources an untrusted input asked you to spend.**
 

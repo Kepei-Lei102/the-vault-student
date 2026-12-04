@@ -1,5 +1,7 @@
 ---
 chinese: 圆周运动 (yuánzhōu yùndòng)
+aliases:
+  - 圆周运动
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[Vectors in Physics]]"

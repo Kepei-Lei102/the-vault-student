@@ -1,5 +1,7 @@
 ---
 chinese: 为什么要学概率统计 (wèishéme yào xué gàilǜ tǒngjì)
+aliases:
+  - 为什么要学概率统计
 prerequisites:
   - "[[Probability Basics]]"
   - "[[Discrete Random Variables]]"
@@ -9,7 +11,6 @@ leads_to:
   - "[[Stats Lies Hall of Fame]]"
   - "[[Normal Distribution]]"
   - "[[Poisson Distribution]]"
-  - "[[Stories/Inventing Variance]]"
   - "[[Inventing Variance]]"
   - "[[The Lady Tasting Tea]]"
 tags:
@@ -23,8 +24,6 @@ tags:
   - level/AP
   - level/life
   - type/methodology
-  - type/meta
-  - type/philosophical
   - misconception/numbers-dont-lie
   - misconception/normal-distribution-as-belief
   - misconception/correlation-implies-causation
@@ -50,19 +49,7 @@ The point isn't to argue *for* or *against* probability and statistics. They're 
 
 ### 中文锚点
 
-**概率与统计** = 处理「不确定事件」的两件工具。
-
-- **概率 (gàilǜ)** — 在 *知道* 事情怎么发生的前提下，计算各种结果的可能性。"假设硬币是公平的，连续投十次中正面出现 7 次的概率是多少？"
-- **统计 (tǒngjì)** — 反过来：从 *观察到的数据* 推断事情怎么发生的。"我看到这枚硬币十次有七次正面，它公平吗？"
-
-为什么要学：
-
-- **它们让我们能在不确定中讲清道理。** 不学，就只能凭直觉。直觉错的次数比你以为的多得多。
-
-为什么也要警惕：
-
-- **统计可能撒谎，因果通常不会。** 一个聪明的猎人（[[Forward Reading and Problem Discovery]]）会问：「这个统计数字有没有把信息扔了？参考系是什么？我看不到的数据在哪里？」
-- **是工具，不是信仰。** 该用就用，不该用就放下。
+明知袋子里有 $3$ 颗红球、$7$ 颗蓝球，一共十颗，伸手去摸之前先算摸到红球的可能性有多大——这是**概率**，从已知规则顺着往结果推；反过来，袋子不透明，看见别人接连摸出九颗红球，倒过来追问「袋子里真是三红七蓝吗」——这是**统计**，从眼前的数据逆着往背后的规则猜。人的直觉一碰到随机事件就极容易自己骗自己，不是把纯属巧合的连胜当成实力，就是被一个漂亮的平均数蒙住眼睛；掌握这两件工具，既是为了在不确定中把道理算清楚，也是为了养成一种清醒的追问习惯（[[Forward Reading and Problem Discovery]]）：在这个平均数端上桌之前，有哪些数据已经被悄悄扔掉了？
 
 ---
 

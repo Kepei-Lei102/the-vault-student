@@ -1,5 +1,7 @@
 ---
 chinese: 耦合振子 (ǒuhé zhènzǐ)
+aliases:
+  - 耦合振子
 prerequisites:
   - "[[Simple Harmonic Motion]]"
   - "[[Resonance]]"
@@ -17,6 +19,7 @@ tags:
   - misconception/coupling-is-damping
   - misconception/each-body-is-a-normal-mode
   - misconception/energy-transfer-is-always-complete
+  - level/enrichment
 ---
 
 # Coupled Oscillators 耦合振子

@@ -1,11 +1,18 @@
 ---
 chinese: 变力作用下的直线运动 (biànlì zuòyòng xià de zhíxiàn yùndòng)
+aliases:
+  - Drag and Terminal Velocity
+  - Rocket Equation
+  - 变力作用下的直线运动
 prerequisites:
   - "[[Newton's Laws of Motion]]"
   - "[[Kinematics Calculus]]"
   - "[[Differential Equations]]"
   - "[[Work, Energy and Power]]"
   - "[[Hyperbolic Functions]]"
+  - "[[Density and Pressure]]"
+  - "[[Linear Momentum]]"
+  - "[[The Friction Limit]]"
 leads_to:
   - "[[Gravitational Fields]]"
 tags:
@@ -32,7 +39,7 @@ tags:
 
 # Linear Motion under a Variable Force 变力作用下的直线运动
 
-> *This card is written upside down.* It is, almost entirely, a summary of one skill — **how to use calculus on a question that looks like SUVAT** — and a skill is learned from the questions, not from the summary. So the questions come first: five real Paper 3 questions, solved in full. The method they share is written down *afterwards*, as what you will have noticed by then.
+> *Here the questions come before the summary.* Using calculus on a motion problem that tempts you to reach for SUVAT is a craft learned by doing, not from rules in the abstract. Five real variable-force problems are solved in full first; the method they share is written down *afterwards*, as what you will already have noticed.
 
 ## Definition
 
@@ -48,18 +55,23 @@ That is the whole of the theory. The rest is craft — which face of $a$ to pick
 
 ### 中文锚点
 
-**这张卡是倒着写的。** 它讲的其实只有一件事：**一道看起来像 SUVAT 的题，怎么用微积分去做**——而这种"怎么做"的本事，是从题里学来的，不是从总结里学来的。所以先上五道真题（都是 9231 Paper 3 原题），一道一道做完，再回头总结它们共用的方法。
+从高空跳伞跃出舱门的那一刻，你的下落速度还很小，空气阻力几乎可以忽略，重力使你几乎像自由落体一样越落越快；可速度一旦提起来，迎面撞上的空气阻力便迅速暴涨，把向下的合力一点点蚕食掉，直到阻力增大到恰好与你的重力平衡——合力归零，加速度也变为零，但你并不会停在半空，而是保持当时的速度稳稳下落，这就是**终端速度**（收尾速度）。一旦拉开伞包，巨大的伞面让向上的阻力瞬间压倒重力：人还在往下掉，合力却已经朝上，于是你一边下落一边减速，直到阻力随速度回落，重新与重力平衡，下落速度降到安全着陆所需的低速。只要力随速度或位置变化，每一瞬间的加速度就都不同，匀加速公式从第一步起就失效了；唯一的办法是回到牛顿第二定律，盯住瞬时变化率——关心「过了多久」，就看速度随时间的变化率 $\dfrac{dv}{dt}$；关心「走了多远」，就用链式法则把加速度写成 $v\dfrac{dv}{dx}$（其中 $\dfrac{dv}{dx}$ 是速度随位置的变化率），再把每一小段的变化积分累加起来。
 
-先给你物理画面。**跳伞。** 你从飞机上跳下去，最初几秒像自由落体：越来越快。但空气阻力跟着速度一起长——速度变为两倍，阻力变为四倍——几秒之后，阻力长到**恰好等于你的重力**，合力为零，你不再加速，以大约 200 km/h 匀速下落：这就是**终端速度**（terminal velocity，大陆课本叫收尾速度）。打开伞，阻力猛增，你减速到新的、慢得多的终端速度。整个过程里，加速度**每一刻都在变**，所以 SUVAT 一条也不能用（考卷原话：用了 SUVAT 这一问零分）。能用的是牛顿第二定律写成**微分方程**：$m\,\dfrac{dv}{dt} = mg - kv^2$，分离变量，积分。做完五道题你会自己看出来：**加速度有三张脸**——$\dfrac{dv}{dt}$、$v\dfrac{dv}{dx}$、$\dfrac{d^2x}{dt^2}$——题目问"多久"就用第一张，问"多远"就用第二张（链式法则变出来的那张）；选对了脸，剩下的就是 P3 的分离变量积分。真实世界里，汽车工程师测风阻用的就是这个方程（滑行测试）；F1 赛车松开油门、客机起飞滑跑、火箭升空，都是这同一个方程在不同场景下的样子——最后一节专门讲它们。
+### Key Vocabulary · 术语对照
 
 | English | 中文 | 记号 |
 |---|---|---|
 | Variable force | 变力 | $F(x, v)$ |
 | Resistive force / drag | 阻力 | 与 $v$ 或 $v^2$ 成正比，方向与速度相反 |
-| Terminal velocity | 终端速度 / 收尾速度 | 合力为零时的速度 |
-| Separation of variables | 分离变量 | $\dfrac{dv}{F(v)} = \dfrac{dt}{m}$ |
+| Terminal velocity | 终端速度 / 收尾速度 | 合力为零时的极限速度 |
+| Separation of variables | 分离变量 | $\dfrac{m\,dv}{F(v)} = dt$ |
 | Chain-rule face of $a$ | 加速度的链式法则形式 | $a = v\dfrac{dv}{dx}$ |
-| Initial condition | 初始条件 | 定积分常数 |
+| Initial condition | 初始条件 | 确定积分常数 |
+
+> [!tip] Reading signpost · 阶段停靠路标
+> - **Cambridge 0625 / 9702 Physics:** read **Air resistance without calculus** only — qualitative force balance, $v$–$t$ curve shape, and parachute deceleration (no differential equations).
+> - **AP Physics C: Mechanics (§2.9):** read **Questions 2–3**, **Part II**, and **Part III** for linear/quadratic resistive forces, terminal speed from $a = 0$, and $v(t)$ separation.
+> - **Cambridge 9231 Paper 3 (§3.5) & Edexcel IAL M3:** read the entire page, including the $v\,\dfrac{dv}{dx}$ distance/energy face across **Questions 1–5**.
 
 ---
 
@@ -211,7 +223,7 @@ $$a = \frac{dv}{dt} = \frac{dv}{dx}\cdot\frac{dx}{dt} = \frac{dv}{dx}\cdot v = v
 *Tool: the chain rule.* It swaps time for position as the independent variable. Two remarks make it more than a trick:
 
 - $v\,\dfrac{dv}{dx} = \dfrac{d}{dx}\!\left(\tfrac12 v^2\right)$. So $m\,v\,\dfrac{dv}{dx} = F$ is $\dfrac{d}{dx}\!\left(\tfrac12 m v^2\right) = F$ — **the work–energy theorem in differential form**: the rate at which kinetic energy grows per metre is the force. Integrating both sides over a distance recovers $\Delta(\tfrac12 mv^2) = \int F\,dx$ from [[Work, Energy and Power]]. When the force depends only on $x$, this is why an energy argument and the $v\,dv/dx$ argument are the same calculation.
-- The third face, $\ddot x$, is rarely useful here: it needs $F$ as a function of $x$ *and* gives a second-order equation. Save it for [[Simple Harmonic Motion]].
+- The third face, $\dfrac{d^2x}{dt^2}$, is rarely useful here: it needs $F$ as a function of $x$ *and* gives a second-order equation. Save it for [[Simple Harmonic Motion]].
 
 **The decision** was made by the question every time — *how far* sent you to $v\,dv/dx$, *how long* to $dv/dt$, a force in $x$ to the energy face. Written out, so it can be made in one glance:
 
@@ -220,7 +232,7 @@ $$a = \frac{dv}{dt} = \frac{dv}{dx}\cdot\frac{dx}{dt} = \frac{dv}{dx}\cdot v = v
 | $v$ | $v$ or $t$ at a *time*; "find $t$ in terms of $v$" | $\dfrac{dv}{dt}$ | separates as $\dfrac{m\,dv}{F(v)} = dt$ |
 | $v$ | $v$ at a *distance*; "how far before…" | $v\dfrac{dv}{dx}$ | separates as $\dfrac{m\,v\,dv}{F(v)} = dx$ |
 | $x$ | anything | $v\dfrac{dv}{dx}$ (or energy) | $\dfrac{dv}{dt}$ would leave $x$ and $t$ tangled |
-| $t$ | anything | $\dfrac{dv}{dt}$, integrate directly | this is [[Kinematics Calculus]], not this card |
+| $t$ | anything | $\dfrac{dv}{dt}$, integrate directly | handled directly in [[Kinematics Calculus]] |
 
 ![[variable-force-two-views.svg|780]]
 
@@ -252,7 +264,7 @@ Three habits the mark schemes rewarded or punished above, in their own words:
 
 ### Where this is the working tool: the coast-down test
 
-Every car you have ridden in had its drag measured with this card's equation. To certify fuel economy and emissions, engineers run a **coast-down test** (the standard is SAE J1263 / the EPA's version of it): accelerate the car on a flat track, put it in neutral, and record speed against time as it rolls to a stop under nothing but rolling resistance and air drag. The model is exactly Question 3's:
+Every car you have ridden in had its drag measured with this differential equation. To certify fuel economy and emissions, engineers run a **coast-down test** (the standard is SAE J1263 / the EPA's version of it): accelerate the car on a flat track, put it in neutral, and record speed against time as it rolls to a stop under nothing but rolling resistance and air drag. The model is exactly Question 3's:
 
 $$m\frac{dv}{dt} = -\left(A + Bv + Cv^2\right),$$
 
@@ -286,7 +298,7 @@ It approaches it. $v = 10\tanh t$ is below $10$ for every finite $t$; so is $4\t
 
 ### 6. The resistive force pointing the wrong way
 
-Resistance opposes *velocity*, not gravity and not "up". A particle thrown upward against $kv^2$ has $m\dot v = -mg - kv^2$ on the way up and $m\dot v = mg - kv^2$ on the way down — two different equations, joined at the top where $v = 0$. **Fix:** draw the velocity arrow first, then put the drag arrow against it.
+Resistance opposes *velocity*, not gravity and not "up". A particle thrown upward against $kv^2$ has $m\dfrac{dv}{dt} = -mg - kv^2$ on the way up and $m\dfrac{dv}{dt} = mg - kv^2$ on the way down — two different equations, joined at the top where $v = 0$. **Fix:** draw the velocity arrow first, then put the drag arrow against it.
 
 ---
 
@@ -308,7 +320,7 @@ Every question above has a closed form because the integrals happen to be elemen
 
 ### Three machines that live in this equation
 
-The exam's particle on a line is a stand-in for the objects mechanical engineers actually design, and each of the three below is this card's equation with the constants filled in — until the last one, which breaks it in an instructive way.
+The exam's particle on a line is a stand-in for the objects mechanical engineers actually design, and each of the three below is the variable-force equation with the constants filled in — until the last one, which breaks it in an instructive way.
 
 **A Formula 1 car lifting off the throttle.** At $300$ km h⁻¹ the aerodynamic drag on an F1 car is several kilonewtons; lift off the throttle and, before the brakes are even touched, the car decelerates at about $1g$ from drag alone — Question 1 run backwards, $m\,v\dfrac{dv}{dx} = -cv^2$, which is why the braking-distance markers on a circuit are not evenly spaced in speed. The same $v^2$ law is why the drag-reduction flap (DRS) is worth so much on the straight and nothing in the corners, and why the coast-down test of Part II is run at several speeds: the fitted $C$ *is* the car's $\tfrac12\rho C_d S$.
 
@@ -335,7 +347,7 @@ with $m = m(t)$ falling as the tanks empty. Drop gravity and drag and separate: 
 
 ### Edexcel IAL Further Mathematics (M3 §3.1 and §3.3)
 
-- M3.1.1 names the kinematics side — $\frac{dv}{dt}$, $v\frac{dv}{dx}$, $\frac{dx}{dt}$ as functions of $t$ or $x$ — and M3.3.1 the dynamics side, *Newton's laws of motion applied with a variable applied force, including gravitational*. This card covers both, with [[Kinematics Calculus]] supplying the pure-time case and [[Gravitational Fields]] the gravitational one. Same integrals, $g = 9.8$ on that board.
+- M3.1.1 names the kinematics side — $\frac{dv}{dt}$, $v\frac{dv}{dx}$, $\frac{dx}{dt}$ as functions of $t$ or $x$ — and M3.3.1 the dynamics side, *Newton's laws of motion applied with a variable applied force, including gravitational*. Both sides sit together here, with [[Kinematics Calculus]] supplying the pure-time case and [[Gravitational Fields]] the gravitational one. Same integrals, $g = 9.8$ on that board.
 
 ### AP Physics C: Mechanics (Unit 2 §2.9, Resistive Forces)
 
@@ -361,19 +373,32 @@ with $m = m(t)$ falling as the tanks empty. Drop gravity and drag and separate: 
 
 ---
 
+## Check your understanding
+
+> [!success]- 1. A $2\text{ kg}$ particle moves horizontally from rest under a constant $18\text{ N}$ pull and resistive force $2v^2\text{ N}$. Without integrating, find its terminal speed $v_\infty$, and state which face of acceleration you should choose to find its speed after $3\text{ m}$.
+> Set $a = 0$ in $18 - 2v^2 = 2a$: $2v_\infty^2 = 18 \Rightarrow v_\infty = 3\text{ m s}^{-1}$. Because the question gives a **distance** ($3\text{ m}$) rather than a time, choose the chain-rule face $a = v\,\dfrac{dv}{dx}$, giving $2v\dfrac{dv}{dx} = 18 - 2v^2$ with $9 - v^2 > 0$ throughout the motion from rest.
+
+> [!success]- 2. A ball of mass $m$ is thrown vertically **upward** with speed $u$ against quadratic air drag $kv^2$. Taking upward as positive on the way up and downward as positive on the way down, write Newton's second law for each leg.
+> On the way up ($v > 0$ upward), both gravity and drag point downward: $m\dfrac{dv}{dt} = -mg - kv^2$. On the way down ($v > 0$ downward), drag reverses to point **upward** against the downward motion: $m\dfrac{dv}{dt} = mg - kv^2$. Drag always opposes velocity, never gravity.
+
+> [!success]- 3. Why does integrating $\displaystyle\int\frac{v\,dv}{16 - v^2}$ for a particle accelerating from $v = 0$ require $\ln(16 - v^2)$ rather than $\ln(v^2 - 16)$?
+> Starting from $v = 0$ toward terminal speed $v_\infty = 4$, the speed satisfies $0 \le v < 4$ for every finite $t$, so $16 - v^2 > 0$ while $v^2 - 16 < 0$. Writing $\ln(v^2 - 16)$ without modulus bars asks for $\ln(-16)$ at $v = 0$, which is undefined over the reals.
+
+---
+
 ## Connections
 
 - **Parents:**
-   - [[Newton's Laws of Motion]] — the equation is $F = ma$; this card is what happens when $F$ refuses to be constant.
-   - [[Kinematics Calculus]] — the three faces of acceleration and the chain-rule derivation of $v\frac{dv}{dx}$; that card handles $a(t)$, this one $a(v)$ and $a(x)$.
-   - [[Differential Equations]] — separation of variables, the integrating factor, and §5's linear-drag fall, which this card's quadratic cases sit beside.
+   - [[Newton's Laws of Motion]] — the equation is $F = ma$, extended here to forces that vary with $v$ or $x$.
+   - [[Kinematics Calculus]] — the three faces of acceleration and the chain-rule derivation of $v\frac{dv}{dx}$; that treatment handles $a(t)$, while $a(v)$ and $a(x)$ live here.
+   - [[Differential Equations]] — separation of variables, the integrating factor, and §5's linear-drag fall alongside the quadratic-drag cases above.
    - [[Work, Energy and Power]] — $v\frac{dv}{dx}$ is $\frac{d}{dx}(\tfrac12 v^2)$: the work–energy theorem in differential form.
    - [[Hyperbolic Functions]] — where the $\tanh$ solutions and the artanh integral live.
 
 - **Child:**
-   - [[Gravitational Fields]] — escape velocity is this card's method with $F = -GMm/x^2$; that card works it in full.
+   - [[Gravitational Fields]] — escape velocity applies the $v\frac{dv}{dx}$ separation to $F = -GMm/x^2$.
 
-- **Siblings:** [[SUVAT]] (the constant-force special case, and the thing to stop using); [[Elastic Strings and Springs]] (a force in $x$ that the energy face handles); [[Simple Harmonic Motion]] (the $\ddot x$ face, when $F = -kx$); [[The Friction Limit]] (terminal velocity told qualitatively).
+- **Siblings:** [[SUVAT]] (the constant-force special case, and the thing to stop using); [[Elastic Strings and Springs]] (a force in $x$ that the energy face handles); [[Simple Harmonic Motion]] (the $\dfrac{d^2x}{dt^2}$ face, when $F = -kx$); [[The Friction Limit]] (terminal velocity told qualitatively).
 
 - **Misconception traps cleared:** SUVAT under a varying force; the dropped mass; the wrong face of $a$; the log on the wrong side; "reaches" terminal velocity; drag pointing against gravity instead of against velocity.
 

@@ -1,5 +1,7 @@
 ---
 chinese: 实验设计 (shíyàn shèjì)
+aliases:
+  - 实验设计
 prerequisites:
   - "[[Accuracy vs Precision]]"
   - "[[Repeated Measurements]]"

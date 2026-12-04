@@ -1,10 +1,11 @@
 ---
 chinese: 面向对象编程 (miànxiàng duìxiàng biānchéng)
+aliases:
+  - 面向对象编程
 prerequisites:
   - "[[User-Defined Data Types]]"
   - "[[Cambridge Pseudocode]]"
   - "[[Program Design]]"
-  - "[[A Rich Neighbor Named Xerox]]"
   - "[[Program Development Life Cycle and Testing]]"
 leads_to:
   - "[[Java Classes]]"
@@ -349,7 +350,7 @@ Python's loop over `zoo` never checked that every element was an `Animal`; it ch
 
 ### Cambridge 9618 (§20.1 — Paper 3 theory, Paper 4 code)
 
-- The OOP bullet of §20.1 asks for the **terminology** (objects, properties/attributes, methods, classes, inheritance, polymorphism, containment/aggregation, encapsulation, getters, setters, instances), the ability to **design appropriate classes** for a problem, and the ability to **write code** that uses OOP. The paradigms row also names low-level ([[Assembly Language]]), imperative (assumed from AS) and declarative ([[Declarative Programming]]).
+- The OOP bullet of §20.1 asks for the **terminology** (objects, properties/attributes, methods, classes, inheritance, polymorphism, containment/aggregation, encapsulation, getters, setters, instances), the ability to **design appropriate classes** for a problem, and the ability to **write code** that uses OOP. The paradigms row also names low-level ([[Assembly Language]]), imperative (assumed from AS) and declarative ([[Programming Paradigms|Declarative Programming]]).
 - **Paper 3** examines the vocabulary: match-the-term tables (June 2023 P32 Q4), "describe what is meant by…", and "explain the benefit of encapsulation/inheritance for this program". The definitions at the top of this card are the scheme's own phrasings.
 - **Paper 4** is where the marks are: a class table (attributes, constructor, methods) → write the class, its constructor and methods; a subclass table → inherit, call the parent constructor, override; instantiate, call, screenshot. The recurring per-part prices above (class header · attributes with types · constructor · assignments; header · concatenate · return; inherits · parent-constructor call · new attributes · method) barely change from series to series. **Python-specific rules from the papers themselves:** attribute declarations *as comments*; `self.__x` when told "all attributes should be private"; `str()` around integers in concatenation; and Python has no `end` so the "header (and end where appropriate)" mark is the header alone.
 - The pseudocode forms — `CLASS … ENDCLASS`, `PUBLIC`/`PRIVATE`, `PROCEDURE NEW`, `INHERITS`, `SUPER.NEW`, `obj ← NEW Class(…)` — live in [[Cambridge Pseudocode]] and appear on Paper 3 when a question shows a class in the dialect.

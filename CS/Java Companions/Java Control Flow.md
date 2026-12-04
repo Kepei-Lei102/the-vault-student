@@ -1,5 +1,7 @@
 ---
 chinese: Java 的流程控制 (Java de liúchéng kòngzhì)
+aliases:
+  - Java 的流程控制
 prerequisites:
   - "[[Java Objects, References and Strings]]"
   - "[[Boolean Algebra]]"
