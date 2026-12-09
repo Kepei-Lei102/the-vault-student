@@ -16,6 +16,7 @@ leads_to:
   - "[[Data Security]]"
   - "[[Networks]]"
   - "[[Memory Allocation and the Heap]]"
+  - "[[Concurrency]]"
 tags:
   - subject/computer-science
   - domain/systems-software

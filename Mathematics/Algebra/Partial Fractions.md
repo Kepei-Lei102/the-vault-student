@@ -12,6 +12,7 @@ leads_to:
   - "[[Binomial Series]]"
   - "[[Differential Equations]]"
   - "[[Summation of Series]]"
+  - "[[Generating Functions]]"
 tags:
   - subject/mathematics
   - domain/algebra

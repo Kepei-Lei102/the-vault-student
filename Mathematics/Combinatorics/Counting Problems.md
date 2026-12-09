@@ -7,6 +7,7 @@ prerequisites:
   - "[[Factorial Notation]]"
 leads_to:
   - "[[Binomial Theorem]]"
+  - "[[Generating Functions]]"
 tags:
   - subject/mathematics
   - domain/combinatorics

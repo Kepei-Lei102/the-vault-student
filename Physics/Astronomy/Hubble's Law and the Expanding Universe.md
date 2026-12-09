@@ -10,6 +10,7 @@ prerequisites:
   - "[[Stellar Luminosity and Size]]"
 leads_to:
   - "[[The Pigeons and the Beginning of Everything]]"
+  - "[[Cosmology]]"
 teach_together:
   - "[[Henrietta Leavitt and the Cosmic Yardstick]]"
 tags:

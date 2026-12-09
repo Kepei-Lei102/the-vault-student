@@ -1,6 +1,6 @@
 # The Vault — Physics Directory
 
-> **89 cards across 14 bays.** Last landed: [[Tendons as Springs]] — tendon as a material and the leg as a spring: the toe derived from crimp, hysteresis, the spring-mass runner, and power amplification.
+> **92 cards across 14 bays.** Last landed: [[Curved Mirrors]] (2026-12-09) — concave and convex spherical mirrors, $f = R/2$ and spherical aberration vs parabolic reflectors, the three principal rays, $\frac{1}{f} = \frac{1}{u} + \frac{1}{v}$ and $m = -v/u$, all six image regimes (dentist's mirror, wide-angle convex car mirror, reflecting telescopes), with 2 dual-theme SVGs, soup-spoon comic, and 4K Manim (`curved-mirrors-lab.py`).
 > One line per card: what it teaches and, where settled, which syllabus rows it closes. Open the card for the derivations, the worked papers, and the graph of what to read first.
 
 **Reading the bays.** Bays follow the Cambridge 9702 chapter structure. *Closed* bays cover their stretch end to end; *open* bays are still growing, and the italic line under each names what comes next (a link that leads nowhere yet is a card still to be written). 💎 marks enrichment beyond every syllabus. Board codes: 0625 = Cambridge IGCSE, 9702 = Cambridge A Level, 9709/9231 = the Cambridge maths boards whose mechanics papers these cards also serve, IB = IB Physics, AP-1 / AP-2 / AP-C = the AP Physics courses.
@@ -72,7 +72,7 @@ See also: [[Mathematics/Directory|Mathematics]] · [[CS/Directory|Computer Scien
 
 *Related drag teaching: [[Linear Motion under a Variable Force]] and [[Density and Pressure]]; their coverage and repair work are tracked in the Hunter’s Notebook. Surface tension remains an enrichment candidate.*
 
-## Waves (10 — open)
+## Waves (11 — open)
 
 *The pattern travels, the medium stays: progressive waves first, then what happens when they meet each other and things.*
 
@@ -95,8 +95,9 @@ See also: [[Mathematics/Directory|Mathematics]] · [[CS/Directory|Computer Scien
 9. **[[Lenses and Image Formation]]** — ray bundles, six image regimes, the lens equation derived, cameras, projectors and vision correction; four SVG sets and a rendered Manim. *0625 §3.2.3 · AP-2 13.4*
 
 10. **[[Sound]]** — a longitudinal wave of compressions and rarefactions that needs a medium; 330–350 m/s and why temperature, not pressure, sets it; $v = \sqrt{\text{stiffness}/\text{density}}$ for air, water and steel; four speed experiments with their simulated uncertainties; amplitude → loudness, frequency → pitch, the audible range; five WAV files and a Manim; six real questions. *0625 §3.4 · AP-2 14.1–14.2 · IB C.2*
+11. **[[Curved Mirrors]]** — concave and convex mirrors from one reflection law: $f = R/2$, exact spherical aberration vs parabolic reflectors, three principal rays, $\frac{1}{f} = \frac{1}{u} + \frac{1}{v}$ and $m = -v/u$ with the lenses-vs-mirrors sign bridge, dentist's mirrors, convex wide-angle car mirrors, and reflecting telescopes; two SVGs, soup-spoon comic, and 4K Manim. *AP-2 §13.2*
 
-*9702 Topic 7 and 0625 Topic 3 complete. Remaining wave/optics scope: curved-mirror imaging for AP2, plus AP-2 §14.3 finite string-join reflection/transmission.*
+*9702 Topic 7, 0625 Topic 3, and AP-2 Unit 13 (geometric optics) are complete. Remaining extension candidate: AP-2 §14.3 finite string-join reflection/transmission.*
 
 ---
 
@@ -177,17 +178,21 @@ See also: [[Mathematics/Directory|Mathematics]] · [[CS/Directory|Computer Scien
 
 *Next: [[Particle Physics]] beyond the quark introduction in [[Nuclear Physics]]. Cambridge §11/§22–23 and 0625 §5 are taught in Quantum-Nuclear above.*
 
-## Astronomy (4 — open)
+## Astronomy (6 — open)
 
 **[[Stellar Luminosity and Size]]** — inverse-square distance, calibrated candles, blackbody spectra and radius from light; three controls, distinct measurements. *9702 §25.1–25.2 · IB B.1/E.5 radiation and radius · AP-2 §15.4*
 
 **[[Hubble's Law and the Expanding Universe]]** — why every observer sees the same expansion law; redshift, the cosmic clock and the hot Big Bang. *9702 §25.3 · 0625 §6.2.3*
 
+**[[Cosmology]]** 💎 — beyond Hubble's law: the Friedmann equation and critical density ($\sim 5.1\text{ H/m}^3$), Planck 2018 energy budget (68.5% dark energy, 26.6% dark matter, 4.9% atoms), CMB recombination (3000 K → 2.7255 K), Big Bang nucleosynthesis ($n/p \approx 1/7 \to 25\%$ $^4\text{He}$), dark matter rotation curves, and dark energy resolving the 9.7 → 13.8 Gyr age crisis (`cosmology-lab.py`).
+
 **[[Stellar Evolution]]** — cloud to white dwarf, neutron star or black hole; the balance that holds a star up, fusion as the payer, the HR diagram, parallax. *0625 §6.2.1–6.2.2 · IB E.5*
 
 **[[The Solar System]]** — day, seasons and Moon phases from one tilted spinning ball; the inventory and the planets' table; why rock inside and gas outside; speeds, ellipses and energy. *0625 §6.1*
 
-*All mapped Cambridge astronomy rows are complete. Enrichment candidates: exoplanets, tides.*
+**[[Exoplanets]]** 💎 — how planets around other stars are found and weighed: radial-velocity barycentre wobble ($M_p \sin i$), transit photometry ($\Delta F/F = (R_p/R_*)^2$, geometric probability $R_*/a$), infrared coronagraph direct imaging, Mass–Radius bulk density and the Radius Valley, transmission spectroscopy, and selection bias (`exoplanets-lab.py`).
+
+*All mapped Cambridge astronomy rows are complete. Remaining enrichment candidate: tides.*
 
 ## Medical (3 — closed)
 

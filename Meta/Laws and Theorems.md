@@ -9,6 +9,7 @@ prerequisites:
   - "[[Angular Momentum]]"
 leads_to:
   - "[[When a Model Breaks]]"
+  - "[[From Instinct to Equations]]"
 tags:
   - subject/physics
   - subject/mathematics

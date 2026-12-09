@@ -9,6 +9,7 @@ leads_to: []
 teach_together:
   - "[[Lenses and Image Formation]]"
   - "[[Reflection and Refraction]]"
+  - "[[Curved Mirrors]]"
 tags:
   - type/story
   - subject/physics

@@ -9,6 +9,7 @@ prerequisites:
 leads_to: []
 teach_together:
   - "[[Ibn al-Haytham and the Question of Seeing]]"
+  - "[[Curved Mirrors]]"
 tags:
   - subject/physics
   - domain/waves

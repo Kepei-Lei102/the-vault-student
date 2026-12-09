@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 500" width="100%">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <style>
+    text { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #888; }
+    .title { font-size: 18px; font-weight: 700; }
+    .sub { font-size: 13px; font-weight: 600; }
+    .box-h { font-size: 13.5px; font-weight: 700; }
+    .box-b { font-size: 11.5px; }
+    .small { font-size: 11px; }
+    .mono { font-family: Menlo, Consolas, monospace; font-size: 11.5px; }
+  </style>
+
+  <!-- Main Title -->
+  <text x="560" y="30" text-anchor="middle" class="title">From Human Instinct to Equations — and Where Fuzzy Reference Wins</text>
+
+  <!-- TOP HALF: THE FORMALISATION LADDER -->
+  <text x="36" y="64" class="sub">PART I · THE FORMALISATION LADDER (SHARPENING REALITY INTO SYMBOLS)</text>
+
+  <!-- Step 1: Set -->
+  <rect x="36" y="78" width="210" height="106" rx="10" fill="rgba(37,99,235,0.12)" stroke="#2563eb" stroke-width="2"/>
+  <text x="141" y="102" text-anchor="middle" class="box-h">1. Classify (Set)</text>
+  <text x="141" y="122" text-anchor="middle" class="box-b">Draw a sharp fence:</text>
+  <text x="141" y="140" text-anchor="middle" class="mono">x in S  or  x not in S</text>
+  <text x="141" y="162" text-anchor="middle" class="small">System boundary; what counts</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="250" y1="131" x2="292" y2="131" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+
+  <!-- Step 2: Order -->
+  <rect x="300" y="78" width="210" height="106" rx="10" fill="rgba(8,145,178,0.12)" stroke="#0891b2" stroke-width="2"/>
+  <text x="405" y="102" text-anchor="middle" class="box-h">2. Order (Scale)</text>
+  <text x="405" y="122" text-anchor="middle" class="box-b">Put elements in line:</text>
+  <text x="405" y="140" text-anchor="middle" class="mono">a &lt; b &lt; c   (x, t, T)</text>
+  <text x="405" y="162" text-anchor="middle" class="small">Number line, coordinates, units</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="514" y1="131" x2="556" y2="131" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+
+  <!-- Step 3: Function -->
+  <rect x="564" y="78" width="224" height="106" rx="10" fill="rgba(124,58,237,0.12)" stroke="#7c3aed" stroke-width="2"/>
+  <text x="676" y="102" text-anchor="middle" class="box-h">3. Map (Function)</text>
+  <text x="676" y="122" text-anchor="middle" class="box-b">Wire Domain to Range:</text>
+  <text x="676" y="140" text-anchor="middle" class="mono">f : Domain -&gt; Range</text>
+  <text x="676" y="162" text-anchor="middle" class="small">Same input -&gt; reproducible output</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="792" y1="131" x2="834" y2="131" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+
+  <!-- Step 4: Equation / Code -->
+  <rect x="842" y="78" width="242" height="106" rx="10" fill="rgba(5,150,105,0.13)" stroke="#059669" stroke-width="2.2"/>
+  <text x="963" y="102" text-anchor="middle" class="box-h">4. Equation / Algorithm</text>
+  <text x="963" y="122" text-anchor="middle" class="box-b">Lock invariants &amp; laws:</text>
+  <text x="963" y="140" text-anchor="middle" class="mono">F = ma  |  1/u + 1/v = 1/f</text>
+  <text x="963" y="162" text-anchor="middle" class="small">Zero drift over 100 logical steps</text>
+
+  <!-- BOTTOM HALF: TWO COMPLEMENTARY ADVANTAGE ZONES -->
+  <text x="36" y="224" class="sub">PART II · THE TWO ADVANTAGE ZONES (KNOW WHICH LENS THE PROBLEM DEMANDS)</text>
+
+  <!-- Left Zone: Formal / Mathematical Advantage Zone -->
+  <rect x="36" y="240" width="452" height="176" rx="12" fill="rgba(5,150,105,0.09)" stroke="#059669" stroke-width="2"/>
+  <text x="262" y="266" text-anchor="middle" class="box-h">SHARP-FENCE ZONE  (Mathematics &amp; Code Win)</text>
+  <text x="54" y="292" class="box-b">• Clean boundaries and enumerable state variables</text>
+  <text x="54" y="314" class="box-b">• Exact counterfactuals ("u &lt; f flips the image")</text>
+  <text x="54" y="336" class="box-b">• Deep inference chains without telephone drift</text>
+  <text x="54" y="358" class="box-b">• One structure spans worlds (spring = RLC circuit)</text>
+  <text x="54" y="388" class="mono">Orbits, bridges, compilers, cryptography, proofs</text>
+
+  <!-- Centre Wall (broken cleanly around badge) -->
+  <line x1="560" y1="234" x2="560" y2="298" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6,5"/>
+  <line x1="560" y1="358" x2="560" y2="424" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6,5"/>
+  <rect x="502" y="300" width="116" height="56" rx="8" fill="rgba(220,38,38,0.14)" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="560" y="324" text-anchor="middle" class="box-b" font-weight="700">Formalisation</text>
+  <text x="560" y="342" text-anchor="middle" class="box-b" font-weight="700">Boundary</text>
+
+  <!-- Right Zone: Natural Language / Fuzzy Reference Advantage Zone -->
+  <rect x="632" y="240" width="452" height="176" rx="12" fill="rgba(245,158,11,0.11)" stroke="#f59e0b" stroke-width="2" stroke-dasharray="9,4"/>
+  <text x="858" y="266" text-anchor="middle" class="box-h">FUZZY-REFERENCE ZONE  (Natural Language Wins)</text>
+  <text x="650" y="292" class="box-b">• Open boundaries; listing every variable kills context</text>
+  <text x="650" y="314" class="box-b">• High-bandwidth compression ("fragile today" = policy)</text>
+  <text x="650" y="336" class="box-b">• Open texture adapts gracefully to novel edge cases</text>
+  <text x="650" y="358" class="box-b">• Resists Goodhart gaming of rigid numerical KPIs</text>
+  <text x="650" y="388" class="mono">Teaching, clinical care, law, ethics, early discovery</text>
+
+  <!-- Bottom Incubator Feedback Loop -->
+  <path d="M 842 422 C 842 468, 278 468, 278 424" fill="none" stroke="#f59e0b" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+  <text x="560" y="476" text-anchor="middle" class="box-b" font-weight="700">THE INCUBATOR LOOP:  Fuzzy metaphors ("lines of force", "surprise") crystallise into new mathematics</text>
+  <text x="560" y="493" text-anchor="middle" class="small">Natural language explores the frontier; mathematics locks in what is won.</text>
+</svg>

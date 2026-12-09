@@ -18,6 +18,7 @@ leads_to:
   - "[[Summation of Series]]"
   - "[[Probability Generating Functions]]"
   - "[[De Moivre at Work]]"
+  - "[[Generating Functions]]"
 tags:
   - subject/mathematics
   - domain/algebra

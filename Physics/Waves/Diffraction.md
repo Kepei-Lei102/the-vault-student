@@ -9,6 +9,7 @@ prerequisites:
 leads_to:
   - "[[Electromagnetic Spectrum]]"
   - "[[Wave-Particle Duality]]"
+  - "[[Exoplanets]]"
 tags:
   - subject/physics
   - domain/waves

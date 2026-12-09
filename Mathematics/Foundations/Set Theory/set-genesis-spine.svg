@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 820 405">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0891b2"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; fill: #888; }
+    .title { font-size: 16px; font-weight: 700; }
+    .sub { font-size: 13.5px; font-weight: 700; }
+    .code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 600; }
+    .note { font-size: 11px; opacity: 0.82; }
+  </style>
+
+  <text x="410" y="28" text-anchor="middle" class="title">From Two Human Instincts to Mathematics, Physics, and Computing</text>
+
+  <!-- TOP ROW: TWO HUMAN INSTINCTS -->
+  <rect x="26" y="52" width="368" height="96" rx="12" fill="rgba(37, 99, 235, 0.14)" stroke="#2563eb" stroke-width="2"/>
+  <text x="210" y="76" text-anchor="middle" class="sub">Instinct 1: CLASSIFY  ->  SET</text>
+  <text x="210" y="98" text-anchor="middle" class="code">{a, b, c} = {c, a, b}   |   {a, a, b} = {a, b}</text>
+  <text x="210" y="119" text-anchor="middle" class="note">Membership only: sharp boundary, no order, no duplicates</text>
+  <text x="210" y="136" text-anchor="middle" class="note">Grows into: Logic, Venn Diagrams, Probability, SQL Tables</text>
+
+  <rect x="426" y="52" width="368" height="96" rx="12" fill="rgba(124, 58, 237, 0.14)" stroke="#7c3aed" stroke-width="2"/>
+  <text x="610" y="76" text-anchor="middle" class="sub">Instinct 2: ORDER  ->  LINE &amp; SEQUENCE</text>
+  <text x="610" y="98" text-anchor="middle" class="code">1 &lt; 2 &lt; 3 &lt; 4   |   [a, b, c] != [c, b, a]</text>
+  <text x="610" y="119" text-anchor="middle" class="note">Adds rank and direction on top of a set (before vs after)</text>
+  <text x="610" y="136" text-anchor="middle" class="note">Grows into: Number Line, Inequalities, Sorting, DAGs</text>
+
+  <!-- Converging arrows to Function -->
+  <path d="M 212 150 C 212 178, 310 172, 340 194" fill="none" stroke="#2563eb" stroke-width="2.1" marker-end="url(#arr-blue)"/>
+  <path d="M 608 150 C 608 178, 510 172, 480 194" fill="none" stroke="#7c3aed" stroke-width="2.1" marker-end="url(#arr-purple)"/>
+
+  <!-- MIDDLE HUB: FUNCTION -->
+  <rect x="176" y="198" width="468" height="74" rx="12" fill="rgba(5, 150, 105, 0.15)" stroke="#059669" stroke-width="2.2"/>
+  <text x="410" y="222" text-anchor="middle" class="sub">PAIR TWO SETS  ->  FUNCTION   (f : Domain -> Range)</text>
+  <text x="410" y="244" text-anchor="middle" class="code">every input in Domain maps to exactly one output in Range</text>
+  <text x="410" y="261" text-anchor="middle" class="note">Now rates of change (Calculus) and relationships become measurable</text>
+
+  <!-- Diverging arrows to Physics & CS -->
+  <path d="M 320 274 L 222 308" fill="none" stroke="#f59e0b" stroke-width="2.1" marker-end="url(#arr-amber)"/>
+  <path d="M 500 274 L 598 308" fill="none" stroke="#0891b2" stroke-width="2.1" marker-end="url(#arr-teal)"/>
+
+  <!-- BOTTOM LEFT: PHYSICS -->
+  <rect x="44" y="312" width="336" height="76" rx="12" fill="rgba(245, 158, 11, 0.14)" stroke="#f59e0b" stroke-width="2"/>
+  <text x="212" y="335" text-anchor="middle" class="sub">PHYSICS GROWS OUT OF FUNCTION</text>
+  <text x="212" y="356" text-anchor="middle" class="code">Domain = Time t, Space x  ->  s(t), v(t), E(r)</text>
+  <text x="212" y="375" text-anchor="middle" class="note">Physical laws are functions between measured, ordered sets</text>
+
+  <!-- BOTTOM RIGHT: COMPUTER SCIENCE -->
+  <rect x="440" y="312" width="336" height="76" rx="12" fill="rgba(8, 145, 178, 0.14)" stroke="#0891b2" stroke-width="2"/>
+  <text x="608" y="335" text-anchor="middle" class="sub">COMPUTER SCIENCE GROWS OUT TOO</text>
+  <text x="608" y="356" text-anchor="middle" class="code">Domain = Bits / States  ->  Algorithms &amp; Types</text>
+  <text x="608" y="375" text-anchor="middle" class="note">Python set (classify), list (order), def f(x) (compute)</text>
+</svg>

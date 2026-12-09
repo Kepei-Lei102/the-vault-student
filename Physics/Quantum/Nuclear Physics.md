@@ -14,6 +14,7 @@ leads_to:
   - "[[Quantum Tunnelling]]"
   - "[[Particle Physics]]"
   - "[[Stellar Evolution]]"
+  - "[[Cosmology]]"
 tags:
   - subject/physics
   - domain/nuclear-physics

@@ -9,6 +9,7 @@ prerequisites:
   - "[[Newton's Laws of Motion]]"
 leads_to:
   - "[[Emmy Noether]]"
+  - "[[Cosmology]]"
 tags:
   - subject/physics
   - domain/relativity

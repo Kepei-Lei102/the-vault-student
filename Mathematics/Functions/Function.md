@@ -15,6 +15,7 @@ leads_to:
   - "[[Limit]]"
   - "[[Numerical Methods]]"
   - "[[Trigonometric Functions]]"
+  - "[[From Instinct to Equations]]"
 tags:
   - subject/mathematics
   - domain/functions
@@ -66,6 +67,9 @@ A function is a **machine**: you feed it an input, it does something to it, and 
 ![[function-machine.svg|700]]
 
 Think of a vending machine: you press button B3 (input), and you always get the same snack (output). If pressing B3 sometimes gave you crisps and sometimes gave you chocolate, the machine would be broken — and it wouldn't be a function.
+
+> [!tip] From Sets to Physics — why Domain and Range matter outside maths
+> [[Set]] gave us classification (baskets of objects) and ordering (number lines). **Function** is the bridge that turns those abstract sets into **physics**: the moment your **domain** is an ordered set of times $t$ (or positions $x$) and your **range** is height $h(t)$, velocity $v(t)$, or field strength $E(r)$, every physical law becomes a function predicting one unambiguous measurement for every instant.
 
 > [!tip] "But wait — Python functions can return multiple values!"
 > If you've written Python, you've seen `return x, y` — one function, two outputs. Doesn't that break the rule?

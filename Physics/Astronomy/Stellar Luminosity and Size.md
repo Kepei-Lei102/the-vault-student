@@ -8,6 +8,8 @@ prerequisites:
 leads_to:
   - "[[Hubble's Law and the Expanding Universe]]"
   - "[[Stellar Evolution]]"
+  - "[[Cosmology]]"
+  - "[[Exoplanets]]"
 teach_together:
   - "[[Henrietta Leavitt and the Cosmic Yardstick]]"
   - "[[Energy Levels and Line Spectra]]"

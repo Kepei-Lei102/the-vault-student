@@ -1,6 +1,6 @@
 # The Vault — Computer Science Directory
 
-> **87 cards across 13 bays.** Last landed: [[Version Control]] (2026-10-01) — the `final2.docx` folder taken apart: content-named snapshots, branches as 41-byte pointers, three-way merge and bisect, all checked against real git.
+> **88 cards across 13 bays.** Last landed: [[Concurrency]] (2026-12-07) — threads, processes, races, mutexes, Coffman deadlock, the CPython GIL and cooperative `asyncio`, every failure reproduced and measured in live Python (`concurrency-lab.py`).
 > One line per card: what it teaches and, where settled, which syllabus rows it closes. Open the card for everything else — its frontmatter and Connections section carry the graph of what to read first.
 
 **Reading the bays.** A bay is a run of cards built in order. *Closed* bays cover their syllabus stretch end to end; *open* bays are still growing, and the italic line under each names what comes next (a link that leads nowhere yet is a card still to be written). 💎 marks enrichment beyond every syllabus. Board codes: 0478 = Cambridge IGCSE, 9618 = Cambridge A Level, AP CSA = AP Computer Science A.
@@ -176,15 +176,16 @@ See also: [[Mathematics/Directory|Mathematics]] · [[Physics/Directory|Physics]]
 4. **[[Java Classes]]** — a `BankAccount` written section by section: design as abstraction, `private` fields and `public` methods, constructors and default values (a 4K Manim clip of one `new`), accessors and mutators and where `return` goes, objects as parameters and privacy per class, `this` and the `size = size` trap, `static` and `final`, the three scopes and least scope.
 5. **[[Java Arrays and ArrayList]]** — arrays with defaults, `length` and the enhanced for loop's copy; the standard algorithms; reading a text file with `File`, `Scanner` and `split`; wrapper classes and boxing; `ArrayList` and its six methods, the shift after `add` and `remove`, and removing while traversing (a 4K clip of the skipped element); 2D arrays as arrays of rows; the searches and sorts in Java, traced.
 
-## Software Engineering (2 — opened 2026-09-22)
+## Software Engineering (3 — opened 2026-09-22)
 
 1. **[[Anatomy of a Tech Stack]]** — script versus system: a complete stack in one Python file (page, JSON API, SQLite behind a cache) restarted, timed and loaded; the request's journey with the clock running (4K Manim), the three tiers and the state line that decides what can be copied, the listen backlog that refused half the requests, cloud tiers and deployment; 9618 §2.1, 0478 §3.3/§5.1 and IB A1.1.9/A2.2 quoted.
 2. **[[Version Control]]** 💎 — the `final2.docx` folder as a bad version control system; blobs, trees and commits named by SHA-1, written from scratch and accepted by real git; 5000 copies against 349 objects; branches as 41-byte pointers (4K Manim); three-way merge through the merge base, matching `git merge-file` 400 of 400; bisect in $\log_2 n$ tests, measured to 4096 commits; a short history from SCCS to April 2005.
+3. **[[Concurrency]]** — threads vs processes vs coroutines, TOCTOU and lost-update races, mutexes, Coffman's four deadlock conditions broken by canonical lock ordering, the CPython GIL (CPU vs I/O measured at $1.09\times$ vs $3.18\times$ and $19.4\times$), and cooperative `asyncio` ($196\times$ on one thread and the blocking-call stall), all reproduced in `concurrency-lab.py`. *IB A1.3.5 (HL), B2.3.1, A3.1.1/A3.4 · 💎 for Cambridge/AP*
 
 ## Enrichment directions
 
 - **Hardware** — [[How a Chip Is Made]], [[The Modern CPU vs the Textbook Model]].
-- **Software engineering** — [[Version Control]] delivered; APIs and deployment are taught inside [[Anatomy of a Tech Stack]]; [[Concurrency]] next.
+- **Software engineering** — [[Anatomy of a Tech Stack]], [[Version Control]], and [[Concurrency]] delivered.
 
 ---
 

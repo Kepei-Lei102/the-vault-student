@@ -5,24 +5,24 @@ written for international curricula: Cambridge IGCSE and A-Level, IB, and AP.
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
-> **Edition** `student-2026-12-04` · built 2026-12-04 from commit `3b9494f` + uncommitted changes  
-> 494 cards · 802 diagrams · 179 explainers · 165 illustrations
+> **Edition** `student-2026-12-09` · built 2026-12-09 from commit `0ed3b85` + uncommitted changes  
+> 500 cards · 815 diagrams · 183 explainers · 173 illustrations
 
 ---
 
 ## What's inside
 
-**494 Markdown cards** across five collections, plus the figures that go with them —
-**802 SVG diagrams** (many animated), **179 MP4 explainers**, and
-**165 illustrations and comics**.
+**500 Markdown cards** across five collections, plus the figures that go with them —
+**815 SVG diagrams** (many animated), **183 MP4 explainers**, and
+**173 illustrations and comics**.
 
 | Folder | Cards | What it is |
 |---|---|---|
-| `Mathematics/` | 231 | Number, Algebra, Geometry, Trigonometry, Calculus, Statistics, Probability, Functions, Combinatorics, Linear Algebra, Coordinate Geometry, Measurement, Foundations, Problem Solving — plus formula-sheet references. |
-| `Physics/` | 89 | Foundations (measurement), Mechanics, Circular Motion & Gravitation, Oscillations, Fluids, Waves, Thermal, Electricity, Electronics, Fields, Quantum-Nuclear, Modern, Astronomy, Medical. |
-| `CS/` | 87 | Foundations, Logic Circuits, Algorithms, Data Representation, Hardware Systems, Systems Software, Data Structures, Databases, Security, Artificial Intelligence, Data Transmission, Java Companions, Software Engineering. |
+| `Mathematics/` | 232 | Number, Algebra, Geometry, Trigonometry, Calculus, Statistics, Probability, Functions, Combinatorics, Linear Algebra, Coordinate Geometry, Measurement, Foundations, Problem Solving — plus formula-sheet references. |
+| `Physics/` | 92 | Foundations (measurement), Mechanics, Circular Motion & Gravitation, Oscillations, Fluids, Waves, Thermal, Electricity, Electronics, Fields, Quantum-Nuclear, Modern, Astronomy, Medical. |
+| `CS/` | 88 | Foundations, Logic Circuits, Algorithms, Data Representation, Hardware Systems, Systems Software, Data Structures, Databases, Security, Artificial Intelligence, Data Transmission, Java Companions, Software Engineering. |
 | `Stories/` | 64 | Fun-first historical narratives — the human drama of mathematics and science as its own subject. |
-| `Meta/` | 23 | Methodology cards: how to *think* across domains. |
+| `Meta/` | 24 | Methodology cards: how to *think* across domains. |
 
 Every concept appears in **both English and Chinese**, with key terminology anchored in each
 card's **中文锚点** section.

@@ -16,6 +16,8 @@ leads_to:
   - "[[Laplace and Napoleon]]"
   - "[[Stellar Evolution]]"
   - "[[The Solar System]]"
+  - "[[Cosmology]]"
+  - "[[Exoplanets]]"
 teach_together:
   - "[[Electric Potential]]"
   - "[[Electric Field]]"

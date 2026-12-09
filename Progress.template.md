@@ -12,14 +12,14 @@
 > (`YYYY-MM-DD`), `Next Review` (`YYYY-MM-DD` due date), `Error Tag`
 > (`misconception/<slug>` or skill tag such as `sign-slip` / `unit-conversion`).
 
-> **Edition** `student-2026-12-04` · built 2026-12-04 from commit `3b9494f` + uncommitted changes  
-> 494 cards · 802 diagrams · 179 explainers · 165 illustrations
+> **Edition** `student-2026-12-09` · built 2026-12-09 from commit `0ed3b85` + uncommitted changes  
+> 500 cards · 815 diagrams · 183 explainers · 173 illustrations
 
 ---
 
 ## Mathematics
 
-*231 cards · ? · ?+light · 🔴 · 🟡 · 🟢*
+*232 cards · ? · ?+light · 🔴 · 🟡 · 🟢*
 
 | Card | Status | Evidence | Last Tested | Next Review | Error Tag |
 |---|---|---|---|---|---|
@@ -109,6 +109,7 @@
 | [[Fractions (Vocab)]] | ? |  |  |  |  |
 | [[Function]] | ? |  |  |  |  |
 | [[Fundamental Theorem of Calculus]] | ? |  |  |  |  |
+| [[Generating Functions]] | ? |  |  |  |  |
 | [[Geometrical Constructions (Vocab)]] | ? |  |  |  |  |
 | [[Geometrical Proof]] | ? |  |  |  |  |
 | [[Geometrical Terms (Vocab)]] | ? |  |  |  |  |
@@ -257,7 +258,7 @@
 
 ## Physics
 
-*89 cards · ? · ?+light · 🔴 · 🟡 · 🟢*
+*92 cards · ? · ?+light · 🔴 · 🟡 · 🟢*
 
 | Card | Status | Evidence | Last Tested | Next Review | Error Tag |
 |---|---|---|---|---|---|
@@ -270,7 +271,9 @@
 | [[Centre of Mass]] | ? |  |  |  |  |
 | [[Centres of Mass by Integration]] | ? |  |  |  |  |
 | [[Circular Motion]] | ? |  |  |  |  |
+| [[Cosmology]] | ? |  |  |  |  |
 | [[Coupled Oscillators]] | ? |  |  |  |  |
+| [[Curved Mirrors]] | ? |  |  |  |  |
 | [[Damped Oscillations]] | ? |  |  |  |  |
 | [[Density and Pressure]] | ? |  |  |  |  |
 | [[Diffraction]] | ? |  |  |  |  |
@@ -284,6 +287,7 @@
 | [[Energy Levels and Line Spectra]] | ? |  |  |  |  |
 | [[Entropy and the Second Law]] | ? |  |  |  |  |
 | [[Error Propagation]] | ? |  |  |  |  |
+| [[Exoplanets]] | ? |  |  |  |  |
 | [[First Law of Thermodynamics]] | ? |  |  |  |  |
 | [[Force (Vocab)]] | ? |  |  |  |  |
 | [[Forces and Equilibrium]] | ? |  |  |  |  |
@@ -353,7 +357,7 @@
 
 ## CS
 
-*87 cards · ? · ?+light · 🔴 · 🟡 · 🟢*
+*88 cards · ? · ?+light · 🔴 · 🟡 · 🟢*
 
 | Card | Status | Evidence | Last Tested | Next Review | Error Tag |
 |---|---|---|---|---|---|
@@ -373,6 +377,7 @@
 | [[Clock Domains and Metastability]] | ? |  |  |  |  |
 | [[Compilers and Interpreters]] | ? |  |  |  |  |
 | [[Compression]] | ? |  |  |  |  |
+| [[Concurrency]] | ? |  |  |  |  |
 | [[CPU Architecture and the Fetch-Execute Cycle]] | ? |  |  |  |  |
 | [[Data Protection and Privacy]] | ? |  |  |  |  |
 | [[Data Security]] | ? |  |  |  |  |
@@ -447,7 +452,7 @@
 
 ## Meta
 
-*23 cards · ? · ?+light · 🔴 · 🟡 · 🟢*
+*24 cards · ? · ?+light · 🔴 · 🟡 · 🟢*
 
 | Card | Status | Evidence | Last Tested | Next Review | Error Tag |
 |---|---|---|---|---|---|
@@ -458,6 +463,7 @@
 | [[Credit Is the Currency]] | ? |  |  |  |  |
 | [[Decouple and Recouple]] | ? |  |  |  |  |
 | [[Forward Reading and Problem Discovery]] | ? |  |  |  |  |
+| [[From Instinct to Equations]] | ? |  |  |  |  |
 | [[Fun Is the Brachistochrone]] | ? |  |  |  |  |
 | [[God Syndrome]] | ? |  |  |  |  |
 | [[Humans Are Story Animals]] | ? |  |  |  |  |

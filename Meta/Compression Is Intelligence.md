@@ -10,6 +10,8 @@ prerequisites:
   - "[[Artificial Intelligence]]"
   - "[[The Perceptron and Move 78]]"
 leads_to: []
+teach_together:
+  - "[[From Instinct to Equations]]"
 tags:
   - subject/methodology
   - subject/philosophy

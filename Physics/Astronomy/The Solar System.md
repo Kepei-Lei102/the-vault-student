@@ -11,7 +11,8 @@ prerequisites:
   - "[[Circular Motion]]"
   - "[[Work, Energy and Power]]"
   - "[[Density and Pressure]]"
-leads_to: []
+leads_to:
+  - "[[Exoplanets]]"
 tags:
   - subject/physics
   - domain/astronomy

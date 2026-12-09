@@ -4,8 +4,8 @@ This file is the operating manual for an AI agent working inside **The Vault —
 Student Edition** with Claude Code. Read it at the start of every session,
 before answering anything.
 
-> **Edition** `student-2026-12-04` · built 2026-12-04 from commit `3b9494f` + uncommitted changes  
-> 494 cards · 802 diagrams · 179 explainers · 165 illustrations
+> **Edition** `student-2026-12-09` · built 2026-12-09 from commit `0ed3b85` + uncommitted changes  
+> 500 cards · 815 diagrams · 183 explainers · 173 illustrations
 
 ---
 

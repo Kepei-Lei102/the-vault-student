@@ -9,6 +9,7 @@ leads_to: []
 teach_together:
   - "[[The Corn Wouldn’t Behave]]"
   - "[[Change the Representation]]"
+  - "[[From Instinct to Equations]]"
 tags:
   - subject/methodology
   - subject/philosophy

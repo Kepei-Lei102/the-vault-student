@@ -13,6 +13,7 @@ leads_to:
   - "[[Moment of Inertia]]"
   - "[[The Kinetic Chain]]"
   - "[[The Spine Under Load]]"
+  - "[[Exoplanets]]"
 tags:
   - subject/physics
   - subject/mathematics

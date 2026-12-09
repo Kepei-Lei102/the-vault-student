@@ -2,8 +2,8 @@
 
 > **Where to start and in what order to read**, whether you are studying for **Cambridge IGCSE / A-Level**, **IB**, or **AP** — or reading on your own without a teacher. Every `→` below follows the vault's `prerequisites` graph, so nothing on a line assumes a card placed to its right.
 
-> **Edition** `student-2026-12-04` · built 2026-12-04 from commit `3b9494f` + uncommitted changes  
-> 494 cards · 802 diagrams · 179 explainers · 165 illustrations
+> **Edition** `student-2026-12-09` · built 2026-12-09 from commit `0ed3b85` + uncommitted changes  
+> 500 cards · 815 diagrams · 183 explainers · 173 illustrations
 
 ---
 
@@ -24,7 +24,7 @@ Before diving into any subject ladder, spend forty minutes on these three method
 
 ---
 
-## 1. Mathematics · 数学路线 (231 cards)
+## 1. Mathematics · 数学路线 (232 cards)
 
 Full domain index: [[Mathematics/Directory|Mathematics Directory]] · Formula references: [[MF19 Reference (9709)]] · [[MF19 Reference (9231)]] · [[Edexcel IAL Reference]] · [[OxAQA 9660 Reference]] · [[AP Calculus Reference]].
 
@@ -59,7 +59,7 @@ Full domain index: [[Mathematics/Directory|Mathematics Directory]] · Formula re
 
 ---
 
-## 2. Physics · 物理路线 (89 cards)
+## 2. Physics · 物理路线 (92 cards)
 
 Full bay index: [[Physics/Directory|Physics Directory]]. Every Physics card trains **material causality** — read forwards for what force caused what motion and where the energy went (pair with [[Choosing Effective Equations]]).
 
@@ -85,7 +85,7 @@ Full bay index: [[Physics/Directory|Physics Directory]]. Every Physics card trai
 
 ---
 
-## 3. Computer Science · 计算机科学路线 (87 cards)
+## 3. Computer Science · 计算机科学路线 (88 cards)
 
 Full bay index: [[CS/Directory|CS Directory]]. Every CS card uses **real, runnable Python** (plus exam pseudocode in [[Cambridge Pseudocode]] / [[Programming Fundamentals]], and compiled Java in the five AP CSA companions below).
 

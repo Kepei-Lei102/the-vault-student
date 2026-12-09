@@ -8,6 +8,7 @@ prerequisites:
   - "[[Progressive Waves]]"
 leads_to:
   - "[[Lenses and Image Formation]]"
+  - "[[Curved Mirrors]]"
 teach_together:
   - "[[Ibn al-Haytham and the Question of Seeing]]"
   - "[[Polarisation]]"

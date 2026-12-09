@@ -17,6 +17,7 @@ leads_to:
   - "[[Searching]]"
   - "[[Sorting]]"
   - "[[Summation of Series]]"
+  - "[[Generating Functions]]"
 tags:
   - subject/mathematics
   - domain/algebra

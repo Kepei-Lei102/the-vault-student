@@ -1,6 +1,6 @@
 # The Vault — Meta Directory
 
-> **23 cards.** Last landed: [[Where It Hurts Might Not Be Where It Broke]] (2026-09-28) — a symptom travels down a chain and shows at the end; when to trace back, how, and when to stop.
+> **24 cards.** Last landed: [[From Instinct to Equations]] (2026-12-09) — the four-step formalisation ladder (Classify → Order → Map → Equation) and the outer boundary where reality resists complete mathematical reproduction, turning natural language's fuzzy reference into a high-bandwidth, open-textured advantage zone.
 > Cards whose subject is *how to think across domains* — methods that apply to mathematics, physics, computer science and ordinary life alike. One line per card; the card carries the argument.
 
 See also: [[Mathematics/Directory|Mathematics]] · [[Physics/Directory|Physics]] · [[CS/Directory|Computer Science]] · [[Stories/Directory|Stories]].
@@ -33,13 +33,14 @@ See also: [[Mathematics/Directory|Mathematics]] · [[Physics/Directory|Physics]]
 
 1. **[[Inertia and Bootstrapping]]** — Newton's First Law as a literal description of the nervous system: static vs kinetic friction, activation energy, cold starts, and task initiation.
 
-## Vault Philosophy (5)
+## Vault Philosophy (6)
 
 1. **[[The Love of Wisdom]]** 爱智慧 — philosophy is the *love* of wisdom, not its possession: Diotima's Eros as the in-between who knows it lacks and therefore reaches.
 2. **[[The Gift of the Gradient]]** 梯度的礼物 — the hope-lesson read out of the second law: what matters is not the amount of disorder but whether a difference is left to fall through.
 3. **[[The True IO Bound]]** 真正的 I/O 瓶颈 — a ladder of I/O bounds: the chip waiting for bytes, the four-slot working memory, and the ego's filter that drops exactly the highest-value packets; why this vault is external memory plus an anti-filter.
 4. **[[Compression Is Intelligence]]** 压缩即智能 — compression is prediction, measured from letter frequencies to a language model on the vault's own English; memory as seed plus decompressor, perception as a predictive codec, no free lunch, encoding as search; why the vault is a corpus compressed once.
 5. **[[God Syndrome]]** 神明综合症 — Baldur's spell and William's park: a win is worth what you could have lost (happiness tracks surprise, measured), numbing does not choose, and Jo Cameron is a miracle to honour, not a method to copy.
+6. **[[From Instinct to Equations]]** 从本能到方程 — how human instincts to classify ([[Set]]), order, and connect ([[Function]]) build equations with zero-drift predictive power, why living reality still hits a formalisation boundary (open boundaries, reflexivity, open texture), and how natural language's fuzzy reference becomes an irreplaceable high-bandwidth advantage zone and the incubator of future math.
 
 ---
 

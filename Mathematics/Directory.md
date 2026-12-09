@@ -1,6 +1,6 @@
 # The Vault — Mathematics Directory
 
-> **231 cards** — 226 topic cards across 14 domains, plus 5 formula-sheet references at the folder root. Last landed: [[Plans and Elevations]] (2026-09-22) — three photographs with the depth squashed out, why two views are not enough, and the British and Chinese names for the same drawings.
+> **232 cards** — 227 topic cards across 14 domains, plus 5 formula-sheet references at the folder root. Last landed: [[Generating Functions]] (2026-12-07) — coins, bounded sums, Sicherman dice, Binet's Fibonacci closed form, Euler's partition theorem and Catalan convolution via formal power series.
 > One line per card: what it teaches and, where settled, which syllabus rows it closes. Open the card for the derivations and the graph of what to read first.
 
 **Reading the domains.** Folders are decorative; this index and each card's frontmatter are the map. *(Vocab)* cards are short definition-first entries; the rest are deep cards. Board codes: 0580 = Cambridge IGCSE, 0606 = Cambridge Additional Maths, 9709 = Cambridge A Level (P1–P6), 9231 = Cambridge Further (FP1, FP2, FM, FS), 9260 = OxAQA IGCSE, IB, AP.
@@ -16,7 +16,7 @@ See also: [[Physics/Directory|Physics]] · [[CS/Directory|Computer Science]] · 
 
 ## Foundations / Set Theory (12)
 
-1. **[[Set]]** — definition, roster vs description, finite and infinite sets.
+1. **[[Set]]** — the Great Plateau of mathematics: classification (sets: unordered, no duplicates, sharp fence) versus ordering (lines, sequences), pairing Domain → Range into [[Function]] where physics and computing grow; roster, set-builder, Python `set` vs `list`. *0580 §E1.2 · 9260 §N9*
 2. **[[Element]]** — membership ($\in$ / $\notin$), testing elements.
 3. **[[Empty Set]]** — $\varnothing$, why it exists, common traps.
 4. **[[Universal Set]]** — $\xi$, choosing an appropriate universal set.
@@ -46,12 +46,13 @@ See also: [[Physics/Directory|Physics]] · [[CS/Directory|Computer Science]] · 
 2. **[[Composite Function]]** — $fg(x) = f(g(x))$, order matters, $f^2(x)$.
 3. **[[Inverse Function]]** — $f^{-1}(x)$, swap-and-rearrange, reflection in $y = x$.
 
-## Combinatorics (4)
+## Combinatorics (5)
 
 1. **[[Factorial Notation]]** — $n!$, the recursive definition, why $0! = 1$.
 2. **[[Permutations and Combinations]]** — $^nP_r$, $^nC_r$, order matters vs doesn't.
 3. **[[Counting Problems]]** — strategies: complement, block, gap, digit constraints.
 4. **[[Four Colour Theorem]]** — maps to planar graphs, Euler's $V - E + F = 2$ forcing a vertex of degree ≤ 5, six colours by induction, five by Kempe chains, Kempe's flawed four and Heawood's catch, Appel–Haken's 1,936 configurations and the argument about computer proof; register allocation as the working tool. 💎
+5. **[[Generating Functions]]** — formal power series as counting clotheslines: coins and bounded sums (Inclusion–Exclusion for free), Sicherman dice uniqueness by polynomial factorisation, Fibonacci to Binet via partial fractions, Euler's Odd = Distinct partition proof in three lines, and Catalan convolution (`generating-functions-lab.py`). 💎
 
 ## Probability (15)
 

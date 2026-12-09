@@ -9,6 +9,7 @@ prerequisites:
 leads_to:
   - "[[Special Relativity]]"
   - "[[Hubble's Law and the Expanding Universe]]"
+  - "[[Exoplanets]]"
 teach_together:
   - "[[Ultrasound]]"
 tags:

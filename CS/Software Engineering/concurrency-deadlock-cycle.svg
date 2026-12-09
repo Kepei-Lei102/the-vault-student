@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 820 350">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: system-ui, -apple-system, sans-serif; fill: #888; }
+    .title { font-size: 16px; font-weight: 700; }
+    .sub { font-size: 13px; font-weight: 600; }
+    .code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+    .note { font-size: 11.5px; opacity: 0.78; }
+  </style>
+
+  <!-- Divider -->
+  <line x1="410" y1="20" x2="410" y2="332" stroke="#888" stroke-opacity="0.25" stroke-dasharray="6,4" stroke-width="1.5"/>
+
+  <!-- LEFT: DEADLOCK -->
+  <text x="205" y="32" text-anchor="middle" class="title">Deadlock: Circular Wait Cycle</text>
+  <text x="205" y="50" text-anchor="middle" class="note">transfer(A -> B) vs transfer(B -> A) lock in opposite orders</text>
+
+  <!-- Lock A & Lock B boxes -->
+  <rect x="60" y="92" width="102" height="44" rx="8" fill="rgba(245, 158, 11, 0.16)" stroke="#f59e0b" stroke-width="2"/>
+  <text x="111" y="112" text-anchor="middle" class="sub">Lock A</text>
+  <text x="111" y="128" text-anchor="middle" class="note">Account #1</text>
+
+  <rect x="248" y="92" width="102" height="44" rx="8" fill="rgba(245, 158, 11, 0.16)" stroke="#f59e0b" stroke-width="2"/>
+  <text x="299" y="112" text-anchor="middle" class="sub">Lock B</text>
+  <text x="299" y="128" text-anchor="middle" class="note">Account #2</text>
+
+  <!-- Thread 1 & Thread 2 circles -->
+  <circle cx="111" cy="236" r="34" fill="rgba(37, 99, 235, 0.15)" stroke="#2563eb" stroke-width="2"/>
+  <text x="111" y="233" text-anchor="middle" class="sub">Thread 1</text>
+  <text x="111" y="249" text-anchor="middle" class="code">A -> B</text>
+
+  <circle cx="299" cy="236" r="34" fill="rgba(124, 58, 237, 0.15)" stroke="#7c3aed" stroke-width="2"/>
+  <text x="299" y="233" text-anchor="middle" class="sub">Thread 2</text>
+  <text x="299" y="249" text-anchor="middle" class="code">B -> A</text>
+
+  <!-- Held edges: Lock -> Thread -->
+  <line x1="111" y1="138" x2="111" y2="198" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <text x="86" y="172" text-anchor="end" class="note">held by</text>
+
+  <line x1="299" y1="138" x2="299" y2="198" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#arr-purple)"/>
+  <text x="324" y="172" text-anchor="start" class="note">held by</text>
+
+  <!-- Wait edges: Thread -> Lock (red dashed crossing) -->
+  <path d="M 140 218 L 252 140" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arr-red)"/>
+  <path d="M 270 218 L 158 140" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arr-red)"/>
+  <rect x="155" y="226" width="100" height="22" rx="5" fill="rgba(220, 38, 38, 0.15)" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="205" y="241" text-anchor="middle" class="note">waits forever</text>
+
+  <!-- Bottom note left -->
+  <rect x="44" y="290" width="322" height="40" rx="8" fill="rgba(220, 38, 38, 0.14)" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="205" y="308" text-anchor="middle" class="sub">Cycle in Resource-Allocation Graph</text>
+  <text x="205" y="324" text-anchor="middle" class="note">A -> T1 -> B -> T2 -> A  (neither can ever release)</text>
+
+  <!-- RIGHT: CANONICAL LOCK ORDERING -->
+  <text x="615" y="32" text-anchor="middle" class="title">Fix: Canonical Lock Ordering (id 1 &lt; id 2)</text>
+  <text x="615" y="50" text-anchor="middle" class="note">Every transfer locks the smaller account ID first — breaks Circular Wait</text>
+
+  <!-- Lock A & Lock B boxes -->
+  <rect x="470" y="92" width="102" height="44" rx="8" fill="rgba(5, 150, 105, 0.15)" stroke="#059669" stroke-width="2"/>
+  <text x="521" y="112" text-anchor="middle" class="sub">Lock A (1st)</text>
+  <text x="521" y="128" text-anchor="middle" class="note">Account #1</text>
+
+  <rect x="658" y="92" width="102" height="44" rx="8" fill="rgba(5, 150, 105, 0.15)" stroke="#059669" stroke-width="2"/>
+  <text x="709" y="112" text-anchor="middle" class="sub">Lock B (2nd)</text>
+  <text x="709" y="128" text-anchor="middle" class="note">Account #2</text>
+
+  <!-- Order arrow between locks -->
+  <line x1="576" y1="114" x2="652" y2="114" stroke="#059669" stroke-width="2" marker-end="url(#arr-green)"/>
+  <text x="615" y="82" text-anchor="middle" class="note">always A then B</text>
+
+  <!-- Thread 1 & Thread 2 -->
+  <circle cx="521" cy="236" r="34" fill="rgba(37, 99, 235, 0.15)" stroke="#2563eb" stroke-width="2"/>
+  <text x="521" y="233" text-anchor="middle" class="sub">Thread 1</text>
+  <text x="521" y="249" text-anchor="middle" class="code">A, then B</text>
+
+  <circle cx="709" cy="236" r="34" fill="rgba(124, 58, 237, 0.15)" stroke="#7c3aed" stroke-width="2"/>
+  <text x="709" y="233" text-anchor="middle" class="sub">Thread 2</text>
+  <text x="709" y="249" text-anchor="middle" class="code">A, then B</text>
+
+  <!-- T1 holds A and acquires B -->
+  <line x1="521" y1="138" x2="521" y2="198" stroke="#2563eb" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <text x="496" y="172" text-anchor="end" class="note">holds</text>
+
+  <path d="M 552 218 L 664 140" fill="none" stroke="#059669" stroke-width="2.2" marker-end="url(#arr-green)"/>
+  <text x="652" y="176" text-anchor="start" class="note">acquires B</text>
+
+  <!-- T2 waits on A (holds nothing!) -->
+  <path d="M 678 218 C 632 200, 592 172, 560 140" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arr-purple)"/>
+  <text x="615" y="242" text-anchor="middle" class="note">waits for A</text>
+
+  <!-- Bottom note right -->
+  <rect x="454" y="290" width="322" height="40" rx="8" fill="rgba(5, 150, 105, 0.14)" stroke="#059669" stroke-width="1.6"/>
+  <text x="615" y="308" text-anchor="middle" class="sub">Strictly Acyclic (DAG) — Zero Deadlocks</text>
+  <text x="615" y="324" text-anchor="middle" class="note">T2 holds nothing while waiting; T1 finishes and releases both</text>
+</svg>

@@ -14,6 +14,7 @@ leads_to:
   - "[[Differential Equations]]"
   - "[[Maclaurin Series]]"
   - "[[Probability Generating Functions]]"
+  - "[[Generating Functions]]"
 tags:
   - subject/mathematics
   - domain/algebra

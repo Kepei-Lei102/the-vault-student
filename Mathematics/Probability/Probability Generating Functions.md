@@ -289,6 +289,7 @@ The PGF is the discrete member of a family. Replace $t^X$ by $e^{tX}$ and you ha
 - **The algebra it borrows:** [[Binomial Series]] (negative-power expansions for reading probabilities out of fractions), [[Arithmetic and Geometric Progressions]] (the uniform and geometric PGFs), [[Differentiation]] (quotient and chain rules at $t = 1$), [[Permutations and Combinations]] (Case 1B's counting; the coefficient of $t^k$ as a count of ways).
 - **The counting it shares:** [[Chi-Squared Tests]] and [[Non-Parametric Tests]] — *count the ways* by hand there, by polynomial multiplication here.
 - **For 9231 students:** [[MF19 Reference (9231)]] — $G_X(t) = E(t^X)$, $E(X) = G_X'(1)$ and the variance line are printed; the named PGFs, the product rule and $G_{aX+b}(t) = t^bG_X(t^a)$ are **not** — build them.
+- **The combinatorial parent:** [[Generating Functions]] — the general formal-power-series engine (coins, bounded sums, Sicherman dice, Fibonacci closed forms, partitions) of which a PGF is the $A(1) = 1$ probabilistic special case.
 - **Story:** [[Ramanujan and Hardy]] — Euler's partition product $\prod(1-x^k)^{-1}$ is the first famous generating function, and the 1918 Hardy–Ramanujan formula for its coefficients is the story's mathematics.
 
 ---

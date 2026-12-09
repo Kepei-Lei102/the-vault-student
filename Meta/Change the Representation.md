@@ -7,6 +7,7 @@ prerequisites:
 leads_to: []
 teach_together:
   - "[[When a Model Breaks]]"
+  - "[[From Instinct to Equations]]"
 tags:
   - subject/methodology
   - domain/problem-solving

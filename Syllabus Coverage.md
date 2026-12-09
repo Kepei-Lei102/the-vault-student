@@ -10,8 +10,8 @@ not a claim that the point is unimportant. Ask your tutor (or the AI reading thi
 vault) to search the cards before concluding anything is missing: the same content
 is often taught under a different heading.
 
-> **Edition** `student-2026-12-04` · built 2026-12-04 from commit `3b9494f` + uncommitted changes  
-> 494 cards · 802 diagrams · 179 explainers · 165 illustrations
+> **Edition** `student-2026-12-09` · built 2026-12-09 from commit `0ed3b85` + uncommitted changes  
+> 500 cards · 815 diagrams · 183 explainers · 173 illustrations
 
 ---
 
@@ -649,11 +649,12 @@ is often taught under a different heading.
 
 ## AP Physics 2
 
-*17 syllabus points · 19 card references*
+*18 syllabus points · 20 card references*
 
 | Syllabus point | Cards |
 |---|---|
 | 13.1 | [[Reflection and Refraction]] |
+| 13.2 | [[Curved Mirrors]] |
 | 13.3 | [[Reflection and Refraction]] |
 | 13.4 | [[Lenses and Image Formation]] |
 | 14.1 | [[Progressive Waves]] |
@@ -745,13 +746,13 @@ is often taught under a different heading.
 
 ## IB Computer Science
 
-*21 syllabus points · 38 card references*
+*21 syllabus points · 39 card references*
 
 | Syllabus point | Cards |
 |---|---|
 | A1.1 | [[CPU Architecture and the Fetch-Execute Cycle]], [[Input and Output Devices]], [[Pipelining and Simultaneous Multithreading]], [[RAM and the Memory Hierarchy]], [[Secondary Storage]], [[The GPU — From Triangles to Tensors]] |
 | A1.2 | [[Logic Gates]], [[Number Bases]] |
-| A1.3 | [[File Systems]], [[Operating Systems]], [[Sensors and Control Systems]] |
+| A1.3 | [[Concurrency]], [[File Systems]], [[Operating Systems]], [[Sensors and Control Systems]] |
 | A2.1 | [[Digital Currency and Blockchain]], [[Networks]] |
 | A2.2 | [[Digital Currency and Blockchain]], [[Networks]], [[The Internet and the Web]] |
 | A2.3 | [[Compression]], [[Networks]] |
