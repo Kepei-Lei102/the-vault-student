@@ -64,7 +64,8 @@ Each of those phrases names a **discrete random variable**. Expectation, varianc
 
 > [!tip] Reading signpost · 阶段停靠路标
 > - **IB AA SL/HL (4.7–4.8):** read **the framework**, **Expected Value**, **Variance**, and **Binomial Distribution** ($X \sim B(n,p)$); skip **Geometric Distribution** (not on IB AA).
-> - **Cambridge 9709 Paper 5 (§5.4) & AP Statistics:** read the entire page through **Geometric Distribution** ($X \sim \text{Geo}(p)$), noting that MF19 prints $\mu = 1/p$ for $\text{Geo}(p)$ while leaving $\text{Var}(X) = (1-p)/p^2$ to memory.
+> - **AP Statistics (2026–27 CED):** read **the framework**, **Expected Value**, **Variance**, and **Binomial Distribution**; skip **Geometric Distribution** (former Topic 4.12, removed effective 2026–27).
+> - **Cambridge 9709 Paper 5 (§5.4):** read the entire page through **Geometric Distribution** ($X \sim \text{Geo}(p)$), noting that MF19 prints $\mu = 1/p$ for $\text{Geo}(p)$ while leaving $\text{Var}(X) = (1-p)/p^2$ to memory.
 
 ## Discrete Random Variables — the framework
 
@@ -453,7 +454,7 @@ A randomised algorithm in CS — quicksort with random pivots, randomised primal
 ### IB AA / AP / Other boards
 
 - **IB AA (SL 4.7–4.8):** distribution tables, $E(X)$ (fair-game questions are the favourite costume), and the binomial with its mean and variance — GDC-first culture, so table lookups become calculator syntax. The geometric distribution is not an AA statement.
-- **AP Statistics** examines discrete RVs, binomial and geometric alike; **AP Calculus** and **IGCSE (0580 / 0606)** do not examine formal probability distributions or variance of random variables.
+- **AP Statistics** examines discrete random variables ($E(X)$ and $\text{Var}(X)$) and the **binomial distribution**; the **geometric distribution** (former Topic 4.12) was removed effective with the 2026–27 CED (examined through May 2026 only). **AP Calculus** and **IGCSE (0580 / 0606)** do not examine formal probability distributions or variance of random variables.
 
 ## Connections
 

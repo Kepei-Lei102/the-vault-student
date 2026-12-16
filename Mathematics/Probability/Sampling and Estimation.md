@@ -220,7 +220,7 @@ Every row is the *Digest*'s disease in a different costume. Randomness is the on
 
 ### AP Statistics
 
-- This card is the *spine* of AP Stats: sampling design and bias (Unit 3), sampling distributions with $\sigma/\sqrt{n}$ and the CLT (Unit 5), confidence intervals for proportions and means (Units 6–7). AP goes further on survey design vocabulary (stratified, cluster, convenience — named there, not on 9709) and on checking conditions before intervals; the mathematics is this card's.
+- This card is the *spine* of AP Stats (retained in full under the 2026–27 5-unit CED): sampling design and bias, sampling distributions with $\sigma/\sqrt{n}$ and the CLT, and confidence intervals for proportions and means. AP goes further on survey design vocabulary (stratified, cluster, convenience — named there, not on 9709) and on checking conditions before intervals; the mathematics is this card's.
 
 ### IB AA
 

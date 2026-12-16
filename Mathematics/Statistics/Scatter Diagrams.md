@@ -301,7 +301,18 @@ $$r = \dfrac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sqrt{\sum (x_i - \bar{x})^2 \
 
 ### Beyond high school — University
 
-- **Anscombe's quartet** (1973) is a famous set of four data sets that have identical summary statistics ($\bar{x}$, $\bar{y}$, $r$, regression line) but completely different scatter plots — one is linear, one is curved, one has an outlier, one is clustered. It demonstrates why you should **always plot the data** before fitting a model. The modern update is the **Datasaurus Dozen** (2017) — twelve data sets with identical statistics, one of which is shaped like a dinosaur.
+- **Anscombe's quartet** (1973) is a famous set of four 11-point datasets that share identical summary statistics to three significant figures — $\bar{x} = 9.00$, $\bar{y} = 7.50$, sample standard deviations $s_x = 3.32$ and $s_y = 2.03$, Pearson correlation $r = 0.816$, and least-squares regression line $\hat{y} = 3.00 + 0.500x$ — yet look completely different the moment you plot them:
+
+![[scatter-anscombe-quartet.svg|720]]
+
+| Dataset | Computed summary | What the scatter plot actually reveals |
+|---|---|---|
+| **I** | $\bar{x}=9.00,\ \bar{y}=7.50,\ r=0.816,\ \hat{y}=3.00+0.500x$ | Genuine linear trend with ordinary scatter — linear model is appropriate |
+| **II** | $\bar{x}=9.00,\ \bar{y}=7.50,\ r=0.816,\ \hat{y}=3.00+0.500x$ | Exact smooth downward-opening parabola — a straight line systematically underfits |
+| **III** | $\bar{x}=9.00,\ \bar{y}=7.50,\ r=0.816,\ \hat{y}=3.00+0.500x$ | Tight linear relationship tilted upward by a single vertical outlier at $(13,\,12.74)$ |
+| **IV** | $\bar{x}=9.00,\ \bar{y}=7.50,\ r=0.817,\ \hat{y}=3.00+0.500x$ | Ten points stacked vertically at $x=8$ plus one high-leverage point at $(19,\,12.50)$ that invents the entire slope |
+
+  Summary numbers throw away geometry; **always plot the data** before trusting $r$ or a regression equation. The modern sequel is the **Datasaurus Dozen** (Matejka & Fitzmaurice, 2017) — thirteen datasets with identical means, standard deviations, and correlations, one of which is shaped like a dinosaur.
 - **Multiple regression and the normal equations:** the single-variable regression line generalises to many variables. The normal equations $X^T X \hat{\beta} = X^T y$ use linear algebra (matrix multiplication, projection onto subspaces) to find the best-fit plane/hyperplane. This is where statistics meets linear algebra and calculus.
 - **Regression is the heart of machine learning.** When you fit a line of best fit, you are doing the simplest form of **regression** (回归, huíguī) — finding a model that predicts $y$ from $x$. Not all relationships are linear — some are quadratic, exponential, logarithmic, or something else entirely. Modern AI scales this up: neural networks are essentially regression with millions of parameters, fitting incredibly complex curves to data. The core idea is identical: minimise the distance between your predictions and the observed data.
 
@@ -310,10 +321,10 @@ $$r = \dfrac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sqrt{\sum (x_i - \bar{x})^2 \
 - **Overfitting and underfitting** (过拟合 guò nǐhé / 欠拟合 qiàn nǐhé): an underfit model is too simple — like drawing a straight line through clearly curved data. An overfit model is too complex — like drawing a wiggly curve that passes through every single data point perfectly but fails on new data (it memorised the noise instead of learning the pattern). The art of machine learning is finding the right complexity in between. This connects back to the GCSE idea: your line of best fit should capture the trend, not chase every point.
 
 ![[overfit-underfit.svg|700]]
-- **Correlation ≠ causation — and why this matters for AI.** Large language models (including the one helping build this vault) learn from vast amounts of data by finding statistical correlations — patterns like "these words tend to appear near those words." They are extraordinarily good at finding correlations, but they do **not** understand causation. They can tell you that umbrella sales and rain are correlated, but they cannot reason about *why* — they have no internal model of weather causing people to buy umbrellas. This is exactly why critical thinking remains essential when using AI: the model finds patterns, but **you** must judge whether those patterns reflect genuine causal relationships. The skill you're learning in this card — asking "is this correlation or causation?" — is the same skill you need when evaluating any AI output. (See also [[Probability Basics]] and [[Conditional Probability]] — the probability framework is the mathematical foundation underneath all of this.)
+- **Correlation ≠ causation — and why this matters for AI.** Modern large language models learn from vast amounts of data by finding statistical correlations — patterns like "these words tend to appear near those words." They are extraordinarily good at finding correlations, but they do **not** automatically distinguish correlation from causation. They can tell you that umbrella sales and rain are correlated, yet identifying *why* requires reasoning about causal mechanisms rather than co-occurrence alone. This is why critical thinking remains essential when evaluating AI output: the model surfaces patterns, and **you** must judge whether those patterns reflect genuine causal relationships. (See also [[Probability Basics]] and [[Conditional Probability]] — the probability framework is the mathematical foundation underneath all of this.)
 
-> [!tip] Interactive exploration
-> Scatter diagrams and lines of best fit can be explored interactively using Python/Jupyter — try `matplotlib.pyplot.scatter()` and `numpy.polyfit()` to generate and fit your own data.
+> [!tip] Interactive exploration · Hands-on
+> Run `python3 anscombe-lab.py` (beside this note) to verify all four Anscombe summary statistics from raw coordinates and regenerate the 4-panel comparison plot — then try moving the single high-leverage point in Dataset IV from $(19,\,12.50)$ to $(19,\,5.00)$ and watch $r$ flip sign while the other ten points never move.
 
 ---
 

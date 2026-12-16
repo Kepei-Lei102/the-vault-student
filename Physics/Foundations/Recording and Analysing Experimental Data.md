@@ -190,7 +190,7 @@ A conclusion is a statement about the relationship, **justified by the data**. "
 
 **See parallax.** Hold a pencil upright 3 cm in front of a ruler fixed to the wall. Read where the pencil's edge falls from straight ahead, then with your head 20 cm to the left, then 20 cm to the right. Then touch the pencil to the ruler and repeat.
 
-**Run the numbers.** `python3 experimental-data-lab.py` reproduces every figure here. Move the anomalous point to the middle of the range and find out why the gradient then barely changes; shrink the gradient triangle and watch the spread grow.
+**Run the numbers.** `python3 experimental-data-lab.py` reproduces the IGCSE figures and trials above, and `python3 paper5-wal-lab.py` reproduces the 9702 Paper 5 error-bar and worst-acceptable-line calculation below. Move the anomalous point to the middle of the range and find out why the gradient then barely changes; shrink the gradient triangle and watch the spread grow.
 
 ---
 
@@ -237,6 +237,44 @@ The published scheme accepts $k_2$ from 23.5 to 26.4, and gives the gradient mar
 *Two methods give the density of a block as 2.61 g/cm³ and 2.90 g/cm³. Do they agree?*
 
 $0.29/2.90 = 10.0\,\%$; $0.29/2.61 = 11.1\,\%$. The two ways of calculating straddle the boundary. State the calculation used and the conclusion that matches it, and add the honest remark: the values are at the limit of agreement, so the method with the larger uncertainty (usually the volume, found from three lengths) should be repeated more carefully before anything is claimed.
+
+### Example 6 — error bars and the worst acceptable line (Cambridge 9702 Paper 5 style)
+
+*A student investigates the vertical oscillation period $T$ of a helical spring loaded with slotted masses $m$ suspended from an unknown holder mass $m_0$. Theory predicts*
+$$T = 2\pi\sqrt{\frac{m + m_0}{k}} \quad\Longrightarrow\quad T^2 = \frac{4\pi^2}{k}\,m + \frac{4\pi^2 m_0}{k}.$$
+*Each period $T$ is measured with absolute uncertainty $\Delta T = \pm 0.02\text{ s}$ (uncertainty in $m$ negligible). (a) Compute $T^2$ and its absolute uncertainty $\Delta(T^2)$ for each reading. (b) Plot $T^2$ against $m$ with vertical error bars, draw the line of best fit and the worst acceptable line, and determine the gradient $G$ and $y$-intercept $c$ with their absolute uncertainties. (c) Hence find the spring constant $k$ and holder mass $m_0$ with their uncertainties.*
+
+**(a)** *Trigger: a derived quantity $T^2$ plotted with error bars. Tool: Cambridge Paper 5 half-range rule $\Delta(T^2) = \frac{1}{2}\big[(T + \Delta T)^2 - (T - \Delta T)^2\big] = 2T\Delta T$.* Because $\Delta(T^2)$ scales with $T$, the error bars grow taller from left to right rather than staying a constant height:
+
+| $m$ / kg | $T$ / s | $T^2$ / s² | $\Delta(T^2)$ / s² | Error-bar range / s² |
+|---|---|---|---|---|
+| 0.100 | $0.55 \pm 0.02$ | 0.303 | $\pm 0.022$ | $0.281$ – $0.325$ |
+| 0.200 | $0.68 \pm 0.02$ | 0.462 | $\pm 0.027$ | $0.435$ – $0.489$ |
+| 0.300 | $0.79 \pm 0.02$ | 0.624 | $\pm 0.032$ | $0.592$ – $0.656$ |
+| 0.400 | $0.89 \pm 0.02$ | 0.792 | $\pm 0.036$ | $0.756$ – $0.828$ |
+| 0.500 | $0.98 \pm 0.02$ | 0.960 | $\pm 0.039$ | $0.921$ – $0.999$ |
+| 0.600 | $1.07 \pm 0.02$ | 1.145 | $\pm 0.043$ | $1.102$ – $1.188$ |
+
+![[recording-paper5-wal.svg|720]]
+
+**(b)** *Trigger: "uncertainty in gradient and intercept" from a graph with error bars. Tool: draw one balanced line of best fit (solid blue) and one steepest or shallowest **worst acceptable line** (dashed red) that still passes through **every** error bar.*
+
+- **Watch the intermediate-bar trap:** blindly joining the bottom of Bar 1 $(0.100,\,0.281)$ to the top of Bar 6 $(0.600,\,1.188)$ would give $T^2 = 1.007\text{ s}^2$ at $m = 0.500\text{ kg}$, which misses the top of Bar 5 $(0.999\text{ s}^2)$! The steepest genuinely acceptable line therefore pivots on **Bottom of Bar 1** $(0.100,\,0.281)$ and **Top of Bar 5** $(0.500,\,0.999)$, clearing all six bars cleanly.
+- **Gradient (using a large triangle spanning $\Delta m = 0.500\text{ kg}$, well over half the drawn line):**
+  $$G_{\text{best}} = \frac{1.134 - 0.295}{0.600 - 0.100} = 1.678\text{ s}^2\text{ kg}^{-1}, \qquad G_{\text{worst}} = \frac{0.999 - 0.281}{0.500 - 0.100} = 1.795\text{ s}^2\text{ kg}^{-1}.$$
+  Under Cambridge 9702 Paper 5's convention ($\Delta G = \lvert G_{\text{best}} - G_{\text{worst}}\rvert$):
+  $$\Delta G = \lvert 1.678 - 1.795 \rvert = 0.117\text{ s}^2\text{ kg}^{-1} \quad (7.0\,\%) \quad\Longrightarrow\quad G = 1.68 \pm 0.12\text{ s}^2\text{ kg}^{-1}.$$
+  *(Board contrast: IB Physics draws both the steepest line $G_{\max} = 1.795$ and shallowest line $G_{\min} = 1.554$ and takes half their range, $\Delta G = \frac{1}{2}(G_{\max} - G_{\min}) = 0.121\text{ s}^2\text{ kg}^{-1}$ — nearly identical here.)*
+- **$y$-intercept (valid directly on the graph because the horizontal axis starts at $m = 0$; on a false-origin graph, compute $c = y - Gx$ algebraically from a point on each line):**
+  $$c_{\text{best}} = 0.127\text{ s}^2, \qquad c_{\text{worst}} = 0.1015\text{ s}^2, \qquad \Delta c = \lvert 0.127 - 0.1015 \rvert = 0.026\text{ s}^2 \quad (20.2\,\%).$$
+
+**(c)** *Trigger: extract physical constants from $G$ and $c$. Tool: compare $T^2 = Gm + c$ term by term with $T^2 = \frac{4\pi^2}{k}m + \frac{4\pi^2 m_0}{k}$, then propagate fractional uncertainties ([[Error Propagation]]).*
+
+$$k = \frac{4\pi^2}{G} = \frac{4\pi^2}{1.678} = 23.5\text{ N m}^{-1}, \qquad \Delta k = k\,\frac{\Delta G}{G} = 23.53 \times \frac{0.1173}{1.678} = 1.65\text{ N m}^{-1} \quad\Longrightarrow\quad k = 23.5 \pm 1.6\text{ N m}^{-1}\ (\text{or } 24 \pm 2\text{ N m}^{-1}).$$
+
+$$m_0 = \frac{c}{G} = \frac{0.1271}{1.678} = 0.0758\text{ kg}, \qquad \frac{\Delta m_0}{m_0} = \frac{\Delta c}{c} + \frac{\Delta G}{G} = 20.2\,\% + 7.0\,\% = 27.2\,\% \quad\Longrightarrow\quad m_0 = 0.076 \pm 0.021\text{ kg}\ (76 \pm 21\text{ g}).$$
+
+Notice why the intercept uncertainty ($20.2\,\%$) is nearly three times larger than the gradient uncertainty ($7.0\,\%$): tilting the line by a modest angle around the middle of the data swings the extrapolated $y$-intercept far more strongly in relative terms — a classic Paper 5 evaluation point.
 
 ---
 
@@ -293,7 +331,7 @@ The same conventions, tightened. Column headings with quantity and unit in accep
 Recall that the best-fit line is judged by eye. The standard exact version, **least squares**, chooses the gradient $m$ and intercept $c$ that minimise $\sum (y_i - mx_i - c)^2$, the total of the squared vertical misses. Setting the derivatives to zero gives two results worth knowing: the line always passes through the **mean point** $(\bar x, \bar y)$, and its gradient is $\sum (x_i-\bar x)(y_i - \bar y)\big/\sum (x_i - \bar x)^2$. The second formula shows why points at the **ends** of the range control the gradient (their $x_i - \bar x$ is large) while a point in the middle barely affects it, which is the answer to the question in "Run the numbers".
 
 ### The uncertainty in a gradient
-At A Level and beyond, each point carries an **error bar**, and two more lines are drawn: the steepest and the shallowest that still pass through all the bars. Half the difference between their gradients is the uncertainty in the gradient. A point whose bar the best-fit line misses is the formal definition of anomalous.
+Worked Example 6 above shows the full graphical method: **Cambridge 9702 Paper 5** takes $\Delta G = \lvert G_{\text{best}} - G_{\text{worst}}\rvert$ from one steepest or shallowest line through all error bars, whereas **IB Physics** draws both extremal lines and takes $\frac{1}{2}(G_{\max} - G_{\min})$. A point whose error bar no straight line can reach alongside the others is the formal signal of an anomaly (or non-linear physics).
 
 ### Why squared paper at all?
 A graph is a calculating machine that works by eye. Human vision is extremely good at judging whether points lie on a straight line and very poor at seeing the same thing in a column of numbers. That is why so much effort goes into finding what to plot so that the expected law comes out straight, the subject of [[Linearisation]].

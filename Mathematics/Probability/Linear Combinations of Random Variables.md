@@ -204,7 +204,7 @@ Two-thirds of head-to-heads go to A. The whole question turned on one move — v
 ### IB / AP
 
 - **IB AA (HL)** examines the single-variable transform $E(aX+b)$, $\text{Var}(aX+b)$; combinations of *several* variables sit beyond AA (they appear on the AI HL side). The derivations here cover the AA statement with room to spare.
-- **AP Statistics** tests exactly these combining rules (means and variances of sums and differences of independent variables), in calculator-flavoured dress; AP Calculus does not.
+- **AP Statistics:** the 2026–27 Course and Exam Description (CED) **removed** combining random variables (former Topic 4.9; examined through May 2026 only). Single-variable linear transformations ($aX+b$) remain background context; **AP Calculus** does not examine random variables.
 
 ## Beyond the syllabus
 

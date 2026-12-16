@@ -5,15 +5,15 @@ written for international curricula: Cambridge IGCSE and A-Level, IB, and AP.
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
-> **Edition** `student-2026-12-09` · built 2026-12-09 from commit `0ed3b85` + uncommitted changes  
-> 500 cards · 815 diagrams · 183 explainers · 173 illustrations
+> **Edition** `student-2026-12-16` · built 2026-12-16 from commit `ee02dd1` + uncommitted changes  
+> 500 cards · 817 diagrams · 183 explainers · 173 illustrations
 
 ---
 
 ## What's inside
 
 **500 Markdown cards** across five collections, plus the figures that go with them —
-**815 SVG diagrams** (many animated), **183 MP4 explainers**, and
+**817 SVG diagrams** (many animated), **183 MP4 explainers**, and
 **173 illustrations and comics**.
 
 | Folder | Cards | What it is |

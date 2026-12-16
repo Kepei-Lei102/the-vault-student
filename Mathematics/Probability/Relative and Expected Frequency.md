@@ -328,7 +328,7 @@ The formal follow-ons live here, not at IGCSE. For independent identically distr
 ### Other boards
 
 - **Cambridge 0606 / 9709:** `0606` carries no probability; `9709` Paper 5 treats formal expectation $E(X) = np$ inside [[Discrete Random Variables]] rather than as an experimental-frequency row.
-- **IB Mathematics / AP Statistics:** IB AA SL (4.5) and AI SL introduce experimental probability and expected number of occurrences $np$ (note that IB AA does **not** assess confidence intervals, and places the formal CLT only in AI HL 4.13); AP Statistics covers probability as long-run relative frequency in Unit 4.
+- **IB Mathematics / AP Statistics:** IB AA SL (4.5) and AI SL introduce experimental probability and expected number of occurrences $np$ (note that IB AA does **not** assess confidence intervals, and places the formal CLT only in AI HL 4.13); AP Statistics covers probability as long-run relative frequency in its probability unit.
 
 ### Beyond high school — University
 

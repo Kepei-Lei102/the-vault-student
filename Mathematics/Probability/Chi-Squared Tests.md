@@ -65,7 +65,8 @@ The "unit of wobble" is $\sqrt{E}$: a count that is expected to be $E$ has a spr
 ---
 
 > [!tip] Reading signpost · 阶段停靠路标
-> - **IB AI SL/HL (4.11) & AP Statistics (Unit 8):** focus on **Engine 1** (goodness of fit with given parameters) and **Engine 2** (contingency-table independence with $\nu = (r-1)(c-1)$ and $E_i \ge 5$), evaluated via calculator $p$-values.
+> - **IB AI SL/HL (4.11):** focus on **Engine 1** (goodness of fit with given parameters) and **Engine 2** (contingency-table independence with $\nu = (r-1)(c-1)$ and $E_i \ge 5$), evaluated via calculator $p$-values.
+> - **AP Statistics (2026–27 CED):** focus on **Engine 2** (two-way table tests for **independence** and **homogeneity** with $\nu = (r-1)(c-1)$ and $E_i \ge 5$); **Engine 1** (goodness of fit, former Topics 8.2–8.3) was removed effective 2026–27.
 > - **Cambridge 9231 Paper 4 (§4.3) & Edexcel IAL S3 (§4):** read the entire page — hand-combining sparse cells ($E < 5$), subtracting $1$ degree of freedom per parameter estimated from the data, and reading upper-tail critical values off the $\chi^2_\nu$ table.
 
 ## Notation
@@ -296,9 +297,9 @@ Three learning objectives, and a $\chi^2$ question appears on every recent Paper
 - **Independence in a contingency table** — *"Yates' correction is not required"*; expected values must be *seen* (M1 for at least four correct); $\nu = (r-1)(c-1)$; the conclusion phrased as association/independence in context.
 - Hypotheses must name the distribution/model *and* the data ("must mention binomial and data"); the test is one-tailed upper — read the $0.95$ / $0.90$ / $0.995$ column directly.
 
-### AP Statistics — Unit 8, Inference for Categorical Data: Chi-Square
+### AP Statistics — Inference for Categorical Data: Chi-Square
 
-The same two engines plus a third name: AP distinguishes the test of **homogeneity** (several populations, one categorical variable — did the samples come from populations with the same distribution?) from **independence** (one population, two variables), though the arithmetic is identical. Conditions are stated every time — random, 10% condition, all expected counts $\geq 5$ ("large counts") — and $\chi^2$ tests are calculator procedures with $p$-values reported. Degrees of freedom for goodness of fit are $k - 1$: AP does not go into charging for estimated parameters.
+Effective with the **2026–27 CED** (which reorganised the course from 9 units into 5), **Engine 1 (chi-square goodness-of-fit tests, former Topics 8.2–8.3) was removed** (examined through May 2026 only). **Engine 2 remains in full**, with AP distinguishing the test of **homogeneity** (several populations, one categorical variable — did the samples come from populations with the same distribution?) from **independence** (one population, two variables), though the arithmetic and $\nu = (r-1)(c-1)$ are identical. Conditions are stated every time — random, 10% condition, all expected counts $\geq 5$ ("large counts") — and $\chi^2$ tests are calculator procedures with $p$-values reported.
 
 ### Edexcel IAL — Statistics 3, §4
 

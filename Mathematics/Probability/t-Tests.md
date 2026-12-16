@@ -69,7 +69,7 @@ The whole subject then reduces to a swap: wherever the $z$-machinery of the pare
 
 > [!tip] Reading signpost · 阶段停靠路标
 > - **Cambridge 9231 Paper 4 (§4.2):** read all **four engines** — one-sample $t$, paired $t$, **pooled** two-sample $t$ (when equal variances are assumed), and large-sample two-sample $z$ (when equal variances are *not* assumed).
-> - **AP Statistics (Unit 7) & IB AI SL/HL:** use one-sample $t$, paired $t$, and **unpooled Welch two-sample $t$** (`Beyond syllabus` box) via calculator; do not pool two-sample variances unless instructed.
+> - **AP Statistics & IB AI SL/HL:** use one-sample $t$, paired $t$, and **unpooled Welch two-sample $t$** (`Beyond syllabus` box) via calculator; do not pool two-sample variances unless instructed.
 
 ## Notation
 
@@ -356,9 +356,9 @@ Five learning objectives, and every recent Paper 4 examines the section, typical
 - **The follow-up sting** in engine 2's case — "why might this test be inappropriate, and what would you use instead" — bridges straight into §4.4: the answer is always *the population (of differences) may not be normal* → a sign or Wilcoxon test.
 - **Hypotheses must name the population parameter** ($\mu$, $\mu_d$, $\mu_X - \mu_Y$); mark schemes note "if in words, must contain 'population'". Conclusions in context, non-assertively — the parent card's discipline, unchanged.
 
-### AP Statistics — Unit 7, Inference for Quantitative Data: Means
+### AP Statistics — Inference for Quantitative Data: Means
 
-The same tools with two cultural differences worth knowing. AP builds the one-sample $t$-interval and $t$-test, the two-sample $t$, and the paired $t$ ("a one-sample $t$ on the differences"), always with the **conditions** stated — random, the 10% condition for sampling without replacement, and normal population *or* $n \geq 30$ *or* a plot with no strong skew or outliers. And AP's two-sample procedure is the **unpooled** (Welch) form with technology-computed degrees of freedom; the College Board explicitly discourages pooling. So a Cambridge student switching boards should stop pooling, and an AP student switching to 9231 must learn to.
+The same tools (retained in the 2026–27 5-unit CED) with two cultural differences worth knowing. AP builds the one-sample $t$-interval and $t$-test, the two-sample $t$, and the paired $t$ ("a one-sample $t$ on the differences"), always with the **conditions** stated — random, the 10% condition for sampling without replacement, and normal population *or* $n \geq 30$ *or* a plot with no strong skew or outliers. And AP's two-sample procedure is the **unpooled** (Welch) form with technology-computed degrees of freedom; the College Board explicitly discourages pooling. So a Cambridge student switching boards should stop pooling, and an AP student switching to 9231 must learn to.
 
 ### IB Mathematics: Applications and Interpretation
 

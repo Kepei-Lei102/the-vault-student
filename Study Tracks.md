@@ -2,8 +2,8 @@
 
 > **Where to start and in what order to read**, whether you are studying for **Cambridge IGCSE / A-Level**, **IB**, or **AP** — or reading on your own without a teacher. Every `→` below follows the vault's `prerequisites` graph, so nothing on a line assumes a card placed to its right.
 
-> **Edition** `student-2026-12-09` · built 2026-12-09 from commit `0ed3b85` + uncommitted changes  
-> 500 cards · 815 diagrams · 183 explainers · 173 illustrations
+> **Edition** `student-2026-12-16` · built 2026-12-16 from commit `ee02dd1` + uncommitted changes  
+> 500 cards · 817 diagrams · 183 explainers · 173 illustrations
 
 ---
 

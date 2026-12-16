@@ -181,7 +181,7 @@ And the 5% itself is a comfort, not a law of nature. Real decisions do not alway
 
 ### AP Statistics
 
-- The second half of AP Stats is exactly this card at scale: significance tests for proportions and means (Units 6–7), Type I/II errors and **power** named explicitly (9709 stops at the errors; AP names $1 - \beta$), plus χ² and slopes (Units 8–9). AP's conclusion discipline ("compare, decide, contextualise") is the same three closing marks.
+- The second half of AP Stats is exactly this card at scale: significance tests for proportions and means, Type I/II errors and **power** named explicitly (9709 stops at the errors; AP names $1 - \beta$), plus two-way $\chi^2$ tests for independence and homogeneity. Effective with the **2026–27 CED** (restructured from 9 units to 5), **inference for regression slopes** (former Unit 9) and **$\chi^2$ goodness-of-fit** (former Topics 8.2–8.3) were removed. AP's conclusion discipline ("compare, decide, contextualise") is the same three closing marks.
 
 ### IB
 

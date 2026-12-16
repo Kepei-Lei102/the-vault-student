@@ -66,7 +66,9 @@ A function is a **machine**: you feed it an input, it does something to it, and 
 
 ![[function-machine.svg|700]]
 
-Think of a vending machine: you press button B3 (input), and you always get the same snack (output). If pressing B3 sometimes gave you crisps and sometimes gave you chocolate, the machine would be broken — and it wouldn't be a function.
+Think of a keyboard locked to plain English mode: press the `G` key (input), and it always types `g` (output). Pressing either the top-row `5` or the numpad `5` produces the same `5` — two different keys sharing an output is completely fine (many-to-one). But if pressing `G` sometimes typed `g` and sometimes typed `k`, the keyboard mapping would be broken — and it wouldn't be a function.
+
+Keep one boundary in mind, though: **requiring the same $x$ to give only one $y$ belongs strictly to the formal world of mathematics** (and rigid engineered protocols like a fixed key layout). Step one inch outside — even into a Chinese Pinyin input method where `shi` fans out into 是, 事, 时, 市 depending on context, let alone human conversation, biology, or everyday life — and the same input routinely leads to different outcomes. Carrying the strict "one $x$, one $y$" rule into the world outside mathematics is a narrowing, not a deeper truth (see [[From Instinct to Equations]]).
 
 > [!tip] From Sets to Physics — why Domain and Range matter outside maths
 > [[Set]] gave us classification (baskets of objects) and ordering (number lines). **Function** is the bridge that turns those abstract sets into **physics**: the moment your **domain** is an ordered set of times $t$ (or positions $x$) and your **range** is height $h(t)$, velocity $v(t)$, or field strength $E(r)$, every physical law becomes a function predicting one unambiguous measurement for every instant.
@@ -80,7 +82,7 @@ Think of a vending machine: you press button B3 (input), and you always get the 
 
 ### 中文锚点
 
-自动售货机就是一个函数。按下一个按钮，就恰好出来一瓶饮料，而且同一个按钮每次出来的都是同一种。两个按钮都出可乐，没问题；但如果一个按钮有时出可乐、有时出矿泉水，那这台机器就坏了——这就不是函数。所以函数是一条规则：每一个允许的输入，都对应恰好一个输出。能用的那些按钮是定义域，真正会掉出来的饮料是值域。"恰好一个"是全部的关键：正因为如此，你才能预测结果。
+把键盘锁定为纯英文输入模式（固定键位），它的工作方式就像一个函数。按下一个键，屏幕上就恰好出现一个确定的字符，而且同一个键每次按出来的都一样。主键盘的 `5` 键和小键盘的 `5` 键是两个不同的键，却都打出 `5`，完全没问题；但如果 `G` 键有时打出 `g`、有时打出 `k`，这套键位映射就坏了——这就不是函数。所以数学里的函数是一条规则：每一个允许的输入，都对应恰好一个输出。所有能正常按下的键构成定义域，屏幕上实际出现的字符构成值域；关键就在“恰好一个”，正因如此，结果才能被准确预测。不过要记住，要求同一个 $x$ 只能对应一个 $y$，其实只是严谨的数学世界（以及固定键位这类人为约定）里的规矩。一旦跨出数学——哪怕只是切到中文拼音输入法，同一串按键也会随语境打出不同的字，更不用说现实生活和人际关系了——事情本来就不是这样运作的。把数学里的这条严格规则硬套到数学以外的世界，反而会把世界看窄。
 
 #### 术语对照
 
@@ -358,6 +360,7 @@ This card is a starting point — no prerequisites needed. Students should be co
 - **[[Inverse Function]]** — undoing a function: $f^{-1}$ reverses $f$
 - **[[Differentiation]]** — the derivative $f'(x)$ is defined using $f(x)$ notation
 - **[[Limit]]** — $\lim_{x \to a} f(x)$ asks what value $f(x)$ approaches
+- **[[From Instinct to Equations]]** — where the sharp-fence rules of sets and functions win, and why forcing "one $x$, one $y$" onto open human reality narrows the world
 
 ### Related cards
 - **[[Set]]** and **[[Set-Builder Notation]]** — domains and ranges are sets, written in set-builder notation
@@ -407,7 +410,7 @@ This is a major topic in 0606 (tested in 1.4 with modulus) and central in IB/AP.
 
 Step back from the formula for a moment. A function takes an input, transforms it, and produces an output. But here's the deeper observation: **the output of one function becomes the input of the next.** That's exactly what [[Composite Function|composition]] is — $f(g(x))$ means $g$ transforms $x$ into something, and $f$ picks up where $g$ left off.
 
-Now extend that idea beyond mathematics. *Everything* is a medium — a 媒介 — that takes in, transforms, and passes on. The process itself is the 媒介:
+Now extend the *transformation* idea beyond mathematics — keeping the input–process–output lens, **without** smuggling in mathematics's strict "same $x$, single $y$" lock (the same lesson or sentence lands differently in different minds and moments; forcing living media into single-output determinism would narrow them — see [[From Instinct to Equations]]). *Everything* is a medium — a 媒介 — that takes in, transforms, and passes on. The process itself is the 媒介:
 
 - A **car** is a 媒介. Input: you want to be somewhere. Output: you arrive. But the car doesn't just transport — it *transforms your behaviour*. Owning a car encourages you to carry more things. A car with good assistive driving frees up your mental energy, making you more likely to hit the gym after work. The medium reshapes the output in ways the "function rule" didn't explicitly state.
 - A **teacher** is a 媒介. Input: a concept. Output: understanding in the student's mind. But the teacher's style, personality, and methods transform not just *what* the student learns but *how* they think.
